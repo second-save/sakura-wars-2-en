@@ -97,14 +97,13 @@ def script(raw):
 
 
 def mes(d):
+    """battle messages, end to end like the originals; one starting with a full-width zero is switched off (the game ends the talk there), so it stays"""
     r = sw2_db.mes(d)
     if not r:
         return d
     E = DATA[0]; o = bytearray(4 + 4 * len(r)); struct.pack_into('>I', o, 0, len(r)); at = {}
     for i, off, h, u in r:
-        s = sw2_db.text(u); u = E[s, sw2_db.SPK.get(h[0] >> 2, 'other%d' % (h[0] >> 2))] if sw2_db.translatable(s) else u
-        while len(o) % 4:
-            o += b'\0'
+        s = sw2_db.text(u); u = E[s, sw2_db.SPK.get(h[0] >> 2, 'other%d' % (h[0] >> 2))] if sw2_db.translatable(s) and u[0] != 0x824f else u
         struct.pack_into('>I', o, 4 + 4 * i, len(o)); o += h + struct.pack('<%dH' % (len(u) + 1), *u, 0xffff)
     lip = 0x3800 if len(d) > 0x3800 else len(d)
     assert len(o) <= lip, 'battle messages too long'

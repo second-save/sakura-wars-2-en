@@ -5,6 +5,7 @@
   Text: Shift-JIS as u16le, `FFFE` new line, `FFFF` end. Commands are u16le: `Cxxx` immediate, `7FFE` end of command, `000n` small commands.
 - `SAKURA1/SYNCnn.CMP`: lip sync per episode.
 - `SAKURA2/EV*.MES` (battle events), `SYS*.MES`, `STNSYS*.MES`: u32be count, offsets; text as above; at 0x3800 a second table with lip-sync strings (`o.n.e.`), as in Sakura 1.
+  A battle message whose first character is `０` (0x824F) is switched off: the battle program ends the talk there. Translating it freezes the game (it asks for portrait 65500.BIN, shows an error and resets).
 - Font: `FNT4B.CMP` (S8C) = u16be 0x400, 0xda0 (1024x3488), then a linear 4bpp sheet, high nibble = left pixel, 32x32 cells, 32 per row, 3488 glyphs; `FNT4B.TPL` = 16-colour ramp.
   Table of punctuation and the file names are in `1_SK2.BIN` near 0x31e00 (the font code lives there).
 - English: letter pairs drawn into 1,475 kanji cells (`sw2_text.py`); box 20 cells x 3 lines; choices one line, 16 cells at most.
