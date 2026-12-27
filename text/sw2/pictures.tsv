@@ -1,0 +1,300 @@
+# Text drawn as pictures. "@ FILE PROGRAM TABLE [rot] [style]" opens a group, then: picture number, English.
+# \n = new line; final ">" = keep the arrow at the right end of the original; style plate = name on a textured plate
+@ PBOOK_FL2.CMP TITLE_D.BIN 0x1da52 rot
+0	Today's Program
+1	From Episode 1
+3	Continue Last Game
+4	Options
+5	A Long Day at the Theater
+6	Options
+7	Settings
+9	Change
+10	Buttons
+11	Fine Tuning
+12	Today's Program>
+13	Settings
+14	Cursor Speed
+16	Slow
+18	Fast
+19	Sound
+21	Stereo
+23	Mono
+24	Voices
+25	On
+26	Off
+28	Battle Walk Speed
+29	Normal
+30	Fast
+31	Options>
+32	Buttons
+36	Move
+37	Defend
+38	End
+39	Charge
+40	Heal
+41	Sky View
+42	OK
+43	Attack
+44	Special
+45	Order
+46	Captain
+47	Protect
+48	Call
+49	Not Set
+51	Controls
+52	Right-Handed
+54	Left-Handed
+60	ADV:\nBattle:
+61	OK
+62	Info
+64	Cancel
+65	Fine Tuning
+66	Trust Sound
+68	LIPS Speed
+70	Normal
+71	Slow
+72	Personality Stats
+73	Episode Openings
+74	Difficulty
+75	Hard
+76	Save Files
+98	Today's Program>
+110	Episode 1
+111	Episode 2
+112	Episode 3
+113	Episode 4
+114	Episode 5
+115	Episode 6
+116	Episode 7
+117	Episode 8
+118	Episode 9
+119	Episode 10
+120	Episode 11
+121	Episode 12
+122	Usable
+123	Not Usable
+125	File
+137	Continue
+138	Delete
+139	Copy
+140	Save Files>
+141	Play Time
+143	hr
+144	min
+155	Episode 1\nCapital in Bloom
+156	Episode 2\nIris's Letter
+157	Episode 3\nOh! A Marriage Meeting
+158	Episode 4\nGo Wild!\nGreat Balls of Geisha
+159	Episode 5\nHappy, Bashful\nSummer Vacation
+160	Episode 6\nLeni,\nTake Up Your Gun
+161	Episode 7\nTanabata\nOut of Season
+162	Episode 8\nThe Longest Day\nin the Capital!?
+163	Episode 9\nMerry Christmas\nat the Theater
+164	Episode 10\nLike Snow Falling\non the Streets
+165	Episode 11\nGreatest Operation on Earth
+166	Final Episode\nElegy of the Maidens
+@ PBOOK_FL2.CMP TITLE_D.BIN 0x1e032 rot
+0	Ogami's Traits Gauge
+1	Back
+2	Home Page
+3	Extra Scenarios
+4	VMU Sound
+5	On
+6	Off
+7	Jump Pack
+8	On
+9	Off
+10	Skip Text
+11	On
+12	Off
+13	Files 9-16 →
+14	Files 1-8 →
+15	Suspended Battles
+16	Resume Suspended Battle
+17	Title Page>
+26	Theater: First Battle
+27	Theater: Yami Kamui
+28	Uguisudani
+29	Uguisudani: Bombard
+30	Uguisudani: Recovery
+31	Uguisudani: Dainichi
+32	Shibuya
+33	Shibuya: Swift Attack
+34	Shibuya: Scouting
+35	Shibuya: Chiken
+36	Kanzakis
+37	Kanzakis: Mop-Up
+38	Kanzakis: Defense
+39	Kanzakis: Hachiyou
+40	Fukagawa
+41	Fukagawa: Decoy
+42	Fukagawa: Escort
+43	Fukagawa: Goko
+44	Atami
+45	Atami: Hillside Aid
+46	Atami: Seaside Aid
+47	Atami: Suiko, Kongo
+48	Ikebukuro
+49	Ikebukuro: Call for Aid
+50	Ikebukuro: Rescue
+51	Ikebukuro: Houkei
+52	Asakusa: Save Orihime
+53	Asakusa: Goko
+54	Theater
+55	Theater: Free the Wall
+56	Theater: Break Cannon
+57	Theater: Chiken
+58	Shinjuku: Depot
+59	Akasaka
+60	Akasaka: Frontal
+61	Akasaka: Infiltration
+62	Akasaka: Dainichi
+63	Akasaka: Hachiyou
+64	Akasaka: Yami Kamui
+65	Oji: Division Rescue
+66	Engine Room: Defense
+67	Engine Room: Hachiyou
+68	Deck: Demon Intercept
+69	Deck: Hachiyou
+70	Musashi: Break Cannon
+71	Musashi: Dainichi
+72	Musashi: Yami Kamui
+73	Great Pillar
+74	Turn
+75	Episode 1
+76	Episode 2
+77	Episode 3
+78	Episode 4
+79	Episode 5
+80	Episode 6
+81	Episode 7
+82	Episode 8
+83	Episode 9
+84	Episode 10
+85	Episode 11
+86	Finale
+@ PBOOK_EC2.CMP SK2_ADV.BIN 0x6c936 rot
+22	Eyecatch>
+62	Save Game
+@ PBOOK_EC2.CMP SK2_ADV.BIN 0x6cc6e rot
+@ PBOOK_AD.CMP SK2_ADV.BIN 0x51514
+11	Settings
+12	Cursor Speed
+14	Slow
+16	Fast
+17	Sound
+18	Stereo
+20	Mono
+21	Voices
+22	On
+23	Off
+24	Fine Tuning
+25	Trust Sound
+26	Ogami's Traits Gauge
+27	On
+28	Off
+29	Episode Openings
+30	Back to Game>
+32	VMU Sound
+33	On
+34	Off
+35	Jump Pack
+36	On
+37	Off
+38	Skip Text
+39	On
+40	Off
+@ SINRAI.CMP SINMODE.BIN 0x2b80
+12	Sakura
+13	Kohran
+14	Sumire
+15	Orihime
+16	Leni
+17	Iris
+18	Maria
+19	Kanna
+20	Full of\nSpirit!
+21	Feeling\nNormal
+22	In a Bad\nMood
+23	Att
+24	Def
+25	Mov
+41	Full of
+42	Spirit!
+43	Feeling
+44	Normal
+45	In a Bad
+46	Mood
+@ M_NAME1.CMP SK2_ADV.BIN 0x4d86c plate
+0	Entrance
+1	Lobby
+2	1F Seating
+3	Set Room
+4	Stage
+5	Stage Wing
+6	Costume Room
+7	Dressing Room
+8	Music Room
+9	Manager's Office
+10	Office
+11	Visitors' Entrance
+12	Kitchen
+13	Dining Hall
+14	Shop
+15	Courtyard
+16	↑ 2F
+17	↓ Basement
+18	Terrace
+19	Hall
+20	2F Seating
+21	Salon
+22	Game Room
+23	Captain's Room
+24	Kaede's Room
+25	Empty Room
+26	Archive
+27	Sakura's Room
+28	Sumire's Room
+29	Maria's Room
+30	Kanna's Room
+31	Iris's Room
+32	Kohran's Room
+33	Orihime's Room
+34	Leni's Room
+35	↑ Attic
+36	↓ 1F
+37	Storeroom
+38	Training Room
+39	Changing Room
+40	Bath
+41	Pool
+42	Infirmary
+43	Steam Computer Room
+44	Command Room
+45	Rose Division's Room
+46	↑ 1F
+47	↓ Hangar
+@ M_NAME2.CMP SK2_ADV.BIN 0x4df50 plate
+0	Lobby
+1	Peacock Room
+2	Firebird Room
+3	Phoenix Room
+4	Garden
+5	Changing Room
+6	Open-Air Bath
+@ M_NAME3.CMP SK2_ADV.BIN 0x4e058 plate
+0	Sakura's Cabin
+1	Sumire's Cabin
+2	Maria's Cabin
+3	Kanna's Cabin
+4	Iris's Cabin
+5	Kohran's Cabin
+6	Orihime's Cabin
+7	Leni's Cabin
+8	Lounge
+9	Observatory
+10	↑ Bridge
+11	↓ Theater
+12	↓ Rose Division's Room
+13	↓ Hangar
+14	↓ Command Room
