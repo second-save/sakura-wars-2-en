@@ -1,4 +1,6 @@
 """Sega PRS compression: unpack(data, size), pack(data). `prs.py` = self-check."""
+import ctypes, os, subprocess
+_C = None
 
 
 def unpack(b, size=None):
@@ -24,42 +26,15 @@ def unpack(b, size=None):
 
 
 def pack(d):
-    o = bytearray(); at = -1; n = 8
-
-    def bit(x):
-        nonlocal at, n
-        if n == 8: at = len(o); o.append(0); n = 0
-        o[at] |= x << n; n += 1
-    H = {}; i = 0; L = len(d)
-
-    def find(i):
-        best = (0, 0)
-        for j in reversed(H.get(d[i:i + 2], ())):
-            if i - j > 0x1fff: break
-            k = 2
-            while k < 256 and i + k < L and d[j + k] == d[i + k]: k += 1
-            if k > best[0] and (k > 2 or i - j <= 256): best = (k, i - j)
-            if k == 256: break
-        return best
-
-    def add(i): H.setdefault(d[i:i + 2], []).append(i) if len(H.get(d[i:i + 2], ())) < 4096 else H.__setitem__(d[i:i + 2], H[d[i:i + 2]][2048:] + [i])
-    while i < L:
-        k, s = find(i)
-        if k > 2 and i + 1 < L:             # lazy: a longer match one byte later wins
-            add(i); k2 = find(i + 1)[0]; H[d[i:i + 2]].pop()
-            if k2 > k + 1: k = 0
-        if k < 2: bit(1); o.append(d[i]); k = 1
-        elif k <= 5 and s <= 256: bit(0); bit(0); bit(k - 2 >> 1); bit(k - 2 & 1); o.append(256 - s)
-        else:
-            w = 0x2000 - s << 3; bit(0); bit(1)
-            if k <= 9: w |= k - 2; o += w.to_bytes(2, 'little')
-            else: o += w.to_bytes(2, 'little') + bytes([k - 1])
-        for j in range(i, i + k): add(j)
-        i += k
-    bit(0); bit(1); o += b'\0\0'; return bytes(o)
+    """smallest PRS data (tools/prs.c, compiled into build/ when needed)"""
+    global _C
+    if _C is None:
+        here = os.path.dirname(os.path.abspath(__file__)); so = here + '/../build/prs.so'; os.makedirs(here + '/../build', exist_ok=True)
+        if not os.path.exists(so) or os.path.getmtime(so) < os.path.getmtime(here + '/prs.c'): subprocess.run(['cc', '-O2', '-shared', '-fPIC', '-o', so + str(os.getpid()), here + '/prs.c'], check=True); os.replace(so + str(os.getpid()), so)
+        _C = ctypes.CDLL(so).prs_pack
+    o = ctypes.create_string_buffer(len(d) * 9 // 8 + 16); n = _C(bytes(d), len(d), o); return o.raw[:n]
 
 
 if __name__ == '__main__':
-    import os
     for t in (b'a', b'abcabcabcabcabcabcabc' * 40, bytes(range(256)) * 80 + os.urandom(500), bytes(9000)): assert unpack(pack(t)) == t
     print('ok')

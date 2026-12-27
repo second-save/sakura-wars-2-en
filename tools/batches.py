@@ -5,6 +5,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SIZE = 4000                       # Japanese characters per batch
 LIM = {'sw1': dict(dlg=(478, 3), choice=(436, 99), brk='$$'),
        'sw2': dict(dlg=(424, 3), choice=(424, 99), label=(424, 1), brk='$$'),
+       'sw3m': dict(dlg=(0, 0), brk='\0'),          # overlays of Sakura 3, judged by mod()
        'sw3': dict(dlg=(420, 3), label=(420, 1), brk='//')}      # px per line, lines
 TAG3 = re.compile(r'@c\d+|%xt\d|%[st]\d+', re.A)         # Sakura 3: colour, values put in by the game
 TAG = re.compile(r'\{(?:s|w|page)\d*\}')       # Sakura 2: speed, wait, new page
@@ -94,7 +95,7 @@ def split(g):
         s = u['id'].split(':')[0]
         if s != scene:
             cur.append('== ' + s); scene = s
-        cur.append('\t'.join([u['id'], u['spk'], u['form'], u['jp'].replace(brk, '/').translate(GAIJI3 if g == 'sw3' else GAIJI)])); size += n
+        cur.append('\t'.join([u['id'], u['spk'], u['form'], u['jp'].replace(brk, '/').translate(GAIJI3 if g[:3] == 'sw3' else GAIJI)])); size += n
     flush()
     print(k - 1, 'batches')
 
@@ -103,8 +104,24 @@ def rows(p):
     return [l.split('\t') for l in open(p, encoding='utf-8').read().split('\n') if l and not l.startswith('== ')]
 
 
+CODE = re.compile(r'@(?:[A-Za-z]{1,2}-?\d+(?:,-?\d+)?|x)?|%-?\d*[a-z]', re.A)
+
+
+def mod(u, i, t):
+    """Overlay text ("|" = new line): same layout codes, not more lines, no line wider than the widest Japanese one (short ones get more room)"""
+    import sw3_font
+    err, J, W = [], u['jp'].split('|'), lambda s: sw3_font.width(CODE.sub('', s).strip(' '))
+    if CODE.findall(t) != CODE.findall(u['jp']): err.append('%s: codes %s, Japanese has %s' % (i, CODE.findall(t), CODE.findall(u['jp'])))
+    bad = set(re.findall(r'[^\x20-\x7e♪éèêëàâçôîïûùÉÀÇÎ]', t))
+    if bad or not t.strip(): return ['%s: characters %s' % (i, bad or 'empty')]
+    if len(t.split('|')) > len(J): err.append('%s: %d lines, Japanese has %d' % (i, len(t.split('|')), len(J)))
+    n = max(len(CODE.sub('', x).strip('\u3000 ')) for x in J); px = max(n * 26, min(n * 26 * 1.6, 200), 90)
+    return err + ['%s: line %d has %d px, room for %d' % (i, k + 1, W(x), px) for k, x in enumerate(t.split('|')) if W(x) > px]
+
+
 def judge(g, u, i, t):
     """Problems of one English line"""
+    if g == 'sw3m': return mod(u, i, t)
     err = []
     if g == 'sw2':
         a, b = TAG.findall(u['jp']), TAG.findall(t)

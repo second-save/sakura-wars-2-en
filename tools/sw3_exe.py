@@ -187,11 +187,11 @@ def text(d, widths):
 
 
 def short(s, sjis):
-    """English of a program text -> bytes: one per letter, full-width where the parser or printf would take the sign for a command"""
+    """English of a program text -> bytes: one per letter, full-width where the parser or printf would take the sign for a command (windows are split at plain spaces: 8c1dfbb0)"""
     out = b''
     for k, p in enumerate(re.split(r'(@[A-Za-z]{1,2}-?\d+(?:,-?\d+)*|%-?\d*[a-z])', s)):
         if k % 2: out += p.encode(); continue
-        for i, c in enumerate(p): out += c.encode() if c == '\n' or ' ' <= c <= '~' and c not in '@/*&%' and not (i == 0 and k and c in '0123456789,') else sjis(c)
+        for i, c in enumerate(p): out += c.encode() if c == '\n' or '!' <= c <= '~' and c not in '@/*&%' and not (i == 0 and k and c in '0123456789,') else sjis(c)
     return out
 
 
@@ -202,6 +202,26 @@ def ascii(d, table, code):
     put(d, 0x8c0f291a, struct.pack('<H', 0xa000 | (0x8c0f28ac + new.index(bytes.fromhex('20e0')) - 0x8c0f291a - 4) // 2 & 4095), 0x8c0f291c, bytes.fromhex('6ca1'))
 
 
+def pack(d, base, T, spare=0):
+    """T = {address: (new bytes, offsets of its pointers)}: put the new texts into the room of the old ones. Returns the free areas"""
+    old, free = bytes(d), []
+    for a in sorted(T):
+        e = old.index(b'\0', a - base) + 1
+        while e % 4 and old[e] == 0: e += 1
+        e += base
+        if free and free[-1][1] >= a: free[-1][1] = e
+        else: free.append([a, e])
+        d[a - base:e - base] = bytes(e - a)
+    N = {t for t, _ in T.values()}; need, room = sum(map(len, N)) + spare, sum(e - a for a, e in free); assert need <= room, 'texts: %d bytes, room for %d' % (need, room)
+    for t in sorted(N, key=lambda t: (-len(t), t)):       # equal texts are stored once
+        f = next(f for f in free if f[1] - f[0] >= len(t)); d[f[0] - base:f[0] - base + len(t)] = t
+        for n, P in T.values():
+            if n == t:
+                for o in P: struct.pack_into('<I', d, o, f[0])
+        f[0] += len(t)
+    return free
+
+
 def messages(d, path, sjis, code):
     """Menu, place and memory card texts of exe.tsv, packed into the room of the Japanese ones; every pointer to a text follows it"""
     old, T = bytes(d), {}
@@ -209,26 +229,14 @@ def messages(d, path, sjis, code):
         if l[0] == '#': continue
         a, t = l.rstrip('\n').split('\t'); a = int(a, 16)
         m = re.match(rb'(@fs22,22@fm24,0)?', old[a - BASE:]); c = re.match(r'(@t\d+,\d+)?', t)
-        T[a] = m[0] + c[0].encode() + b'//'.join(short(x, sjis) for x in t[c.end():].split('/')) + b'\0'
-    free, P = [], {}
-    for a in sorted(T):
-        e = old.index(b'\0', a - BASE) + 1 + BASE
-        if free and free[-1][1] == a: free[-1][1] = e
-        else: free.append([a, e])
-        d[a - BASE:e - BASE] = bytes(e - a)
+        T[a] = m[0] + c[0].encode() + b'//'.join(short(x, sjis) for x in t[c.end():].split('/')) + b'\0', []
     for o in range(0, len(old) - 3, 4):
         v = struct.unpack_from('<I', old, o)[0]
-        if v in T: P.setdefault(v, []).append(o)
-    assert set(P) == set(T), 'no pointer: ' + ' '.join('%x' % a for a in set(T) - set(P))
-    need = sum(map(len, set(T.values()))); room = sum(e - a for a, e in free); assert need <= room, 'texts of the program: %d bytes, room for %d' % (need, room)
-    for t in sorted(set(T.values()), key=lambda t: (-len(t), t)):       # equal texts are stored once
-        f = next(f for f in free if f[1] - f[0] >= len(t)); d[f[0] - BASE:f[0] - BASE + len(t)] = t
-        for a in T:
-            if T[a] == t:
-                for o in P[a]: struct.pack_into('<I', d, o, f[0])
-        f[0] += len(t)
+        if v in T: T[v][1].append(o)
+    assert all(P for _, P in T.values()), 'no pointer: ' + ' '.join('%x' % a for a in T if not T[a][1])
+    free = pack(d, BASE, T, 191)
     f = next(f for f in free if f[1] - f[0] >= 191); ascii(d, f[0] + f[0] % 2, code)
-    return room - need - 191
+    return sum(e - a for a, e in free) - 191
 
 
 def words(src): return len([l for l in (x.split(';')[0].strip() for x in src.splitlines()) if l and not l.endswith(':')])

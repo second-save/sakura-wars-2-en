@@ -1,0 +1,91 @@
+MGBJ:3afe0	6: Surrender
+MGBJ:3aff8	7: Double
+MGBJ:3b008	8: Split
+MGBJ:3b020	9: Hand Types
+MGBJ:3b030	10: Insurance and Even Money
+MGBJ:3b058	11: How to Win
+MGBJ:3b068	       @fm13,0 @fm26,0Exit
+MGBJ:3b6f0	Do you want to continue?
+MGBJ:3b710	    @fm13,0 @fm26,0Yes
+MGBJ:3b730	    @fm13,0 @fm26,0No
+MGBJ:3d118	@LI17,0Start Game
+MGBJ:3d12a	@LI6,0Test Play
+MGBJ:3d13d	@LI17,0End Game
+MGBJ:3d14f	@LI4,0Test Play
+MGBJ:3d162	@FS20,20@FM22,0@LM0,22@LI5,2Tutorial
+MGBJ:3d18d	@LI4,0Back to Game
+MGBJ:3d1a0	@LI42,0Retry
+MGBJ:3d1ae	@LI17,0Erase Scores
+MGBJ:3d1c0	@LI17,0Erase Data
+MGHAN:2b278	@FS26,26@FM28,0|@FS32,32@FM34,0@LI115,0    Trial 1|@FS26,26@FM28,0|@LI144,0<Beginner>||@LI8,0In@C2 5@C0 shots, score@C2 300@C0 or more!
+MGHAN:2b300	@FS26,26@FM28,0|@FS32,32@FM34,0@LI115,0    Trial 2|@FS26,26@FM28,0|@LI144,0<Medium>||@LI8,0In@C2 5@C0 shots, score@C2 400@C0 or more!
+MGHAN:2b388	@FS26,26@FM28,0|@FS32,32@FM34,0@LI115,0    Trial 3|@FS26,26@FM28,0|@LI144,0<Advanced>||@LI8,0In@C2 5@C0 shots, score@C2 600@C0 or more!
+MGHAN:2b410	@FS26,26@FM28,0|@FS32,32@FM34,0@LI115,0    Trial 4|@FS26,26@FM28,0|@LI130,0  <Expert>|@FS26,26@FM28,0|@LI8,0In@C2 5@C0 shots, score@C2 800@C0 or more!
+MGHAN:2b4a8	@FS26,26@FM28,0|@FS32,32@FM34,0@LI132,0No Trial|@FS26,26@FM28,0|@LI88,0  <Special Bonus>|@FS26,26@FM28,0|@LI18,0Score points with@C2 10@C0 arrows!!
+MGHAN:2b670	@FS46,46@FM48,0@LI152,16@C2Failed@C0|||@FS32,32@FM34,0@LI81,0    Too bad...|@FS26,26@FM28,0|@LI18,0You did not pass the trial.|@LI18,0We await your next attempt!
+MGHAN:2b718	@FS46,46@FM48,0@LI152,8@C2Passed@C0||@FS32,32@FM34,0@LI115,8All trials over!!|@FS26,26@FM28,0@LI102,22 Splendid skill!|@LI32,28You passed every trial.|@LI18,34We await your next attempt.
+MGHAN:2b7d0	|@FS46,46@FM48,0@LI104,0@C2Trial Over@C0||@FS26,26@FM28,0|@LI74,0Wonderful shooting!|@LI18,0Well done on your high score.
+MGHAN:2b848	|@FS46,46@FM48,0@LI104,0@C2Trial Over@C0||@FS26,26@FM28,0|@LI74,0Very good shooting!|@LI60,0So close to a high score.
+MGHAN:2b8c0	|@FS46,46@FM48,0@LI104,0@C2Trial Over@C0||@FS26,26@FM28,0|@LI88,0Not quite there...|@LI46,0Let's practice a little more.
+MGHAN:2b930	@LI172,0Score|
+MGHAN:2cf60	Arrow 1
+MGHAN:2cf67	Arrow 2
+MGHAN:2cf6e	Arrow 3
+MGHAN:2cf75	Arrow 4
+MGHAN:2cf7c	Arrow 5
+MGHAN:2cf83	Arrow 6
+MGHAN:2cf8a	Arrow 7
+MGHAN:2cf91	Arrow 8
+MGHAN:2cf98	Arrow 9
+MGHAN:2cf9f	Arrow 10
+MGKT:21770	  @fm13,0 @fm26,0Poker
+MGKT:21790	Blackjack
+MGKT:217a8	Slot Machines
+MGKT:217c0	Roulette
+MGKT:217d0	Prize Exchange
+MGKT:217e0	  Salon
+MGKT:217f0	  Entrance
+MGKT:22050	   Erica
+MGKT:22070	@fm10,0@fm20,0Coquelicot
+MGKT:22090	 @fm10,0 @fm20,0Lobelia
+MGKT:220b0	 @fm10,0 @fm20,0Hanabi
+MGKT:220d8	  @fm10,0 @fm20,0Mell
+MGKT:220f0	  @fm10,0 @fm20,0 Cie
+MGKT:22108	 @fm10,0 @fm20,0Kayama
+MGKT:22130	 Ciseaux
+MGKT:22140	 Python
+MGKT:22150	  Léon
+MGKT:22160	 @fm10,0 @fm20,0Nadel
+MGKT:22180	 @fm10,0 @fm20,0Corbeau
+MGKT:221a0	  Salut
+MGKT:221b0	 @fm10,0 @fm20,0Random
+MGKT:221e0	@fm13,0 @fm26,0Start Game
+MGKT:22210	  Records
+MGKT:224d8	Spin the slots
+MGKT:224e8	Move piece (Sakura)
+MGKT:22500	Bet chips
+MGKT:22510	Bet 5 chips
+MGKT:22528	Switch panel (Sakura)
+MGKT:22540	Move hand cursor
+MGKT:22568	Change bet mode
+MGKT:22580	Finish betting
+MGKT:22590	Change view
+MGKT:225a0	Switch record
+MGKT:22760	      @fm10,0 @fm20,0@c1<How to Play>@c0|The one with the most chips|after ten hands is the|winner.||A tie counts as a loss.
+MGKT:22800	      @fm10,0 @fm20,0@c1<How to Play>@c0|You can exchange any number|of cards, but only once.|After the exchange, both|players show their cards|to see who wins.||The Joker can stand in for|any card at all.
+MGKT:228d0	      @fm10,0 @fm20,0@c1<Glossary 1>@c0|[Bet]|To put down chips, in units|of five.||[Raise]|To add to the bet. You can|raise up to three times in|this game.
+MGKT:229a0	      @fm10,0 @fm20,0@c1<Glossary 2>@c0|[Call]|To play for the bet as it|is. You match your opponent's|bet and the game goes on.||[Drop]|To fold. All the chips you|have bet are forfeited.
+MGKT:22b18	       @c1<The Hands>@c0|[Three of a Kind]|Three cards with the|same number.||[Straight]|Five cards with numbers|that run in order. The|suits can be mixed.
+MGKT:22bc8	       @c1<The Hands>@c0|[Flush]|Five cards of the same|suit. The numbers can be|mixed.||[Full House]|Three cards with the same|number, plus two cards|with the same number.
+MGKT:22ca0	       @c1<The Hands>@c0|[Four of a Kind]|Four cards with the|same number.||[Five of a Kind]|Four cards with the same|number, with the Joker as|the fifth card.
+MGKT:22d58	       @c1<The Hands>@c0|[Straight Flush]|All five cards are of the|same suit (a flush), and|their numbers run in order|(a straight).||A special and rare hand.
+MGKT:22e20	       @c1<The Hands>@c0|[Royal Straight Flush]|All five cards are of the|same suit (a flush), and|their numbers run|10, J, Q, K, A|(a straight).||The best hand in poker.
+MGKT:22f08	       @fm10,0 @fm20,0@c1<Tutorial>@c0|If you want to know|more, please see the|tutorial as well.|Once you know how a game|goes, poker is even|more fun.
+MGKT:22fb0	      @fm10,0 @fm20,0@c1<How to Play>@c0|Make a poker hand with the|five cards you are dealt.||It is a game for two: the|dealer (who deals the cards)|and the player.||Choose your opponents. The|aim is to beat all sixteen.
+MGKT:231f0	      @fm10,0 @fm20,0@c1<How to Play>@c0|In this free play, you can't|play all sixteen people from|the start. The others appear|once you meet certain|conditions.||During a game, press the|Start Button to change|opponents or end the game.
+MGKT:232e8	      @fm10,0 @fm20,0@c1<How to Play>@c0|Make a poker hand with the|five cards you are dealt.||It is a game for two: the|dealer (who deals the cards)|and the player.||The aim here is to win more|chips, so there is no round|limit or winning condition.
+MGKT:233d0	      @fm10,0 @fm20,0@c1<How to Play>@c0|There is no round limit, so|you can keep playing until|you run out of chips.||The most chips you can bet|has gone up from now on.||During a game, press the|Start Button to change|opponents or end the game.
+MGKT:234e8	      @fm10,0 @fm20,0@c1<How to Play>@c0|A simple game: the player|with the hand closest to 21|wins.||Four people play, including|the dealer (who deals the|cards) and the player.||This time, your aim is to|beat all eight of them.
+MGKT:235d0	      @fm10,0 @fm20,0@c1<How to Play>@c0|The one with the most chips|after ten hands is the|winner.||Beating only one opponent|does not win you the game.|If you don't beat them both,|it counts as a loss.|A tie counts as a loss, too.
+MGKT:236e0	      @fm10,0 @fm20,0@c1<How to Play>@c0|Even if you lose, you can|continue and try again from|the game you lost.||During a game, press the|Start Button to change|opponents or end the game.
+MGKT:237b0	      @fm10,0 @fm20,0@c1<Card Values>@c0|Cards 2 to 10 count as the|number shown.|Face cards all count as 10.|The A is special: it counts|as 1 or 11.||This game uses four decks|at the same time.

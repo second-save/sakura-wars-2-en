@@ -1,0 +1,99 @@
+MGBJ:2fb08	Surrender...
+MGBJ:2fb18	Even money...
+MGBJ:2fb30	Bust...
+MGBJ:2fb58	Sequence @c6x3@c7
+MGBJ:2fb78	Three Sevens @c6x4@c7
+MGBJ:2fb98	Six Card @c6x4@c7
+MGBJ:2fbb8	Seven Card @c6x5@c7
+MGBJ:2fbd8	Blackjack!
+MGBJ:2fbf0	Dummy
+MGBJ:2fbf8	@fs16,20@fm16,0True Blackjack!! @c6x@fs8,26@fm8,0 20@c7@fs20,20@fm20,0
+MGBJ:2fc50	@fs16,20@fm16,0King Blackjack! @c6x@fs8,26@fm8,0 15@c7@fs20,20@fm20,0
+MGBJ:2fca8	@fs16,20@fm16,0Queen Blackjack! @c6x@fs8,26@fm8,0 15@c7@fs20,20@fm20,0
+MGBJ:2fd00	@fs16,20@fm16,0Princess Blackjack! @c6x@fs8,26@fm8,0 15@c7@fs20,20@fm20,0
+MGBJ:2fd58	Cancel Insurance
+MGBJ:2fd78	Cancel Even Money
+MGBJ:2fde0	Ogami
+MGBJ:2fdf0	Erica
+MGBJ:2fe00	Glycine
+MGBJ:2fe10	Coquelicot
+MGBJ:2fe20	Lobelia
+MGBJ:2fe30	Hanabi
+MGBJ:2fe40	Grand Mère
+MGBJ:2fe50	Mell
+MGBJ:2fe60	Cie
+MGBJ:2fe70	Kayama
+MGBJ:2fe80	Calmare
+MGBJ:2fe90	Ciseaux
+MGBJ:2fea0	Python
+MGBJ:2feb0	Léon
+MGBJ:2fec0	Nadel
+MGBJ:2fed0	Corbeau
+MGBJ:2fee0	Salut
+MGBJ:2fef0	Dealer
+MGBJ:36f28	Please choose one|of the three cards.
+MGBJ:36f88	You have run out of chips,|so your game of blackjack|ends here.
+MGBJ:37290	    Take the pieces|    in number order|    and cross every|    single panel!
+MGBJ:372e0	    Shoot arrows|    at the targets!|    Hit many at once|    for a high score!!
+MGBJ:37330	    Get the ball key|    to the keyhole,|    touching no walls|    or obstacles!
+MGBJ:37380	@LI0,4    Time it right,|@LI0,8    press the button|@LI0,12    and hit it back!
+MGBJ:373d0	Ogami's aim
+MGBJ:373e0	Fire machine gun
+MGBJ:373f0	Reload
+MGBJ:37408	Special attack
+MGBJ:37418	Not used
+MGBJ:37440	Move Ogami
+MGBJ:37450	Show menu
+MGBJ:37460	Change view
+MGBJ:37470	Move ball
+MGBJ:37480	Dash
+MGBJ:37490	Aim and shoot arrow
+MGBJ:374a8	Hit red shuttle
+MGBJ:374c0	Hit blue shuttle
+MGBJ:374d8	Hit yellow shuttle
+MGBJ:374f0	Hit green shuttle
+MGBJ:37520	Confirm
+MGBJ:37540	Move card or cursor
+MGBJ:37a28	All data will be reset.|Is that all right?
+MGBJ:37a58	The rankings will be erased.|Is that all right?
+MGBJ:37a88	@LI14,0Yes
+MGBJ:37aa0	@LI14,0No
+MGBJ:37b70	@LI0,0@C0@LI8,10  All@C2 35@C0 cleared!!|@LI8,10  New stages have|@LI8,10  been added.|
+MGBJ:37bd0	  /@C2 35@C0 cleared|
+MGBJ:37bf0	  /@C2 50@C0 cleared|
+MGBJ:37c10	@LI8,10  All@C2 50@C0 cleared!!|
+MGBJ:37db0	@FS18,18@FM20,0@LM0,20@LI90,0@C1<How to Play>@C0|@FS18,18@FM20,0@LM0,20@LI0,0Make a poker hand with the|five cards you are dealt.||It is a game for two: the|dealer (who deals the cards)|and the player.||This time, your aim is|to beat Cie.
+MGBJ:37e98	@FS18,18@FM20,0@LM0,20@LI90,0@C1<How to Play>@C0|@FS18,18@FM20,0@LM0,20@LI0,0The one with the most chips|after ten hands is the|winner.||A tie counts as a loss.
+MGBJ:37f58	@FS18,18@FM20,0@LM0,20@LI90,0@C1<How to Play>@C0|@FS18,18@FM20,0@LM0,20@LI0,0You can exchange any number|of cards, but only once.|After that, both show their|cards to see who wins.||The Joker can stand in for|any card at all.
+MGBJ:38048	@LI70,0@C1<Glossary 1>@C0|@LI0,0[Bet]|To put down chips, in units|of five.|[Raise]|To add to the bet. You can|raise up to three times.
+MGBJ:38108	@LI70,0@C1<Glossary 2>@C0|@LI0,0[Call]|To match your opponent's bet|and play on.||[Drop]|To fold. All the chips you|have bet are forfeited.
+MGBJ:38270	@LI80,0@C1<The Hands>@C0|@LI0,0[Three of a Kind]|Three cards with the|same number.||[Straight]|Five cards with numbers|that run in order. The|suits can be mixed.
+MGBJ:38328	@LI80,0@C1<The Hands>@C0|@LI0,0[Flush]|Five cards of the same|suit. The numbers can be|mixed.||[Full House]|Three cards with the same|number, plus two cards|with the same number.
+MGBJ:38408	@LI80,0@C1<The Hands>@C0|@LI0,0[Four of a Kind]|Four cards with the|same number.||[Five of a Kind]|Four cards with the same|number, with the Joker as|the fifth card.
+MGBJ:384c8	@LI80,0@C1<The Hands>@C0|@LI0,0[Straight Flush]|Five of a suit, in order.|A special and rare hand.
+MGBJ:38598	@LI80,0@C1<The Hands>@C0|@LI0,0[Royal Straight Flush]|All five cards are of the|same suit (a flush) and run|10, J, Q, K, A|(a straight).||The best hand in poker.
+MGBJ:38680	@LI50,0@C1    <Tutorial>@C0|@LI0,0If you want to know|more, please see the|tutorial as well.|Once you know how a game|goes, poker is even|more fun.
+MGBJ:38728	@FS18,18@FM20,0@LM0,20@LI90,0@C1<How to Play>@C0|@FS18,18@FM20,0@LM0,20@LI0,0A simple game: the hand|closest to 21 wins.||Four people play, including|the dealer and the player.||This time, your aim is|to beat Mell.
+MGBJ:38830	@FS18,18@FM20,0@LM0,20@LI90,0@C1<How to Play>@C0|@FS18,18@FM20,0@LM0,20@LI0,0The one with the most chips|after ten hands wins.|A tie counts as a loss.||This time, though, you only|need more chips than Mell.
+MGBJ:38920	@FS18,18@FM20,0@LM0,20@LI70,0@C1<Card Values>@C0|@FS18,18@FM20,0@LM0,20@LI0,0Cards 2 to 10 count as they|are, face cards count as 10,|and the A as 1 or 11.||This game uses four decks|at the same time.
+MGBJ:38a28	@LI70,0@C1<Glossary 1>@C0|@LI0,0[Bet]|To put down chips, in units|of ten, up to 100.||[Hit]|To draw a card. Unless your|hand is already 21 or more,|you can hit any number of|times.
+MGBJ:38b18	@LI70,0@C1<Glossary 2>@C0|@LI0,0[Stand]|Not to draw a card, when|your hand is good as it is.|[Bust]|To go over 21 with your|hand. The moment you bust,|you lose.
+MGBJ:38bf8	@LI70,0@C1<Glossary 3>@C0|@LI0,0[Double Up (Double)]|When you have two cards, to|double your bet on condition|that you hit only once.||[Surrender]|To fold. The dealer takes|half of the chips you bet.
+MGBJ:38cf0	@LI70,0@C1<Glossary 4>@C0|@LI0,0[Split]|To turn a first pair of the|same number into two hands.||[Draw]|To tie with the dealer.|You get your whole bet back.
+MGBJ:38db8	@LI70,0@C1<Glossary 5>@C0|@LI0,0[Blackjack]|A hand of just two cards:|a face card and an A. You|win and are paid double,|unless the dealer has one.|Some combinations of|blackjack pay even more.
+MGBJ:38ed0	@LI70,0@C1<Glossary 6>@C0|@LI0,0[Insurance]|If the dealer's second card|is an A and might make a|blackjack, you can bet half|your stake as insurance.|If it is a blackjack, your|bet is paid back. If not,|you forfeit the chips you|put on insurance.
+MGBJ:39008	@LI70,0@C1<Glossary 7>@C0|@LI0,0[Even Money]|If you have a blackjack and|the dealer's second card is|an A that might make one,|you can take a sure win at a|lower payout. You get less|than the usual double of a|blackjack.
+MGBJ:39120	@LI50,0@C1    <Tutorial>@C0|@LI0,0If you want to know|more, please see the|tutorial as well.|Once you know how a game|goes, blackjack is even|more fun.
+MGBJ:3aa30	   @fm13,0 @fm26,0 End Game
+MGBJ:3aa50	Change Player
+MGBJ:3aa68	    @fm13,0 @fm26,0  Cancel
+MGBJ:3aa88	Stop playing blackjack?
+MGBJ:3aab0	Change the players?
+MGBJ:3aad0	Yes
+MGBJ:3aad8	No
+MGBJ:3af58	Tutorial
+MGBJ:3af68	1: Deciding Order
+MGBJ:3af80	2: Betting Chips
+MGBJ:3af98	3: Reading the Cards
+MGBJ:3afb0	4: Basic Play
+MGBJ:3afc8	5: Win or Lose
