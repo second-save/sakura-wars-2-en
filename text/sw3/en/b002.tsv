@@ -4,7 +4,7 @@ S0101:346	What kind of crepe was it again...? Well, the ingredients are over the
 S0101:345	The crepes themselves are already cooked, so all that's left is to fill them.
 S0101:347	If you're not done in time, I'm taking it out as it is! Okay, let's do our best!!
 S0101:348	A dessert crepe, huh... How am I supposed to put one together?
-S0101:349	Bananas... strawberries... Raw ham, too, huh? Well, in that case...
+S0101:349	Bananas... strawberries... Cured ham, too, huh? Well, in that case...
 S0101:207	Yes, sir! If you'll excuse me, then.
 S0101:308	I think he went off somewhere.
 S0101:216	It's waaay more fun inside than out on the porch!! Come on, in you go!
@@ -113,13 +113,13 @@ S0101:333	Right... It's about time I went somewhere else.
 S0101:1014	Well... Let's try another room.
 S0101:350	Put in bananas.
 S0101:351	Put in strawberries.
-S0101:352	Put in raw ham.
+S0101:352	Put in cured ham.
 S0101:353	Let's see... I'll try bananas.
 S0101:354	I knew it! Dessert means bananas! So, what about the sauce?
 S0101:355	Let's see... I'll try strawberries.
 S0101:356	Yes, yes! It has to be strawberries!! I just love them. So, what about the sauce?
-S0101:357	Let's see... I'll try raw ham.
-S0101:358	Raw ham!? That sounds interesting! And what about the sauce?
+S0101:357	Let's see... I'll try cured ham.
+S0101:358	Cured ham!? That sounds interesting! And what about the sauce?
 S0101:359	Hmm... I don't think it needs a filling.
 S0101:360	Huh? No filling at all? Japanese people are so unusual! So, what about the sauce?
 S0101:361	If I remember right... we have chocolate, honey, and... brandy.
@@ -130,7 +130,7 @@ S0101:365	Pour on brandy.
 S0101:366	All right, chocolate it is. Pour it all over, and... It's looking pretty good.
 S0101:367	Chocolate really is the thing for crepes, isn't it!
 S0101:368	Okay, now pick a topping!
-S0101:369	Chocolate on raw ham!? Ogami, are you... serious?
+S0101:369	Chocolate on cured ham!? Ogami, are you... serious?
 S0101:370	The topping will... save it somehow... won't it?
 S0101:371	Bananas and chocolate are a perfect match, aren't they! I just love them!!
 S0101:373	All right, let's use honey. Pour it all over, and... It's starting to look delicious.
@@ -138,4 +138,4 @@ S0101:374	You know, a crepe is delicious with nothing but honey on it.
 S0101:376	Strawberries and honey are so good together! That sweet and tangy taste is irresistible!
 S0101:378	All right, let's use brandy. Let it soak into the whole crepe, and... there.
 S0101:379	Ooh, a crepe for grown-ups. I would never have thought of using brandy.
-S0101:381	Brandy on raw ham... That feels sooo grown-up. Not bad, Ogami.
+S0101:381	Brandy on cured ham... That feels sooo grown-up. Not bad, Ogami.
