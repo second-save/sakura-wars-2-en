@@ -31,7 +31,11 @@ public class DecompTable extends GhidraScript {
             } else if (a[i].startsWith("in:")) {
                 Function f = getFunctionContaining(toAddr(Long.parseLong(a[i].substring(3), 16)));
                 if (f != null) todo.put(f.getEntryPoint().getOffset(), " contains " + a[i]);
-                else println("no function contains " + a[i]);
+                else {                          // SH-4: go back to the first push of a prologue (mov.l rN,@-r15)
+                    long t = Long.parseLong(a[i].substring(3), 16) & ~1L, lo = t - 0x4000;
+                    while (t > lo && !((getShort(toAddr(t)) & 0xf00f) == 0x2006 && (getShort(toAddr(t)) & 0xf00) == 0xf00 && (getShort(toAddr(t - 2)) & 0xff0f) != 0x2f06)) t -= 2;
+                    if (t > lo) todo.put(t, " guessed start of " + a[i]); else println("no function contains " + a[i]);
+                }
             } else todo.put(Long.parseLong(a[i], 16), "");
         }
         for (Map.Entry<Long, String> e : todo.entrySet()) {
