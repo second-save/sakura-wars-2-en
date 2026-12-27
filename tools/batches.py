@@ -7,7 +7,7 @@ LIM = {'sw1': dict(dlg=(478, 3), choice=(436, 99), brk='$$'),
        'sw2': dict(dlg=(424, 3), choice=(424, 99), label=(424, 1), brk='$$'),
        'sw3m': dict(dlg=(0, 0), brk='\0'),          # overlays of Sakura 3, judged by mod()
        'sw3': dict(dlg=(420, 3), label=(420, 1), brk='//')}      # px per line, lines
-LIM['sw4'] = LIM['sw3']; S3 = 'sw3', 'sw4'             # Sakura 4 has the engine of 3
+LIM['sw4'], LIM['sw4m'] = LIM['sw3'], LIM['sw3m']; S3 = 'sw3', 'sw4'             # Sakura 4 has the engine of 3
 TAG3 = re.compile(r'@c\d+|%xt\d|%[st]\d+', re.A)         # Sakura 3: colour, values put in by the game
 TAG = re.compile(r'\{(?:s|w|page)\d*\}')       # Sakura 2: speed, wait, new page
 GAME = 'sw1'
@@ -97,7 +97,7 @@ def split(g):
         s = u['id'].split(':')[0]
         if s != scene:
             cur.append('== ' + s); scene = s
-        cur.append('\t'.join([u['id'], u['spk'], u['form'], u['jp'].replace(brk, '/').translate(GAIJI4 if g == 'sw4' else GAIJI3 if g[:3] == 'sw3' else GAIJI)])); size += n
+        cur.append('\t'.join([u['id'], u['spk'], u['form'], u['jp'].replace(brk, '/').translate(GAIJI4 if g[:3] == 'sw4' else GAIJI3 if g[:3] == 'sw3' else GAIJI)])); size += n
     flush()
     print(k - 1, 'batches')
 
@@ -123,7 +123,7 @@ def mod(u, i, t):
 
 def judge(g, u, i, t):
     """Problems of one English line"""
-    if g == 'sw3m': return mod(u, i, t)
+    if g[3:] == 'm': return mod(u, i, t)
     err = []
     if g == 'sw2':
         a, b = TAG.findall(u['jp']), TAG.findall(t)

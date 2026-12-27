@@ -1,13 +1,14 @@
-"""Texts of Sakura 3's overlays (minigames, viewer, eyecatch, Koubu Knuckle): sw3_mod.py units -> text/sw3m/units.json. Found by following pointers; put back by put()"""
+"""Texts of the overlays of Sakura 3 and 4 (minigames, viewer, eyecatch, Koubu Knuckle, tile game, map): sw3_mod.py units [sw4] -> text/sw3m/units.json or sw4m. Found by following pointers; put back by put()"""
 import glob, json, os, re, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ex, sw3_exe, sw3_font
 from gdi import Gdi
 ROOT = ex.ROOT
 MG = 'BJ ERK GRI HAN KOK KT POK ROB RU SLOT'.split()
-FILES = {**{'MINIGAME/MG%s.BIN' % m: 0x8c6886c0 if m == 'KT' else 0x8c6386c0 for m in MG}, 'ADVDATA/APPEND/APPEND.BIN': 0x8c6386c0, 'ADVDATA/EYECATCH/EYECATCH.BIN': 0x8c6386c0, 'SLG/GKK/KKNUCKLE.BIN': 0x8cb5b6c0}
+FILES = {**{'MINIGAME/MG%s.BIN' % m: 0x8c6886c0 if m == 'KT' else 0x8c6386c0 for m in MG}, 'ADVDATA/APPEND/APPEND.BIN': 0x8c6386c0, 'ADVDATA/EYECATCH/EYECATCH.BIN': 0x8c6386c0, 'SLG/GKK/KKNUCKLE.BIN': 0x8cb5b6c0,
+         'MINIGAME/MGJT.BIN': 0x8c6386c0, 'ADVDATA/MOVE.BIN': 0x8c9f86c0}      # Sakura 4 (APPEND and EYECATCH are in both)
 OK = re.compile(r'[\n -~　-〿ぁ-んァ-ヶー一-龠！-～…‘’“”・☆★♪○◎●×△□■▲▼▽→←↑↓〓∀∈∋⊆￠￡‰∩∪§Α-ωА-я]+')
-DATA = {'MGBJ:3d498', 'MGKT:291d0', 'MGRU:347c8', 'EYECATCH:10cf8'}         # program data that looks like text
+DATA = {'MGBJ:3d498', 'MGKT:291d0', 'MGRU:347c8', 'EYECATCH:10cf8', 'MGJT:38640', 'MGJT:38688'}         # program data that looks like text
 DEV = re.compile(r'^[A-Za-z_\[]+ ?: |エラー|メモリ不足|失敗|不正|ワーク|スクリプト|モジュール|無効|範囲外|みつかりません|てすてす|せっかくだから|メッセージ(テキスト|総合|表示)|選択$|\.$')
 
 
@@ -39,10 +40,11 @@ def put(d, f, E):
     return sw3_exe.pack(d, FILES[f], T) if T else 0
 
 
-def units():
+def units(disc='s3d1'):
     U, first = [], {}
-    g = Gdi(ex.disc('s3d1'))
+    g = Gdi(ex.disc(disc))
     for f, base in FILES.items():
+        if f not in g.files: continue
         for a, (b, _) in sorted(texts(g.read(f), base).items()):
             s = b.decode('cp932')
             if DEV.search(s) or '%s:%x' % (name(f), a) in DATA: continue
@@ -53,5 +55,5 @@ def units():
 
 
 if __name__ == '__main__':
-    U = units(); os.makedirs(ROOT + '/text/sw3m', exist_ok=True); json.dump(U, open(ROOT + '/text/sw3m/units.json', 'w'), ensure_ascii=False, indent=0)
+    g = 'sw4m' if 'sw4' in sys.argv else 'sw3m'; U = units('s4' if g == 'sw4m' else 's3d1'); os.makedirs(ROOT + '/text/' + g, exist_ok=True); json.dump(U, open('%s/text/%s/units.json' % (ROOT, g), 'w'), ensure_ascii=False, indent=0)
     N = [u for u in U if 'same' not in u]; print(len(U), 'texts,', len(N), 'different,', sum(len(u['jp']) for u in N), 'characters')

@@ -1,0 +1,4266 @@
+[
+{
+"id": "APPEND:103d0",
+"spk": "",
+"jp": "まだ思い出がありません。",
+"form": "dlg"
+},
+{
+"id": "APPEND:103e9",
+"spk": "",
+"jp": "なるほど……光武二式か……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10404",
+"spk": "",
+"jp": "ふぅ、総合演出も楽じゃないよ……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10425",
+"spk": "",
+"jp": "勝利のポーズ・決め！",
+"form": "dlg"
+},
+{
+"id": "APPEND:1043a",
+"spk": "",
+"jp": "……ありがとうございます。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10455",
+"spk": "",
+"jp": "能……これが「幽玄」か。",
+"form": "dlg"
+},
+{
+"id": "APPEND:1046e",
+"spk": "",
+"jp": "これが本物の能面か……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10485",
+"spk": "",
+"jp": "カット∈　うん……いい芝居だ。",
+"form": "dlg"
+},
+{
+"id": "APPEND:104a4",
+"spk": "",
+"jp": "ミカサの暴走を誰が止めるんだ。",
+"form": "dlg"
+},
+{
+"id": "APPEND:104c3",
+"spk": "",
+"jp": "お願いします！",
+"form": "dlg"
+},
+{
+"id": "APPEND:104d2",
+"spk": "",
+"jp": "帝都は……守った！",
+"form": "dlg"
+},
+{
+"id": "APPEND:104e5",
+"spk": "",
+"jp": "勝利のポーズ・決め∈",
+"form": "dlg"
+},
+{
+"id": "APPEND:104fa",
+"spk": "",
+"jp": "なに奴∈",
+"form": "dlg"
+},
+{
+"id": "APPEND:10503",
+"spk": "",
+"jp": "そういう人になって欲しいのよ。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10522",
+"spk": "",
+"jp": "ほら、隊長……どうだい、似合う？",
+"form": "dlg"
+},
+{
+"id": "APPEND:10543",
+"spk": "",
+"jp": "さぁ、あとは中尉だけですわ。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10560",
+"spk": "",
+"jp": "た……隊長、なんとかならぬのか！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10581",
+"spk": "",
+"jp": "ねぇ、見て見て∈",
+"form": "dlg"
+},
+{
+"id": "APPEND:10592",
+"spk": "",
+"jp": "ドンドン焼くから、いっぱい食えよ。",
+"form": "dlg"
+},
+{
+"id": "APPEND:105b5",
+"spk": "",
+"jp": "や、やぁ……",
+"form": "dlg"
+},
+{
+"id": "APPEND:105c2",
+"spk": "",
+"jp": "いつから、のぞいてたんですか〓",
+"form": "dlg"
+},
+{
+"id": "APPEND:105e1",
+"spk": "",
+"jp": "最終決戦兵器……「双武」だ。",
+"form": "dlg"
+},
+{
+"id": "APPEND:105fe",
+"spk": "",
+"jp": "みんなの力を……合わせるわよ∈",
+"form": "dlg"
+},
+{
+"id": "APPEND:1061d",
+"spk": "",
+"jp": "頼む∈　絶対に勝てよーっ∈",
+"form": "dlg"
+},
+{
+"id": "APPEND:10638",
+"spk": "",
+"jp": "終わった……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10645",
+"spk": "",
+"jp": "男と女よ……未来を託す……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10660",
+"spk": "",
+"jp": "勝利のポーズ・決めーっ∈",
+"form": "dlg"
+},
+{
+"id": "APPEND:10679",
+"spk": "",
+"jp": "未来を閉ざすことこそが罪だ∈",
+"form": "dlg"
+},
+{
+"id": "APPEND:10696",
+"spk": "",
+"jp": "そして……愛しつづけていくわ。",
+"form": "dlg"
+},
+{
+"id": "APPEND:106b5",
+"spk": "",
+"jp": "二つの華撃団が一つの舞台に……",
+"form": "dlg"
+},
+{
+"id": "APPEND:106d4",
+"spk": "",
+"jp": "……ああ、ありがとよ。",
+"form": "dlg"
+},
+{
+"id": "APPEND:106eb",
+"spk": "",
+"jp": "結婚は考えてないんだってばーっ∈",
+"form": "dlg"
+},
+{
+"id": "APPEND:1070c",
+"spk": "",
+"jp": "大神華撃団・参上∈",
+"form": "dlg"
+},
+{
+"id": "APPEND:1071f",
+"spk": "",
+"jp": "今までとこれからと……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10736",
+"spk": "",
+"jp": "さぁて……どうしようかな？",
+"form": "dlg"
+},
+{
+"id": "APPEND:10751",
+"spk": "",
+"jp": "おめでとうございます∈",
+"form": "dlg"
+},
+{
+"id": "APPEND:10768",
+"spk": "",
+"jp": "舞台はグランドフィナーレへ……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10787",
+"spk": "",
+"jp": "ねぇ、大神さん……",
+"form": "dlg"
+},
+{
+"id": "APPEND:1079a",
+"spk": "",
+"jp": "くもりはありませんか……",
+"form": "dlg"
+},
+{
+"id": "APPEND:107b3",
+"spk": "",
+"jp": "双武、起動！",
+"form": "dlg"
+},
+{
+"id": "APPEND:107c0",
+"spk": "",
+"jp": "いきます！",
+"form": "dlg"
+},
+{
+"id": "APPEND:107cb",
+"spk": "",
+"jp": "二人なら……できますよ。",
+"form": "dlg"
+},
+{
+"id": "APPEND:107e4",
+"spk": "",
+"jp": "運命かなって……思ってるんですよ。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10807",
+"spk": "",
+"jp": "はい……わかりました。",
+"form": "dlg"
+},
+{
+"id": "APPEND:1081e",
+"spk": "",
+"jp": "おぼえていますか……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10833",
+"spk": "",
+"jp": "あの日のクリスマス……",
+"form": "dlg"
+},
+{
+"id": "APPEND:1084a",
+"spk": "",
+"jp": "ダンスコンテストにて……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10863",
+"spk": "",
+"jp": "二人で……",
+"form": "dlg"
+},
+{
+"id": "APPEND:1086e",
+"spk": "",
+"jp": "帝劇からの脱出……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10881",
+"spk": "",
+"jp": "中尉……おわかりになりまして？",
+"form": "dlg"
+},
+{
+"id": "APPEND:108a0",
+"spk": "",
+"jp": "最高の舞台をお見せすべきですわ。",
+"form": "dlg"
+},
+{
+"id": "APPEND:108c1",
+"spk": "",
+"jp": "双武、起動するのよ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:108d6",
+"spk": "",
+"jp": "いきますわ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:108e3",
+"spk": "",
+"jp": "地球だってまわせますわ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:108fc",
+"spk": "",
+"jp": "ねぇ……よろしくて？",
+"form": "dlg"
+},
+{
+"id": "APPEND:10911",
+"spk": "",
+"jp": "じっとしていてくださいますか？",
+"form": "dlg"
+},
+{
+"id": "APPEND:10930",
+"spk": "",
+"jp": "ほら……ネクタイ。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10943",
+"spk": "",
+"jp": "クリスマスもありましたね。",
+"form": "dlg"
+},
+{
+"id": "APPEND:1095e",
+"spk": "",
+"jp": "こんなこともありましたわね！",
+"form": "dlg"
+},
+{
+"id": "APPEND:1097b",
+"spk": "",
+"jp": "初もうでは楽しかったですわね。",
+"form": "dlg"
+},
+{
+"id": "APPEND:1099a",
+"spk": "",
+"jp": "これがわたくしの生きる道ですわ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:109bb",
+"spk": "",
+"jp": "でも、すこしは……",
+"form": "dlg"
+},
+{
+"id": "APPEND:109ce",
+"spk": "",
+"jp": "大切なものを失ってしまいそうで……",
+"form": "dlg"
+},
+{
+"id": "APPEND:109f1",
+"spk": "",
+"jp": "双武、起動∈",
+"form": "dlg"
+},
+{
+"id": "APPEND:109fe",
+"spk": "",
+"jp": "そこっ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10a07",
+"spk": "",
+"jp": "二人が一緒なら、きっと大丈夫です。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10a2a",
+"spk": "",
+"jp": "……乾杯。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10a35",
+"spk": "",
+"jp": "隊長……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10a3e",
+"spk": "",
+"jp": "……これもお願いします。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10a57",
+"spk": "",
+"jp": "教会。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10a5e",
+"spk": "",
+"jp": "特別コーチ。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10a6b",
+"spk": "",
+"jp": "初もうで。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10a76",
+"spk": "",
+"jp": "初めての海。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10a83",
+"spk": "",
+"jp": "その……よくわからなくて……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10aa0",
+"spk": "",
+"jp": "ちがうかい、隊長？",
+"form": "dlg"
+},
+{
+"id": "APPEND:10ab3",
+"spk": "",
+"jp": "双武、起動だっ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10ac4",
+"spk": "",
+"jp": "くらえっ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10acf",
+"spk": "",
+"jp": "……なに考えてんだ∈",
+"form": "dlg"
+},
+{
+"id": "APPEND:10ae4",
+"spk": "",
+"jp": "そろそろ一緒に暮らさないか？",
+"form": "dlg"
+},
+{
+"id": "APPEND:10b01",
+"spk": "",
+"jp": "これも食っとけ！　はい、あーん∈",
+"form": "dlg"
+},
+{
+"id": "APPEND:10b22",
+"spk": "",
+"jp": "……くすぐったいってば！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10b3b",
+"spk": "",
+"jp": "クリスマスもいいもんだな。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10b56",
+"spk": "",
+"jp": "巴里も楽しかったな。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10b6b",
+"spk": "",
+"jp": "なんだか……照れるよな。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10b84",
+"spk": "",
+"jp": "よし、やるか！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10b93",
+"spk": "",
+"jp": "ね……おねがいしてもいい？",
+"form": "dlg"
+},
+{
+"id": "APPEND:10bae",
+"spk": "",
+"jp": "この子、かわいがってあげてね。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10bcd",
+"spk": "",
+"jp": "そうぶ、きどー！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10bde",
+"spk": "",
+"jp": "やっちゃえーっ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10bef",
+"spk": "",
+"jp": "こわしたりしちゃダメ∈",
+"form": "dlg"
+},
+{
+"id": "APPEND:10c06",
+"spk": "",
+"jp": "お兄ちゃん、ありがとー！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10c1f",
+"spk": "",
+"jp": "お兄ちゃん……だいすき。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10c38",
+"spk": "",
+"jp": "はい、あげる！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10c47",
+"spk": "",
+"jp": "教会でお兄ちゃんと……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10c5e",
+"spk": "",
+"jp": "みんなとしょーりのポーズ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10c79",
+"spk": "",
+"jp": "たのしかったよね！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10c8c",
+"spk": "",
+"jp": "おやすみなさい……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10c9f",
+"spk": "",
+"jp": "なんとか言うたってや、大神はん！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10cc0",
+"spk": "",
+"jp": "ウチの言うこときくんや、光武∈",
+"form": "dlg"
+},
+{
+"id": "APPEND:10cdf",
+"spk": "",
+"jp": "大神はん……来てたんかいな。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10cfc",
+"spk": "",
+"jp": "行くで、双武！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10d0b",
+"spk": "",
+"jp": "いくでーっ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10d18",
+"spk": "",
+"jp": "なんでもうまくいくはずや！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10d33",
+"spk": "",
+"jp": "ほな……ウチに質問してんか？",
+"form": "dlg"
+},
+{
+"id": "APPEND:10d50",
+"spk": "",
+"jp": "ウ、ウチは……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10d5f",
+"spk": "",
+"jp": "この景色……一緒に見たかってん。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10d80",
+"spk": "",
+"jp": "二人の聖夜もええもんやね。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10d9b",
+"spk": "",
+"jp": "ジャン班長とゆかいな仲間たち。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10dba",
+"spk": "",
+"jp": "なんや、照れるわ……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10dcf",
+"spk": "",
+"jp": "実は、痛かったんやけど……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10dea",
+"spk": "",
+"jp": "ちょっとしたデートみたいですねー。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10e0d",
+"spk": "",
+"jp": "ミカサと戦うなんて……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10e24",
+"spk": "",
+"jp": "双武、起動でーす！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10e37",
+"spk": "",
+"jp": "いっきまーす！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10e46",
+"spk": "",
+"jp": "きっと、うまくいくでーす∈",
+"form": "dlg"
+},
+{
+"id": "APPEND:10e61",
+"spk": "",
+"jp": "これで……日本人になれましたか？",
+"form": "dlg"
+},
+{
+"id": "APPEND:10e82",
+"spk": "",
+"jp": "わたしを奪いに来てくれますか？",
+"form": "dlg"
+},
+{
+"id": "APPEND:10ea1",
+"spk": "",
+"jp": "もぅ、じっとしてるです。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10eba",
+"spk": "",
+"jp": "中尉さんとデートで～す。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10ed3",
+"spk": "",
+"jp": "真打ち登場でーす！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10ee6",
+"spk": "",
+"jp": "ニッポンのオトコもやるってカンジ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10f09",
+"spk": "",
+"jp": "隊長……すこし話をしてもいい？",
+"form": "dlg"
+},
+{
+"id": "APPEND:10f28",
+"spk": "",
+"jp": "ボクが必ず守る……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10f3b",
+"spk": "",
+"jp": "双武……起動。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10f4a",
+"spk": "",
+"jp": "そこだ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10f53",
+"spk": "",
+"jp": "なら、ボクは任務を放棄する。",
+"form": "dlg"
+},
+{
+"id": "APPEND:10f70",
+"spk": "",
+"jp": "だれかのために口紅をひくなんて……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10f93",
+"spk": "",
+"jp": "ボク……こんなこと初めてで……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10fb2",
+"spk": "",
+"jp": "おやすみ……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10fbf",
+"spk": "",
+"jp": "祈り……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10fc8",
+"spk": "",
+"jp": "潜入……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10fd1",
+"spk": "",
+"jp": "二人……",
+"form": "dlg"
+},
+{
+"id": "APPEND:10fda",
+"spk": "",
+"jp": "エリカ、会いにきちゃいましたーっ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:10ffd",
+"spk": "",
+"jp": "逆に……心配かけちゃいましたね。",
+"form": "dlg"
+},
+{
+"id": "APPEND:1101e",
+"spk": "",
+"jp": "双武、起動です∈",
+"form": "dlg"
+},
+{
+"id": "APPEND:1102f",
+"spk": "",
+"jp": "チャンスです！",
+"form": "dlg"
+},
+{
+"id": "APPEND:1103e",
+"spk": "",
+"jp": "大神さん、バシーッといきますよ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:1105f",
+"spk": "",
+"jp": "誓いの儀式です……",
+"form": "dlg"
+},
+{
+"id": "APPEND:11072",
+"spk": "",
+"jp": "永遠に愛することを誓います……",
+"form": "dlg"
+},
+{
+"id": "APPEND:11091",
+"spk": "",
+"jp": "あーん！",
+"form": "dlg"
+},
+{
+"id": "APPEND:1109a",
+"spk": "",
+"jp": "とってもうれしかったこと。",
+"form": "dlg"
+},
+{
+"id": "APPEND:110b5",
+"spk": "",
+"jp": "がんばろうと思ったこと。",
+"form": "dlg"
+},
+{
+"id": "APPEND:110ce",
+"spk": "",
+"jp": "安心できたこと。",
+"form": "dlg"
+},
+{
+"id": "APPEND:110df",
+"spk": "",
+"jp": "腕はにぶっていないようだな。",
+"form": "dlg"
+},
+{
+"id": "APPEND:110fc",
+"spk": "",
+"jp": "我々は戦うクイーンだ……",
+"form": "dlg"
+},
+{
+"id": "APPEND:11115",
+"spk": "",
+"jp": "成敗！",
+"form": "dlg"
+},
+{
+"id": "APPEND:1111c",
+"spk": "",
+"jp": "この私に責任を果たさせろ∈",
+"form": "dlg"
+},
+{
+"id": "APPEND:11137",
+"spk": "",
+"jp": "……聞いてもよいか。",
+"form": "dlg"
+},
+{
+"id": "APPEND:1114c",
+"spk": "",
+"jp": "それは……貴公なんだぞ。",
+"form": "dlg"
+},
+{
+"id": "APPEND:11165",
+"spk": "",
+"jp": "ここがすべてのはじまりだったな。",
+"form": "dlg"
+},
+{
+"id": "APPEND:11186",
+"spk": "",
+"jp": "貴公と二人で……",
+"form": "dlg"
+},
+{
+"id": "APPEND:11197",
+"spk": "",
+"jp": "グリシーヌの名にかけて……",
+"form": "dlg"
+},
+{
+"id": "APPEND:111b2",
+"spk": "",
+"jp": "二人の誓い……",
+"form": "dlg"
+},
+{
+"id": "APPEND:111c1",
+"spk": "",
+"jp": "ね、イチロー、元気だった？",
+"form": "dlg"
+},
+{
+"id": "APPEND:111dc",
+"spk": "",
+"jp": "きっと、うまくいくよ。",
+"form": "dlg"
+},
+{
+"id": "APPEND:111f3",
+"spk": "",
+"jp": "双武、起動だよ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:11204",
+"spk": "",
+"jp": "いまだよっ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:11211",
+"spk": "",
+"jp": "ボクも一緒に残る！",
+"form": "dlg"
+},
+{
+"id": "APPEND:11224",
+"spk": "",
+"jp": "もーっ！　寝ぼけたらダメでしょ。",
+"form": "dlg"
+},
+{
+"id": "APPEND:11245",
+"spk": "",
+"jp": "じゃ……味見ね！",
+"form": "dlg"
+},
+{
+"id": "APPEND:11256",
+"spk": "",
+"jp": "へへへ……楽しいね！",
+"form": "dlg"
+},
+{
+"id": "APPEND:1126b",
+"spk": "",
+"jp": "イチローと一緒。",
+"form": "dlg"
+},
+{
+"id": "APPEND:1127c",
+"spk": "",
+"jp": "ボク、がんばるよ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:1128f",
+"spk": "",
+"jp": "ありがとう、イチロー……",
+"form": "dlg"
+},
+{
+"id": "APPEND:112a8",
+"spk": "",
+"jp": "あいかわらず、さえない顔してるな。",
+"form": "dlg"
+},
+{
+"id": "APPEND:112cb",
+"spk": "",
+"jp": "なら……どこにいたって同じさ。",
+"form": "dlg"
+},
+{
+"id": "APPEND:112ea",
+"spk": "",
+"jp": "燃え尽きろっ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:112f9",
+"spk": "",
+"jp": "だから……つきあってやるよ。",
+"form": "dlg"
+},
+{
+"id": "APPEND:11316",
+"spk": "",
+"jp": "ああ……ただいま。",
+"form": "dlg"
+},
+{
+"id": "APPEND:11329",
+"spk": "",
+"jp": "もう二度と逃げられないようにね……",
+"form": "dlg"
+},
+{
+"id": "APPEND:1134c",
+"spk": "",
+"jp": "ふふふ……いい気分だ。",
+"form": "dlg"
+},
+{
+"id": "APPEND:11363",
+"spk": "",
+"jp": "……しかたないね。",
+"form": "dlg"
+},
+{
+"id": "APPEND:11376",
+"spk": "",
+"jp": "やれやれ……",
+"form": "dlg"
+},
+{
+"id": "APPEND:11383",
+"spk": "",
+"jp": "最後の夜……",
+"form": "dlg"
+},
+{
+"id": "APPEND:11390",
+"spk": "",
+"jp": "大神さん、おひさしぶりです。",
+"form": "dlg"
+},
+{
+"id": "APPEND:113ad",
+"spk": "",
+"jp": "願いは……かなうのでしょうか？",
+"form": "dlg"
+},
+{
+"id": "APPEND:113cc",
+"spk": "",
+"jp": "参ります！",
+"form": "dlg"
+},
+{
+"id": "APPEND:113d7",
+"spk": "",
+"jp": "私も……お手伝いします！",
+"form": "dlg"
+},
+{
+"id": "APPEND:113f0",
+"spk": "",
+"jp": "どうしても今日、着てみたくて……",
+"form": "dlg"
+},
+{
+"id": "APPEND:11411",
+"spk": "",
+"jp": "大神さんのお望みのままに……",
+"form": "dlg"
+},
+{
+"id": "APPEND:1142e",
+"spk": "",
+"jp": "きれいですね……",
+"form": "dlg"
+},
+{
+"id": "APPEND:1143f",
+"spk": "",
+"jp": "シャノワール・ポーチにて……",
+"form": "dlg"
+},
+{
+"id": "APPEND:1145c",
+"spk": "",
+"jp": "作戦指令室にて……",
+"form": "dlg"
+},
+{
+"id": "APPEND:1146f",
+"spk": "",
+"jp": "指きりげんまん……",
+"form": "dlg"
+},
+{
+"id": "APPEND:11482",
+"spk": "",
+"jp": "太正桜に浪漫の嵐。",
+"form": "dlg"
+},
+{
+"id": "APPEND:11495",
+"spk": "",
+"jp": "悪は漆黒、義はサクラ。",
+"form": "dlg"
+},
+{
+"id": "APPEND:114ac",
+"spk": "",
+"jp": "～君、死にたもうことなかれ～",
+"form": "dlg"
+},
+{
+"id": "APPEND:114c9",
+"spk": "",
+"jp": "サクラ、再び舞いります。",
+"form": "dlg"
+},
+{
+"id": "APPEND:114e2",
+"spk": "",
+"jp": "～巴里は燃えているか～",
+"form": "dlg"
+},
+{
+"id": "APPEND:114f9",
+"spk": "",
+"jp": "愛の御旗のもとに……",
+"form": "dlg"
+},
+{
+"id": "APPEND:1150e",
+"spk": "",
+"jp": "～恋せよ乙女～",
+"form": "dlg"
+},
+{
+"id": "APPEND:11a03",
+"spk": "",
+"jp": "‰！帝　～最終幕～",
+"form": "dlg"
+},
+{
+"id": "APPEND:11a16",
+"spk": "",
+"jp": "こころ",
+"form": "dlg"
+},
+{
+"id": "APPEND:11a1d",
+"spk": "",
+"jp": "会いたいときに……",
+"form": "dlg"
+},
+{
+"id": "APPEND:11a30",
+"spk": "",
+"jp": "帝劇は今日も元気に",
+"form": "dlg"
+},
+{
+"id": "APPEND:11a43",
+"spk": "",
+"jp": "帝劇の夜は更けて",
+"form": "dlg"
+},
+{
+"id": "APPEND:11a54",
+"spk": "",
+"jp": "散歩に行こう！",
+"form": "dlg"
+},
+{
+"id": "APPEND:11a63",
+"spk": "",
+"jp": "帝都動乱",
+"form": "dlg"
+},
+{
+"id": "APPEND:11a6c",
+"spk": "",
+"jp": "一触即発",
+"form": "dlg"
+},
+{
+"id": "APPEND:11a75",
+"spk": "",
+"jp": "陽だまりの中で",
+"form": "dlg"
+},
+{
+"id": "APPEND:11a84",
+"spk": "",
+"jp": "怒りの鉄槌",
+"form": "dlg"
+},
+{
+"id": "APPEND:11a8f",
+"spk": "",
+"jp": "君のいた場所",
+"form": "dlg"
+},
+{
+"id": "APPEND:11a9c",
+"spk": "",
+"jp": "お昼寝",
+"form": "dlg"
+},
+{
+"id": "APPEND:11aa3",
+"spk": "",
+"jp": "みんなでおでかけ",
+"form": "dlg"
+},
+{
+"id": "APPEND:11ab4",
+"spk": "",
+"jp": "お笑いのテーマ",
+"form": "dlg"
+},
+{
+"id": "APPEND:11ac3",
+"spk": "",
+"jp": "忍び寄る足音",
+"form": "dlg"
+},
+{
+"id": "APPEND:11ad0",
+"spk": "",
+"jp": "幽明異境",
+"form": "dlg"
+},
+{
+"id": "APPEND:11ad9",
+"spk": "",
+"jp": "激震",
+"form": "dlg"
+},
+{
+"id": "APPEND:11ade",
+"spk": "",
+"jp": "ミカサ",
+"form": "dlg"
+},
+{
+"id": "APPEND:11ae5",
+"spk": "",
+"jp": "花咲く乙女・旅立ち",
+"form": "dlg"
+},
+{
+"id": "APPEND:11af8",
+"spk": "",
+"jp": "決戦！　熱戦！　大激戦∈",
+"form": "dlg"
+},
+{
+"id": "APPEND:11b11",
+"spk": "",
+"jp": "絶体絶命∈",
+"form": "dlg"
+},
+{
+"id": "APPEND:11b1c",
+"spk": "",
+"jp": "迅雷",
+"form": "dlg"
+},
+{
+"id": "APPEND:11b21",
+"spk": "",
+"jp": "鬼火",
+"form": "dlg"
+},
+{
+"id": "APPEND:11b26",
+"spk": "",
+"jp": "決戦・帝国華撃団！",
+"form": "dlg"
+},
+{
+"id": "APPEND:11b39",
+"spk": "",
+"jp": "帝国華撃団、出撃せよ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:11b50",
+"spk": "",
+"jp": "みんなで作ろう明るい帝都",
+"form": "dlg"
+},
+{
+"id": "APPEND:11b69",
+"spk": "",
+"jp": "がんばれ、帝国華撃団",
+"form": "dlg"
+},
+{
+"id": "APPEND:11b7e",
+"spk": "",
+"jp": "帝都のために……",
+"form": "dlg"
+},
+{
+"id": "APPEND:11b8f",
+"spk": "",
+"jp": "敗北",
+"form": "dlg"
+},
+{
+"id": "APPEND:11b94",
+"spk": "",
+"jp": "‰！帝国華撃団",
+"form": "dlg"
+},
+{
+"id": "APPEND:11ba3",
+"spk": "",
+"jp": "春が来る",
+"form": "dlg"
+},
+{
+"id": "APPEND:11bac",
+"spk": "",
+"jp": "絶対運命のタンゴ",
+"form": "dlg"
+},
+{
+"id": "APPEND:11bbd",
+"spk": "",
+"jp": "生きている喜び",
+"form": "dlg"
+},
+{
+"id": "APPEND:11bcc",
+"spk": "",
+"jp": "南風　ＧＯ！ＧＯ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:11bdf",
+"spk": "",
+"jp": "愛しのジャンポール",
+"form": "dlg"
+},
+{
+"id": "APPEND:11bf2",
+"spk": "",
+"jp": "メトロで行こう",
+"form": "dlg"
+},
+{
+"id": "APPEND:11c01",
+"spk": "",
+"jp": "もしも…",
+"form": "dlg"
+},
+{
+"id": "APPEND:11c0a",
+"spk": "",
+"jp": "イカルスの星",
+"form": "dlg"
+},
+{
+"id": "APPEND:11c17",
+"spk": "",
+"jp": "都の花ぞ",
+"form": "dlg"
+},
+{
+"id": "APPEND:11c20",
+"spk": "",
+"jp": "恋の発車オーライ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:11c33",
+"spk": "",
+"jp": "決意を胸に",
+"form": "dlg"
+},
+{
+"id": "APPEND:11c3e",
+"spk": "",
+"jp": "勝利のポーズ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:11c4d",
+"spk": "",
+"jp": "花咲く乙女",
+"form": "dlg"
+},
+{
+"id": "APPEND:11c58",
+"spk": "",
+"jp": "ゲキテイ",
+"form": "dlg"
+},
+{
+"id": "APPEND:11c61",
+"spk": "",
+"jp": "夢のつづき",
+"form": "dlg"
+},
+{
+"id": "APPEND:11c6c",
+"spk": "",
+"jp": "御旗の下に",
+"form": "dlg"
+},
+{
+"id": "APPEND:11c77",
+"spk": "",
+"jp": "忘れ得ぬ人",
+"form": "dlg"
+},
+{
+"id": "APPEND:11c82",
+"spk": "",
+"jp": "昼下がりのセーヌ",
+"form": "dlg"
+},
+{
+"id": "APPEND:11c93",
+"spk": "",
+"jp": "モンマルトルの夜",
+"form": "dlg"
+},
+{
+"id": "APPEND:11ca4",
+"spk": "",
+"jp": "巴里の恋人たち",
+"form": "dlg"
+},
+{
+"id": "APPEND:11cb3",
+"spk": "",
+"jp": "シャノワール",
+"form": "dlg"
+},
+{
+"id": "APPEND:11cc0",
+"spk": "",
+"jp": "朝焼けの空",
+"form": "dlg"
+},
+{
+"id": "APPEND:11ccb",
+"spk": "",
+"jp": "激突",
+"form": "dlg"
+},
+{
+"id": "APPEND:11cd0",
+"spk": "",
+"jp": "思い出は、いつも",
+"form": "dlg"
+},
+{
+"id": "APPEND:11ce1",
+"spk": "",
+"jp": "笑顔がいっぱい",
+"form": "dlg"
+},
+{
+"id": "APPEND:11cf0",
+"spk": "",
+"jp": "迫りくる危機",
+"form": "dlg"
+},
+{
+"id": "APPEND:11cfd",
+"spk": "",
+"jp": "兆し",
+"form": "dlg"
+},
+{
+"id": "APPEND:11d02",
+"spk": "",
+"jp": "戦いの舞曲",
+"form": "dlg"
+},
+{
+"id": "APPEND:11d0d",
+"spk": "",
+"jp": "力いっぱい、空回り！",
+"form": "dlg"
+},
+{
+"id": "APPEND:11d22",
+"spk": "",
+"jp": "作戦会議",
+"form": "dlg"
+},
+{
+"id": "APPEND:11d2b",
+"spk": "",
+"jp": "希望の門",
+"form": "dlg"
+},
+{
+"id": "APPEND:11d34",
+"spk": "",
+"jp": "巴里華撃団、デビュー！",
+"form": "dlg"
+},
+{
+"id": "APPEND:11d4b",
+"spk": "",
+"jp": "押し寄せる力",
+"form": "dlg"
+},
+{
+"id": "APPEND:11d58",
+"spk": "",
+"jp": "雄叫び",
+"form": "dlg"
+},
+{
+"id": "APPEND:11d5f",
+"spk": "",
+"jp": "道化",
+"form": "dlg"
+},
+{
+"id": "APPEND:11d64",
+"spk": "",
+"jp": "決戦！巨大蒸気獣",
+"form": "dlg"
+},
+{
+"id": "APPEND:11d75",
+"spk": "",
+"jp": "勝利のポーズ・ド・巴里",
+"form": "dlg"
+},
+{
+"id": "APPEND:11d8c",
+"spk": "",
+"jp": "そして御旗の下に",
+"form": "dlg"
+},
+{
+"id": "APPEND:11d9d",
+"spk": "",
+"jp": "巴里華撃団・花組、出撃せよ！",
+"form": "dlg"
+},
+{
+"id": "APPEND:11dba",
+"spk": "",
+"jp": "それ行け、帝国華撃団！",
+"form": "dlg"
+},
+{
+"id": "APPEND:11dd1",
+"spk": "",
+"jp": "ある晴れた日に",
+"form": "dlg"
+},
+{
+"id": "APPEND:11de0",
+"spk": "",
+"jp": "未来（ボヤージュ）",
+"form": "dlg"
+},
+{
+"id": "APPEND:11df3",
+"spk": "",
+"jp": "花の巴里",
+"form": "dlg"
+},
+{
+"id": "APPEND:11dfc",
+"spk": "",
+"jp": "祈り",
+"form": "dlg"
+},
+{
+"id": "APPEND:11e01",
+"spk": "",
+"jp": "エロイカ／英雄伝説",
+"form": "dlg"
+},
+{
+"id": "APPEND:11e14",
+"spk": "",
+"jp": "いっしょに歩こう",
+"form": "dlg"
+},
+{
+"id": "APPEND:11e38",
+"spk": "",
+"jp": "心の傘は",
+"form": "dlg"
+},
+{
+"id": "APPEND:11e41",
+"spk": "",
+"jp": "君偲ぶ歌",
+"form": "dlg"
+},
+{
+"id": "APPEND:11e4a",
+"spk": "",
+"jp": "センチメンタルな・・・",
+"form": "dlg"
+},
+{
+"id": "APPEND:11e61",
+"spk": "",
+"jp": "心の置き場所",
+"form": "dlg"
+},
+{
+"id": "APPEND:11e6e",
+"spk": "",
+"jp": "ここに幸あれ……",
+"form": "dlg"
+},
+{
+"id": "APPEND:11e7f",
+"spk": "",
+"jp": "神楽舞う者",
+"form": "dlg"
+},
+{
+"id": "APPEND:11e8a",
+"spk": "",
+"jp": "雅嵐",
+"form": "dlg"
+},
+{
+"id": "APPEND:11e8f",
+"spk": "",
+"jp": "君よ花よ",
+"form": "dlg"
+},
+{
+"id": "APPEND:11e98",
+"spk": "",
+"jp": "ロンせよ乙女！",
+"form": "dlg"
+},
+{
+"id": "EYECATCH:f673",
+"spk": "",
+"jp": "やる気まぁまぁ",
+"form": "dlg"
+},
+{
+"id": "EYECATCH:f682",
+"spk": "",
+"jp": "やる気なし…",
+"form": "dlg"
+},
+{
+"id": "EYECATCH:f68f",
+"spk": "",
+"jp": "やる気十分！",
+"form": "dlg"
+},
+{
+"id": "MGJT:366e3",
+"spk": "",
+"jp": "勝ち抜き戦",
+"form": "dlg"
+},
+{
+"id": "MGJT:366ee",
+"spk": "",
+"jp": "自由対戦",
+"form": "dlg"
+},
+{
+"id": "MGJT:366f7",
+"spk": "",
+"jp": "遊び方の説明",
+"form": "dlg"
+},
+{
+"id": "MGJT:36704",
+"spk": "",
+"jp": "役一覧",
+"form": "dlg"
+},
+{
+"id": "MGJT:3670b",
+"spk": "",
+"jp": "パイ編集",
+"form": "dlg"
+},
+{
+"id": "MGJT:36714",
+"spk": "",
+"jp": "遊戯終了",
+"form": "dlg"
+},
+{
+"id": "MGJT:36bb3",
+"spk": "",
+"jp": "さくら",
+"form": "dlg"
+},
+{
+"id": "MGJT:36bba",
+"spk": "",
+"jp": "すみれ",
+"form": "dlg"
+},
+{
+"id": "MGJT:36bc1",
+"spk": "",
+"jp": "マリア",
+"form": "dlg"
+},
+{
+"id": "MGJT:36bc8",
+"spk": "",
+"jp": "カンナ",
+"form": "dlg"
+},
+{
+"id": "MGJT:36bcf",
+"spk": "",
+"jp": "アイリス",
+"form": "dlg"
+},
+{
+"id": "MGJT:36bd8",
+"spk": "",
+"jp": "紅蘭",
+"form": "dlg"
+},
+{
+"id": "MGJT:36bdd",
+"spk": "",
+"jp": "織姫",
+"form": "dlg"
+},
+{
+"id": "MGJT:36be2",
+"spk": "",
+"jp": "レニ",
+"form": "dlg"
+},
+{
+"id": "MGJT:36be7",
+"spk": "",
+"jp": "エリカ",
+"form": "dlg"
+},
+{
+"id": "MGJT:36bee",
+"spk": "",
+"jp": "グリシーヌ",
+"form": "dlg"
+},
+{
+"id": "MGJT:36bf9",
+"spk": "",
+"jp": "コクリコ",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c02",
+"spk": "",
+"jp": "ロベリア",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c0b",
+"spk": "",
+"jp": "花火",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c10",
+"spk": "",
+"jp": "メル",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c15",
+"spk": "",
+"jp": "シー",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c1a",
+"spk": "",
+"jp": "加山",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c1f",
+"spk": "",
+"jp": "米田",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c24",
+"spk": "",
+"jp": "かえで",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c2b",
+"spk": "",
+"jp": "かすみ",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c32",
+"spk": "",
+"jp": "由里",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c3a",
+"spk": "",
+"jp": "琴音",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c3f",
+"spk": "",
+"jp": "斧彦",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c44",
+"spk": "",
+"jp": "菊之丞",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c4b",
+"spk": "",
+"jp": "グラン・マ",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c56",
+"spk": "",
+"jp": "紅　蘭",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c5d",
+"spk": "",
+"jp": "織　姫",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c64",
+"spk": "",
+"jp": "レ　ニ",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c6b",
+"spk": "",
+"jp": "花　火",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c72",
+"spk": "",
+"jp": "メ　ル",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c79",
+"spk": "",
+"jp": "シ　ー",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c80",
+"spk": "",
+"jp": "加　山",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c87",
+"spk": "",
+"jp": "米　田",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c8e",
+"spk": "",
+"jp": "由　里",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c95",
+"spk": "",
+"jp": "琴　音",
+"form": "dlg"
+},
+{
+"id": "MGJT:36c9c",
+"spk": "",
+"jp": "斧　彦",
+"form": "dlg"
+},
+{
+"id": "MGJT:370d8",
+"spk": "",
+"jp": "現在使用している対戦パイから、交換するパイを選択してください。",
+"form": "dlg"
+},
+{
+"id": "MGJT:37118",
+"spk": "",
+"jp": "交換するパイを選択してください。",
+"form": "dlg"
+},
+{
+"id": "MGJT:37140",
+"spk": "",
+"jp": "さくら８枚　【必殺攻撃】対戦相手のロン上がりを防ぐ。",
+"form": "dlg"
+},
+{
+"id": "MGJT:37178",
+"spk": "",
+"jp": "すみれ８枚　【必殺攻撃】対戦相手のツモ上がりを防ぐ。",
+"form": "dlg"
+},
+{
+"id": "MGJT:371b0",
+"spk": "",
+"jp": "マリア８枚【必殺攻撃】リーチ後に上がりパイを必ずツモする。",
+"form": "dlg"
+},
+{
+"id": "MGJT:371f0",
+"spk": "",
+"jp": "カンナ８枚　【必殺攻撃】相手パイを入れ替えて、手を壊す。",
+"form": "dlg"
+},
+{
+"id": "MGJT:37230",
+"spk": "",
+"jp": "アイリス８枚　【必殺攻撃】連続ツモすることができる。",
+"form": "dlg"
+},
+{
+"id": "MGJT:37268",
+"spk": "",
+"jp": "紅蘭８枚　【必殺攻撃】必ずお題パイを３枚引き入れる。",
+"form": "dlg"
+},
+{
+"id": "MGJT:372a0",
+"spk": "",
+"jp": "織姫８枚　【必殺攻撃】強制流局させる。",
+"form": "dlg"
+},
+{
+"id": "MGJT:372c8",
+"spk": "",
+"jp": "レニ８枚　【必殺攻撃】お題パイを増やす。",
+"form": "dlg"
+},
+{
+"id": "MGJT:372f8",
+"spk": "",
+"jp": "グリシーヌ８枚　【必殺攻撃】対戦相手のロン上がりを防ぐ。",
+"form": "dlg"
+},
+{
+"id": "MGJT:37338",
+"spk": "",
+"jp": "花火８枚　【必殺攻撃】対戦相手のツモ上がりを防ぐ。",
+"form": "dlg"
+},
+{
+"id": "MGJT:37370",
+"spk": "",
+"jp": "コクリコ８枚【必殺攻撃】リーチ後に上がりパイを必ずツモする。",
+"form": "dlg"
+},
+{
+"id": "MGJT:373b0",
+"spk": "",
+"jp": "ロベリア８枚　【必殺攻撃】相手パイを入れ替えて、手を壊す。",
+"form": "dlg"
+},
+{
+"id": "MGJT:373f0",
+"spk": "",
+"jp": "エリカ８枚　【必殺攻撃】連続ツモすることができる。",
+"form": "dlg"
+},
+{
+"id": "MGJT:37428",
+"spk": "",
+"jp": "メル８枚　【必殺攻撃】必ずお題パイを３枚引き入れる。",
+"form": "dlg"
+},
+{
+"id": "MGJT:37460",
+"spk": "",
+"jp": "加山８枚　【必殺攻撃】強制流局させる。",
+"form": "dlg"
+},
+{
+"id": "MGJT:37488",
+"spk": "",
+"jp": "シー８枚　【必殺攻撃】お題パイを増やす。",
+"form": "dlg"
+},
+{
+"id": "MGJT:374b8",
+"spk": "",
+"jp": "【白パイ】帝都の人々＜８種類×各１枚＞",
+"form": "dlg"
+},
+{
+"id": "MGJT:374e0",
+"spk": "",
+"jp": "【白パイ】巴里の人々＜８種類×各１枚＞",
+"form": "dlg"
+},
+{
+"id": "MGJT:378a3",
+"spk": "",
+"jp": "１、ゲームの基本的な流れ",
+"form": "dlg"
+},
+{
+"id": "MGJT:378bc",
+"spk": "",
+"jp": "２、役について",
+"form": "dlg"
+},
+{
+"id": "MGJT:378cb",
+"spk": "",
+"jp": "３、上がりの種類",
+"form": "dlg"
+},
+{
+"id": "MGJT:378dc",
+"spk": "",
+"jp": "４、必殺攻撃",
+"form": "dlg"
+},
+{
+"id": "MGJT:378e9",
+"spk": "",
+"jp": "５、パイの構成",
+"form": "dlg"
+},
+{
+"id": "MGJT:378f8",
+"spk": "",
+"jp": "６、ボーナスパイ",
+"form": "dlg"
+},
+{
+"id": "MGJT:37909",
+"spk": "",
+"jp": "終了",
+"form": "dlg"
+},
+{
+"id": "MGJT:3790e",
+"spk": "",
+"jp": "７、パイ編集",
+"form": "dlg"
+},
+{
+"id": "MGJT:37a1b",
+"spk": "",
+"jp": "勝ち抜き戦を続ける！",
+"form": "dlg"
+},
+{
+"id": "MGJT:37a30",
+"spk": "",
+"jp": "また今度にする。",
+"form": "dlg"
+},
+{
+"id": "MGJT:37bd3",
+"spk": "",
+"jp": "ロ　ン　！",
+"form": "dlg"
+},
+{
+"id": "MGJT:37bde",
+"spk": "",
+"jp": "ツ　モ　！",
+"form": "dlg"
+},
+{
+"id": "MGJT:37be9",
+"spk": "",
+"jp": "上がりパイツモ！",
+"form": "dlg"
+},
+{
+"id": "MGJT:37bfa",
+"spk": "",
+"jp": "のロンを妨害する！",
+"form": "dlg"
+},
+{
+"id": "MGJT:37c0d",
+"spk": "",
+"jp": "のツモを妨害する！",
+"form": "dlg"
+},
+{
+"id": "MGJT:37c20",
+"spk": "",
+"jp": "この局をやり直す。",
+"form": "dlg"
+},
+{
+"id": "MGJT:38d20",
+"spk": "",
+"jp": "ゲーム終了",
+"form": "dlg"
+},
+{
+"id": "MGJT:38d30",
+"spk": "",
+"jp": "対戦者変更",
+"form": "dlg"
+},
+{
+"id": "MGJT:38d40",
+"spk": "",
+"jp": "戻る",
+"form": "dlg"
+},
+{
+"id": "MGJT:38e43",
+"spk": "",
+"jp": "はい",
+"form": "dlg"
+},
+{
+"id": "MGJT:38e48",
+"spk": "",
+"jp": "いいえ",
+"form": "dlg"
+},
+{
+"id": "MGJT:38e4f",
+"spk": "",
+"jp": "帝都セットに戻す。",
+"form": "dlg"
+},
+{
+"id": "MGJT:38e62",
+"spk": "",
+"jp": "巴里セットに戻す。",
+"form": "dlg"
+},
+{
+"id": "MGJT:38e75",
+"spk": "",
+"jp": "初期化をやめる。",
+"form": "dlg"
+},
+{
+"id": "MGJT:38e86",
+"spk": "",
+"jp": "遊戯目録に戻りますか？",
+"form": "dlg"
+},
+{
+"id": "MGJT:38e9d",
+"spk": "",
+"jp": "対戦者を変更しますか？",
+"form": "dlg"
+},
+{
+"id": "MGJT:38eb4",
+"spk": "",
+"jp": "この対戦パイを使用しますか？",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d75b",
+"spk": "",
+"jp": "リーチ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d762",
+"spk": "",
+"jp": "お題×１",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d76b",
+"spk": "",
+"jp": "お題×２",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d774",
+"spk": "",
+"jp": "お題×３",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d77d",
+"spk": "",
+"jp": "ボーナスパイ×１",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d78e",
+"spk": "",
+"jp": "ボーナスパイ×２",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d79f",
+"spk": "",
+"jp": "ボーナスパイ×３",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d7b0",
+"spk": "",
+"jp": "明日に向かって斬れ！",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d7c5",
+"spk": "",
+"jp": "舞ガール",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d7ce",
+"spk": "",
+"jp": "雨に走れば",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d7d9",
+"spk": "",
+"jp": "クライマー・クライマー",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d7f0",
+"spk": "",
+"jp": "帝都の休日",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d7fb",
+"spk": "",
+"jp": "鳥！",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d800",
+"spk": "",
+"jp": "ピアノ・レッスン？",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d813",
+"spk": "",
+"jp": "おジョーズ！",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d820",
+"spk": "",
+"jp": "修道服と機関銃",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d82f",
+"spk": "",
+"jp": "軌跡の人",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d838",
+"spk": "",
+"jp": "クレイジー・ラリー",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d84b",
+"spk": "",
+"jp": "明日の錠",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d854",
+"spk": "",
+"jp": "矢の当たる場所",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d863",
+"spk": "",
+"jp": "演目【愛ゆえに】",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d874",
+"spk": "",
+"jp": "演目【西遊記】",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d883",
+"spk": "",
+"jp": "演目【つばさ】",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d892",
+"spk": "",
+"jp": "演目【青い鳥】",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d8a1",
+"spk": "",
+"jp": "星組",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d8a6",
+"spk": "",
+"jp": "ルーブル潜入",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d8b3",
+"spk": "",
+"jp": "オランジュリー潜入",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d8c6",
+"spk": "",
+"jp": "巴里で一番暑い夏",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d8d7",
+"spk": "",
+"jp": "巴里の日本人",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d8e4",
+"spk": "",
+"jp": "シャノワール司会コンビ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d8fb",
+"spk": "",
+"jp": "花形スタァＶＳトップスタァ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d916",
+"spk": "",
+"jp": "芸者ガールズ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d923",
+"spk": "",
+"jp": "高飛車お嬢様",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d930",
+"spk": "",
+"jp": "麗しの男役",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d93b",
+"spk": "",
+"jp": "演目【あぁ、無情】",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d94e",
+"spk": "",
+"jp": "華麗なるマジックショー",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d965",
+"spk": "",
+"jp": "お菓子大好き！",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d974",
+"spk": "",
+"jp": "親友",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d979",
+"spk": "",
+"jp": "ネクタイピン",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d986",
+"spk": "",
+"jp": "司会の名コンビ？",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d997",
+"spk": "",
+"jp": "学友",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d99c",
+"spk": "",
+"jp": "メルの憧れの人",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d9ab",
+"spk": "",
+"jp": "ピンク",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d9b2",
+"spk": "",
+"jp": "パープル",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d9bb",
+"spk": "",
+"jp": "ブラック",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d9c4",
+"spk": "",
+"jp": "レッド",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d9cb",
+"spk": "",
+"jp": "イエロー",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d9d4",
+"spk": "",
+"jp": "グリーン",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d9dd",
+"spk": "",
+"jp": "ローズピンク",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d9ea",
+"spk": "",
+"jp": "ブルー",
+"form": "dlg"
+},
+{
+"id": "MGJT:3d9f1",
+"spk": "",
+"jp": "ダブルヒロイン",
+"form": "dlg"
+},
+{
+"id": "MGJT:3da00",
+"spk": "",
+"jp": "優雅なティータイム",
+"form": "dlg"
+},
+{
+"id": "MGJT:3da13",
+"spk": "",
+"jp": "プリティキッズ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3da22",
+"spk": "",
+"jp": "ピアニスト",
+"form": "dlg"
+},
+{
+"id": "MGJT:3da2d",
+"spk": "",
+"jp": "銀色の髪",
+"form": "dlg"
+},
+{
+"id": "MGJT:3da36",
+"spk": "",
+"jp": "料理上手？",
+"form": "dlg"
+},
+{
+"id": "MGJT:3da41",
+"spk": "",
+"jp": "日本のお嬢さま",
+"form": "dlg"
+},
+{
+"id": "MGJT:3da50",
+"spk": "",
+"jp": "回復ならおまかせください！",
+"form": "dlg"
+},
+{
+"id": "MGJT:3da6b",
+"spk": "",
+"jp": "メガネ隊員",
+"form": "dlg"
+},
+{
+"id": "MGJT:3da76",
+"spk": "",
+"jp": "猛獣使い",
+"form": "dlg"
+},
+{
+"id": "MGJT:3da7f",
+"spk": "",
+"jp": "夏の風物詩",
+"form": "dlg"
+},
+{
+"id": "MGJT:3da8a",
+"spk": "",
+"jp": "マラカス＆ギター",
+"form": "dlg"
+},
+{
+"id": "MGJT:3da9b",
+"spk": "",
+"jp": "帝劇スタッフ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3daa8",
+"spk": "",
+"jp": "男の園",
+"form": "dlg"
+},
+{
+"id": "MGJT:3daaf",
+"spk": "",
+"jp": "風組",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dab4",
+"spk": "",
+"jp": "薔薇組",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dabb",
+"spk": "",
+"jp": "シャノワール",
+"form": "dlg",
+"same": "APPEND:11cb3"
+},
+{
+"id": "MGJT:3dac8",
+"spk": "",
+"jp": "パリジャン",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dad3",
+"spk": "",
+"jp": "オール　ピンク",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dae2",
+"spk": "",
+"jp": "オール　パープル",
+"form": "dlg"
+},
+{
+"id": "MGJT:3daf3",
+"spk": "",
+"jp": "オール　ブラック",
+"form": "dlg"
+},
+{
+"id": "MGJT:3db04",
+"spk": "",
+"jp": "オール　レッド",
+"form": "dlg"
+},
+{
+"id": "MGJT:3db13",
+"spk": "",
+"jp": "オール　イエロー",
+"form": "dlg"
+},
+{
+"id": "MGJT:3db24",
+"spk": "",
+"jp": "オール　グリーン",
+"form": "dlg"
+},
+{
+"id": "MGJT:3db35",
+"spk": "",
+"jp": "オール　ローズピンク",
+"form": "dlg"
+},
+{
+"id": "MGJT:3db4a",
+"spk": "",
+"jp": "オール　ブルー",
+"form": "dlg"
+},
+{
+"id": "MGJT:3db59",
+"spk": "",
+"jp": "さくら",
+"form": "dlg",
+"same": "MGJT:36bb3"
+},
+{
+"id": "MGJT:3db60",
+"spk": "",
+"jp": "すみれ",
+"form": "dlg",
+"same": "MGJT:36bba"
+},
+{
+"id": "MGJT:3db67",
+"spk": "",
+"jp": "マリア",
+"form": "dlg",
+"same": "MGJT:36bc1"
+},
+{
+"id": "MGJT:3db6e",
+"spk": "",
+"jp": "カンナ",
+"form": "dlg",
+"same": "MGJT:36bc8"
+},
+{
+"id": "MGJT:3db75",
+"spk": "",
+"jp": "アイリス",
+"form": "dlg",
+"same": "MGJT:36bcf"
+},
+{
+"id": "MGJT:3db7e",
+"spk": "",
+"jp": "紅蘭",
+"form": "dlg",
+"same": "MGJT:36bd8"
+},
+{
+"id": "MGJT:3db83",
+"spk": "",
+"jp": "織姫",
+"form": "dlg",
+"same": "MGJT:36bdd"
+},
+{
+"id": "MGJT:3db88",
+"spk": "",
+"jp": "レニ",
+"form": "dlg",
+"same": "MGJT:36be2"
+},
+{
+"id": "MGJT:3db8d",
+"spk": "",
+"jp": "エリカ",
+"form": "dlg",
+"same": "MGJT:36be7"
+},
+{
+"id": "MGJT:3db94",
+"spk": "",
+"jp": "グリシーヌ",
+"form": "dlg",
+"same": "MGJT:36bee"
+},
+{
+"id": "MGJT:3db9f",
+"spk": "",
+"jp": "コクリコ",
+"form": "dlg",
+"same": "MGJT:36bf9"
+},
+{
+"id": "MGJT:3dba8",
+"spk": "",
+"jp": "ロベリア",
+"form": "dlg",
+"same": "MGJT:36c02"
+},
+{
+"id": "MGJT:3dbb1",
+"spk": "",
+"jp": "花火",
+"form": "dlg",
+"same": "MGJT:36c0b"
+},
+{
+"id": "MGJT:3dbb6",
+"spk": "",
+"jp": "メル",
+"form": "dlg",
+"same": "MGJT:36c10"
+},
+{
+"id": "MGJT:3dbbb",
+"spk": "",
+"jp": "シー",
+"form": "dlg",
+"same": "MGJT:36c15"
+},
+{
+"id": "MGJT:3dbc0",
+"spk": "",
+"jp": "加山",
+"form": "dlg",
+"same": "MGJT:36c1a"
+},
+{
+"id": "MGJT:3dbc5",
+"spk": "",
+"jp": "大神",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dbca",
+"spk": "",
+"jp": "演目【リア王】三姉妹",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dbdf",
+"spk": "",
+"jp": "嬉し恥ずかし夏休み【温泉】",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dbfa",
+"spk": "",
+"jp": "嬉し恥ずかし夏休み【山登り】",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dc17",
+"spk": "",
+"jp": "嬉し恥ずかし夏休み【海水浴】",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dc34",
+"spk": "",
+"jp": "サンテ刑務所潜入",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dc45",
+"spk": "",
+"jp": "メイド三姉妹？",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dc54",
+"spk": "",
+"jp": "さあカジノへ！",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dc63",
+"spk": "",
+"jp": "大騒ぎ！　春の大事件",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dc78",
+"spk": "",
+"jp": "光は東方より",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dc85",
+"spk": "",
+"jp": "巴里華撃団特別コーチ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dc9a",
+"spk": "",
+"jp": "深川邸探索",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dca5",
+"spk": "",
+"jp": "シャノワールスタッフ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dcba",
+"spk": "",
+"jp": "ヨーロッパ名門貴族",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dccd",
+"spk": "",
+"jp": "花組ブロンド三人娘",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dce0",
+"spk": "",
+"jp": "花組ちびっこ三人娘",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dcf3",
+"spk": "",
+"jp": "花組大和なでしこ三人娘",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dd0a",
+"spk": "",
+"jp": "花組男役三人娘",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dd19",
+"spk": "",
+"jp": "花組身長トップ３",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dd2a",
+"spk": "",
+"jp": "読書好き",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dd33",
+"spk": "",
+"jp": "トラブルメーカーズ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dd46",
+"spk": "",
+"jp": "帝劇古株組",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dd51",
+"spk": "",
+"jp": "帝劇転勤組",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dd5c",
+"spk": "",
+"jp": "巴里華撃団スカウト組",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dd71",
+"spk": "",
+"jp": "シャノワール観光",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dd82",
+"spk": "",
+"jp": "ノートルダム潜入！",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dd95",
+"spk": "",
+"jp": "花組黒髪三人娘",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dda4",
+"spk": "",
+"jp": "華撃団五人娘",
+"form": "dlg"
+},
+{
+"id": "MGJT:3ddb1",
+"spk": "",
+"jp": "帝撃サポーターズ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3ddc2",
+"spk": "",
+"jp": "巴里サポーターズ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3ddd3",
+"spk": "",
+"jp": "てんてこ舞い",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dde0",
+"spk": "",
+"jp": "剣豪",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dde5",
+"spk": "",
+"jp": "破邪剣征　桜花天舞",
+"form": "dlg"
+},
+{
+"id": "MGJT:3ddf8",
+"spk": "",
+"jp": "神崎風塵流　紫仙燕子花",
+"form": "dlg"
+},
+{
+"id": "MGJT:3de0f",
+"spk": "",
+"jp": "スミィエールヌィ・ターニェツ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3de2c",
+"spk": "",
+"jp": "征　遠　鎮",
+"form": "dlg"
+},
+{
+"id": "MGJT:3de37",
+"spk": "",
+"jp": "イリス・アデュルト",
+"form": "dlg"
+},
+{
+"id": "MGJT:3de5d",
+"spk": "",
+"jp": "カンツオーネ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3de6a",
+"spk": "",
+"jp": "ゴッター・デンメルング",
+"form": "dlg"
+},
+{
+"id": "MGJT:3de81",
+"spk": "",
+"jp": "パラディクス・ポルト",
+"form": "dlg"
+},
+{
+"id": "MGJT:3de96",
+"spk": "",
+"jp": "ブルー・ラド・マレ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dea9",
+"spk": "",
+"jp": "ルヴェ・ル・リドー",
+"form": "dlg"
+},
+{
+"id": "MGJT:3debc",
+"spk": "",
+"jp": "コンブスティオーネ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3decf",
+"spk": "",
+"jp": "落花流水",
+"form": "dlg"
+},
+{
+"id": "MGJT:3ded8",
+"spk": "",
+"jp": "さくら　フラッシュ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3deeb",
+"spk": "",
+"jp": "すみれ　フラッシュ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3defe",
+"spk": "",
+"jp": "マリア　フラッシュ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3df11",
+"spk": "",
+"jp": "カンナ　フラッシュ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3df24",
+"spk": "",
+"jp": "アイリス　フラッシュ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3df39",
+"spk": "",
+"jp": "紅蘭　フラッシュ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3df4a",
+"spk": "",
+"jp": "織姫　フラッシュ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3df5b",
+"spk": "",
+"jp": "レニ　フラッシュ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3df6c",
+"spk": "",
+"jp": "エリカ　フラッシュ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3df7f",
+"spk": "",
+"jp": "グリシーヌ　フラッシュ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3df96",
+"spk": "",
+"jp": "コクリコ　フラッシュ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dfab",
+"spk": "",
+"jp": "ロベリア　フラッシュ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dfc0",
+"spk": "",
+"jp": "花火　フラッシュ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dfd1",
+"spk": "",
+"jp": "メル　フラッシュ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dfe2",
+"spk": "",
+"jp": "シー　フラッシュ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3dff3",
+"spk": "",
+"jp": "加山　フラッシュ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e004",
+"spk": "",
+"jp": "大神　フラッシュ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e015",
+"spk": "",
+"jp": "ふたりは　さくら色",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e028",
+"spk": "",
+"jp": "ふたりの愛は永遠に",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e03b",
+"spk": "",
+"jp": "眠れぬ夜のスィリナーダ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e052",
+"spk": "",
+"jp": "君と歩もう、純情一路∈",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e069",
+"spk": "",
+"jp": "ジュティーム・モナムール",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e08d",
+"spk": "",
+"jp": "シンフォーニア",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e09c",
+"spk": "",
+"jp": "エアレーズング",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e0ab",
+"spk": "",
+"jp": "ハレルヤ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e0b4",
+"spk": "",
+"jp": "ペガース・エール",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e0c5",
+"spk": "",
+"jp": "アムール・エスカポレート",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e0de",
+"spk": "",
+"jp": "ペリッコロ・ジョーコ",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e0f3",
+"spk": "",
+"jp": "君と彷徨う　恋の道かな",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e10a",
+"spk": "",
+"jp": "ロン",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e508",
+"spk": "",
+"jp": "相手の|ロン上がりを防ぎます。|（自動的にＬＩＰＳで発動）",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e548",
+"spk": "",
+"jp": "相手の|ロン上がりを防ぎます。|（パイを３枚そろえてください）",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e588",
+"spk": "",
+"jp": "相手の|ツモ上がりを防ぎます。|（自動的にＬＩＰＳで発動）",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e5c8",
+"spk": "",
+"jp": "相手の|ツモ上がりを防ぎます。|（パイを３枚そろえてください）",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e608",
+"spk": "",
+"jp": "リーチした次の手番で、|上がりパイを必ずツモります。|（自動的にＬＩＰＳで発動）",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e660",
+"spk": "",
+"jp": "リーチした次の手番で、|上がりパイを必ずツモります。|（パイを３枚そろえてください）",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e6b8",
+"spk": "",
+"jp": "もう一度|パイをツモることができます。|（Ａボタンで発動）",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e6f8",
+"spk": "",
+"jp": "もう一度|パイをツモることができます。|（パイを３枚そろえてください）",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e740",
+"spk": "",
+"jp": "もう一度|パイをツモることができます。|（現在発動できません）",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e780",
+"spk": "",
+"jp": "１回の手番中には、|同じ効果の必殺攻撃を|２度発動することはできません。",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e7d0",
+"spk": "",
+"jp": "お題を増やします。||（Ａボタンで発動）",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e800",
+"spk": "",
+"jp": "お題を増やします。||（パイを３枚そろえてください）",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e838",
+"spk": "",
+"jp": "お題を増やします。||（これ以上増やせません）",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e868",
+"spk": "",
+"jp": "１回の手番中には、|同じ効果の必殺攻撃を|２度発動することはできません。",
+"form": "dlg",
+"same": "MGJT:3e780"
+},
+{
+"id": "MGJT:3e8b8",
+"spk": "",
+"jp": "相手のパイを入れ替えて、|手を壊します。|（Ａボタンで発動）",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e8f8",
+"spk": "",
+"jp": "相手のパイを入れ替えて、|手を壊します。|（パイを３枚そろえてください）",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e948",
+"spk": "",
+"jp": "１回の手番中には、|同じ効果の必殺攻撃を|２度発動することはできません。",
+"form": "dlg",
+"same": "MGJT:3e780"
+},
+{
+"id": "MGJT:3e998",
+"spk": "",
+"jp": "自分のパイを入れ替えて、|お題パイを引き入れます。|（Ａボタンで発動）",
+"form": "dlg"
+},
+{
+"id": "MGJT:3e9e0",
+"spk": "",
+"jp": "自分のパイを入れ替えて、|お題パイを引き入れます。|（パイを３枚そろえてください）",
+"form": "dlg"
+},
+{
+"id": "MGJT:3ea38",
+"spk": "",
+"jp": "１回の手番中には、|同じ効果の必殺攻撃を|２度発動することはできません。",
+"form": "dlg",
+"same": "MGJT:3e780"
+},
+{
+"id": "MGJT:3ea88",
+"spk": "",
+"jp": "この局をやり直します。||（Ａボタンで発動）",
+"form": "dlg"
+},
+{
+"id": "MGJT:3eab8",
+"spk": "",
+"jp": "この局をやり直します。||（パイを３枚そろえてください）",
+"form": "dlg"
+},
+{
+"id": "MGJT:3eaf8",
+"spk": "",
+"jp": "１回の手番中には、|同じ効果の必殺攻撃を|２度発動することはできません。",
+"form": "dlg",
+"same": "MGJT:3e780"
+},
+{
+"id": "MGJT:3eb48",
+"spk": "",
+"jp": "メッセージがありません。",
+"form": "dlg"
+},
+{
+"id": "MGJT:3ee3b",
+"spk": "",
+"jp": "第１試合",
+"form": "dlg"
+},
+{
+"id": "MGJT:3ee44",
+"spk": "",
+"jp": "第２試合",
+"form": "dlg"
+},
+{
+"id": "MGJT:3ee4d",
+"spk": "",
+"jp": "第３試合",
+"form": "dlg"
+},
+{
+"id": "MGJT:3ee56",
+"spk": "",
+"jp": "第４試合",
+"form": "dlg"
+},
+{
+"id": "MGJT:3ee5f",
+"spk": "",
+"jp": "第５試合",
+"form": "dlg"
+},
+{
+"id": "MGJT:3ee68",
+"spk": "",
+"jp": "第６試合",
+"form": "dlg"
+},
+{
+"id": "MGJT:3ee71",
+"spk": "",
+"jp": "第７試合",
+"form": "dlg"
+},
+{
+"id": "MGJT:3ee7a",
+"spk": "",
+"jp": "第８試合",
+"form": "dlg"
+},
+{
+"id": "MGJT:3ee83",
+"spk": "",
+"jp": "第９試合",
+"form": "dlg"
+},
+{
+"id": "MGJT:3ee8c",
+"spk": "",
+"jp": "第１０試合",
+"form": "dlg"
+},
+{
+"id": "MGJT:3ee97",
+"spk": "",
+"jp": "第１１試合",
+"form": "dlg"
+},
+{
+"id": "MGJT:3eea2",
+"spk": "",
+"jp": "第１２試合",
+"form": "dlg"
+},
+{
+"id": "MGJT:3eead",
+"spk": "",
+"jp": "第１３試合",
+"form": "dlg"
+},
+{
+"id": "MGJT:3eeb8",
+"spk": "",
+"jp": "第１局",
+"form": "dlg"
+},
+{
+"id": "MGJT:3eebf",
+"spk": "",
+"jp": "第２局",
+"form": "dlg"
+},
+{
+"id": "MGJT:3eec6",
+"spk": "",
+"jp": "最終局",
+"form": "dlg"
+},
+{
+"id": "MGJT:40bdb",
+"spk": "",
+"jp": "ロン",
+"form": "dlg",
+"same": "MGJT:3e10a"
+},
+{
+"id": "MGJT:40be0",
+"spk": "",
+"jp": "お題×１",
+"form": "dlg",
+"same": "MGJT:3d762"
+},
+{
+"id": "MGJT:40be9",
+"spk": "",
+"jp": "お題×２",
+"form": "dlg",
+"same": "MGJT:3d76b"
+},
+{
+"id": "MGJT:40bf2",
+"spk": "",
+"jp": "お題×３",
+"form": "dlg",
+"same": "MGJT:3d774"
+},
+{
+"id": "MGJT:40bfb",
+"spk": "",
+"jp": "リーチ",
+"form": "dlg",
+"same": "MGJT:3d75b"
+},
+{
+"id": "MGJT:40c02",
+"spk": "",
+"jp": "ボーナスパイ×１",
+"form": "dlg",
+"same": "MGJT:3d77d"
+},
+{
+"id": "MGJT:40c13",
+"spk": "",
+"jp": "ボーナスパイ×２",
+"form": "dlg",
+"same": "MGJT:3d78e"
+},
+{
+"id": "MGJT:40c24",
+"spk": "",
+"jp": "ボーナスパイ×３",
+"form": "dlg",
+"same": "MGJT:3d79f"
+},
+{
+"id": "MGJT:40c35",
+"spk": "",
+"jp": "同種２組",
+"form": "dlg"
+},
+{
+"id": "MGJT:40c3e",
+"spk": "",
+"jp": "同色２組",
+"form": "dlg"
+},
+{
+"id": "MGJT:40c47",
+"spk": "",
+"jp": "一色染め",
+"form": "dlg"
+},
+{
+"id": "MGJT:40c50",
+"spk": "",
+"jp": "フラッシュ",
+"form": "dlg"
+},
+{
+"id": "MGJT:40c5b",
+"spk": "",
+"jp": "ミニゲーム",
+"form": "dlg"
+},
+{
+"id": "MGJT:40c66",
+"spk": "",
+"jp": "合体攻撃",
+"form": "dlg"
+},
+{
+"id": "MGJT:40c6f",
+"spk": "",
+"jp": "ヒロイン合体攻撃",
+"form": "dlg"
+},
+{
+"id": "MGJT:40c80",
+"spk": "",
+"jp": "演目【愛ゆえに】",
+"form": "dlg",
+"same": "MGJT:3d863"
+},
+{
+"id": "MGJT:40c91",
+"spk": "",
+"jp": "演目【西遊記】",
+"form": "dlg",
+"same": "MGJT:3d874"
+},
+{
+"id": "MGJT:40ca0",
+"spk": "",
+"jp": "演目【つばさ】",
+"form": "dlg",
+"same": "MGJT:3d883"
+},
+{
+"id": "MGJT:40caf",
+"spk": "",
+"jp": "演目【青い鳥】",
+"form": "dlg",
+"same": "MGJT:3d892"
+},
+{
+"id": "MGJT:40cbe",
+"spk": "",
+"jp": "星組",
+"form": "dlg",
+"same": "MGJT:3d8a1"
+},
+{
+"id": "MGJT:40cc3",
+"spk": "",
+"jp": "ルーブル潜入",
+"form": "dlg",
+"same": "MGJT:3d8a6"
+},
+{
+"id": "MGJT:40cd0",
+"spk": "",
+"jp": "オランジュリー潜入",
+"form": "dlg",
+"same": "MGJT:3d8b3"
+},
+{
+"id": "MGJT:40ce3",
+"spk": "",
+"jp": "巴里で一番暑い夏",
+"form": "dlg",
+"same": "MGJT:3d8c6"
+},
+{
+"id": "MGJT:40cf4",
+"spk": "",
+"jp": "親友",
+"form": "dlg",
+"same": "MGJT:3d974"
+},
+{
+"id": "MGJT:40cf9",
+"spk": "",
+"jp": "シャノワール司会コンビ",
+"form": "dlg",
+"same": "MGJT:3d8e4"
+},
+{
+"id": "MGJT:40d10",
+"spk": "",
+"jp": "学友",
+"form": "dlg",
+"same": "MGJT:3d997"
+},
+{
+"id": "MGJT:40d15",
+"spk": "",
+"jp": "芸者ガールズ",
+"form": "dlg",
+"same": "MGJT:3d916"
+},
+{
+"id": "MGJT:40d22",
+"spk": "",
+"jp": "麗しの男役",
+"form": "dlg",
+"same": "MGJT:3d930"
+},
+{
+"id": "MGJT:40d2d",
+"spk": "",
+"jp": "演目【あぁ、無情】",
+"form": "dlg",
+"same": "MGJT:3d93b"
+},
+{
+"id": "MGJT:40d40",
+"spk": "",
+"jp": "ダブルヒロイン",
+"form": "dlg",
+"same": "MGJT:3d9f1"
+},
+{
+"id": "MGJT:40d4f",
+"spk": "",
+"jp": "優雅なティータイム",
+"form": "dlg",
+"same": "MGJT:3da00"
+},
+{
+"id": "MGJT:40d62",
+"spk": "",
+"jp": "プリティキッズ",
+"form": "dlg",
+"same": "MGJT:3da13"
+},
+{
+"id": "MGJT:40d71",
+"spk": "",
+"jp": "ピアニスト",
+"form": "dlg",
+"same": "MGJT:3da22"
+},
+{
+"id": "MGJT:40d7c",
+"spk": "",
+"jp": "銀色の髪",
+"form": "dlg",
+"same": "MGJT:3da2d"
+},
+{
+"id": "MGJT:40d85",
+"spk": "",
+"jp": "料理上手？",
+"form": "dlg",
+"same": "MGJT:3da36"
+},
+{
+"id": "MGJT:40d90",
+"spk": "",
+"jp": "日本のお嬢さま",
+"form": "dlg",
+"same": "MGJT:3da41"
+},
+{
+"id": "MGJT:40d9f",
+"spk": "",
+"jp": "回復ならおまかせください！",
+"form": "dlg",
+"same": "MGJT:3da50"
+},
+{
+"id": "MGJT:40dba",
+"spk": "",
+"jp": "メガネ隊員",
+"form": "dlg",
+"same": "MGJT:3da6b"
+},
+{
+"id": "MGJT:40dc5",
+"spk": "",
+"jp": "猛獣使い",
+"form": "dlg",
+"same": "MGJT:3da76"
+},
+{
+"id": "MGJT:40dce",
+"spk": "",
+"jp": "夏の風物詩",
+"form": "dlg",
+"same": "MGJT:3da7f"
+},
+{
+"id": "MGJT:40dd9",
+"spk": "",
+"jp": "ネクタイピン",
+"form": "dlg",
+"same": "MGJT:3d979"
+},
+{
+"id": "MGJT:40de6",
+"spk": "",
+"jp": "司会の名コンビ？",
+"form": "dlg",
+"same": "MGJT:3d986"
+},
+{
+"id": "MGJT:40df7",
+"spk": "",
+"jp": "マラカス＆ギター",
+"form": "dlg",
+"same": "MGJT:3da8a"
+},
+{
+"id": "MGJT:40e08",
+"spk": "",
+"jp": "演目【リア王】三姉妹",
+"form": "dlg",
+"same": "MGJT:3dbca"
+},
+{
+"id": "MGJT:40e1d",
+"spk": "",
+"jp": "嬉し恥ずかし夏休み【温泉】",
+"form": "dlg",
+"same": "MGJT:3dbdf"
+},
+{
+"id": "MGJT:40e38",
+"spk": "",
+"jp": "嬉し恥ずかし夏休み【山登り】",
+"form": "dlg",
+"same": "MGJT:3dbfa"
+},
+{
+"id": "MGJT:40e55",
+"spk": "",
+"jp": "嬉し恥ずかし夏休み【海水浴】",
+"form": "dlg",
+"same": "MGJT:3dc17"
+},
+{
+"id": "MGJT:40e72",
+"spk": "",
+"jp": "サンテ刑務所潜入",
+"form": "dlg",
+"same": "MGJT:3dc34"
+},
+{
+"id": "MGJT:40e83",
+"spk": "",
+"jp": "メイド三姉妹？",
+"form": "dlg",
+"same": "MGJT:3dc45"
+},
+{
+"id": "MGJT:40e92",
+"spk": "",
+"jp": "さあカジノへ！",
+"form": "dlg",
+"same": "MGJT:3dc54"
+},
+{
+"id": "MGJT:40ea1",
+"spk": "",
+"jp": "大騒ぎ！　春の大事件",
+"form": "dlg",
+"same": "MGJT:3dc63"
+},
+{
+"id": "MGJT:40eb6",
+"spk": "",
+"jp": "光は東方より",
+"form": "dlg",
+"same": "MGJT:3dc78"
+},
+{
+"id": "MGJT:40ec3",
+"spk": "",
+"jp": "巴里華撃団特別コーチ",
+"form": "dlg",
+"same": "MGJT:3dc85"
+},
+{
+"id": "MGJT:40ed8",
+"spk": "",
+"jp": "深川邸探索",
+"form": "dlg",
+"same": "MGJT:3dc9a"
+},
+{
+"id": "MGJT:40ee3",
+"spk": "",
+"jp": "シャノワールスタッフ",
+"form": "dlg",
+"same": "MGJT:3dca5"
+},
+{
+"id": "MGJT:40ef8",
+"spk": "",
+"jp": "ヨーロッパ名門貴族",
+"form": "dlg",
+"same": "MGJT:3dcba"
+},
+{
+"id": "MGJT:40f0b",
+"spk": "",
+"jp": "花組ブロンド三人娘",
+"form": "dlg",
+"same": "MGJT:3dccd"
+},
+{
+"id": "MGJT:40f1e",
+"spk": "",
+"jp": "花組ちびっこ三人娘",
+"form": "dlg",
+"same": "MGJT:3dce0"
+},
+{
+"id": "MGJT:40f31",
+"spk": "",
+"jp": "花組大和なでしこ三人娘",
+"form": "dlg",
+"same": "MGJT:3dcf3"
+},
+{
+"id": "MGJT:40f48",
+"spk": "",
+"jp": "花組男役三人娘",
+"form": "dlg",
+"same": "MGJT:3dd0a"
+},
+{
+"id": "MGJT:40f57",
+"spk": "",
+"jp": "花組身長トップ３",
+"form": "dlg",
+"same": "MGJT:3dd19"
+},
+{
+"id": "MGJT:40f68",
+"spk": "",
+"jp": "読書好き",
+"form": "dlg",
+"same": "MGJT:3dd2a"
+},
+{
+"id": "MGJT:40f71",
+"spk": "",
+"jp": "トラブルメーカーズ",
+"form": "dlg",
+"same": "MGJT:3dd33"
+},
+{
+"id": "MGJT:40f84",
+"spk": "",
+"jp": "帝劇古株組",
+"form": "dlg",
+"same": "MGJT:3dd46"
+},
+{
+"id": "MGJT:40f8f",
+"spk": "",
+"jp": "帝劇転勤組",
+"form": "dlg",
+"same": "MGJT:3dd51"
+},
+{
+"id": "MGJT:40f9a",
+"spk": "",
+"jp": "帝撃サポーターズ",
+"form": "dlg",
+"same": "MGJT:3ddb1"
+},
+{
+"id": "MGJT:40fab",
+"spk": "",
+"jp": "巴里サポーターズ",
+"form": "dlg",
+"same": "MGJT:3ddc2"
+},
+{
+"id": "MGJT:40fbc",
+"spk": "",
+"jp": "風組",
+"form": "dlg",
+"same": "MGJT:3daaf"
+},
+{
+"id": "MGJT:40fc1",
+"spk": "",
+"jp": "薔薇組",
+"form": "dlg",
+"same": "MGJT:3dab4"
+},
+{
+"id": "MGJT:40fc8",
+"spk": "",
+"jp": "シャノワール",
+"form": "dlg",
+"same": "APPEND:11cb3"
+},
+{
+"id": "MGJT:40fd5",
+"spk": "",
+"jp": "パリジャン",
+"form": "dlg",
+"same": "MGJT:3dac8"
+},
+{
+"id": "MGJT:40fe0",
+"spk": "",
+"jp": "華麗なるマジックショー",
+"form": "dlg",
+"same": "MGJT:3d94e"
+},
+{
+"id": "MGJT:40ff7",
+"spk": "",
+"jp": "お菓子大好き！",
+"form": "dlg",
+"same": "MGJT:3d965"
+},
+{
+"id": "MGJT:41006",
+"spk": "",
+"jp": "巴里華撃団スカウト組",
+"form": "dlg",
+"same": "MGJT:3dd5c"
+},
+{
+"id": "MGJT:4101b",
+"spk": "",
+"jp": "シャノワール観光",
+"form": "dlg",
+"same": "MGJT:3dd71"
+},
+{
+"id": "MGJT:4102c",
+"spk": "",
+"jp": "高飛車お嬢様",
+"form": "dlg",
+"same": "MGJT:3d923"
+},
+{
+"id": "MGJT:41039",
+"spk": "",
+"jp": "巴里の日本人",
+"form": "dlg",
+"same": "MGJT:3d8d7"
+},
+{
+"id": "MGJT:41046",
+"spk": "",
+"jp": "メルの憧れの人",
+"form": "dlg",
+"same": "MGJT:3d99c"
+},
+{
+"id": "MGJT:41055",
+"spk": "",
+"jp": "帝劇スタッフ",
+"form": "dlg",
+"same": "MGJT:3da9b"
+},
+{
+"id": "MGJT:41062",
+"spk": "",
+"jp": "花形スタァＶＳトップスタァ",
+"form": "dlg",
+"same": "MGJT:3d8fb"
+},
+{
+"id": "MGJT:4107d",
+"spk": "",
+"jp": "ノートルダム潜入！",
+"form": "dlg",
+"same": "MGJT:3dd82"
+},
+{
+"id": "MGJT:41090",
+"spk": "",
+"jp": "花組黒髪三人娘",
+"form": "dlg",
+"same": "MGJT:3dd95"
+},
+{
+"id": "MGJT:4109f",
+"spk": "",
+"jp": "華撃団五人娘",
+"form": "dlg",
+"same": "MGJT:3dda4"
+},
+{
+"id": "MGJT:410ac",
+"spk": "",
+"jp": "男の園",
+"form": "dlg",
+"same": "MGJT:3daa8"
+},
+{
+"id": "MGJT:410b3",
+"spk": "",
+"jp": "てんてこ舞い",
+"form": "dlg",
+"same": "MGJT:3ddd3"
+},
+{
+"id": "MGJT:410c0",
+"spk": "",
+"jp": "剣豪",
+"form": "dlg",
+"same": "MGJT:3dde0"
+},
+{
+"id": "MOVE:190d0",
+"spk": "",
+"jp": "@fs22,22@fm24,0玄　関",
+"form": "dlg"
+},
+{
+"id": "MOVE:190e6",
+"spk": "",
+"jp": "@fs22,22@fm24,0ロビー",
+"form": "dlg"
+},
+{
+"id": "MOVE:190fc",
+"spk": "",
+"jp": "@fs22,22@fm24,0大階段踊り場",
+"form": "dlg"
+},
+{
+"id": "MOVE:19118",
+"spk": "",
+"jp": "@fs22,22@fm24,0売　店",
+"form": "dlg"
+},
+{
+"id": "MOVE:1912e",
+"spk": "",
+"jp": "@fs22,22@fm24,0食　堂",
+"form": "dlg"
+},
+{
+"id": "MOVE:19144",
+"spk": "",
+"jp": "@fs22,22@fm24,0厨　房",
+"form": "dlg"
+},
+{
+"id": "MOVE:1915a",
+"spk": "",
+"jp": "@fs22,22@fm24,0事務局",
+"form": "dlg"
+},
+{
+"id": "MOVE:19170",
+"spk": "",
+"jp": "@fs22,22@fm24,0支配人室",
+"form": "dlg"
+},
+{
+"id": "MOVE:19188",
+"spk": "",
+"jp": "@fs22,22@fm24,0エレベータ",
+"form": "dlg"
+},
+{
+"id": "MOVE:191a2",
+"spk": "",
+"jp": "@fs22,22@fm24,0階　段",
+"form": "dlg"
+},
+{
+"id": "MOVE:191b8",
+"spk": "",
+"jp": "@fs22,22@fm24,0音楽室",
+"form": "dlg"
+},
+{
+"id": "MOVE:191ce",
+"spk": "",
+"jp": "@fs22,22@fm24,0衣装部屋",
+"form": "dlg"
+},
+{
+"id": "MOVE:191e6",
+"spk": "",
+"jp": "@fs22,22@fm24,0楽　屋",
+"form": "dlg"
+},
+{
+"id": "MOVE:191fc",
+"spk": "",
+"jp": "@fs22,22@fm24,0舞台袖",
+"form": "dlg"
+},
+{
+"id": "MOVE:19212",
+"spk": "",
+"jp": "@fs22,22@fm24,0大道具部屋",
+"form": "dlg"
+},
+{
+"id": "MOVE:1922c",
+"spk": "",
+"jp": "@fs22,22@fm24,0舞　台",
+"form": "dlg"
+},
+{
+"id": "MOVE:19242",
+"spk": "",
+"jp": "@fs22,22@fm24,0一階客室",
+"form": "dlg"
+},
+{
+"id": "MOVE:1925a",
+"spk": "",
+"jp": "@fs22,22@fm24,0中　庭",
+"form": "dlg"
+},
+{
+"id": "MOVE:19270",
+"spk": "",
+"jp": "@fs22,22@fm24,0テラス",
+"form": "dlg"
+},
+{
+"id": "MOVE:19286",
+"spk": "",
+"jp": "@fs22,22@fm24,0ホール",
+"form": "dlg"
+},
+{
+"id": "MOVE:1929c",
+"spk": "",
+"jp": "@fs22,22@fm24,0二階客席",
+"form": "dlg"
+},
+{
+"id": "MOVE:192b4",
+"spk": "",
+"jp": "@fs22,22@fm24,0サロン",
+"form": "dlg"
+},
+{
+"id": "MOVE:192ca",
+"spk": "",
+"jp": "@fs22,22@fm24,0遊戯室",
+"form": "dlg"
+},
+{
+"id": "MOVE:192e0",
+"spk": "",
+"jp": "@fs22,22@fm24,0隊長室",
+"form": "dlg"
+},
+{
+"id": "MOVE:192f6",
+"spk": "",
+"jp": "@fs22,22@fm24,0かえでの部屋",
+"form": "dlg"
+},
+{
+"id": "MOVE:19312",
+"spk": "",
+"jp": "@fs22,22@fm24,0屋根裏部屋へ",
+"form": "dlg"
+},
+{
+"id": "MOVE:1932e",
+"spk": "",
+"jp": "@fs22,22@fm24,0図書室",
+"form": "dlg"
+},
+{
+"id": "MOVE:19344",
+"spk": "",
+"jp": "@fs22,22@fm24,0レニの部屋",
+"form": "dlg"
+},
+{
+"id": "MOVE:1935e",
+"spk": "",
+"jp": "@fs22,22@fm24,0さくらの部屋",
+"form": "dlg"
+},
+{
+"id": "MOVE:1937a",
+"spk": "",
+"jp": "@fs22,22@fm24,0カンナの部屋",
+"form": "dlg"
+},
+{
+"id": "MOVE:19396",
+"spk": "",
+"jp": "@fs22,22@fm24,0織姫の部屋",
+"form": "dlg"
+},
+{
+"id": "MOVE:193b0",
+"spk": "",
+"jp": "@fs22,22@fm24,0マリアの部屋",
+"form": "dlg"
+},
+{
+"id": "MOVE:193cc",
+"spk": "",
+"jp": "@fs22,22@fm24,0アイリスの部屋",
+"form": "dlg"
+},
+{
+"id": "MOVE:193ea",
+"spk": "",
+"jp": "@fs22,22@fm24,0紅蘭の部屋",
+"form": "dlg"
+},
+{
+"id": "MOVE:19404",
+"spk": "",
+"jp": "@fs22,22@fm24,0すみれの部屋",
+"form": "dlg"
+}
+]

@@ -496,7 +496,7 @@ French names keep their accents (the game font has é è ê ë à â ç ô î ï
 1 Europe, City of Flowers (欧州は花の都); 2 The Cute Magician (かわいい手品師); 3 The Fair Pirate Maiden (麗しの海賊娘); 4 The Thief Smells of Roses (泥棒は薔薇の香り); 5 The Bride in Black (黒衣の花嫁); 6 Paris Holiday (巴里の休日); 7 Light from the East (光は東方より); 8 The Angel Who Cannot Fly (飛べない天使); 9 The Fenced-In Isle (柵に囲まれし島); 10 After God Has Gone (神去りし後); Final Episode: The City Lives (都市は生きている)
 
 ## Sakura Wars 4: "Fall in Love, Maiden"
-Accented letters as in Sakura Wars 3 (é è ê ë à â ç ô î ï û ù É À Ç Î). Everything of 1, 2 and 3 applies. Ogami is a Lieutenant (中尉) throughout: Sumire "Lieutenant", Orihime "Lieutenant".
+Accented letters as in Sakura Wars 3 (é è ê ë à â ç ô î ï û ù É À Ç Î). Everything of 1, 2 and 3 applies. Ogami is a Lieutenant (中尉) throughout: Sumire "Lieutenant", Orihime "Mister Lieutenant" (as in Sakura Wars 3).
 | JP | EN | Notes |
 |---|---|---|
 | 大久保長安 / 長安 | Nagayasu Okubo / Nagayasu | he; ghost of a Noh master and magistrate of mines; archaic, broken, solemn; 我 = "I" |

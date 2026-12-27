@@ -1,0 +1,449 @@
+== APPEND
+APPEND:103d0		dlg	まだ思い出がありません。
+APPEND:103e9		dlg	なるほど……光武二式か……
+APPEND:10404		dlg	ふぅ、総合演出も楽じゃないよ……
+APPEND:10425		dlg	勝利のポーズ・決め！
+APPEND:1043a		dlg	……ありがとうございます。
+APPEND:10455		dlg	能……これが「幽玄」か。
+APPEND:1046e		dlg	これが本物の能面か……
+APPEND:10485		dlg	カット！！　うん……いい芝居だ。
+APPEND:104a4		dlg	ミカサの暴走を誰が止めるんだ。
+APPEND:104c3		dlg	お願いします！
+APPEND:104d2		dlg	帝都は……守った！
+APPEND:104e5		dlg	勝利のポーズ・決め！！
+APPEND:104fa		dlg	なに奴！！
+APPEND:10503		dlg	そういう人になって欲しいのよ。
+APPEND:10522		dlg	ほら、隊長……どうだい、似合う？
+APPEND:10543		dlg	さぁ、あとは中尉だけですわ。
+APPEND:10560		dlg	た……隊長、なんとかならぬのか！
+APPEND:10581		dlg	ねぇ、見て見て！！
+APPEND:10592		dlg	ドンドン焼くから、いっぱい食えよ。
+APPEND:105b5		dlg	や、やぁ……
+APPEND:105c2		dlg	いつから、のぞいてたんですか！？
+APPEND:105e1		dlg	最終決戦兵器……「双武」だ。
+APPEND:105fe		dlg	みんなの力を……合わせるわよ！！
+APPEND:1061d		dlg	頼む！！　絶対に勝てよーっ！！
+APPEND:10638		dlg	終わった……
+APPEND:10645		dlg	男と女よ……未来を託す……
+APPEND:10660		dlg	勝利のポーズ・決めーっ！！
+APPEND:10679		dlg	未来を閉ざすことこそが罪だ！！
+APPEND:10696		dlg	そして……愛しつづけていくわ。
+APPEND:106b5		dlg	二つの華撃団が一つの舞台に……
+APPEND:106d4		dlg	……ああ、ありがとよ。
+APPEND:106eb		dlg	結婚は考えてないんだってばーっ！！
+APPEND:1070c		dlg	大神華撃団・参上！！
+APPEND:1071f		dlg	今までとこれからと……
+APPEND:10736		dlg	さぁて……どうしようかな？
+APPEND:10751		dlg	おめでとうございます！！
+APPEND:10768		dlg	舞台はグランドフィナーレへ……
+APPEND:10787		dlg	ねぇ、大神さん……
+APPEND:1079a		dlg	くもりはありませんか……
+APPEND:107b3		dlg	双武、起動！
+APPEND:107c0		dlg	いきます！
+APPEND:107cb		dlg	二人なら……できますよ。
+APPEND:107e4		dlg	運命かなって……思ってるんですよ。
+APPEND:10807		dlg	はい……わかりました。
+APPEND:1081e		dlg	おぼえていますか……
+APPEND:10833		dlg	あの日のクリスマス……
+APPEND:1084a		dlg	ダンスコンテストにて……
+APPEND:10863		dlg	二人で……
+APPEND:1086e		dlg	帝劇からの脱出……
+APPEND:10881		dlg	中尉……おわかりになりまして？
+APPEND:108a0		dlg	最高の舞台をお見せすべきですわ。
+APPEND:108c1		dlg	双武、起動するのよ！
+APPEND:108d6		dlg	いきますわ！
+APPEND:108e3		dlg	地球だってまわせますわ！
+APPEND:108fc		dlg	ねぇ……よろしくて？
+APPEND:10911		dlg	じっとしていてくださいますか？
+APPEND:10930		dlg	ほら……ネクタイ。
+APPEND:10943		dlg	クリスマスもありましたね。
+APPEND:1095e		dlg	こんなこともありましたわね！
+APPEND:1097b		dlg	初もうでは楽しかったですわね。
+APPEND:1099a		dlg	これがわたくしの生きる道ですわ！
+APPEND:109bb		dlg	でも、すこしは……
+APPEND:109ce		dlg	大切なものを失ってしまいそうで……
+APPEND:109f1		dlg	双武、起動！！
+APPEND:109fe		dlg	そこっ！
+APPEND:10a07		dlg	二人が一緒なら、きっと大丈夫です。
+APPEND:10a2a		dlg	……乾杯。
+APPEND:10a35		dlg	隊長……
+APPEND:10a3e		dlg	……これもお願いします。
+APPEND:10a57		dlg	教会。
+APPEND:10a5e		dlg	特別コーチ。
+APPEND:10a6b		dlg	初もうで。
+APPEND:10a76		dlg	初めての海。
+APPEND:10a83		dlg	その……よくわからなくて……
+APPEND:10aa0		dlg	ちがうかい、隊長？
+APPEND:10ab3		dlg	双武、起動だっ！
+APPEND:10ac4		dlg	くらえっ！
+APPEND:10acf		dlg	……なに考えてんだ！！
+APPEND:10ae4		dlg	そろそろ一緒に暮らさないか？
+APPEND:10b01		dlg	これも食っとけ！　はい、あーん！！
+APPEND:10b22		dlg	……くすぐったいってば！
+APPEND:10b3b		dlg	クリスマスもいいもんだな。
+APPEND:10b56		dlg	巴里も楽しかったな。
+APPEND:10b6b		dlg	なんだか……照れるよな。
+APPEND:10b84		dlg	よし、やるか！
+APPEND:10b93		dlg	ね……おねがいしてもいい？
+APPEND:10bae		dlg	この子、かわいがってあげてね。
+APPEND:10bcd		dlg	そうぶ、きどー！
+APPEND:10bde		dlg	やっちゃえーっ！
+APPEND:10bef		dlg	こわしたりしちゃダメ！！
+APPEND:10c06		dlg	お兄ちゃん、ありがとー！
+APPEND:10c1f		dlg	お兄ちゃん……だいすき。
+APPEND:10c38		dlg	はい、あげる！
+APPEND:10c47		dlg	教会でお兄ちゃんと……
+APPEND:10c5e		dlg	みんなとしょーりのポーズ！
+APPEND:10c79		dlg	たのしかったよね！
+APPEND:10c8c		dlg	おやすみなさい……
+APPEND:10c9f		dlg	なんとか言うたってや、大神はん！
+APPEND:10cc0		dlg	ウチの言うこときくんや、光武！！
+APPEND:10cdf		dlg	大神はん……来てたんかいな。
+APPEND:10cfc		dlg	行くで、双武！
+APPEND:10d0b		dlg	いくでーっ！
+APPEND:10d18		dlg	なんでもうまくいくはずや！
+APPEND:10d33		dlg	ほな……ウチに質問してんか？
+APPEND:10d50		dlg	ウ、ウチは……
+APPEND:10d5f		dlg	この景色……一緒に見たかってん。
+APPEND:10d80		dlg	二人の聖夜もええもんやね。
+APPEND:10d9b		dlg	ジャン班長とゆかいな仲間たち。
+APPEND:10dba		dlg	なんや、照れるわ……
+APPEND:10dcf		dlg	実は、痛かったんやけど……
+APPEND:10dea		dlg	ちょっとしたデートみたいですねー。
+APPEND:10e0d		dlg	ミカサと戦うなんて……
+APPEND:10e24		dlg	双武、起動でーす！
+APPEND:10e37		dlg	いっきまーす！
+APPEND:10e46		dlg	きっと、うまくいくでーす！！
+APPEND:10e61		dlg	これで……日本人になれましたか？
+APPEND:10e82		dlg	わたしを奪いに来てくれますか？
+APPEND:10ea1		dlg	もぅ、じっとしてるです。
+APPEND:10eba		dlg	中尉さんとデートで～す。
+APPEND:10ed3		dlg	真打ち登場でーす！
+APPEND:10ee6		dlg	ニッポンのオトコもやるってカンジ！
+APPEND:10f09		dlg	隊長……すこし話をしてもいい？
+APPEND:10f28		dlg	ボクが必ず守る……
+APPEND:10f3b		dlg	双武……起動。
+APPEND:10f4a		dlg	そこだ！
+APPEND:10f53		dlg	なら、ボクは任務を放棄する。
+APPEND:10f70		dlg	だれかのために口紅をひくなんて……
+APPEND:10f93		dlg	ボク……こんなこと初めてで……
+APPEND:10fb2		dlg	おやすみ……
+APPEND:10fbf		dlg	祈り……
+APPEND:10fc8		dlg	潜入……
+APPEND:10fd1		dlg	二人……
+APPEND:10fda		dlg	エリカ、会いにきちゃいましたーっ！
+APPEND:10ffd		dlg	逆に……心配かけちゃいましたね。
+APPEND:1101e		dlg	双武、起動です！！
+APPEND:1102f		dlg	チャンスです！
+APPEND:1103e		dlg	大神さん、バシーッといきますよ！
+APPEND:1105f		dlg	誓いの儀式です……
+APPEND:11072		dlg	永遠に愛することを誓います……
+APPEND:11091		dlg	あーん！
+APPEND:1109a		dlg	とってもうれしかったこと。
+APPEND:110b5		dlg	がんばろうと思ったこと。
+APPEND:110ce		dlg	安心できたこと。
+APPEND:110df		dlg	腕はにぶっていないようだな。
+APPEND:110fc		dlg	我々は戦うクイーンだ……
+APPEND:11115		dlg	成敗！
+APPEND:1111c		dlg	この私に責任を果たさせろ！！
+APPEND:11137		dlg	……聞いてもよいか。
+APPEND:1114c		dlg	それは……貴公なんだぞ。
+APPEND:11165		dlg	ここがすべてのはじまりだったな。
+APPEND:11186		dlg	貴公と二人で……
+APPEND:11197		dlg	グリシーヌの名にかけて……
+APPEND:111b2		dlg	二人の誓い……
+APPEND:111c1		dlg	ね、イチロー、元気だった？
+APPEND:111dc		dlg	きっと、うまくいくよ。
+APPEND:111f3		dlg	双武、起動だよ！
+APPEND:11204		dlg	いまだよっ！
+APPEND:11211		dlg	ボクも一緒に残る！
+APPEND:11224		dlg	もーっ！　寝ぼけたらダメでしょ。
+APPEND:11245		dlg	じゃ……味見ね！
+APPEND:11256		dlg	へへへ……楽しいね！
+APPEND:1126b		dlg	イチローと一緒。
+APPEND:1127c		dlg	ボク、がんばるよ！
+APPEND:1128f		dlg	ありがとう、イチロー……
+APPEND:112a8		dlg	あいかわらず、さえない顔してるな。
+APPEND:112cb		dlg	なら……どこにいたって同じさ。
+APPEND:112ea		dlg	燃え尽きろっ！
+APPEND:112f9		dlg	だから……つきあってやるよ。
+APPEND:11316		dlg	ああ……ただいま。
+APPEND:11329		dlg	もう二度と逃げられないようにね……
+APPEND:1134c		dlg	ふふふ……いい気分だ。
+APPEND:11363		dlg	……しかたないね。
+APPEND:11376		dlg	やれやれ……
+APPEND:11383		dlg	最後の夜……
+APPEND:11390		dlg	大神さん、おひさしぶりです。
+APPEND:113ad		dlg	願いは……かなうのでしょうか？
+APPEND:113cc		dlg	参ります！
+APPEND:113d7		dlg	私も……お手伝いします！
+APPEND:113f0		dlg	どうしても今日、着てみたくて……
+APPEND:11411		dlg	大神さんのお望みのままに……
+APPEND:1142e		dlg	きれいですね……
+APPEND:1143f		dlg	シャノワール・ポーチにて……
+APPEND:1145c		dlg	作戦指令室にて……
+APPEND:1146f		dlg	指きりげんまん……
+APPEND:11482		dlg	太正桜に浪漫の嵐。
+APPEND:11495		dlg	悪は漆黒、義はサクラ。
+APPEND:114ac		dlg	～君、死にたもうことなかれ～
+APPEND:114c9		dlg	サクラ、再び舞いります。
+APPEND:114e2		dlg	～巴里は燃えているか～
+APPEND:114f9		dlg	愛の御旗のもとに……
+APPEND:1150e		dlg	～恋せよ乙女～
+APPEND:11a03		dlg	檄！帝　～最終幕～
+APPEND:11a16		dlg	こころ
+APPEND:11a1d		dlg	会いたいときに……
+APPEND:11a30		dlg	帝劇は今日も元気に
+APPEND:11a43		dlg	帝劇の夜は更けて
+APPEND:11a54		dlg	散歩に行こう！
+APPEND:11a63		dlg	帝都動乱
+APPEND:11a6c		dlg	一触即発
+APPEND:11a75		dlg	陽だまりの中で
+APPEND:11a84		dlg	怒りの鉄槌
+APPEND:11a8f		dlg	君のいた場所
+APPEND:11a9c		dlg	お昼寝
+APPEND:11aa3		dlg	みんなでおでかけ
+APPEND:11ab4		dlg	お笑いのテーマ
+APPEND:11ac3		dlg	忍び寄る足音
+APPEND:11ad0		dlg	幽明異境
+APPEND:11ad9		dlg	激震
+APPEND:11ade		dlg	ミカサ
+APPEND:11ae5		dlg	花咲く乙女・旅立ち
+APPEND:11af8		dlg	決戦！　熱戦！　大激戦！！
+APPEND:11b11		dlg	絶体絶命！！
+APPEND:11b1c		dlg	迅雷
+APPEND:11b21		dlg	鬼火
+APPEND:11b26		dlg	決戦・帝国華撃団！
+APPEND:11b39		dlg	帝国華撃団、出撃せよ！
+APPEND:11b50		dlg	みんなで作ろう明るい帝都
+APPEND:11b69		dlg	がんばれ、帝国華撃団
+APPEND:11b7e		dlg	帝都のために……
+APPEND:11b8f		dlg	敗北
+APPEND:11b94		dlg	檄！帝国華撃団
+APPEND:11ba3		dlg	春が来る
+APPEND:11bac		dlg	絶対運命のタンゴ
+APPEND:11bbd		dlg	生きている喜び
+APPEND:11bcc		dlg	南風　ＧＯ！ＧＯ！
+APPEND:11bdf		dlg	愛しのジャンポール
+APPEND:11bf2		dlg	メトロで行こう
+APPEND:11c01		dlg	もしも…
+APPEND:11c0a		dlg	イカルスの星
+APPEND:11c17		dlg	都の花ぞ
+APPEND:11c20		dlg	恋の発車オーライ！
+APPEND:11c33		dlg	決意を胸に
+APPEND:11c3e		dlg	勝利のポーズ！
+APPEND:11c4d		dlg	花咲く乙女
+APPEND:11c58		dlg	ゲキテイ
+APPEND:11c61		dlg	夢のつづき
+APPEND:11c6c		dlg	御旗の下に
+APPEND:11c77		dlg	忘れ得ぬ人
+APPEND:11c82		dlg	昼下がりのセーヌ
+APPEND:11c93		dlg	モンマルトルの夜
+APPEND:11ca4		dlg	巴里の恋人たち
+APPEND:11cb3		dlg	シャノワール
+APPEND:11cc0		dlg	朝焼けの空
+APPEND:11ccb		dlg	激突
+APPEND:11cd0		dlg	思い出は、いつも
+APPEND:11ce1		dlg	笑顔がいっぱい
+APPEND:11cf0		dlg	迫りくる危機
+APPEND:11cfd		dlg	兆し
+APPEND:11d02		dlg	戦いの舞曲
+APPEND:11d0d		dlg	力いっぱい、空回り！
+APPEND:11d22		dlg	作戦会議
+APPEND:11d2b		dlg	希望の門
+APPEND:11d34		dlg	巴里華撃団、デビュー！
+APPEND:11d4b		dlg	押し寄せる力
+APPEND:11d58		dlg	雄叫び
+APPEND:11d5f		dlg	道化
+APPEND:11d64		dlg	決戦！巨大蒸気獣
+APPEND:11d75		dlg	勝利のポーズ・ド・巴里
+APPEND:11d8c		dlg	そして御旗の下に
+APPEND:11d9d		dlg	巴里華撃団・花組、出撃せよ！
+APPEND:11dba		dlg	それ行け、帝国華撃団！
+APPEND:11dd1		dlg	ある晴れた日に
+APPEND:11de0		dlg	未来（ボヤージュ）
+APPEND:11df3		dlg	花の巴里
+APPEND:11dfc		dlg	祈り
+APPEND:11e01		dlg	エロイカ／英雄伝説
+APPEND:11e14		dlg	いっしょに歩こう
+APPEND:11e38		dlg	心の傘は
+APPEND:11e41		dlg	君偲ぶ歌
+APPEND:11e4a		dlg	センチメンタルな・・・
+APPEND:11e61		dlg	心の置き場所
+APPEND:11e6e		dlg	ここに幸あれ……
+APPEND:11e7f		dlg	神楽舞う者
+APPEND:11e8a		dlg	雅嵐
+APPEND:11e8f		dlg	君よ花よ
+APPEND:11e98		dlg	ロンせよ乙女！
+== EYECATCH
+EYECATCH:f673		dlg	やる気まぁまぁ
+EYECATCH:f682		dlg	やる気なし…
+EYECATCH:f68f		dlg	やる気十分！
+== MGJT
+MGJT:366e3		dlg	勝ち抜き戦
+MGJT:366ee		dlg	自由対戦
+MGJT:366f7		dlg	遊び方の説明
+MGJT:36704		dlg	役一覧
+MGJT:3670b		dlg	パイ編集
+MGJT:36714		dlg	遊戯終了
+MGJT:36bb3		dlg	さくら
+MGJT:36bba		dlg	すみれ
+MGJT:36bc1		dlg	マリア
+MGJT:36bc8		dlg	カンナ
+MGJT:36bcf		dlg	アイリス
+MGJT:36bd8		dlg	紅蘭
+MGJT:36bdd		dlg	織姫
+MGJT:36be2		dlg	レニ
+MGJT:36be7		dlg	エリカ
+MGJT:36bee		dlg	グリシーヌ
+MGJT:36bf9		dlg	コクリコ
+MGJT:36c02		dlg	ロベリア
+MGJT:36c0b		dlg	花火
+MGJT:36c10		dlg	メル
+MGJT:36c15		dlg	シー
+MGJT:36c1a		dlg	加山
+MGJT:36c1f		dlg	米田
+MGJT:36c24		dlg	かえで
+MGJT:36c2b		dlg	かすみ
+MGJT:36c32		dlg	由里
+MGJT:36c3a		dlg	琴音
+MGJT:36c3f		dlg	斧彦
+MGJT:36c44		dlg	菊之丞
+MGJT:36c4b		dlg	グラン・マ
+MGJT:36c56		dlg	紅　蘭
+MGJT:36c5d		dlg	織　姫
+MGJT:36c64		dlg	レ　ニ
+MGJT:36c6b		dlg	花　火
+MGJT:36c72		dlg	メ　ル
+MGJT:36c79		dlg	シ　ー
+MGJT:36c80		dlg	加　山
+MGJT:36c87		dlg	米　田
+MGJT:36c8e		dlg	由　里
+MGJT:36c95		dlg	琴　音
+MGJT:36c9c		dlg	斧　彦
+MGJT:370d8		dlg	現在使用している対戦パイから、交換するパイを選択してください。
+MGJT:37118		dlg	交換するパイを選択してください。
+MGJT:37140		dlg	さくら８枚　【必殺攻撃】対戦相手のロン上がりを防ぐ。
+MGJT:37178		dlg	すみれ８枚　【必殺攻撃】対戦相手のツモ上がりを防ぐ。
+MGJT:371b0		dlg	マリア８枚【必殺攻撃】リーチ後に上がりパイを必ずツモする。
+MGJT:371f0		dlg	カンナ８枚　【必殺攻撃】相手パイを入れ替えて、手を壊す。
+MGJT:37230		dlg	アイリス８枚　【必殺攻撃】連続ツモすることができる。
+MGJT:37268		dlg	紅蘭８枚　【必殺攻撃】必ずお題パイを３枚引き入れる。
+MGJT:372a0		dlg	織姫８枚　【必殺攻撃】強制流局させる。
+MGJT:372c8		dlg	レニ８枚　【必殺攻撃】お題パイを増やす。
+MGJT:372f8		dlg	グリシーヌ８枚　【必殺攻撃】対戦相手のロン上がりを防ぐ。
+MGJT:37338		dlg	花火８枚　【必殺攻撃】対戦相手のツモ上がりを防ぐ。
+MGJT:37370		dlg	コクリコ８枚【必殺攻撃】リーチ後に上がりパイを必ずツモする。
+MGJT:373b0		dlg	ロベリア８枚　【必殺攻撃】相手パイを入れ替えて、手を壊す。
+MGJT:373f0		dlg	エリカ８枚　【必殺攻撃】連続ツモすることができる。
+MGJT:37428		dlg	メル８枚　【必殺攻撃】必ずお題パイを３枚引き入れる。
+MGJT:37460		dlg	加山８枚　【必殺攻撃】強制流局させる。
+MGJT:37488		dlg	シー８枚　【必殺攻撃】お題パイを増やす。
+MGJT:374b8		dlg	【白パイ】帝都の人々＜８種類×各１枚＞
+MGJT:374e0		dlg	【白パイ】巴里の人々＜８種類×各１枚＞
+MGJT:378a3		dlg	１、ゲームの基本的な流れ
+MGJT:378bc		dlg	２、役について
+MGJT:378cb		dlg	３、上がりの種類
+MGJT:378dc		dlg	４、必殺攻撃
+MGJT:378e9		dlg	５、パイの構成
+MGJT:378f8		dlg	６、ボーナスパイ
+MGJT:37909		dlg	終了
+MGJT:3790e		dlg	７、パイ編集
+MGJT:37a1b		dlg	勝ち抜き戦を続ける！
+MGJT:37a30		dlg	また今度にする。
+MGJT:37bd3		dlg	ロ　ン　！
+MGJT:37bde		dlg	ツ　モ　！
+MGJT:37be9		dlg	上がりパイツモ！
+MGJT:37bfa		dlg	のロンを妨害する！
+MGJT:37c0d		dlg	のツモを妨害する！
+MGJT:37c20		dlg	この局をやり直す。
+MGJT:38d20		dlg	ゲーム終了
+MGJT:38d30		dlg	対戦者変更
+MGJT:38d40		dlg	戻る
+MGJT:38e43		dlg	はい
+MGJT:38e48		dlg	いいえ
+MGJT:38e4f		dlg	帝都セットに戻す。
+MGJT:38e62		dlg	巴里セットに戻す。
+MGJT:38e75		dlg	初期化をやめる。
+MGJT:38e86		dlg	遊戯目録に戻りますか？
+MGJT:38e9d		dlg	対戦者を変更しますか？
+MGJT:38eb4		dlg	この対戦パイを使用しますか？
+MGJT:3d75b		dlg	リーチ
+MGJT:3d762		dlg	お題×１
+MGJT:3d76b		dlg	お題×２
+MGJT:3d774		dlg	お題×３
+MGJT:3d77d		dlg	ボーナスパイ×１
+MGJT:3d78e		dlg	ボーナスパイ×２
+MGJT:3d79f		dlg	ボーナスパイ×３
+MGJT:3d7b0		dlg	明日に向かって斬れ！
+MGJT:3d7c5		dlg	舞ガール
+MGJT:3d7ce		dlg	雨に走れば
+MGJT:3d7d9		dlg	クライマー・クライマー
+MGJT:3d7f0		dlg	帝都の休日
+MGJT:3d7fb		dlg	鳥！
+MGJT:3d800		dlg	ピアノ・レッスン？
+MGJT:3d813		dlg	おジョーズ！
+MGJT:3d820		dlg	修道服と機関銃
+MGJT:3d82f		dlg	軌跡の人
+MGJT:3d838		dlg	クレイジー・ラリー
+MGJT:3d84b		dlg	明日の錠
+MGJT:3d854		dlg	矢の当たる場所
+MGJT:3d863		dlg	演目【愛ゆえに】
+MGJT:3d874		dlg	演目【西遊記】
+MGJT:3d883		dlg	演目【つばさ】
+MGJT:3d892		dlg	演目【青い鳥】
+MGJT:3d8a1		dlg	星組
+MGJT:3d8a6		dlg	ルーブル潜入
+MGJT:3d8b3		dlg	オランジュリー潜入
+MGJT:3d8c6		dlg	巴里で一番暑い夏
+MGJT:3d8d7		dlg	巴里の日本人
+MGJT:3d8e4		dlg	シャノワール司会コンビ
+MGJT:3d8fb		dlg	花形スタァＶＳトップスタァ
+MGJT:3d916		dlg	芸者ガールズ
+MGJT:3d923		dlg	高飛車お嬢様
+MGJT:3d930		dlg	麗しの男役
+MGJT:3d93b		dlg	演目【あぁ、無情】
+MGJT:3d94e		dlg	華麗なるマジックショー
+MGJT:3d965		dlg	お菓子大好き！
+MGJT:3d974		dlg	親友
+MGJT:3d979		dlg	ネクタイピン
+MGJT:3d986		dlg	司会の名コンビ？
+MGJT:3d997		dlg	学友
+MGJT:3d99c		dlg	メルの憧れの人
+MGJT:3d9ab		dlg	ピンク
+MGJT:3d9b2		dlg	パープル
+MGJT:3d9bb		dlg	ブラック
+MGJT:3d9c4		dlg	レッド
+MGJT:3d9cb		dlg	イエロー
+MGJT:3d9d4		dlg	グリーン
+MGJT:3d9dd		dlg	ローズピンク
+MGJT:3d9ea		dlg	ブルー
+MGJT:3d9f1		dlg	ダブルヒロイン
+MGJT:3da00		dlg	優雅なティータイム
+MGJT:3da13		dlg	プリティキッズ
+MGJT:3da22		dlg	ピアニスト
+MGJT:3da2d		dlg	銀色の髪
+MGJT:3da36		dlg	料理上手？
+MGJT:3da41		dlg	日本のお嬢さま
+MGJT:3da50		dlg	回復ならおまかせください！
+MGJT:3da6b		dlg	メガネ隊員
+MGJT:3da76		dlg	猛獣使い
+MGJT:3da7f		dlg	夏の風物詩
+MGJT:3da8a		dlg	マラカス＆ギター
+MGJT:3da9b		dlg	帝劇スタッフ
+MGJT:3daa8		dlg	男の園
+MGJT:3daaf		dlg	風組
+MGJT:3dab4		dlg	薔薇組
+MGJT:3dac8		dlg	パリジャン
+MGJT:3dad3		dlg	オール　ピンク
+MGJT:3dae2		dlg	オール　パープル
+MGJT:3daf3		dlg	オール　ブラック
+MGJT:3db04		dlg	オール　レッド
+MGJT:3db13		dlg	オール　イエロー
+MGJT:3db24		dlg	オール　グリーン
+MGJT:3db35		dlg	オール　ローズピンク
+MGJT:3db4a		dlg	オール　ブルー
+MGJT:3dbc5		dlg	大神
+MGJT:3dbca		dlg	演目【リア王】三姉妹
+MGJT:3dbdf		dlg	嬉し恥ずかし夏休み【温泉】
+MGJT:3dbfa		dlg	嬉し恥ずかし夏休み【山登り】

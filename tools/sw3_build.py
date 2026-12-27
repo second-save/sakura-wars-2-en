@@ -14,10 +14,10 @@ def english(g='sw3'):
     return {u['id']: batches.lines(g, u, E[u.get('same', u['id'])]) for u in batches.units(g) if u.get('same', u['id']) in E}
 
 
-def overlays():
+def overlays(g):
     """{id: English} of the overlay texts"""
-    E = {r[0]: r[1] for p in glob.glob(ROOT + '/text/sw3m/en/*.tsv') for r in batches.rows(p)}
-    return {u['id']: E[u.get('same', u['id'])] for u in batches.units('sw3m') if u.get('same', u['id']) in E}
+    E = {r[0]: r[1] for p in glob.glob('%s/text/%sm/en/*.tsv' % (ROOT, g)) for r in batches.rows(p)}
+    return {u['id']: E[u.get('same', u['id'])] for u in batches.units(g + 'm') if u.get('same', u['id']) in E}
 
 
 def voiced():
@@ -52,7 +52,7 @@ def build(key, marker):
         for f in list(D.g.files):
             if f[-4:] in ('.SBX', '.SBN'): D.replace(f, script(D.read(f), os.path.basename(f)[:-4], E, marker))
         print(key, 'done, moved', len(D.moved), 'free sectors', D.gap_n); return
-    O = overlays()
+    O = overlays(g)
     for f in sw3_mod.FILES:
         if f in D.g.files: b = bytearray(D.read(f)); sw3_mod.put(b, f, O); D.replace(f, bytes(b))
     pairs = []
