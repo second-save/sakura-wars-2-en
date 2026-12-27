@@ -105,8 +105,8 @@
 0202:2908	Phew... I somehow managed to reach the poolside on my own, no thanks to...
 0202:2909	Hang on! I'm coming!
 0202:290a	Play the swimming game|Don't play
-0202:290b	The swimming game will be played.
-0202:290c	The swimming game will be skipped. Please select a result.
+0202:290b	Now playing the swimming game.
+0202:290c	Skipping the swimming game. Please select the result.
 0202:290d	Cleared|Failed
 0202:290e	The game will count as cleared.
 0202:290f	The game will count as failed.
@@ -126,7 +126,7 @@
 0202:291e	Please don't take offense, Ensign. ...I would simply like to be alone for a while.
 0202:291f	...I understand. Take care, then...
 0202:2920	Thank you, Ensign. Now, if you'll excuse me.
-0202:2922	You're giving me some peace. That is kind of you.
+0202:2922	You are leaving me be... That is kind of you.
 0202:2923	Now then, I shall return to my room... Good night, Ensign.
 0202:2924	...Right. Take care.
 0202:2926	Be more careful, you fool!

@@ -1,4 +1,4 @@
-"""Translation batches: split GAME | check GAME BATCH.. | stats GAME.   Needs text/GAME/units.json; per-game limits in LIM."""
+"""Translation batches: split GAME | check GAME BATCH.. | fixes GAME FILE.. (check a review) | apply GAME FILE.. (write it) | stats GAME.   Needs text/GAME/units.json; per-game limits in LIM."""
 import glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -76,6 +76,44 @@ def rows(p):
     return [l.split('\t') for l in open(p, encoding='utf-8').read().split('\n') if l and not l.startswith('== ')]
 
 
+def judge(g, u, i, t):
+    """Problems of one English line"""
+    err = []
+    bad = set(re.findall(r'[^\x20-\x7e♪]', t))
+    if bad or not t.strip():
+        return ['%s: characters %s' % (i, bad or 'empty')]
+    if '$' in t or '....' in t or '  ' in t:
+        err.append('%s: "$", "....", or double blank' % i)
+    px, ln = LIM[g][u['form']]
+    if u['form'] == 'choice':
+        o, j = t.split('|'), u['jp'].split(LIM[g]['brk'])
+        if len(o) != len(j):
+            err.append('%s: %d options, Japanese has %d' % (i, len(o), len(j)))
+        err += ['%s: option %d too wide (%d of %d px)' % (i, k + 1, width(x), px) for k, x in enumerate(o) if width(x) > px]
+    elif wrap(t, px, ln) is None:
+        err.append('%s: does not fit %d lines (%d px of about %d): %s' % (i, ln, width(t.replace('|', ' ')), px * ln - 60, t))
+    if re.search(r'\b\w+-(san|kun|chan|sama|dono|han)\b', t):
+        err.append('%s: honorific' % i)
+    return err
+
+
+def fixes(g, p, apply=False):
+    """Check a reviewer's fix file; apply writes the lines into the batches"""
+    U, F, err = {u['id']: u for u in units(g)}, {}, []
+    for r in rows(p):
+        if len(r) != 2 or r[0] not in U or 'same' in U[r[0]]:
+            err.append('%s: unknown id or not id<TAB>text' % r[0]); continue
+        F[r[0]] = r[1]; err += judge(g, U[r[0]], *r)
+    print('\n'.join(err[:60])); print('%s: %d fixes, %d errors' % (p, len(F), len(err)))
+    if apply and not err:
+        for q in glob.glob('%s/text/%s/en/*.tsv' % (ROOT, g)):
+            old = open(q, encoding='utf-8').read()
+            new = '\n'.join(l.split('\t')[0] + '\t' + F[l.split('\t')[0]] if '\t' in l and l.split('\t')[0] in F else l for l in old.split('\n'))
+            if new != old:
+                open(q, 'w', encoding='utf-8').write(new)
+    return not err
+
+
 def check(g, b):
     U = {u['id']: u for u in units(g)}
     src = [r[0] for r in rows('%s/text/%s/batch/%s.tsv' % (ROOT, g, b))]
@@ -91,22 +129,7 @@ def check(g, b):
         t = got.get(i)
         if t is None:
             continue
-        u = U[i]
-        bad = set(re.findall(r'[^\x20-\x7e♪]', t))
-        if bad or not t.strip():
-            err.append('%s: characters %s' % (i, bad or 'empty')); continue
-        if '$' in t or '....' in t or '  ' in t:
-            err.append('%s: "$", "....", or double blank' % i)
-        px, ln = LIM[g][u['form']]
-        if u['form'] == 'choice':
-            o, j = t.split('|'), u['jp'].split(LIM[g]['brk'])
-            if len(o) != len(j):
-                err.append('%s: %d options, Japanese has %d' % (i, len(o), len(j)))
-            err += ['%s: option %d too wide (%d of %d px)' % (i, k + 1, width(x), px) for k, x in enumerate(o) if width(x) > px]
-        elif wrap(t, px, ln) is None:
-            err.append('%s: does not fit %d lines (%d px of about %d): %s' % (i, ln, width(t.replace('|', ' ')), px * ln - 60, t))
-        if re.search(r'\b\w+-(san|kun|chan|sama|dono|han)\b', t):
-            err.append('%s: honorific' % i)
+        err += judge(g, U[i], i, t)
     print('\n'.join(err[:60])); print('%s: %s' % (b, 'OK' if not err else '%d errors' % len(err)))
     return not err
 
@@ -115,6 +138,8 @@ if __name__ == '__main__':
     c, g = sys.argv[1:3]
     if c == 'split':
         split(g)
+    elif c in ('fixes', 'apply'):
+        sys.exit(0 if all([fixes(g, p, c == 'apply') for p in sys.argv[3:]]) else 1)
     elif c == 'check':
         sys.exit(0 if all([check(g, b) for b in sys.argv[3:]]) else 1)
     else:
