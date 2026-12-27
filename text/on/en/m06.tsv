@@ -1,0 +1,387 @@
+1ST_READ:17fa64	Capt. Tequila
+1ST_READ:17fa80	Gen. Awamori
+1ST_READ:17fa9c	Gen. Junmai
+1ST_READ:17fab8	Gen. Vodka
+1ST_READ:17fad4	Gen. Daiginjo
+1ST_READ:17faf0	Marshal Honjozo
+1ST_READ:17fb0c	Cadet Zha Cai
+1ST_READ:17fb28	Cadet Aged Egg
+1ST_READ:17fb44	Cadet Okoge
+1ST_READ:17fb60	Cadet Harusame
+1ST_READ:17fb7c	Cadet Bean Bun
+1ST_READ:17fb98	Cadet Egg Roll
+1ST_READ:17fbb4	Cadet Pork Bun
+1ST_READ:17fbd0	Cadet Sesame Ball
+1ST_READ:17fbec	Cadet Shumai
+1ST_READ:17fc08	Cadet Gyoza
+1ST_READ:17fc24	Cadet Ramen
+1ST_READ:17fc40	Cadet Wonton
+1ST_READ:17fc5c	Cadet Fried Rice
+1ST_READ:17fc78	Cadet Bok Choy
+1ST_READ:17fc94	Cadet Tanmen
+1ST_READ:17fcb0	Cadet Mapo Eggplant
+1ST_READ:17fccc	Cadet Zhajiang Noodles
+1ST_READ:17fce8	Cadet Meatball
+1ST_READ:17fd04	Cadet Liver Fry
+1ST_READ:17fd20	Cadet Mapo Tofu
+1ST_READ:17fd3c	Cadet Dandan Noodles
+1ST_READ:17fd58	Cadet Tenshin Rice
+1ST_READ:17fd74	Cadet Bang Bang Ji
+1ST_READ:17fd90	Cadet Subuta
+1ST_READ:17fdac	Cadet Soup Dumpling
+1ST_READ:17fdc8	Capt. Cold Boiled Pork
+1ST_READ:17fde4	Capt. Char Siu Noodles
+1ST_READ:17fe00	Capt. Mixed Ankake
+1ST_READ:17fe1c	Capt. Paiko Noodles
+1ST_READ:17fe38	Capt. Pepper Steak
+1ST_READ:17fe54	Capt. Huiguorou
+1ST_READ:17fe70	Capt. Happosai
+1ST_READ:17fe8c	Capt. Crab Eggs
+1ST_READ:17fea8	Capt. Dongpo Pork
+1ST_READ:17fec4	Capt. Ebi Chili
+1ST_READ:17fee0	Gen. Bird's Nest
+1ST_READ:17fefc	Gen. Shark Fin
+1ST_READ:17ff18	Gen. Braised Abalone
+1ST_READ:17ff34	Gen. Peking Duck
+1ST_READ:17ff50	Marshal Imperial Feast
+1ST_READ:17ffb4	Avg. Koi-Koi Calls
+1ST_READ:17ffe8	Avg. Stops
+1ST_READ:180004	Tycoon Rate       %4d%%
+1ST_READ:18004c	Beggar Rate       %4d%%
+1ST_READ:180064	Matches Won       %4d%%
+1ST_READ:18007c	Matches Lost      %4d%%
+1ST_READ:180094	Fold Rate per Match
+1ST_READ:1800c8	Avg. Chips Won per Game
+1ST_READ:1800fc	Most Chips Won in a Game
+1ST_READ:180118	Tsumo Rate        %4d%%
+1ST_READ:180130	Ron Rate          %4d%%
+1ST_READ:180148	Deal-In Rate      %4d%%
+1ST_READ:180160	Best Score    %+8ldpt
+1ST_READ:180178	Avg. Score    %+8ldpt
+1ST_READ:1801ec	Special Moves     %6d
+1ST_READ:18023c	Yakuman           %6d
+1ST_READ:1802ec	Getting ranking data
+1ST_READ:18031c	Tournament info is shown only after you connect       to the network.
+1ST_READ:180360	Preparing. Please wait  for the next tournament.
+1ST_READ:1803f0	Koi-Koi Tourn.
+1ST_READ:180400	Pair Koi-Koi Tourn.
+1ST_READ:180908	clientcode: %08lx, profile (show age): %d
+1ST_READ:180938	clientcode: %08lx, profile (show sex): %d
+1ST_READ:180968	clientcode: %08lx, profile (show birthday): %d
+1ST_READ:180998	clientcode: %08lx, profile (show blood type): %d
+1ST_READ:180afc	clientcode: %08lx, profile (chat): %d
+1ST_READ:180b54	clientcode: %08lx, active mail address in the DC: %s
+1ST_READ:180b8c	clientcode: %08lx, mail address on Memory Card: %s
+1ST_READ:180f2f	Welcome to Guruguru Onsen 2!Many other guests are here  too. Please check the rules and manners, and have a goodtime!
+1ST_READ:180fc1	Welcome to Sakura Town! Manyother guests are here too.  Please check the rules and  manners, and have a good    time!
+1ST_READ:181340	Pocketron
+1ST_READ:181360	Status
+1ST_READ:18136c	Network
+1ST_READ:1817ec	Swapping
+1ST_READ:1817f4	Playing
+1ST_READ:1817fc	Floor %d
+1ST_READ:181804	F%d Room %d
+1ST_READ:181848	Other
+1ST_READ:181858	0000[Enter a Name]
+1ST_READ:18186c	0000Enter the unique name to search for
+1ST_READ:1818a0	: searching...
+1ST_READ:1818b4	0000    Too many searches
+1ST_READ:1818d4	0000    Search failed
+1ST_READ:1818f4	0000[New Telegram]
+1ST_READ:18190c	0000Enter the unique name to send to
+1ST_READ:181940	 (To)
+1ST_READ:181948	0000Sending
+1ST_READ:18195c	0000Could not be sent
+1ST_READ:181978	Send it as a message?
+1ST_READ:181990	0000Too many sending requests
+1ST_READ:1819ac	0000Sent
+1ST_READ:1819c0	0000No more sending today
+1ST_READ:1819dc	0000The P.O. Box is full
+1ST_READ:1819f8	0000Auto Reply
+1ST_READ:181cb8	 born
+1ST_READ:181cc8	 yrs
+1ST_READ:181ccc	 type
+1ST_READ:181cdc	Dream
+1ST_READ:181cec	Pastime
+1ST_READ:181cfc	Fave Character
+1ST_READ:181d18	Deleting this card.
+1ST_READ:181d34	Is that OK?
+1ST_READ:181d4c	    Yes             No
+1ST_READ:181d68	Just Friends for Now
+1ST_READ:181d7c	Friends Meet Twice
+1ST_READ:181d90	Something Lasting?
+1ST_READ:181da8	Getting On Nicely
+1ST_READ:181dbc	Pure, Honest Friends
+1ST_READ:181dd0	Blazing Friends
+1ST_READ:181de4	Friends, Almost Love
+1ST_READ:181dfc	Best Friends
+1ST_READ:181e10	Soon to Be Best Pals
+1ST_READ:181e24	Best Pal
+1ST_READ:181e34	Big Best Pal
+1ST_READ:181e44	Best Pals in Crisis
+1ST_READ:181e58	Pals Past the Crisis
+1ST_READ:181e70	Long-Time Best Pals
+1ST_READ:181e84	Aim for Ultimate Pal
+1ST_READ:181e98	Going for a Record
+1ST_READ:181eac	SUPER TRUE PALS
+1ST_READ:181ec0	Super Ultimate Pals!
+1ST_READ:181ed4	Summit of Palship
+1ST_READ:182074	Profile
+1ST_READ:182084	Results
+1ST_READ:182094	Partner
+1ST_READ:1820a4	Bromides
+1ST_READ:1820b4	Items
+1ST_READ:1820c0	Time Online
+1ST_READ:1820d0	Cards Swapped
+1ST_READ:1820e0	Games Played
+1ST_READ:1820f0	Net Depth
+1ST_READ:182100	Money
+1ST_READ:18214c	 yrs
+1ST_READ:1823f0	Online
+1ST_READ:182400	 people
+1ST_READ:182404	Auto Off
+1ST_READ:182410	Timer Off
+1ST_READ:18241c	Search
+1ST_READ:182428	Telegrams
+1ST_READ:182434	Messages
+1ST_READ:182440	Done
+1ST_READ:182510	Allow All
+1ST_READ:18251c	Cards Only
+1ST_READ:18252c	Allow None
+1ST_READ:18253c	Accept All
+1ST_READ:182548	Cards Only
+1ST_READ:182558	Accept None
+1ST_READ:1825a8	Secret
+1ST_READ:1825b8	Athlete
+1ST_READ:1825c8	Pilot
+1ST_READ:1825d8	Official
+1ST_READ:1825e8	Police
+1ST_READ:1825f8	Politico
+1ST_READ:182608	Driver
+1ST_READ:182618	Fiery Chef
+1ST_READ:182628	Star Stylist
+1ST_READ:182638	Top Doctor
+1ST_READ:182648	Astronaut
+1ST_READ:182658	Composer
+1ST_READ:182668	Office Worker
+1ST_READ:182678	Mangaka
+1ST_READ:182688	Animator
+1ST_READ:182698	Programmer
+1ST_READ:1826a8	Designer
+1ST_READ:1826b8	Planner
+1ST_READ:1826c8	Idol
+1ST_READ:1826d8	Sailor
+1ST_READ:1826e8	Gunner
+1ST_READ:1826f8	Gambler
+1ST_READ:182708	Shopkeeper
+1ST_READ:182718	Legendary Hero
+1ST_READ:182728	Justice Hero
+1ST_READ:182738	Evil Boss
+1ST_READ:182748	Final Boss
+1ST_READ:182758	Bride
+1ST_READ:182768	Groom
+1ST_READ:182778	Marry Up
+1ST_READ:182788	Billionaire
+1ST_READ:182798	1st Draft Pick
+1ST_READ:1827a8	Peerless
+1ST_READ:1827b8	Revue Captain
+1ST_READ:1827c8	Fastest Alive
+1ST_READ:1827d8	Artist
+1ST_READ:1827e8	Supermodel
+1ST_READ:1827f8	Professor
+1ST_READ:182808	Live Happily
+1ST_READ:182818	Travel
+1ST_READ:182828	Drives
+1ST_READ:182838	Sports
+1ST_READ:182848	Watching Sport
+1ST_READ:182858	Fishing
+1ST_READ:182868	Models
+1ST_READ:182878	Fighting
+1ST_READ:182888	Computers
+1ST_READ:182898	Internet
+1ST_READ:1828a8	Movies
+1ST_READ:1828b8	Anime
+1ST_READ:1828c8	TV Drama
+1ST_READ:1828d8	Music
+1ST_READ:1828e8	My Band
+1ST_READ:1828f8	Theater
+1ST_READ:182908	Art
+1ST_READ:182918	Handicraft
+1ST_READ:182928	Gardening
+1ST_READ:182938	Games
+1ST_READ:182948	Cooking
+1ST_READ:182958	Reading
+1ST_READ:182968	Manga
+1ST_READ:182978	Collecting
+1ST_READ:182988	Fortunes
+1ST_READ:182998	Food
+1ST_READ:1829a8	Drinks
+1ST_READ:1829b8	Shopping
+1ST_READ:1829c8	Karaoke
+1ST_READ:1829d8	Gambling
+1ST_READ:1829e8	Walks
+1ST_READ:1829f8	Sleeping
+1ST_READ:182a08	None
+1ST_READ:182a18	Sakura
+1ST_READ:182a28	Sumire
+1ST_READ:182a38	Maria
+1ST_READ:182a48	Kanna
+1ST_READ:182a58	Iris
+1ST_READ:182a68	Kohran
+1ST_READ:182a78	Orihime
+1ST_READ:182a88	Leni
+1ST_READ:182a98	Erica
+1ST_READ:182aa8	Glycine
+1ST_READ:182ab8	Coquelicot
+1ST_READ:182ac8	Lobelia
+1ST_READ:182ad8	Hanabi
+1ST_READ:182ae8	Ogami
+1ST_READ:182af8	Kayama
+1ST_READ:182b18	Yuri
+1ST_READ:182b28	Kasumi
+1ST_READ:182b38	Mell
+1ST_READ:182b48	Cie
+1ST_READ:182b58	Kaede
+1ST_READ:182e58	Very
+1ST_READ:182e60	Grumpy
+1ST_READ:182e84	Average mood
+1ST_READ:182e94	Pretty good mood
+1ST_READ:182ea8	Very good mood
+1ST_READ:182eb8	Perking up
+1ST_READ:182ec4	Lively!
+1ST_READ:182ed0	Full of pep!
+1ST_READ:182ee0	Feeling happy!
+1ST_READ:182ef0	Heroine at last!
+1ST_READ:182f00	Completely      
+1ST_READ:182f14	Unmotivated...  
+1ST_READ:182f28	So-so motivated 
+1ST_READ:182f3c	A bit motivated 
+1ST_READ:182f50	Quite motivated 
+1ST_READ:182f64	Very motivated  
+1ST_READ:182f78	Raring to go!   
+1ST_READ:182f8c	Fired up!       
+1ST_READ:182fa0	Feeling happy!  
+1ST_READ:182fb4	Heroine at last!
+1ST_READ:182fc8	Very            
+1ST_READ:182fdc	Grumpy          
+1ST_READ:182ff0	Average mood    
+1ST_READ:183004	Very good mood  
+1ST_READ:183018	Perking up      
+1ST_READ:18302c	Lively!         
+1ST_READ:183040	Full of pep!    
+1ST_READ:183054	Dark Prince!    
+1ST_READ:183068	A bit nervous...
+1ST_READ:18307c	What fun!
+1ST_READ:18308c	Let's go out    
+1ST_READ:1830a0	again!          
+1ST_READ:1830b4	Can't wait for  
+1ST_READ:1830c8	next time!      
+1ST_READ:1830dc	I'd like to go  
+1ST_READ:1830f0	out every day   
+1ST_READ:183104	Nervous?        
+1ST_READ:183118	I'll spoil      
+1ST_READ:18312c	you rotten      
+1ST_READ:183140	This is fun     
+1ST_READ:183154	Please          
+1ST_READ:183168	ask me out again
+1ST_READ:18317c	Every day,      
+1ST_READ:183190	I'd see you!    
+1ST_READ:1831a4	Foolish human...
+1ST_READ:1831b8	My power        
+1ST_READ:1831cc	enthralls you?  
+1ST_READ:1831e0	As a slave      
+1ST_READ:1831f4	you shall serve 
+1ST_READ:183208	Be thou my      
+1ST_READ:18321c	right hand      
+1ST_READ:183230	Together we     
+1ST_READ:183244	rule the world! 
+1ST_READ:183258	As you discard on turn
+1ST_READ:183270	1, stacks the wall.
+1ST_READ:183284	Your most-held tile is
+1ST_READ:18329c	made dora. Low odds.
+1ST_READ:1832b4	Ippatsu odds at riichi
+1ST_READ:1832cc	go way up.
+1ST_READ:1832e0	Stops Chi, Pon and Kan
+1ST_READ:1832f8	on your discards.
+1ST_READ:183310	When tenpai, you draw
+1ST_READ:183328	winning tiles easier.
+1ST_READ:18333c	Win on the last draw:
+1ST_READ:183354	double pts. Low odds.
+1ST_READ:18336c	See the hand of a foe
+1ST_READ:183384	in riichi.
+1ST_READ:183390	Nullifies a tile you
+1ST_READ:1833a8	deal in.
+1ST_READ:1833b4	Turns your next draw
+1ST_READ:1833cc	into dora.
+1ST_READ:1833d8	When you win, opens
+1ST_READ:1833f0	all dora and ura.
+1ST_READ:183400	Blocks a foe's riichi
+1ST_READ:183418	and bars any more.
+1ST_READ:183430	For a while, shows you
+1ST_READ:183448	everyone's hand.
+1ST_READ:183458	Used as you win, it
+1ST_READ:183470	doubles your score.
+1ST_READ:183484	Swaps your Pon to yaku
+1ST_READ:18349c	tiles.
+1ST_READ:1834a8	Swaps your Pon to dora
+1ST_READ:1834c0	go up.
+1ST_READ:1834d0	Stacks a yakuman.
+1ST_READ:1834e4	Stacks dora and ura.
+1ST_READ:1834fc	Any winning hand is a
+1ST_READ:183514	yakuman. Low odds.
+1ST_READ:183664	Pink Knit Hat
+1ST_READ:1836a4	Russian Hat
+1ST_READ:1836c0	Ryukyu Karate Band
+1ST_READ:1836f8	Pink Flower Pin
+1ST_READ:18375c	Aqua Flower Pin
+1ST_READ:18376c	Cat Ears
+1ST_READ:183798	Pirate Girl Earrings
+1ST_READ:1837c0	Pink Top Hat
+1ST_READ:1837e0	Evil Garb
+1ST_READ:1837e8	Handsewn Yukata
+1ST_READ:18380c	Navy Uniform
+1ST_READ:183820	White Suit
+1ST_READ:183838	Purple Knit Hat
+1ST_READ:183848	Red Hat
+1ST_READ:183880	Tablecloth
+1ST_READ:183890	Lily Bells
+1ST_READ:18389c	Sakura Choco
+1ST_READ:1838ac	Sumire Choco
+1ST_READ:1838bc	Maria Choco
+1ST_READ:1838cc	Kanna Choco
+1ST_READ:1838dc	Iris Choco
+1ST_READ:1838f0	Kohran Choco
+1ST_READ:183900	Orihime Choco
+1ST_READ:183910	Leni Choco
+1ST_READ:183920	Erica's Choco Pudding
+1ST_READ:183938	Glycine Choco
+1ST_READ:18394c	Coquelicot Choco
+1ST_READ:183960	Lobelia Choco
+1ST_READ:183974	Hanabi Choco
+1ST_READ:183984	Tsubaki Choc
+1ST_READ:183990	Yuri Choco
+1ST_READ:1839a0	Kasumi Choco
+1ST_READ:1839b0	Mell Choco
+1ST_READ:1839c0	Cie's Chocolate Cake
+1ST_READ:1839d8	Kaede Choco
+1ST_READ:1839e8	Saki Choco
+1ST_READ:1839f8	Ayame Choco
+1ST_READ:183a18	Hat knitted by Sakura
+1ST_READ:183a50	Cushion made by Sakura
+1ST_READ:183a6c	Gramophone from Sumire
+1ST_READ:183a84	Same as Sumire's own
+1ST_READ:183a9c	Same hat as Maria's own
+1ST_READ:183ab8	Book set Maria recommends
+1ST_READ:183ad4	Headband to match Kanna's
+1ST_READ:183af0	Punching bag from Kanna
+1ST_READ:183b0c	Just like Jean-Paul: a
+1ST_READ:183b28	plush toy made by Iris
+1ST_READ:183b44	Flower pin made by Iris
+1ST_READ:183b60	Model plane made by Kohran
+1ST_READ:183b7c	Kohran's mosquito coil device
+1ST_READ:183b98	Orihime's gift:
+1ST_READ:183ba8	piano music box
+1ST_READ:183bbc	By Orihime's father:
+1ST_READ:183bd0	Star globe from Leni
+1ST_READ:183be4	Flower pin made by Leni
+1ST_READ:183bfc	Cat ears to match Erica's

@@ -14,6 +14,8 @@ def english():
     for u in json.load(open(ROOT + '/text/on/units.json')):
         e = E.get(u['id']); miss += e is None
         if e in (None, 'NOT TEXT', '-') or u['id'] == 'EVENTCHAT:040c34': continue         # that one is no text
+        a = u['id'].split(':')
+        if a[0] == 'EVENTCHAT' and 0x3595c <= int(a[1].lstrip('p').split('.')[0], 16) < 0x36a00: e = e.rstrip() + ' '          # when, where and who of the party game: the program joins them
         if u['form'] == 'voice': V[O.WHO.index(u['spk']), u['jp']] = padded([x for p in e.split('|') for x in batches.fold(p, 12)], 12)
         else: M[u['jp']] = coded(u['jp'], e), u['cols']
     print(len(M), 'texts,', len(V), 'voice lines, without English:', miss)
@@ -27,6 +29,9 @@ def coded(j, e):
     """English text with the codes in front of and behind the Japanese one"""
     if re.match('[\ue049\ue091]', j): return j[:3] + '0007' + e.strip(' 0123456789') + j[-12:]         # title between two icons (TETYOU)
     if '\ue468' in j[1:-1]: e = e.replace('|', '\ue468')
+    q = re.match('^[\u3000 ]{2,}(?=[^\u3000 ])', j)
+    if q and '|' not in e and '\n' not in j:         # centred with blanks
+        a = O.cells(q[0]); n = O.cells(j) - O.cells(j.rstrip('\u3000 ')); w = O.cells(j) - n + max(a, n); e = e.strip(); return ' ' * max(0, w - len(e) >> 1) + e + ' ' * (n and max(0, w - len(e) - (w - len(e) >> 1)))
     m = CODES.match(j); z = re.search('[\ue000-\uf8ff]+$', j)
     if m and not e.startswith(m[0]):
         n = re.search(r'\d{4}$', m[0]); e = m[0] + (e[4:] if n and e.startswith(n[0]) else e)
@@ -106,10 +111,14 @@ def hob(d, M):
 
 if __name__ == '__main__':
     key = sys.argv[1]; dry = len(sys.argv) > 2; M, V = english(); g = Gdi(ex.disc(key)); D = None if dry else disc.Disc(key, '%s/build/on/%s' % (ROOT, key))
+    ART = [importlib.import_module(os.path.basename(m)[:-3]) for m in sorted(glob.glob(ROOT + '/tools/on_art_*.py'))]
     for f in O.MODS:
         d = g.read(f + '.BIN')
         try: b, n, k, left = program(d, f, M, V); print(f, n, 'texts, kept', k, 'room left', left)
         except ValueError as x: print('!!', f, x); continue
+        for m in ART:
+            h = getattr(m, {'1ST_READ': 'exe_pictures', 'NET_MAP2': 'net_map2_pictures'}.get(f, '-'), None)
+            if h: n = h(b); assert len(n) == len(b); b = bytes(n)
         if D and b != d: D.replace(f + '.BIN', b)
     for f in sorted(g.files):
         if f.endswith('.HOB'):
@@ -117,6 +126,7 @@ if __name__ == '__main__':
             if n: print(f, n, 'texts, %d -> %d bytes' % (len(d), len(b)))
             if D and n: D.replace(f, b)
     if D:
-        for m in sorted(glob.glob(ROOT + '/tools/on_art_*.py')):
-            for f, d in importlib.import_module(os.path.basename(m)[:-3]).pictures(g.read).items(): D.replace(f, d)
+        seen = {}
+        for m in ART:
+            for f, d in m.pictures(g.read).items(): assert seen.setdefault(f, m) is m and not f.endswith('.BIN'), f; D.replace(f, d)
     print(key, 'done')

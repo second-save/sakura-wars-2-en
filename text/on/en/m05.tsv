@@ -1,0 +1,314 @@
+1ST_READ:16138c	Dialog number
+1ST_READ:16139c	0:none, 1:error, 2:cut off, 3:reset, 4:freeze, 5:wait
+1ST_READ:1613d8	Jump target number
+1ST_READ:1613ec	Test number
+1ST_READ:16142c	Client version
+1ST_READ:161488	Allow:0, forbid:1
+1ST_READ:161788	Flash (head) 0 - 255
+1ST_READ:1617b0	Flash (body) 0 - 255
+1ST_READ:1617c4	Social 0 - 255
+1ST_READ:1617d4	Swaps 0 - 65535
+1ST_READ:1617e8	Tournament ID 0 - 65535
+1ST_READ:161810	Table no. 0 - 31
+1ST_READ:16184c	Date check 0:ON 1:OFF
+1ST_READ:161864	Auto leave time 0 - 99
+1ST_READ:16187c	Police DL flag (low)
+1ST_READ:161894	Police DL flag (high)
+1ST_READ:161958	Start TCP/IP
+1ST_READ:161968	Log out and close TCP/IP
+1ST_READ:161984	Close TCP/IP, no logout
+1ST_READ:1619a0	Change billing mode
+1ST_READ:1619b4	Change register server
+1ST_READ:1619c8	Join billing server
+1ST_READ:1619dc	Join register server
+1ST_READ:1619f0	Choose gate server
+1ST_READ:161a04	Choose play server
+1ST_READ:161a18	Server logout
+1ST_READ:161a2c	Force server off
+1ST_READ:161a3c	Resume packets
+1ST_READ:161a50	Change subname
+1ST_READ:161a60	Tag Size
+1ST_READ:161a6c	Change text channel
+1ST_READ:161a84	Auto cut ON/OFF
+1ST_READ:161a94	Auto cutoff min
+1ST_READ:161aa4	Timed cut ON/OFF
+1ST_READ:161ab4	Cutoff at
+1ST_READ:161ac0	Net Depth
+1ST_READ:161acc	Step away
+1ST_READ:161ad4	Sit down
+1ST_READ:161adc	Chat
+1ST_READ:161ae8	Set Onsen ID
+1ST_READ:161af4	Set handle
+1ST_READ:161b04	Whisper
+1ST_READ:161b10	Search handle
+1ST_READ:161b20	Search ID
+1ST_READ:161b28	No-search flag
+1ST_READ:161b38	Handle telegram
+1ST_READ:161b48	ID telegr.
+1ST_READ:161b50	No-telegram flag
+1ST_READ:161b60	Send to P.O.Box
+1ST_READ:161b70	Check mail count
+1ST_READ:161b84	Get mail
+1ST_READ:161b90	Delete all mail
+1ST_READ:161ba0	P.O. Box unused flag
+1ST_READ:161bb4	Broadcast parameters
+1ST_READ:161bd0	Broadcast product number
+1ST_READ:161bec	Broadcast class
+1ST_READ:161c04	Broadcast to all users
+1ST_READ:161c20	Broadcast to a product
+1ST_READ:161c3c	Broadcast to same floor
+1ST_READ:161c58	Broadcast to a class
+1ST_READ:161c78	Ask room members
+1ST_READ:161c8c	Ask room details
+1ST_READ:161ca0	Enter room as a player
+1ST_READ:161cb8	Enter and close
+1ST_READ:161ccc	Enter as a watcher
+1ST_READ:161ce0	Enter lobby
+1ST_READ:161cf0	Cancel knock
+1ST_READ:161d04	Move within lobby
+1ST_READ:161d18	Set sign
+1ST_READ:161d24	Close the room
+1ST_READ:161d34	Open the room
+1ST_READ:161d44	Answer knock
+1ST_READ:161d50	Change host
+1ST_READ:161d5c	Change rules
+1ST_READ:161d68	Accept rules
+1ST_READ:161d74	Refuse rules
+1ST_READ:161d80	Rewrite shared memory
+1ST_READ:161d94	Send user flags
+1ST_READ:161da8	Split watchers' chat
+1ST_READ:161dbc	Mix watchers' chat
+1ST_READ:161dd0	Send resumable game data
+1ST_READ:161dec	Send non-resumable game data
+1ST_READ:161e08	Dealer on
+1ST_READ:161e10	Next game
+1ST_READ:161e20	End game
+1ST_READ:161e2c	To event update
+1ST_READ:161e3c	Notify game status change
+1ST_READ:161e58	Accept pause
+1ST_READ:161e68	Ask to resume
+1ST_READ:161e78	Update GAMEDB data
+1ST_READ:161e8c	Join Tour.
+1ST_READ:161e98	Ask tour. score
+1ST_READ:161ea8	Update own tournament data
+1ST_READ:161ec0	Change score debug flag
+1ST_READ:161edc	Lobby info
+1ST_READ:161ee8	Own lobby info
+1ST_READ:161efc	Group info
+1ST_READ:161f0c	Own group info
+1ST_READ:161f20	Show floor headcounts
+1ST_READ:161f34	Show heap info
+1ST_READ:161f44	Dialog test
+1ST_READ:161f58	Jump type
+1ST_READ:161f68	Jump number
+1ST_READ:161f78	Jump test
+1ST_READ:161f88	Change product no.(on reset)
+1ST_READ:161fa4	Change version (on reset)
+1ST_READ:161fc0	Chat commands
+1ST_READ:161fd4	Cut from lobby (OP only)
+1ST_READ:161fec	Back to lobby (OP only)
+1ST_READ:162004	Force off (OP only)
+1ST_READ:162018	Break up (OP only)
+1ST_READ:16202c	Limit entry(OP only)
+1ST_READ:162040	Heap map ON/OFF
+1ST_READ:162054	Card title (wits: head)
+1ST_READ:16206c	Card title (flash: head)
+1ST_READ:162084	Card title (wits: body)
+1ST_READ:16209c	Card title (flash: body)
+1ST_READ:1620b4	Card title (social)
+1ST_READ:1620cc	Card title (swap count)
+1ST_READ:1620f8	Print tournament plan scores
+1ST_READ:162114	DEBUG score: tournament ID
+1ST_READ:16212c	DEBUG score: array no.
+1ST_READ:162144	Change DEBUG score
+1ST_READ:162158	Set DEBUG formula no.
+1ST_READ:16216c	Card swap DEBUGFLAG
+1ST_READ:162184	Set auto leave time
+1ST_READ:162198	Set police DL flag (low)
+1ST_READ:1621b4	Set police DL flag (high)
+1ST_READ:1621d0	Force off
+1ST_READ:1651e4	Player 1
+1ST_READ:1690e0	-
+1ST_READ:1691d8	-
+1ST_READ:169254	-
+1ST_READ:169558	Bad shutter number
+1ST_READ:1765d5	-
+1ST_READ:176654	-
+1ST_READ:1766ca	-
+1ST_READ:176749	-
+1ST_READ:17962c	-
+1ST_READ:17963c	-
+1ST_READ:179648	-
+1ST_READ:1796a8	Sub COM
+1ST_READ:179a18	Left automatically before the game began
+1ST_READ:179a3c	Left automatically after the game ended
+1ST_READ:17a0fc	Usable Parts
+1ST_READ:17a10c	New Parts
+1ST_READ:17a128	Parts
+1ST_READ:17a130	Color
+1ST_READ:17a254	Front Hair
+1ST_READ:17a260	Back Hair
+1ST_READ:17a26c	Eyes
+1ST_READ:17a270	Eyebrows
+1ST_READ:17a278	Mouth
+1ST_READ:17a280	Nose
+1ST_READ:17a288	Ears
+1ST_READ:17a290	Beard
+1ST_READ:17a298	Cheeks
+1ST_READ:17a2a0	Glasses
+1ST_READ:17a2a8	Option
+1ST_READ:17a2b4	Yukata
+1ST_READ:17a2bc	Torso (unused in Onsen 2)
+1ST_READ:17a2d4	Belly (unused in Onsen 2)
+1ST_READ:17a2ec	Back (unused in Onsen 2)
+1ST_READ:17a308	L. hand (unused in Onsen 2)
+1ST_READ:17a324	R. hand (unused in Onsen 2)
+1ST_READ:17a340	Neck (unused in Onsen 2)
+1ST_READ:17a358	Tail (unused in Onsen 2)
+1ST_READ:17a4b8	Change part no.
+1ST_READ:17a4c8	Change color no.
+1ST_READ:17a4d8	Change face shape part flag
+1ST_READ:17a4f4	Change front hair part flag
+1ST_READ:17a510	Change back hair part flag
+1ST_READ:17a530	Change eyes part flag
+1ST_READ:17a548	Change eyebrows part flag
+1ST_READ:17a560	Change mouth part flag
+1ST_READ:17a578	Change nose part flag
+1ST_READ:17a590	Change ears part flag
+1ST_READ:17a5a8	Change cheeks part flag
+1ST_READ:17a5c0	Change mustache part flag
+1ST_READ:17a5dc	Change glasses part flag
+1ST_READ:17a5f8	Change option part flag
+1ST_READ:17a618	Change body part flag
+1ST_READ:17a634	Change face shape color flag
+1ST_READ:17a650	Change front hair color flag
+1ST_READ:17a66c	Change back hair color flag
+1ST_READ:17a68c	Change eyes color flag
+1ST_READ:17a6a4	Change eyebrows color flag
+1ST_READ:17a6bc	Change mouth color flag
+1ST_READ:17a6d4	Change nose color flag
+1ST_READ:17a6ec	Change ears color flag
+1ST_READ:17a704	Change mustache color flag
+1ST_READ:17a720	Change cheeks color flag
+1ST_READ:17a738	Change glasses color flag
+1ST_READ:17a754	Change option color flag
+1ST_READ:17a774	Change body color flag
+1ST_READ:17a790	Face Shape
+1ST_READ:17a7d8	Mustache
+1ST_READ:17a800	Body
+1ST_READ:17ed00	Daifugo
+1ST_READ:17ed20	Mahjong
+1ST_READ:17ed64	Games Played      %6d
+1ST_READ:17edd0	Cadet Cat Rice
+1ST_READ:17edec	Cadet Oshinko
+1ST_READ:17ee08	Cadet Mozuku
+1ST_READ:17ee24	Cadet Clear Soup
+1ST_READ:17ee40	Cadet Morokyu
+1ST_READ:17ee5c	Cadet Cold Tofu
+1ST_READ:17ee78	Cadet Dried Whitebait
+1ST_READ:17ee94	Cadet Miso Soup
+1ST_READ:17eeb0	Cadet Natto
+1ST_READ:17eecc	Cadet Somen
+1ST_READ:17eee8	Cadet Onigiri
+1ST_READ:17ef04	Cadet Kinpira Burdock
+1ST_READ:17ef20	Cadet Inari Sushi
+1ST_READ:17ef3c	Cadet Bare Udon
+1ST_READ:17ef58	Cadet Norimaki
+1ST_READ:17ef74	Cadet Salmon Chazuke
+1ST_READ:17ef90	Cadet Zaru Soba
+1ST_READ:17efac	Cadet Battera
+1ST_READ:17efc8	Cadet Gizzard
+1ST_READ:17efe4	Cadet Takowasa
+1ST_READ:17f000	Cadet Suiton
+1ST_READ:17f01c	Cadet Shimesaba
+1ST_READ:17f038	Cadet Egg Custard
+1ST_READ:17f054	Cadet Fried Chicken
+1ST_READ:17f070	Cadet Chopped Aji
+1ST_READ:17f08c	Capt. Ikameshi
+1ST_READ:17f0a8	Capt. Sumo Stew
+1ST_READ:17f0c4	Capt. Yakiniku
+1ST_READ:17f0e0	Capt. Karasumi
+1ST_READ:17f0fc	Capt. Negitoro Bowl
+1ST_READ:17f118	Capt. Katsudon
+1ST_READ:17f134	Capt. Shabu-Shabu
+1ST_READ:17f150	Capt. Sukiyaki
+1ST_READ:17f16c	Capt. Ankimo
+1ST_READ:17f188	Capt. Tendon
+1ST_READ:17f1a4	Gen. Uni Bowl
+1ST_READ:17f1c0	Gen. Eel Box
+1ST_READ:17f1dc	Gen. Nigiri Sushi
+1ST_READ:17f1f8	Gen. Fugu Stew
+1ST_READ:17f230	Marshal Whole Fish
+1ST_READ:17f24c	Cadet Coleslaw
+1ST_READ:17f268	Cadet Pickles
+1ST_READ:17f284	Cadet Mashed Potato
+1ST_READ:17f2a0	Cadet Wiener
+1ST_READ:17f2bc	Cadet Croquette
+1ST_READ:17f2d8	Cadet Corn Potage
+1ST_READ:17f2f4	Cadet Ham & Eggs
+1ST_READ:17f310	Cadet French Fries
+1ST_READ:17f32c	Cadet Ravioli
+1ST_READ:17f348	Cadet Meat Cutlet
+1ST_READ:17f364	Cadet Caesar Salad
+1ST_READ:17f380	Cadet Clam Chowder
+1ST_READ:17f39c	Cadet Croissant
+1ST_READ:17f3b8	Cadet Tako Marine
+1ST_READ:17f3d4	Cadet Minestrone
+1ST_READ:17f3f0	Cadet Bagel Sandwich
+1ST_READ:17f40c	Cadet Chorizo
+1ST_READ:17f428	Cadet Hashed Beef
+1ST_READ:17f444	Cadet Mixed Pizza
+1ST_READ:17f460	Cadet Cabbage Rolls
+1ST_READ:17f47c	Cadet Napolitan
+1ST_READ:17f498	Cadet Ebi Pilaf
+1ST_READ:17f4b4	Cadet Omelet
+1ST_READ:17f4d0	Cadet Hayashi Rice
+1ST_READ:17f4ec	Cadet Hamburg
+1ST_READ:17f508	Capt. Cheese Fondue
+1ST_READ:17f524	Capt. Crab Doria
+1ST_READ:17f540	Capt. Roast Beef
+1ST_READ:17f55c	Capt. Squid Ink Risotto
+1ST_READ:17f578	Capt. Paella
+1ST_READ:17f594	Capt. Lamb Chop
+1ST_READ:17f5b0	Capt. Sole Meuniere
+1ST_READ:17f5cc	Capt. Fried Prawn
+1ST_READ:17f5e8	Capt. Tongue Stew
+1ST_READ:17f604	Capt. Spare Ribs
+1ST_READ:17f620	Gen. Cordon Bleu
+1ST_READ:17f63c	Gen. Eisbein
+1ST_READ:17f658	Gen. Truffle Pasta
+1ST_READ:17f674	Gen. Foie Gras
+1ST_READ:17f690	Marshal Filet Steak
+1ST_READ:17f6ac	Cadet Amazake
+1ST_READ:17f6c8	Cadet Oolong Cooler
+1ST_READ:17f6e4	Cadet Plum Sour
+1ST_READ:17f700	Cadet Kahlua Milk
+1ST_READ:17f71c	Cadet Cassis Soda
+1ST_READ:17f738	Cadet Pina Colada
+1ST_READ:17f754	Cadet Campari Soda
+1ST_READ:17f770	Cadet Cuba Libre
+1ST_READ:17f78c	Cadet Kir Royale
+1ST_READ:17f7a8	Cadet Gin and Tonic
+1ST_READ:17f7c4	Cadet Salty Dog
+1ST_READ:17f7e0	Cadet Red Eye
+1ST_READ:17f7fc	Cadet Moscow Mule
+1ST_READ:17f818	Cadet Draft Beer
+1ST_READ:17f834	Cadet Martini
+1ST_READ:17f850	Cadet Margarita
+1ST_READ:17f86c	Cadet Daiquiri
+1ST_READ:17f888	Cadet Bloody Mary
+1ST_READ:17f8a4	Cadet Shochu
+1ST_READ:17f8c0	Cadet Bacardi
+1ST_READ:17f8dc	Cadet Wine
+1ST_READ:17f8f8	Cadet Tom Collins
+1ST_READ:17f914	Cadet Manhattan
+1ST_READ:17f930	Cadet Gimlet
+1ST_READ:17f94c	Cadet Shaoxing Wine
+1ST_READ:17f968	Capt. Champagne
+1ST_READ:17f984	Capt. Laojiu
+1ST_READ:17f9a0	Capt. Denki Bran
+1ST_READ:17f9bc	Capt. Nikolaschka
+1ST_READ:17f9d8	Capt. Scotch
+1ST_READ:17f9f4	Capt. Ginjo
+1ST_READ:17fa10	Capt. Whiskey
+1ST_READ:17fa2c	Capt. Jozo

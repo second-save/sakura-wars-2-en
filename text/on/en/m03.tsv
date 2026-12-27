@@ -176,10 +176,10 @@ MYROOM:03059c	Connected to the network
 MYROOM:0305b8	To open dice
 MYROOM:0305cc	Connected.
 MYROOM:0305dc	Registering. Please wait.
-MYROOM:04d74c	KEEP
-MYROOM:0a2418	KEEP
-MYROOM:0a94f4	KEEP
-MYROOM:0b46b8	KEEP
+MYROOM:04d74c	-
+MYROOM:0a2418	-
+MYROOM:0a94f4	-
+MYROOM:0b46b8	-
 NET_MAP2:03ce58	Go Play
 NET_MAP2:03ce68	Great Bath
 NET_MAP2:03ce78	Bromide Swap
@@ -252,8 +252,8 @@ NET_MAP2:043c3c	Mahjong: 40 pt!
 NET_MAP2:043c50	Mahjong's a game where skill does the//talkin'. Prove you've got the real stuff://10 straight wins, 40 pt. Give it a shot.
 NET_MAP2:043cc4	Bust All 3!
 NET_MAP2:043cd4	This order's a tough one. To bust all 3 at//the same time you'll need 100,000 points//at the least. Think you're up to it?
-NET_MAP2:043d48	Make a Best Friend!
-NET_MAP2:043d5c	Best friends aren't made in a day, dear.//You can only swap cards once a day, and it//takes many, many swaps to get that far.
+NET_MAP2:043d48	Make a Best Pal!
+NET_MAP2:043d5c	Best pals aren't made in a day, my dear.//You can only swap cards once a day, and it//takes many, many swaps to get that far.
 NET_MAP2:043dd0	No Folding!
 NET_MAP2:043de4	Folding is a tactic too, of course. But to//stay in, fight on and win is rather fine.//Oh, and just one match won't do, mind.
 NET_MAP2:043e5c	10 Poker Matches!
@@ -271,5 +271,5 @@ NET_MAP2:044124	Winning every match of a game doesn't//really matter all that mu
 NET_MAP2:0441a0	Revolutionary Tycoon!
 NET_MAP2:0441b4	A real Tycoon isn't shaken by a mere//revolution, dear. I want one with the//nerve to start it himself and still win.
 NET_MAP2:04422c	Try Everything!
-NET_MAP2:044240	Revolution, 8-Cut, Jo-Killer, Sequence,//Card Swap, Fall: the basics of daifugo.//Do them all. This order's a real bargain.
+NET_MAP2:044240	Revolution, 8-Stop, Jo-Killer, Sequence,//Card Swap, Fall: the basics of daifugo.//Do them all. This order's a real bargain.
 NET_MAP2:0442bc	100 Telegrams!

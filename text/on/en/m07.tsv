@@ -1,0 +1,298 @@
+1ST_READ:183c14	revue costume
+1ST_READ:183c28	Machine gun to match Erica's
+1ST_READ:183c48	(*Do not point at people)
+1ST_READ:183c68	Model ship from Glycine
+1ST_READ:183c84	Same as Glycine's own
+1ST_READ:183c9c	earrings
+1ST_READ:183ca8	Coquelicot-made
+1ST_READ:183cbc	Meow-Meow cushion
+1ST_READ:183cd4	Same as Coquelicot's own
+1ST_READ:183cec	top hat
+1ST_READ:183cfc	Birthday drink with Lobelia:
+1ST_READ:183d18	empty bottle
+1ST_READ:183d24	Date outfit from Lobelia
+1ST_READ:183d40	Yukata sewn by Hanabi
+1ST_READ:183d54	Japanese tea set from Hanabi
+1ST_READ:183d74	Navy uniform from Ogami
+1ST_READ:183d8c	(replica)
+1ST_READ:183d9c	Ogami's own wood sword
+1ST_READ:183db4	Suit to match Kayama's
+1ST_READ:183dcc	Guitar to match Kayama's
+1ST_READ:183de4	Hat knitted by Kasumi
+1ST_READ:183dfc	Hat to match Yuri's
+1ST_READ:183e14	Only for the Shop's regulars:
+1ST_READ:183e34	rare poster (not sold)
+1ST_READ:183e4c	Music box from Mell
+1ST_READ:183e64	Chat Noir original
+1ST_READ:183e78	Made by Cie:
+1ST_READ:183e88	Cute tablecloth
+1ST_READ:183ea4	Mell and Cie's gift for
+1ST_READ:183ec4	Lily Day: lily bells
+1ST_READ:183ed8	From Sakura
+1ST_READ:183ee8	Valentine's Day gift
+1ST_READ:183f00	From Sumire
+1ST_READ:183f10	From Maria
+1ST_READ:183f20	From Kanna
+1ST_READ:183f30	From Iris
+1ST_READ:183f40	From Kohran
+1ST_READ:183f4c	From Orihime
+1ST_READ:183f58	From Leni
+1ST_READ:183f64	From Erica
+1ST_READ:183f74	From Glycine
+1ST_READ:183f88	From Coquelicot
+1ST_READ:183f98	From Lobelia
+1ST_READ:183fa8	From Hanabi
+1ST_READ:183fb4	By Tsubaki
+1ST_READ:183fc0	From Yuri
+1ST_READ:183fcc	From Kasumi
+1ST_READ:183fdc	From Mell
+1ST_READ:183fe8	From Cie
+1ST_READ:183ff4	From Kaede
+1ST_READ:184004	From Saki
+1ST_READ:184010	From Ayame
+1ST_READ:184020	You don't have any
+1ST_READ:184034	event items yet
+1ST_READ:18465c	Poker
+1ST_READ:184668	Mahjong
+1ST_READ:184670	Onsen Police
+1ST_READ:18467c	2P Hanafuda
+1ST_READ:184688	4P Hanafuda
+1ST_READ:184694	Daifugo
+1ST_READ:18469c	Kimono Poker
+1ST_READ:1846ac	Kimono Mj.
+1ST_READ:1846b8	Sp.Mahjong
+1ST_READ:1846c4	Bromide Exchange
+1ST_READ:1846ec	Talk Show
+1ST_READ:184704	Waiwai Park
+1ST_READ:184714	Guruguru Stadium
+1ST_READ:184728	Bari-Bari Tower
+1ST_READ:184738	Open Match
+1ST_READ:184744	Tournament
+1ST_READ:184750	Entrance
+1ST_READ:184758	Onsen Netland
+1ST_READ:18476c	Lobby
+1ST_READ:184774	Lockers
+1ST_READ:18477c	Event under way
+1ST_READ:18478c	World Map
+1ST_READ:18479c	Info Desk
+1ST_READ:1847a4	Moving
+1ST_READ:1847ac	Guruguru Onsen 2
+1ST_READ:1847bc	Sakura Wars Online: Teito
+1ST_READ:1847d8	Sakura Wars Online: Paris
+1ST_READ:18487c	Verifying
+1ST_READ:184884	Verified
+1ST_READ:18488c	Caution User
+1ST_READ:184898	Warned User
+1ST_READ:184954	Temp. password expired
+1ST_READ:185198	First login : 
+1ST_READ:1851a8	Handle change : 
+1ST_READ:1851b8	Last login : 
+1ST_READ:1851c8	Birthday: 
+1ST_READ:1851d4	Warning level[%d], mails sent[%d], 
+1ST_READ:185218	Sex[%d], product[%d], 
+1ST_READ:1853c4	Tournament lobby[%d] error
+1ST_READ:1853e0	: tournaments overlap
+1ST_READ:1853f8	: shared by tourneys
+1ST_READ:18540c	: event type
+1ST_READ:185418	: game type
+1ST_READ:185428	: matching type
+1ST_READ:1854e0	Delete
+1ST_READ:1854f0	Under way
+1ST_READ:1854f8	Planned
+1ST_READ:185500	Error
+1ST_READ:185508	Sun
+1ST_READ:18550c	Mon
+1ST_READ:185514	Wed
+1ST_READ:185518	Thu
+1ST_READ:18551c	Fri
+1ST_READ:185520	Sat
+1ST_READ:187d14	Texture not sent
+1ST_READ:187d28	VRAM full
+1ST_READ:1883dc	Bad heroine ID
+1ST_READ:1883ec	Bad trust value
+1ST_READ:188408	Bad number
+1ST_READ:188514	No string
+1ST_READ:1885d4	Materials
+1ST_READ:1885e0	Run script
+1ST_READ:1885f0	Paris
+1ST_READ:1885f8	Teito
+1ST_READ:189734	ADV save data is from another version
+1ST_READ:189760	Swap some cards!
+1ST_READ:18a7a4	Why not take your time and chat with your//friends? 10 hours in a chat room somewhere//and you'll know each other well.
+1ST_READ:18b248	Out of range access: %s%d
+1ST_READ:18b98c	Operators only
+1ST_READ:18b99c	Normal
+1ST_READ:18bb80	Same version
+1ST_READ:18bb90	Same floor
+1ST_READ:18bb98	Same class
+1ST_READ:18bbac	Can't close
+1ST_READ:18bbbc	Can close
+1ST_READ:18c4ac	Watcher
+1ST_READ:18d38c	DOTCOMM_ID not found
+1ST_READ:193d14	Face
+1ST_READ:193d1c	Content face
+1ST_READ:193d30	-
+1ST_READ:193d34	-
+1ST_READ:193d38	-
+1ST_READ:193d3c	-
+1ST_READ:193d40	-
+1ST_READ:193d44	-
+1ST_READ:195530	-
+1ST_READ:1955a8	SCRIPT:module not created
+1ST_READ:1955d4	No module with that ID
+1ST_READ:1955ec	Area out of range
+1ST_READ:195770	Kinematron not on
+1ST_READ:195878	Bad color:%d
+1ST_READ:1958e4	Face window not loaded
+1ST_READ:1959b0	Poly board already shown
+1ST_READ:1959cc	No poly board shown
+1ST_READ:195a78	Bad fade time
+1ST_READ:195b74	Bad string
+1ST_READ:196010	Bad plane number
+1ST_READ:196234	Normal LIPS
+1ST_READ:196248	Time up
+1ST_READ:196280	Timing LIPS
+1ST_READ:1962c0	Analog LIPS
+1ST_READ:1962d4	Strongest
+1ST_READ:1962dc	Strong
+1ST_READ:1962e4	Medium
+1ST_READ:1962ec	Weak
+1ST_READ:1962f4	Weakest
+1ST_READ:1962fc	Top: time up
+1ST_READ:19630c	Strong:time up
+1ST_READ:19631c	Medium:time up
+1ST_READ:19632c	Weak: time up
+1ST_READ:19633c	Lowest: time up
+1ST_READ:196378	Select
+1ST_READ:197360	Render texture failed
+1ST_READ:197378	Wipe number error
+1ST_READ:19738c	Wipe not ready
+1ST_READ:19739c	Memory full
+1ST_READ:1975dc	Can't read MLT file
+1ST_READ:231024	Content face win.
+1ST_READ:231058	LIPS string is too long
+1ST_READ:231368	Too many planes
+1ST_READ:231378	Too many faces
+1ST_READ:2313b4	Trust: bad chara ID
+1ST_READ:2313d8	Bad date pickup no.
+1ST_READ:2313ec	textset: bad number
+1ST_READ:231408	NC face not switched
+1ST_READ:23141c	Bad message label
+1ST_READ:231434	Face not loaded
+1ST_READ:231460	LIPS time out of range
+1ST_READ:231480	Label %d not found
+1ST_READ:2314ac	MLT no. error
+1ST_READ:231504	Bad part number
+1ST_READ:231514	GC returned NULL
+1ST_READ:231540	Bad bromide number
+1ST_READ:231554	Info desk failed
+1ST_READ:232048	Bad category no.
+1ST_READ:23205c	Goods category error
+1ST_READ:232074	Item no. out of range
+1ST_READ:232088	Bad event item number
+1ST_READ:2562f0	-
+1ST_READ:2656dc	-
+1ST_READ:27c034	-
+1ST_READ:286200	-
+BEFOREGAME:000280.0	Don't attach profile
+BEFOREGAME:000280.1	Attach profile
+BEFOREGAME:000280.2	Don't attach message
+BEFOREGAME:000280.3	Attach message
+BEFOREGAME:000280.4	Don't attach record
+BEFOREGAME:000280.5	Attach record
+BEFOREGAME:000280.6	Don't attach mail address
+BEFOREGAME:000280.7	Attach mail address
+BEFOREGAME:0013e0.0	Koi-Koi [Basic]
+BEFOREGAME:0013e0.1	Koi-Koi [Fast]
+BEFOREGAME:0013e0.2	Koi-Koi [Expert]
+BEFOREGAME:0013e0.3	Koi-Koi [Free]
+BEFOREGAME:001520.0	Daifugo [Basic]
+BEFOREGAME:001520.1	Daifugo [Easy]
+BEFOREGAME:001520.2	Daifugo [Local]
+BEFOREGAME:001520.3	Daifugo [Free]
+BEFOREGAME:001660.0	Poker [Basic]
+BEFOREGAME:001660.1	Poker [Expert]
+BEFOREGAME:001660.2	Poker [Full Rules]
+BEFOREGAME:001660.3	Poker [Original]
+BEFOREGAME:001660.4	Poker [Free]
+BEFOREGAME:0017c0.0	Mahjong [Normal]
+BEFOREGAME:0017c0.1	Mahjong [Jackpot]
+BEFOREGAME:0017c0.2	Mahjong [Expert]
+BEFOREGAME:0017c0.3	Mahjong [Free]
+BEFOREGAME:001900.0	Special Mahjong [Normal]
+BEFOREGAME:001900.1	Special Mahjong [Jackpot]
+BEFOREGAME:001900.2	Special Mahjong [Free]
+BEFOREGAME:001c60.0	None
+BEFOREGAME:001c60.1	5 sec.
+BEFOREGAME:001c60.2	15 sec.
+BEFOREGAME:001c60.3	30 sec.
+BEFOREGAME:001c60.4	45 sec.
+D_WINDOW:0001c0.0	My name is Nakano
+D_WINDOW:0007a0.0	My name is Nakano
+D_WINDOW:0009a0.0	System dialog, small
+D_WINDOW:000f60.0	System dialog, wide
+D_WINDOW:001520.0	System dialog, medium
+D_WINDOW:001ae0.0	System dialog, large
+D_WINDOW:0020a0.0	Error dialog, small
+D_WINDOW:002660.0	Error dialog, wide
+D_WINDOW:002c20.0	Error dialog, medium
+D_WINDOW:0031e0.0	Error dialog, large
+D_WINDOW:0036e0.0	Mmgh-gulp! Welcome here!
+D_WINDOW:003b20.0	Normal dialog, small
+D_WINDOW:0040e0.0	Normal dialog, wide
+D_WINDOW:0046a0.0	Normal dialog, medium
+D_WINDOW:004c60.0	Normal dialog, large
+D_WINDOW:005100.0	00001422010171%s asks you to|swap cards. Accept?
+D_WINDOW:005100.1	00101111010161Already left the room.
+D_WINDOW:005100.2	00201111010161You can swap cards with the|same person once a day.
+D_WINDOW:005100.3	00301111010161You already have 100 cards,|so you can't swap cards.
+D_WINDOW:005100.4	00401011040161Waiting for an answer.|Please wait a moment.
+D_WINDOW:005100.5	00501111010161Already left the room.
+D_WINDOW:005100.6	00601111010161There was no answer.
+D_WINDOW:005100.7	00701111010161You swapped cards|with %s.
+D_WINDOW:005100.8	00801111010161Swapped with %s.|Please edit your Card File.
+D_WINDOW:005100.9	00901111010161%s is not able|to swap cards now.
+D_WINDOW:005100.10	01001111010161%s is swapping|cards with someone else.
+D_WINDOW:005100.11	01101111010161The Card File of %s|is full. No cards were swapped.
+D_WINDOW:005100.12	01201111010161There was no answer.
+D_WINDOW:005100.13	01301111010161Your card swap was refused.
+D_WINDOW:005100.14	01401111010161The card swap was canceled.
+D_WINDOW:005100.15	01501111010111%s asked to swap cards, but|you can't hold any more: you refused.
+D_WINDOW:005100.16	01601111010111No input: card swap with|%s refused.
+D_WINDOW:005100.17	01701111010111You swapped cards|with %s.
+D_WINDOW:005100.18	01801111010111Swapped with %s.|Please edit your Card File.
+D_WINDOW:005100.19	01901111010111You refused the card swap.
+D_WINDOW:005100.20	02001111010111The card swap was canceled.
+D_WINDOW:005100.21	02101100000000Your card has no message set
+D_WINDOW:005100.22	02201100000000No mail address has been set.
+D_WINDOW:005100.26	02601422010131%s wants to come|in. Is that OK?
+D_WINDOW:005100.27	02701111010141No input: you didn't|let in %s.
+D_WINDOW:005100.28	02801111010141The room is full: you|didn't let in %s.
+D_WINDOW:005100.29	02901111010141You let in|%s.
+D_WINDOW:005100.30	03001111010141The game has begun: you|didn't let in %s.
+D_WINDOW:005100.31	03101111000141%s|stopped knocking.
+D_WINDOW:005100.32	03201111010141You didn't let in|%s.
+D_WINDOW:005100.33	03301211010131%s wants to come|in. Waiting for the leader.
+D_WINDOW:005100.36	03600312000070You will leave the room.|Is that OK?
+D_WINDOW:005100.37	03700111002300|The rules were changed.
+D_WINDOW:005100.38	03800111000070In random matching you|can't take back your OK.
+D_WINDOW:005100.39	03900111000070In random matching you|can't swap cards.
+D_WINDOW:005100.40	04004111005380The game isn't starting.|You will go back|to the lobby.
+D_WINDOW:005100.41	04104111005380Time is up. You will go|back to the lobby.
+D_WINDOW:005100.42	04204111005380A communication error|occurred. You will go|back to the lobby.
+D_WINDOW:005100.43	04304111000370The point data|is not correct.|Points will not be|recorded this time.
+D_WINDOW:005100.51	05101000000161Knocking.|Please wait a moment.
+D_WINDOW:005100.52	05201111000161The room broke up, so|you stopped knocking.
+D_WINDOW:005100.53	05301111000161The room is full, so|you stopped knocking.
+D_WINDOW:005100.54	05401111000161The game has begun, so|you stopped knocking.
+D_WINDOW:005100.55	05501111000161There was no answer from the room.
+D_WINDOW:005100.56	05601111000161The leader was cut off, so|you couldn't enter.
+D_WINDOW:005100.57	05701111000161The leader left the room, so|you couldn't enter.
+D_WINDOW:005100.58	05801111000161You were not let in.
+D_WINDOW:005100.61	06101000000061|Entering the room.
+D_WINDOW:005100.62	06201111000051You couldn't enter the room.
+D_WINDOW:005100.63	06301111000061Rooms for another product only.
+D_WINDOW:005100.64	06400111000060The game has begun, so|you couldn't enter.
+D_WINDOW:005100.65	06501111000061These rooms are for staff only.
+D_WINDOW:005100.66	06600111000061These rooms have a point|limit. You need|%s - %s|points to enter.
+D_WINDOW:005100.67	06700111000060This room is for staff only.|You can't enter.

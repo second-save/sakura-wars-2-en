@@ -50,24 +50,24 @@ NET_MAP2:046c30	Cute Chest
 NET_MAP2:046cc4	Noble Bed
 NET_MAP2:046d3c	Leni Bed
 NET_MAP2:04765c	Info desk task error
-NET_MAP2:04768c	I'll find the room that suits you just right. Don't be shy, tell me what you want!
-NET_MAP2:0476e0	We've got sooo many rooms! I'll find you one that's just perfect!
-NET_MAP2:047730	Tell me what you would like, and I will find a room that suits you.
+NET_MAP2:04768c	I'll find the room that     suits you just right. Don't be shy, just ask me!
+NET_MAP2:0476e0	We've got sooo many rooms!  I'll find you one that's    just perfect!
+NET_MAP2:047730	Tell me what you would like,and I will find a room that suits you.
 NET_MAP2:047780	We have all kinds of rooms.|Tell me what you want|and I'll show you the way.
-NET_MAP2:0477d0	We've got all sorts of rooms! I'll find the one that fits you best!
+NET_MAP2:0477d0	We've got all sorts of      rooms! I'll find the one    that fits you best!
 NET_MAP2:04781c	I, Tarebou, shall choose|a room that suits you,|if you please!
-NET_MAP2:047868	Looking for a room yourself? Got one in mind already, I wonder?
+NET_MAP2:047868	Looking for a room yourself?Got one in mind already, I  wonder?
 NET_MAP2:0478b0	Oh? You're gonna look|for a room all by yourself?
 NET_MAP2:0478e8	Would you like to look|for a room yourself?
 NET_MAP2:04791c	Will you be looking|for a room yourself?
 NET_MAP2:047948	Looking for a room yourself?
 NET_MAP2:047964	You will look yourself?|Then look properly,|if you please!
-NET_MAP2:0479b4	Why not enter a tournament? Place high and you get a trophy and prize money!
+NET_MAP2:0479b4	Why not enter a tournament? Place high and you get a    trophy and prize money!
 NET_MAP2:047a04	Do well in a tournament and|you get a trophy! You can|show it off to your friends!
 NET_MAP2:047a58	If you place in a tournament|you are awarded prize money|and a trophy.
-NET_MAP2:047aa8	Serious tournament play is nice too. Please place high and take a trophy home.
+NET_MAP2:047aa8	Serious tournament play is  nice too. Please place high and take a trophy home.
 NET_MAP2:047af8	How about a tournament?|Place high and they say|you get a trophy!
-NET_MAP2:047b48	Entering a tournament? Most|commendable! Aim for a prize|and work hard, if you please!
+NET_MAP2:047b48	Entering a tournament? Most|commendable! Aim for a prize|and strive, if you please!
 NET_MAP2:047ba0	Oh my!|Going home already?
 NET_MAP2:047bd8	Awww!|You're going home alreadyyy?
 NET_MAP2:047c10	Leaving already?
@@ -139,17 +139,17 @@ NET_MAP2:073234	Full Rules
 NET_MAP2:073240	Original
 NET_MAP2:07324c	Normal
 NET_MAP2:073258	Jackpot
-NET_MAP2:0900a4	KEEP
+NET_MAP2:0900a4	-
 NET_MAP2:0dfa7c	Please wait a moment
 NET_MAP2:0dfa93	Random matching
-PCMDATA:0e1099	KEEP
-PCMDATA:6d3189	KEEP
-PCMDATA:751eb8	KEEP
-1ST_READ:071f4c	KEEP
-1ST_READ:0a7936	KEEP
-1ST_READ:0b8126	KEEP
-1ST_READ:1268e8	KEEP
-1ST_READ:137df0	KEEP
+PCMDATA:0e1099	-
+PCMDATA:6d3189	-
+PCMDATA:751eb8	-
+1ST_READ:071f4c	-
+1ST_READ:0a7936	-
+1ST_READ:0b8126	-
+1ST_READ:1268e8	-
+1ST_READ:137df0	-
 1ST_READ:15f4ec	0000[Text]
 1ST_READ:15f8fc	Mr. Trial
 1ST_READ:15f964	Cut off by timer
@@ -271,7 +271,7 @@ PCMDATA:751eb8	KEEP
 1ST_READ:160990	ID not allowed
 1ST_READ:1609a0	Not in DB
 1ST_READ:1609ac	Billing expired
-1ST_READ:1609c0	Billing not bought
+1ST_READ:1609c0	Billing not paid
 1ST_READ:1609d0	Warning level too high
 1ST_READ:1609e8	Wrong password
 1ST_READ:1609fc	Cut off by server
