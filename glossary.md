@@ -330,8 +330,8 @@
 French names keep their accents (the game font has é è ê ë à â ç ô î ï û ù É À Ç Î).
 | JP | EN | Notes |
 |---|---|---|
-| エリカ・フォンティーヌ | Erica Fontaine | she; novice nun, dancer Blue Eye; sunny, clumsy, non sequiturs, very polite, "Mr. Ogami" never: plain "Ogami" |
-| グリシーヌ・ブルーメール | Glycine Bleumer | she; Norman noble, duchess's pride; knightly, formal, imperious ("I shall", "you will"); 貴公 = "you"; "Captain" (隊長) |
+| エリカ・フォンティーヌ | Erica Fontaine | she; novice nun, dances under her own name; sunny, clumsy, non sequiturs, very polite, "Mr. Ogami" never: plain "Ogami" |
+| グリシーヌ・ブルーメール | Glycine Bleumer | she; on stage Blue Eye; Norman noble, duchess's pride; knightly, formal, imperious ("I shall", "you will"); 貴公 = "you"; "Captain" (隊長) |
 | コクリコ | Coquelicot | she, child (about 11), circus magician; says ボク: brisk, streetwise kid; イチロー = "Ichiro" |
 | ロベリア・カルリーニ | Lobelia Carlini | she; thief, sentence of 1000 years; sarcastic, rough, low voice; アンタ/隊長さん = "Captain" with a sneer |
 | 北大路花火 | Hanabi Kitaoji | she; Japanese baron's daughter raised in France, in mourning black; soft, old-fashioned, 「ぽっ」 = "*blush*" |
@@ -382,13 +382,13 @@ French names keep their accents (the game font has é è ê ë à â ç ô î ï
 | 総司令 / 副隊長 | Supreme Commander / vice captain | |
 | テアトル・シャノワール / シャノワール | Théâtre Chat Noir / the Chat Noir | the theater front, black cat motif |
 | モギリ | ticket taker | as in 1 and 2 |
-| 光武Ｆ / 光武Ｆ２ | Kobu-F / Kobu-F2 | |
+| 光武Ｆ / 光武Ｆ２ | Koubu-F / Koubu-F2 | |
 | 蒸気演算機 | steam computer | as in 1 |
 | エクレール / エクレール・フォルト | Éclair / Éclair Forte | launch train |
 | リボルバーカノン | Revolver Cannon | |
 | 霊力計測器 | spirit power gauge | |
 | 携帯キネマトロン | portable Kinematron | |
-| ブルーアイ / サフィール / タタミゼ・ジュンヌ | Blue Eye / Saphir / Tatamisée Jeune | stage names of Erica / Lobelia / Hanabi |
+| ブルーアイ / サフィール / タタミゼ・ジュンヌ | Blue Eye / Saphir / Tatamisée Jeune | stage names of Glycine / Lobelia / Hanabi; ブルーアイさま = Lady Blue Eye |
 | 赤い少女の涙 | Tears of the Red Maiden | ruby |
 | ブロマイド | bromide | as in 2 |
 | 欧州博覧会 | the European Exposition | |
@@ -402,3 +402,17 @@ French names keep their accents (the game font has é è ê ë à â ç ô î ï
 | 巴里は燃えているか | "Is Paris Burning?" | subtitle of the game |
 | モザ・リナ | the Mosa Lina | |
 | 行動値 / 必殺攻撃 / ため / 防御 / 回復 | Action / Special Attack / Charge / Defend / Heal | ARMS battle system |
+| マジカルエンジェル・コクリコ | Magical Angel Coquelicot | stage act |
+| ドニクール | Donicourt | the Ringmaster's name |
+| 秘書室 / 貴賓室 / 道具室 / 作戦指令室 | Secretary's Office / VIP Room / Prop Room / Command Room | rooms of the Chat Noir |
+| 体が勝手にシャワー室に…… | "My body's moving on its own..." | running joke |
+| 「海」 | "The Sea" | Glycine's number |
+| 不思議の国ニッポン | "Nippon, Land of Wonders" | radio segment; it says Nippon for 日本 too; sign-off "The mystery only deepens." |
+| スクープあるとこどこでも行きます | "Wherever there's a scoop, I'll be there!!" | Paul's catchphrase |
+| それではみなさんごきげんよう | "Good day to you all." | Lucrezia's sign-off |
+| 巴里っ子チェック / 名所旅行 | "Parisian Check" / "Famous Sights" | radio segments |
+| ヤマトナデシコ | Yamato Nadeshiko | |
+| ルーブル百貨店 | the Louvre Department Store | |
+| 欧州都市防衛計画 | the European Cities Defense Plan | |
+| ウッサッサ | "Har-har-hare!" | Ciseaux's laugh |
+| 格納庫 / 倉庫 / 市場 | Hangar / Storeroom / the market | |
