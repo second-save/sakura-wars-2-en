@@ -1,0 +1,111 @@
+TU10400:3	It's the same as your first @c2bet@c0: you can put down five chips or more!
+TU10400:4	Choose how many chips to @c2bet@c0, then press the A Button, pleeease!
+TU10401:1	It's the same as the first @c2bet@c0 for the player who was dealt cards second, too...
+TU10401:2	They can @c2raise@c0 (bet even more) or @c2call@c0 (play for the bet as it is)!
+TU10401:3	When you want to @c2raise@c0, choose the @c2Raise mark@c0 and confirm!
+TU10401:4	Here too, you can @c2raise@c0 from five chips up!
+TU10401:5	Choose how many chips to @c2raise@c0, then press the A Button, pleeease!
+TU10402:1	When you want to @c2call@c0, choose the @c2Call mark@c0 and confirm!
+TU10402:2	When you @c2call@c0, you match your opponent's bet and the game goes on!
+TU10403:2	If they @c2call@c0, the game goes on!
+TU10403:3	And then it's finally time to show your cards and see who wins!
+TU10404:1	And that's all about "Betting Chips 2"!
+TU10500:1	Now both players show their cards, and we find out who the winner is!
+TU10500:2	If your hand is stronger than your opponent's hand, you win!
+TU10500:3	And when you win, you get all the chips your opponent bet!
+TU10500:4	For example... let's say you have a @c2flush@c0, and your opponent has @c2one pair@c0...
+TU10500:5	Your hand is stronger than your opponent's, so you're the winner!
+TU10501:1	But if your hand is weaker than your opponent's, then you looose.
+TU10501:2	And all the chips you bet get taken away!
+TU10501:3	For example, if you have a @c2straight@c0 and your opponent has a @c2full house@c0...
+TU10501:4	Your hand is weaker than your opponent's, so your opponent wins!
+TU10502:1	Now, what happens when you both have the same hand?
+TU10502:2	In that case, the one with the higher number wins!
+TU10502:3	By the way, the @c2ace@c0 is the strongest number, and the@c2 2@c0 is the weakest one!
+TU10503:1	And what if you both have the same hand and the same number too?
+TU10503:2	In that case, the suit of the cards decides who wins!
+TU10503:3	From strongest to weakest, they go @c2spades@c0, @c2hearts@c0, @c2diamonds@c0, @c2clubs@c0!
+TU10504:1	And that's how one whole game goes! Did you get all thaaat?
+TU10504:2	And that's all about "Winning and Losing"!
+TU10600:1	If you don't think you can win with the cards you've been dealt, you can @c2drop@c0!
+TU10600:2	When you @c2drop@c0 (fold), you quit the game partway through!
+TU10600:3	When you want to @c2drop@c0, choose the @c2Drop mark@c0 and confirm, pleeease!
+TU10600:4	Then you're out, and that game is ooover.
+TU10600:5	But your opponent takes all the chips you've bet, so do be careful, okaaay?
+TU10601:1	And that's all about "Dropping"!
+TU10700:1	Now I'll introduce you to all the different poker hands!
+TU10700:2	We'll go from the weakest on up! By the way, no two of them are worth the saaame.
+TU10700:3	First up is @c2"no pair"@c0. Some people call it a pig!
+TU10700:4	It's not really a hand, but every now and then, it's fun to bluff and go for it!
+TU10700:5	Buuut if they don't fall for it, you lose all the chips you bet, so do be careful!
+TU10701:1	Next is @c2"one pair"@c0! It's the weakest hand of them all.
+TU10701:2	You have it when two of your five cards have the same number!
+TU10701:3	If you've got it in your first cards, a real pro goes for @c2two pair@c0 or @c2three of a kind@c0!
+TU10702:1	Next up is @c2"two pair"@c0! It's a very basic hand!
+TU10702:2	You have it when your five cards have two sets of two cards with the same number!
+TU10702:3	If you've got it in your first cards, I think you should go for a @c2full house@c0!
+TU10703:1	Next is @c2"three of a kind"@c0. It's one of the easier ones to get!
+TU10703:2	You have it when three of your five cards have the same number!
+TU10703:3	And from @c2three of a kind@c0, you can go for a @c2full house@c0 or @c2four of a kind@c0!!
+TU10704:1	Next up is the @c2"straight"@c0! It's a hand that's straight and honest!
+TU10704:2	The suits of your five cards can be all mixed up, as long as the numbers run in order!
+TU10704:3	If you're dealt cards with numbers in a row, go for it!
+TU10705:1	Next is the @c2"flush"@c0! It's sooo pretty and glamorous!
+TU10705:2	The numbers of your five cards can be all mixed up, as long as the suit is the same!
+TU10705:3	Hearts and diamonds are both red, but they don't count as the same, so be careful, okaaay?
+TU10706:1	Next up is the @c2"full house"@c0! It ranks pretty high, but it's not that hard to make!
+TU10706:2	Three of your five cards have the same number, and so do the other two!
+TU10706:3	It's easy to turn @c2two pair@c0 into a @c2full house@c0, so go for it right away!
+TU10707:1	Next is @c2"four of a kind"@c0!
+TU10707:2	You have it when four of your five cards have the same number!
+TU10707:3	If you get @c2three of a kind@c0, go for @c2four of a kind@c0! Then you've as good as won!!
+TU10708:1	And now, at last, it's time for the really high hands, the ones people call mythical!
+TU10708:2	First up is @c2"five of a kind"@c0!! But there are only four of each number! How can that be?
+TU10708:3	It's when you have four cards with the same number, plus the @c2wild card@c0!
+TU10708:4	If you've already got @c2four of a kind@c0, your chances aren't zero!
+TU10709:1	Next iiis... the @c2"straight flush"@c0!!
+TU10709:2	All five of your cards are the same suit @c2(a flush)@c0...
+TU10709:3	and on top of that, the numbers run in order @c2(a straight)@c0!
+TU10709:4	When you get this hand, you should shout it out loud, just like a special attack!!
+TU10710:1	And last of all, the very best hand there is, the @c2"royal straight flush"@c0!!
+TU10710:2	All five of your cards are the same suit...
+TU10710:3	and on top of that, the numbers are@c2 10@c0, @c2J@c0, @c2Q@c0, @c2K@c0 and @c2A@c0!
+TU10710:4	Tee hee hee... You know, I actually got it once!
+TU10711:1	And that's all about "Types of Hands"!
+TU10800:1	Usually, you play ten hands, until one side loses all of their chips...
+TU10800:2	or whoever has more chips left at the end is the winner!
+TU10801:1	But the rules say that a tie counts as a loss, so do be careful, okaaay?
+TU10801:2	And there are some places where these winning conditions don't apply!
+TU10801:3	And that's all about "How to Win"!
+TU10900:1	Okaaay! Now go and have fun playing pokerrr!
+TU20000:1	Very well, allow me to explain blackjack to you.
+TU20000:2	In blackjack, you hold two or more cards, and the closer their total is to 21, the stronger you are...
+TU20000:3	But if you go over 21, you lose, no matter what. It is a simple game, but a deep one.
+TU20000:4	Please choose the topic you would like to hear about from the list and press the A Button.
+TU20100:1	This concludes the explanation of blackjack.
+TU20101:1	This concludes the explanation of these rules.
+TU20200:1	Blackjack is played by four people, including the dealer.
+TU20200:2	The dealer acts as the bank, so to speak: dealing the cards and paying out the chips.
+TU20200:3	The other two play on the same terms as the player. This time, Cie and I will join you.
+TU20200:4	Pleased to play with yooou!
+TU20200:5	First of all, we decide the order in which the cards are dealt.
+TU20200:6	Please choose one of the three cards and press the A Button to confirm.
+TU20200:7	The higher the number of your card, the earlier your turn will be.
+TU20200:8	The ace is the highest, and the 2 is the lowest.
+TU20201:1	Now the order of dealing has been decided.
+TU20201:2	The cards will be dealt to you first, Ogami, then to me, and lastly to Cie.
+TU20201:3	The later your turn, the more the cards already dealt affect you, and the flow of the game changes.
+TU20201:4	This concludes the explanation of "Deciding the Order."
+TU20300:1	Beginning with the first player, each player in turn makes a @c2bet@c0 (stakes chips).
+TU20300:2	To @c2bet@c0, choose the @c2Bet mark@c0 and confirm.
+TU20300:3	You can @c2bet@c0 from ten chips up.
+TU20300:4	Once you have decided how many chips to @c2bet@c0, press the A Button to confirm.
+TU20301:1	This concludes the explanation of "Betting Chips."
+TU20400:1	Two cards each are dealt to the 1st, 2nd and 3rd players, and then to the dealer.
+TU20400:2	Both cards are open cards, placed so that the others can see them.
+TU20400:3	The cards after that are dealt open, too. Only the dealer's first card stays face down on the table.
+TU20400:4	Once everyone has been dealt two cards, the game begins.
+TU20400:5	Look at your cards and add up their numbers to find the strength of your hand.
+TU20400:6	For example, these cards are@c2 6@c0 and@c2 7@c0, so the total is@c2 13@c0.
+TU20401:1	@c2Face cards (J, Q, K)@c0 are counted as@c2 10@c0.
+TU20401:2	For example, these cards are @c2Q@c0 and@c2 8@c0, so the total is@c2 18@c0.

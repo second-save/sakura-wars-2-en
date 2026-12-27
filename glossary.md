@@ -367,7 +367,7 @@ French names keep their accents (the game font has é è ê ë à â ç ô î ï
 | シゾー | Ciseaux | he; rabbit with scissors; ～ピョン = "hop!", "hippity" |
 | ピトン | Python | she; snake woman; "Eeh hee hee!" |
 | マスク・ド・コルボー / コルボー | Masque de Corbeau / Corbeau | he; crow, theatrical, 我が君 = "my lady" |
-| ナーデル | Nadel | scorpion; camp, vain artist of needles |
+| ナーデル | Nadel | she (バカ女); scorpion; vain artist of needles, mocking |
 | 獅子男レオン / レオン | Léon | he; lion marquis, courtly |
 | カルマール / カルマール公爵 | Calmare / Duke Calmare | he; squid, 「ふぉふぉふぉ」= "Ho ho ho..." |
 | サリュ | Salut | he, boyish, "messenger of the ancient will" |
@@ -432,3 +432,8 @@ French names keep their accents (the game font has é è ê ë à â ç ô î ï
 | 超冷気発生機「ボナパルト」 | super chill generator "Bonaparte" | |
 | 完全無欠の花婿 | "flawless bridegroom" | |
 | 解除装置 | release device | |
+| 所長 / 所長室 / N号牢獄 | the Warden / the Warden's Office / Cell Block N | Santé Prison |
+| バカだからか？ | "Is it 'cause you're stupid?" | Lobelia's catchphrase |
+| レイモン邸 / 軍事博物館 | the Raymond residence / the Army Museum | |
+| ここで二人で暮らしましょう……この扉が開くまで | "Let's live here, just the two of us... until the day this door opens..." | Erica, repeated |
+| 減刑 | years off (your) sentence | |

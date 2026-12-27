@@ -1,0 +1,128 @@
+IN20000:4	Please choose one of the three cards.
+IN20001:1	Your opponents in round two are...
+IN20001:2	Cie and Lady Glycine.
+IN20002:1	Your opponents in round three are...
+IN20002:2	Myself, Mell, and Hanabi.
+IN20003:1	Your opponents in the final round are...
+IN20003:2	Lobelia and the owner.
+IN20004:1	Congratulations!! You have beaten all eight of them.
+IN20005:1	Congratulations!! You have beaten all sixteen of them.
+WAR4000:1	Welcome. This is the Prize Exchange.
+WAR4000:2	Here you can trade your chips for items.
+WAR4010:1	Are you leaving? Thank you for your custom.
+WAR4020:1	Okaaay, here you go! Which prize would you like?
+WAR5000:1	Me? Okey-dokey!
+WAR5000:2	How many chips are you going to give me?
+WAR5001:1	Me...? Very well.
+WAR5001:2	How many chips will you entrust to me?
+WAR5002:1	With me? Yay, let's play, let's play!
+WAR5002:2	I won't waste any. So, how many chips do I get?
+WAR5003:1	Me? I'm pretty particular about my gambling, you know.
+WAR5003:2	Hey, give a girl some chips, pretty please? I'll go and win you a nice big pile!
+WAR5004:1	Me...? Very well.
+WAR5004:2	I shall try my very hardest, so please wish me luck. *blush*
+WAR5010:1	Okay, I'm off! You can expect great things!
+WAR5011:1	Then I am off. Enjoy yourself as well.
+WAR5012:1	Okay, I'm off to play! And don't you go wasting any, either, Ichiro!
+WAR5013:1	See you later. I'll come back loaded.
+WAR5014:1	Well then... I shall be on my way. I will try to do the best that I can.
+WAR5020:1	Look, look, I won all of this!! Aren't I amazing!
+WAR5020:3	I lost... Um... I'm so sorry...
+WAR5020:5	Well, I'm going to take a little rest here. Please invite me again!
+WAR5021:1	Well, I have never known defeat in a contest. This is only the natural result!
+WAR5021:3	Forgive me... I have lost. And those were chips you had entrusted to me...
+WAR5021:5	...Forgive me, but I shall take a rest here. Call me if you have need of me.
+WAR5022:1	Hey, look, Ichiro! Look how many chips I've got now! Pretty great, huh!!
+WAR5022:3	Sorry, Ichiro... I wasted them all...
+WAR5022:5	I'm all tired out, so I'll take a rest here. See you, Ichiro.
+WAR5023:1	Well, for me, winning this much is a snap.
+WAR5023:3	Lucky you, Captain. Anybody but me would've lost you a whole lot more.
+WAR5023:5	I'll be right here with a glass of wine. If anything comes up, come and get me.
+WAR5024:1	U-Um... I have been given so very many chips. Whatever shall I do...? *blush*
+WAR5024:3	I am so very sorry... I have lost your chips, Ogami...
+WAR5024:5	Um... I am a little tired, so please allow me to rest here... If you will excuse me...
+WAR_BJ:1	I am very sorry. You do not seem to have enough chips to enter.
+WAR_BJ1:1	Welcome to the Blackjack Corner!!
+WAR_BJ1:2	Here you will play a knockout tournament of ten-hand matches against eight people, in four pairs.
+WAR_BJ1:3	Beat them all... and a reward awaits you!! Good luck!
+WAR_BJ2:2	This time you can choose any of sixteen opponents for free play, in matches of ten hands.
+WAR_BJ2:3	Beat them all... and another reward awaits you!! Good luck!
+WAR_BJ3:2	Here you can choose the opponents you like and play blackjack.
+WAR_BJ3:3	The aim is to win more chips, so it does not matter who wins or loses. Please enjoy yourself!
+WAR_CHRB:1	Please choose two opponents.
+WAR_CHRP:1	Please choose your opponennnt!
+WAR_EX2:1	Thank you very much. We look forward to your next visit.
+WAR_EXIT:1	Ogami, aren't you forgetting the person who came with you?
+WAR_EXIT:2	I'm sure she's waiting in the salon, so please go back for her, okaaay?
+WAR_GIFT:1	I am very sorry. You may not enter here yet.
+WAR_GIFT:2	Please wait a little longer.
+WAR_IN1:1	Welcome! Welcome to our casino!!
+WAR_IN1:2	In our casino, we're holding knockout tournaments of poker or blackjaaack!
+WAR_IN1:3	A wonderful reward awaits you if you beat all eight opponents.
+WAR_IN1:4	Now, please take your time and enjoy yourself.
+WAR_IN2:2	In our casino, we're offering free play at poker or blackjaaack!
+WAR_IN2:3	You can play any of sixteen opponents. Beat them all, and a lovely reward awaits you.
+WAR_IN2:4	You don't have to beat all sixteen in one visit! Just write in your diary at home, go to sleep...
+WAR_IN2:5	And next time you can pick up right where you left off! So don't forget your diary, okaaay?
+WAR_IN3:2	Here are the chips we were keeping for you from last time. Pleeease take them!
+WAR_IN32:2	In our casino, you start with 200 chips, and you can play four kinds of games!
+WAR_IN32:3	The chips you win can be traded for splendid prizes at the Prize Exchange.
+WAR_IN32:4	If you end up with over 200 chips, we'll keep them, and next time you can start with all of theeem!
+WAR_IN32:5	When you do, please be sure to write about your day at the casino in your diary at home.
+WAR_IN32:6	Now, take your time and have lots of fuuun!
+WAR_POK:1	I'm sooo sorry. You don't have enough chips to come in.
+WAR_POK1:1	Welcooome! This is the Poker Corner!
+WAR_POK1:2	Here we'll have a knockout tournament of ten-hand matches against eight opponents!
+WAR_POK1:3	And if you beat them aaall... there's a reward! Woo-hoo!!
+WAR_POK2:2	This time you can choose any of sixteen opponents for free play, in matches of ten hands!
+WAR_POK2:3	And if you beat all sixteen of theeem... there's another reward! Woo-hoo!!
+WAR_POK3:2	Here you can choose any opponent you like and play poker together!
+WAR_POK3:3	The aim is to win more chips, but a match is a match, so don't let your guard dooown!
+WAR_RU3:1	Welcome to the Roulette Corner!!
+WAR_RU3:2	You can choose between two roulette tables to play at!!
+WAR_RU3:3	The two of us will be your dealers.
+WAR_SAL:1	I'm sooo sorry. We're cleaning in here right now, so nobody's allowed in.
+WAR_SAL2:1	I am very sorry. This room is being cleaned, so entry is not permitted at present.
+WAR_SAL3:1	(Whew, I could do with a little break... I wonder if everyone's there, too?)
+WAR_SAL4:1	(She can't possibly be back so soon. I'll come again later...)
+WAR_SAL5:1	(I wonder if Erica's back by now...)
+WAR_SAL6:1	(I wonder if Glycine's back by now...)
+WAR_SAL7:1	(I wonder if Coquelicot's back by now...)
+WAR_SAL8:1	(I wonder if Lobelia's back by now...)
+WAR_SAL9:1	(I wonder if Hanabi's back by now...)
+WAR_SALA:1	You've run out of chips, so I'm afraid your break is ooover.
+WAR_SL:1	I'm sooo sorry. You can't come in here yet.
+WAR_SL:2	Please wait just a little bit longer, okaaay?
+WAR_SL3:1	Welcooome! This is the Slots Corner!
+WAR_SL3:2	Here you can choose any slot machine you like and play!
+WAR_SL3:3	Some of the machines have really funny rules, so do give them a tryyy!!
+TU10000:1	Okaaay, I'm going to explain poker to you!
+TU10000:2	Poker is a game where you try to make a stronger hand of five cards than your opponent!
+TU10000:3	Choose a topic from the list and press the A Button, pleeease!
+TU10100:1	And that's all about pokerrr!
+TU10101:1	And that's all for these ruuules!
+TU10200:1	@c2Poker@c0 is played by two people! Each of them is dealt five cards.
+TU10200:2	The @c2Joker@c0 is what's called a @c2wild card@c0. It can stand in for any card at all!
+TU10201:1	The player who's dealt cards first @c2bets@c0 (puts down) some chips.
+TU10201:2	When you want to @c2bet@c0, choose the @c2Bet mark@c0 and confirm!
+TU10201:3	You can @c2bet@c0 from five chips up!
+TU10201:4	Choose how many chips to @c2bet@c0, then press the A Button, pleeease!
+TU10202:1	Then it's up to the player who was dealt cards second. Seeing how many chips were bet...
+TU10202:2	they can @c2raise@c0 (bet even more) or @c2call@c0 (play for the bet as it is)!
+TU10202:3	When you want to @c2raise@c0, choose the @c2Raise mark@c0 and confirm, pleeease!
+TU10202:4	You can @c2raise@c0 from five chips up!
+TU10202:5	Choose how many chips to @c2raise@c0, then press the A Button!
+TU10203:1	When you want to @c2call@c0, choose the @c2Call mark@c0 and confirm, pleeease!
+TU10203:2	When you @c2call@c0, you match your opponent's bet and the game goes on!
+TU10204:1	If someone @c2raises@c0 and the other player wants to stay in the game too...
+TU10204:2	they can match that bet and play on!
+TU10205:1	And that's all about "Betting Chips 1"!
+TU10300:1	Now I'll explain about @c2exchanging cards@c0!
+TU10300:2	After the first @c2call@c0, both players get to exchange cards!
+TU10300:3	Choose the cards you want to exchange with the A Button!
+TU10300:4	Then choose the @c2Change mark@c0 and press the A Button, and your cards are exchanged!
+TU10301:1	And if you don't want to exchange any cards at aaall...
+TU10301:2	then don't choose any cards. Just choose the @c2Change mark@c0 and confirm, pleeease!
+TU10302:1	And that's all about "Exchanging Cards"!
+TU10400:1	After the cards have been exchanged, you get one more chance to @c2bet@c0!
+TU10400:2	Now I'll explain how to bet chips this second time!

@@ -1,0 +1,125 @@
+TU21102:2	the chips you bet at the start are forfeited to the dealer.
+TU21102:3	But the chips you put on @c2insurance@c0 come back to you at two to one.
+TU21102:4	As a result, the two cancel each other out.
+TU21102:5	Unless you really do not want to give up the hand, I think it is fine to @c2cancel@c0.
+TU21103:1	If the dealer does not have a @c2blackjack@c0, the chips you put on @c2insurance@c0 are forfeited.
+TU21103:2	But the game itself goes on as before.
+TU21104:1	If the dealer's second card is a @c2J@c0, @c2Q@c0 or @c2K@c0, and the first card is an @c2A@c0...
+TU21104:2	then the @c2insurance@c0 rule does not apply, and the game is played as usual.
+TU21105:1	Next, the special rule for when the player has a @c2blackjack@c0.
+TU21105:2	If you have a @c2blackjack@c0 and the dealer's second card is an @c2A@c0, you can take @c2even money@c0.
+TU21106:1	To take @c2even money@c0, choose the @c2Even Money mark@c0 and confirm.
+TU21106:2	Unlike with @c2insurance@c0, you do not have to add any more chips.
+TU21106:3	If you do not want @c2even money@c0, choose the @c2Cancel mark@c0 and confirm.
+TU21106:4	If you take @c2even money@c0, then whatever cards the dealer may have...
+TU21106:5	you leave the game there, but your chips come back with the payout of a normal win.
+TU21106:6	You do not get the double payout of a @c2blackjack@c0, but you are certain to receive chips.
+TU21107:1	And if the dealer's second card is a @c2J@c0, @c2Q@c0 or @c2K@c0, and the first card is an @c2A@c0?
+TU21107:2	Then the @c2even money@c0 rule does not apply, and the game is played as usual.
+TU21108:1	Incidentally, if you do not take @c2even money@c0 and the dealer has a @c2blackjack@c0...
+TU21108:2	it is a @c2draw@c0 (a tie), and you only get back the chips you bet.
+TU21108:3	It is a little complicated, but did you follow me?
+TU21109:1	This concludes the explanation of "Insurance and Even Money."
+TU21110:1	This concludes the explanation of "Insurance and Even Money."
+TU21200:1	In blackjack, the real contest lies in how to make the dealer @c2bust@c0.
+TU21200:2	But the ones you actually have to beat are not the dealer, but the two in front of you.
+TU21200:3	Generally, in a match of ten hands, you win by taking all of both opponents' chips...
+TU21200:4	or else the one of the three with the most chips left is the winner.
+TU21201:1	However, by the rules, a tie counts as a loss, so please be careful.
+TU21201:2	Also, there are some places where these winning conditions do not apply!
+TU21201:3	This concludes the explanation of "How to Win."
+TU21300:1	Now, please enjoy your game of blackjack.
+EV01001:60	Yes! Just leave it to me!
+EV01001:150	And then... "Heal" takes a whopping six gauges of Action!
+EV01001:2	Our target is the giant steam beast! Let's go, everyone!
+EV01001:50	No, I'll be fine.
+EV01001:100	When you put the attack cursor on an enemy you can attack, your attack range opens up.
+EV01001:18	I-Impossible! All that shooting, and it hasn't so much as scratched him!?
+EV01001:19	Ngh...! Fall back! Fall baaack!
+EV01001:45	Our target is the enemy steam beasts! Let's go, everyone!
+EV01001:46	Roger!
+EV01001:25	Har-har-hare! Serves you right, hop!
+EV01001:26	Nooow then, what shall I snip to pieces next, hippity-hop?
+EV01001:27	That's quite enough!
+EV01001:30	What's this...!?
+EV01001:34	The Paris Combat Revue has arrived!
+EV01001:35	Who are you!? Why would a rabbit attack people!?
+EV01001:36	Mr. Bunny, I just know that you're not really a bad bunny deep down!
+EV01001:37	Haaare! Stop calling me bunny this and rabbit that, hop! It's Lord Ciseaux to you, hop!
+EV01001:38	A rabbit has no need of a name! Your evil deeds end here!
+EV01001:43	You're still saying it, hop!? Pawns, get 'em, hop! Squash 'em flat, hop!
+EV01001:90	But when you move, your "Action" goes down and down...
+EV01001:47	Ogami! It's your first time in a Koubu-F, isn't it!?
+EV01001:48	Do you know how to pilot it? If you like, I could teach you...
+EV01001:49	Yes, could you teach me?
+EV01001:130	But your spirit rises when you "Charge" or when you take damage from the enemy...
+EV01001:131	So when you feel that the moment has come, you should use it without hesitation.
+EV01001:56	No, I'll be fine. I think I can manage to move it.
+EV01001:58	That's just like you, Ogami! Then let's go out there and give it our all, ka-pow!!
+EV01001:59	I'd be glad if you could teach me. It seems quite different from the Koubu back in the capital.
+EV01001:61	A Koubu-F uses "Action" to move and attack. It's shown by the gauge at the bottom.
+EV01001:66	Ummm... Looking at the gauge, our Action right now is...
+EV01001:76	That makes seven gauges in all. You can do whatever you like until your Action runs out.
+EV01001:77	Now I'll explain what kinds of things you can do with your Action!
+EV01001:78	First, let's move. It's the basis of everything, so please remember it well.
+EV01001:84	To move your Koubu-F, you use the control lever by your hand.
+EV01001:85	Push the lever in the direction you want to go, and you can move around freely.
+EV01001:95	Once your Action is all gone, you can't do anything else.
+EV01001:96	So please keep an eye on how much Action you have left!
+EV01001:98	Erica... What are you doing? This is your chance to attack!
+EV01001:99	Oh, that's right. Okaaay, here I go!
+EV01001:103	If you press the attack button now, you can attack the enemies within your range!
+EV01001:106	By pressing the attack button again and again, you can make a powerful chain of attacks...
+EV01001:107	But with every single attack, you lose one gauge of Action.
+EV01001:108	So check how much Action you have left when you decide how many times to attack.
+EV01001:109	I moved and I attacked, and now I'm all out of Action, so my turn is over.
+EV01001:116	Hmph, my turn, is it...? I shall show you how the House of Bleumer fights!
+EV01001:117	We possess a mighty blow, the "special attack." It can be used when your spirit is at its maximum.
+EV01001:118	When your spirit is at its maximum, press the "Activate" button to ready your special attack!
+EV01001:124	Should you activate it by mistake, the "Cancel" button will return you to normal attacks.
+EV01001:125	The rest is the same as a normal attack... Press the attack button and unleash your special attack!!
+EV01001:129	A special attack is a mighty one, but using it reduces your spirit to zero.
+EV01001:133	Hm, the next enemy is far off... I have Action to spare, but I shall end my turn here.
+EV01001:138	Ngh! That I should be struck... I was careless!!
+EV01001:139	Glycine, are you all right!? I'll heal you right away!
+EV01001:141	Special actions like "Heal," "Charge" and "Defend" take a lot of Action.
+EV01001:142	"Defend" takes two gauges of Action...
+EV01001:146	"Charge" takes three gauges of Action...
+EV01001:155	Special actions use up a lot of Action, so please think carefully before you choose one.
+EV01001:156	...If you know all that, you're pretty much perfect at piloting a Koubu-F!
+EV01001:157	I see, I've got it. I should be able to move it now! Thank you, Erica!!
+EV01001:158	From here on, you give us the orders, Ogami! Let's do our best!
+EV01002:7	All right, that's all of them! Let's corner Ciseaux!
+EV01002:60	And moreover, he insulted you to your face! He said whatever he pleased! Why are you not angry!?
+EV01002:27	H-Haaare! Curse you, Paris Combat Revue! I'll never forgive you, hop, hop, hoppp!
+EV01002:28	That's the small fry dealt with... Ciseaux, you're the only one left!
+EV01002:29	What's this, Monsieur Bunny? All show, and not one bit strong, are you!
+EV01002:30	Now, now, Monsieur Bunny, you mustn't be naughty, you mustn't. The great Daniel shall punish...
+EV01002:32	This is the end for you, Paris Combat Revue! Come on out, hop! Steam beast "Prélude"!!
+EV01002:34	Look out! Get back!
+EV01002:54	D-Don't you order moi about!! Know your place, you useless oaf!
+EV01002:39	W-Waaah! What, what, what, what is that!! Th-This isn't what I was told!
+EV01002:40	P-Paris Combat Whatever! I shall allow you to protect moi! You have my permission, so save me!!
+EV01002:41	Ogami! That nobleman is...
+EV01002:42	Save the nobleman!
+EV01002:43	W-Waaaaah!
+EV01002:44	...It's no good. I can't just abandon him!
+EV01002:51	Ngh...!
+EV01002:52	I let you protect me, you clod, and look! Thanks to you, I've scraped my palm!!
+EV01002:53	...It's dangerous here. Please get to safety, quickly!
+EV01002:55	...Looks like he'll be all right now. Okay, let's go, everyone!
+EV01002:56	Wait! What is the meaning of this...!?
+EV01002:59	You are Japanese... You have only just come to Paris. Why would you, for a Parisian...
+EV01002:61	Have you no pride as a Japanese, no pride as a man!?
+EV01002:62	Japan or Paris... That doesn't make any difference!
+EV01002:63	What...!?
+EV01002:64	I fight to protect the happiness and the peace of all people... That is my pride!
+EV01002:66	Oh...?
+EV01002:67	Grrr, what cheek! Then I'll snip that pride of yours to teeny-tiny ribbons, hop!
+EV01002:68	Our target is the giant steam beast! Let's go, everyone!!
+EV01003:5	H-Haaare... Th-The great Lord Ciseaux, beaten by m-mere humans!
+EV01003:6	I won't accept this, hoppp!!
+EV01003:7	It's over, isn't it...
+EV01003:8	Yes... Erica, Glycine, you both did very well for your first battle.
+EV01003:9	Oh! Thank you very much, Ogami!
+EV01003:10	It needs no praise. It is only the natural result.

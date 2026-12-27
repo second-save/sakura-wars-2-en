@@ -1,0 +1,100 @@
+TU20402:1	The @c2A@c0 is a slightly special card. It is counted as either@c2 1@c0 or@c2 11@c0.
+TU20402:2	In this game,@c2 11@c0 is the standard, so the higher total is the one displayed.
+TU20402:3	For example, these cards are @c2A@c0 and@c2 7@c0, so the total is@c2 18@c0.
+TU20403:1	If your other cards come to@c2 10@c0 or more, the total is displayed with the lower value of@c2 1@c0.
+TU20403:2	For example, these cards are@c2 5@c0,@c2 9@c0 and @c2A@c0, so the total is@c2 15@c0.
+TU20403:3	It may be a little difficult, but please try to remember it.
+TU20404:1	Incidentally, in this game we use four decks of cards at the same time.
+TU20404:2	For that reason, the same card may appear more than once on the table.
+TU20404:3	This concludes the explanation of "Reading the Cards."
+TU20500:1	When the cards have been dealt, each player in turn...
+TU20500:2	can @c2hit@c0 (draw a card) or @c2stand@c0 (draw no card).
+TU20500:3	To @c2hit@c0, choose the @c2Hit mark@c0 and confirm.
+TU20500:4	Each time you @c2hit@c0, you are dealt one card.
+TU20500:5	Please try to bring your total as close to@c2 21@c0 as you can.
+TU20501:1	To @c2stand@c0, choose the @c2Stand mark@c0 and confirm.
+TU20501:2	Everyone except the dealer can @c2stand@c0 on any number.
+TU20502:1	After you @c2hit@c0, too, you must always finish by choosing to @c2stand@c0.
+TU20502:2	When you @c2stand@c0, it becomes the next player's turn.
+TU20503:1	However, if your total goes over@c2 21@c0, you @c2bust@c0, and you lose.
+TU20503:2	The moment you @c2bust@c0, the chips you have bet are forfeited to the dealer.
+TU20503:3	Therefore, please be careful not to draw too many cards.
+TU20504:1	The other two players hit or stand in the same way until their hands are decided.
+TU20505:1	When all three have been dealt their cards, it is the dealer's turn.
+TU20505:2	The dealer is under an absolute rule: to keep drawing cards until the total reaches@c2 16@c0.
+TU20505:3	The other three can stand whenever they wish, but the dealer cannot, and so is more likely to bust.
+TU20505:4	When the dealer has finished drawing, the hands are compared.
+TU20506:1	This concludes the explanation of "Basic Play."
+TU20600:1	Here, we compare hands to decide who wins and who loses.
+TU20600:2	In blackjack itself, you play against the dealer. You do not play against the other two.
+TU20600:3	If your hand is closer to@c2 21@c0 than the dealer's, you win.
+TU20600:4	When you win, the dealer pays you back double the chips you bet.
+TU20601:1	On the other hand, if the dealer's hand is closer to@c2 21@c0 than yours, you lose.
+TU20601:2	When you lose, your chips are forfeited to the dealer.
+TU20602:1	If your hand and the dealer's have the same number, it is a @c2draw@c0 (a tie).
+TU20602:2	In a @c2draw@c0, the chips you bet are returned to you.
+TU20603:1	This is how one game of blackjack is played.
+TU20603:2	This concludes the explanation of "Winning and Losing."
+TU20700:1	If you do not think you can win with the cards you were dealt, you can @c2surrender@c0.
+TU20700:2	If you @c2surrender@c0 (fold), you can quit the game partway through.
+TU20700:3	To @c2surrender@c0, choose the @c2Surrender mark@c0 and confirm.
+TU20700:4	You are then out of the game, and it ends for you alone.
+TU20700:5	However, half of the chips you bet are forfeited to the dealer, so please be careful.
+TU20701:1	This concludes the explanation of "Surrender."
+TU20800:1	When you have been dealt two cards, you can @c2double@c0 (double your bet) and play on.
+TU20800:2	To @c2double@c0, choose the @c2Double mark@c0 and confirm.
+TU20800:3	You add to your bet the same number of chips that you have already bet.
+TU20800:4	However, once you @c2double@c0, you can only @c2hit@c0 once.
+TU20801:1	If you @c2bust@c0, of course, the chips you bet are forfeited to the dealer.
+TU20802:1	Generally, you @c2double@c0 on a number that will not make you bust on the next card.
+TU20802:2	Doing it on@c2 10@c0 or@c2 11@c0 is especially efficient, as you are likely to get close to@c2 21@c0.
+TU20802:3	This concludes the explanation of "Double."
+TU20900:1	When the two cards you were dealt have the same number, you can @c2split@c0 (divide your bet).
+TU20900:2	To @c2split@c0, choose the @c2Split mark@c0 and confirm.
+TU20900:3	The cards are separated, and the same number of chips is automatically bet again.
+TU20900:4	Then a second card is dealt to each of them.
+TU20900:5	When you @c2stand@c0 on one hand, it becomes the turn of the other hand you split off.
+TU20900:6	When you @c2stand@c0 on that, play moves to the next person.
+TU20901:2	Even if one hand should @c2bust@c0, it does not affect the other, whose chips are not forfeited.
+TU20902:1	Also, after one @c2split@c0, you cannot @c2split@c0 again.
+TU20902:2	This concludes the explanation of "Split."
+TU21000:1	Now I will introduce the various hands in blackjack.
+TU21000:2	Incidentally, even if the dealer gets a high-paying hand, you lose only the chips you bet.
+TU21000:3	First, the basic @c2"blackjack"@c0. It pays the usual @c2double@c0!
+TU21000:4	It consists of two cards only: an @c2A@c0 together with a @c2face card (J, Q, K)@c0.
+TU21001:1	Next is the @c2"sequence."@c0 It pays @c2three times@c0 your bet.
+TU21001:2	It is a@c2 6@c0, a@c2 7@c0 and an@c2 8@c0, three cards that make@c2 21@c0.
+TU21001:3	It is not a @c2blackjack@c0, so if the dealer gets a @c2blackjack@c0, you lose.
+TU21002:1	Next is the @c2"three sevens."@c0 It pays @c2four times@c0 your bet.
+TU21002:2	It is a@c2 7@c0, a@c2 7@c0 and a@c2 7@c0, three cards that make@c2 21@c0.
+TU21003:1	Next is the @c2"six card."@c0 It pays @c2four times@c0 your bet.
+TU21003:2	It is any hand of @c2six cards@c0 with a total of@c2 21 or less@c0.
+TU21003:3	This hand is neither a @c2blackjack@c0 nor@c2 21@c0, so it is not certain to win.
+TU21004:1	Next is the @c2"seven card."@c0 It pays @c2five times@c0 your bet.
+TU21004:2	It is any hand of @c2seven cards@c0 with a total of@c2 21 or less@c0.
+TU21005:1	Now, the hands that follow pay very highly indeed!
+TU21005:2	First is the @c2"princess blackjack."@c0 It pays @c2fifteen times@c0 your bet!
+TU21005:3	It is a @c2blackjack@c0 made of the @c2J@c0 and @c2A@c0 of @c2hearts@c0.
+TU21005:4	Truly, the cards of a princess. If you have bet many chips, a fortune is no idle dream.
+TU21005:5	However, if the dealer gets a hand of the same rank, it will be a tie.
+TU21006:1	Next is the @c2"queen blackjack."@c0 It pays @c2fifteen times@c0 your bet!
+TU21006:2	It is a @c2blackjack@c0 made of the @c2J@c0 and @c2A@c0 of @c2diamonds@c0.
+TU21006:3	Just as with the princess, if you have bet many chips, a fortune is no idle dream!
+TU21007:1	Next is the @c2"king blackjack."@c0 It pays @c2fifteen times@c0 your bet!
+TU21007:2	It is a @c2blackjack@c0 made of the @c2J@c0 and @c2A@c0 of @c2clubs@c0.
+TU21007:3	As the name says, the cards of a king. If you have bet many chips, a fortune is no idle dream!
+TU21008:1	Last is the greatest hand of all, the @c2"true blackjack."@c0
+TU21008:2	It is the one and only genuine @c2blackjack@c0, made of the @c2J@c0 and @c2A@c0 of @c2spades@c0.
+TU21008:3	It pays the most, too: @c2twenty times@c0 your bet! It truly is the hand of dreams.
+TU21008:4	If you get this hand, you win unconditionally, whatever hand the dealer may have.
+TU21009:1	This concludes the explanation of "Types of Hands."
+TU21100:1	Here I will explain some special rules that concern the dealer's @c2blackjack@c0.
+TU21100:2	Normally, when the dealer has a @c2blackjack@c0,
+TU21100:3	the dealer takes everything, or at best, it is a tie.
+TU21100:4	The rules that help you a little at such times are @c2insurance@c0 and @c2even money@c0.
+TU21100:5	First, the special rule for when the player does not have a @c2blackjack@c0.
+TU21100:6	If the dealer's second card is an @c2A@c0, you can take @c2insurance@c0 (a protective bet).
+TU21101:1	To take @c2insurance@c0, choose the @c2Insurance mark@c0 and confirm.
+TU21101:2	You bet half as many chips again as your insurance.
+TU21101:3	If you do not want @c2insurance@c0, choose the @c2Cancel mark@c0 and confirm.
+TU21102:1	If the dealer does have a @c2blackjack@c0...
