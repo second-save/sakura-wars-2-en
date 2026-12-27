@@ -7,6 +7,7 @@ LIM = {'sw1': dict(dlg=(478, 3), choice=(436, 99), brk='$$'),
        'sw2': dict(dlg=(424, 3), choice=(424, 99), label=(424, 1), brk='$$'),
        'sw3m': dict(dlg=(0, 0), brk='\0'),          # overlays of Sakura 3, judged by mod()
        'sw3': dict(dlg=(420, 3), label=(420, 1), brk='//')}      # px per line, lines
+LIM['sw4'] = LIM['sw3']; S3 = 'sw3', 'sw4'             # Sakura 4 has the engine of 3
 TAG3 = re.compile(r'@c\d+|%xt\d|%[st]\d+', re.A)         # Sakura 3: colour, values put in by the game
 TAG = re.compile(r'\{(?:s|w|page)\d*\}')       # Sakura 2: speed, wait, new page
 GAME = 'sw1'
@@ -15,10 +16,11 @@ GAIJI = str.maketrans({'〓': '！？', '∈': '！！', '∩': '翔', '∝': '�
 
 
 GAIJI3 = str.maketrans(dict(zip('∋⊆⊇∀⌒∝‰ΞΨεζηθικλμνξοπρστχψωЁ', '薔薇日毆冑璧檄戮洒﨑眞獏澤斎齋當咩邊邉糀廣渕Ⅱ峙啼彷徨屏')) | {'〓': '！？', '∈': '！！'})
+GAIJI4 = GAIJI3 | str.maketrans({'∩': '翔', '√': '凛', '≫': '髙', '≪': '濱'})
 
 
 def width(s):
-    if GAME == 'sw3':
+    if GAME in S3:
         import sw3_font
         return sw3_font.width(TAG3.sub(lambda m: '' if m[0][0] == '@' else 'Coquelicot' if m[0][1] == 's' else 'M', s))
     if GAME == 'sw2':
@@ -95,7 +97,7 @@ def split(g):
         s = u['id'].split(':')[0]
         if s != scene:
             cur.append('== ' + s); scene = s
-        cur.append('\t'.join([u['id'], u['spk'], u['form'], u['jp'].replace(brk, '/').translate(GAIJI3 if g[:3] == 'sw3' else GAIJI)])); size += n
+        cur.append('\t'.join([u['id'], u['spk'], u['form'], u['jp'].replace(brk, '/').translate(GAIJI4 if g == 'sw4' else GAIJI3 if g[:3] == 'sw3' else GAIJI)])); size += n
     flush()
     print(k - 1, 'batches')
 
@@ -129,10 +131,10 @@ def judge(g, u, i, t):
             err.append('%s: tags %s, Japanese has %s' % (i, b, a))
         if re.search(r'[{}<>\\^`]', TAG.sub('', t)):
             err.append('%s: stray bracket' % i)
-    if g == 'sw3':
+    if g in S3:
         if sorted(TAG3.findall(u['jp'])) != sorted(TAG3.findall(t)): err.append('%s: codes %s, Japanese has %s' % (i, TAG3.findall(t), TAG3.findall(u['jp'])))
         if re.search(r'[@\\`{}<>^_]|//', TAG3.sub('', t)): err.append('%s: stray sign' % i)
-    bad = set(re.findall(r'[^\x20-\x7e♪éèêëàâçôîïûùÉÀÇÎ]' if g == 'sw3' else r'[^\x20-\x7e♪]', t))
+    bad = set(re.findall(r'[^\x20-\x7e♪éèêëàâçôîïûùÉÀÇÎ]' if g in S3 else r'[^\x20-\x7e♪]', t))
     if bad or not t.strip():
         return ['%s: characters %s' % (i, bad or 'empty')]
     if '$' in t or '....' in t or '  ' in t:

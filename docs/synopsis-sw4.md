@@ -1,0 +1,15 @@
+# Sakura Wars 4: "Fall in Love, Maiden" (Dreamcast 2002): story for translators
+Taisho 16 (1927), March, Tokyo. One disc, short, the farewell of the first cast. File names: `S01..S03`, `S04`, `S0340` (last flight and ending scenes) = story in episode order; `S0410` = scenes with each heroine;
+`S0510` = quizzes and bonus mode; `EV..` = talk in battles and films; `JT..` = lines of the opponents in the tile game; `TUT`, `ETC` = rules of the tile game; `EBG_VIEWER` = place and girl names.
+Variants of one scene (one per heroine, or per answer) follow each other without a mark, and the script order is not always the story order: judge each line by itself and its neighbours.
+Lieutenant Ichiro Ogami is back at the Imperial Theater after half a year in Paris. Steam machines all over the Capital, fed by the engine of the mothballed Air Battleship Mikasa under the city, run wild and give off golden steam.
+1. A steam machine rampage in Ginza; the new Koubu Type 2. Yoneda makes Ogami general director of the next play, "Les Misérables", with everything Yoneda used to do. He asks the girls what they think of the play and of marriage.
+He must choose the two leads (Jean Valjean, Cosette) among the girls; Sumire, Kanna, Maria and the rest rehearse, quarrel, look at the stars.
+2. The Paris Flower Division turns up in Tokyo one by one, each to be with him (Erica in topknot-hunting mood, Coquelicot who "will be Ichiro's bride", Glycine with a family matter, Lobelia out of prison again, Hanabi home at last); sightseeing in the Capital;
+the gifts and shoes gag, Kohran's inventions; the Noh theater, where a ghostly Noh actor dances: Nagayasu Okubo, magistrate of mines under the first shogun, Noh master and sorcerer, who built Edo's Ginza ("silver that seals the evil") by raising dead miners,
+was murdered on Tenkai's order and curses the city he made. The "Ginza Chronicle", found by Kayama, tells it. Noh masks (Shikami, Hakushiki, Shintai) are the cores of his great machines; his soldiers are the steam oni.
+3. Nagayasu steals the Mikasa through the golden steam. Yoneda hands command to Ogami: neither Imperial nor Paris: the "Ogami Combat Revue". Ogami picks ONE partner to share the two-seat spiricle armor Soubu, which runs on two hearts in tune. The great battle
+in the sky, the theater shot at, the last duel inside the Mikasa. The Mikasa falls on the Capital; Ogami and his partner stay aboard to turn it away, tell Nagayasu why they love this city (people meet, love, raise children, mend the mistakes of those before them), and he lets go. They live.
+Ending: the play opens in the damaged theater; Yoneda retires and Ogami becomes manager; love scene with the partner.
+Tone: comedy, longing, farewell. Nearly every heroine half proposes to him. Coquelicot and Iris are children: "I'll be Ichiro's bride" stays a child's sweet fancy. Erica, Glycine and Hanabi are teenagers too.
+Play lines (from "Les Miserables") are stage speech: grand, a little old-fashioned. Nagayasu speaks in broken pieces with pauses (keep them): archaic, solemn, Noh-like.

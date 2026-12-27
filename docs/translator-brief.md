@@ -53,3 +53,10 @@ Check until it says OK: `work/venv/bin/python tools/batches.py check <game> <bat
 - Read `docs/synopsis-sw3.md` and in `glossary.md` the policy, the cast and all "Sakura Wars 3" sections; use the sections of 1 and 2 when the Imperial Capital's people or places come up.
 - Coquelicot and Iris are children, and Erica (16 in the script), Glycine and Hanabi are teenagers: no sexualised wording about any of them (shower-room and changing gags, swimsuits, peeking, remarks on
   bodies). Keep the story beat (he blunders in, gets scolded, is embarrassed) and make the wording innocent or slapstick; report the ids as `CHANGED: id`. Lobelia and Grand Mère are adults: tease as in the Japanese, never explicit.
+
+## Sakura Wars 4 extras
+- Everything under "Sakura Wars 3 extras" applies (same forms, same letters, same codes: `@c9`, `@c0`, `@c10`, `@c12`, `@c14`, `%xt1`, `%t1` kept exactly as they stand), with `docs/synopsis-sw4.md`.
+- In the tile game a sentence is often cut over two or three ids: make the pieces join up. `@9` or `@10` without the c, `@@`: a slip of the makers; leave the stray sign out and keep only the proper codes.
+- Many scenes exist once per heroine with nearly the same words from Ogami: word his lines alike, let hers differ.
+- Children (Iris, Coquelicot, Leni) and teenagers (Erica, Glycine, Hanabi): "bride", nights in his room, beds, baths stay innocent or slapstick; report `CHANGED: id`.
+- The speaker given is wrong now and then where a scene branches (Ogami's words under a heroine's name, or the reverse): trust the way of talking.

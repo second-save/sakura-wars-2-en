@@ -494,3 +494,46 @@ French names keep their accents (the game font has é è ê ë à â ç ô î ï
 
 ### Sakura Wars 3: chapter titles
 1 Europe, City of Flowers (欧州は花の都); 2 The Cute Magician (かわいい手品師); 3 The Fair Pirate Maiden (麗しの海賊娘); 4 The Thief Smells of Roses (泥棒は薔薇の香り); 5 The Bride in Black (黒衣の花嫁); 6 Paris Holiday (巴里の休日); 7 Light from the East (光は東方より); 8 The Angel Who Cannot Fly (飛べない天使); 9 The Fenced-In Isle (柵に囲まれし島); 10 After God Has Gone (神去りし後); Final Episode: The City Lives (都市は生きている)
+
+## Sakura Wars 4: "Fall in Love, Maiden"
+Accented letters as in Sakura Wars 3 (é è ê ë à â ç ô î ï û ù É À Ç Î). Everything of 1, 2 and 3 applies. Ogami is a Lieutenant (中尉) throughout: Sumire "Lieutenant", Orihime "Lieutenant".
+| JP | EN | Notes |
+|---|---|---|
+| 大久保長安 / 長安 | Nagayasu Okubo / Nagayasu | he; ghost of a Noh master and magistrate of mines; archaic, broken, solemn; 我 = "I" |
+| 「あぁ、無情」 | "Les Misérables" | the play |
+| ジャン・バルジャン / コゼット / マリユス / ファンティーヌ | Jean Valjean / Cosette / Marius / Fantine | |
+| ジャベール / テナルディエ / ミリエル司教 / エポニーヌ | Javert / Thénardier / Bishop Myriel / Eponine | |
+| 総合演出 | general director | Ogami's new job (the staff roll too) |
+| 支配人 | manager | "Manager" when addressed |
+| 大神華撃団 | the Ogami Combat Revue | |
+| 光武二式 / 双武 | Koubu Type 2 / Soubu | |
+| 新型霊子核機関 / 霊子核機関 | new spiricle core engine / spiricle core engine | |
+| 「銀座文書」 | the "Ginza Chronicle" | |
+| 能 / 能楽師 / 能楽堂 / 能面 / 金春流 / 神楽舞い | Noh / Noh actor / Noh theater / Noh mask / the Konparu school / kagura dance | 「高砂」 = "Takasago" |
+| シカミ / ハクシキ / 神体 | Shikami / Hakushiki / Shintai | masks and the great machines born from them |
+| 蒸鬼 | steam oni | Nagayasu's soldiers |
+| 金粉 / 金色の蒸気 | gold dust / golden steam | |
+| 封印 / 魔 | seal / the evil | |
+| 蒸気機械 / 暴走 | steam machine / run wild, rampage | |
+| ミカサ機関室 / 機関部 / ブリッジ / 主砲 | Mikasa engine room / engine section / bridge / main gun | |
+| 亜米利加屋 / フェデリコ | Americaya / Federico | shoe shops |
+| トップスタァ | top star | Sumire of herself |
+| 発明品 | invention | Kohran's |
+| 携帯キネマトロン | portable Kinematron | |
+| 帝都観光 | tour of the Capital | |
+| 国外追放 / 解散記念ツアー | deportation / farewell tour | Rose Division |
+| 丘菊之丞 | Kikunojo Oka | "Tsubomi" in speaker names is Kikunojo of the Rose Division (he, lives as a girl: dainty, gushing) |
+| サクラ大戦ジャン | Sakura Wars Jan | the tile game |
+
+### Sakura Wars 4: the tile game (Sakura Wars Jan)
+| JP | EN |
+|---|---|
+| パイ / 対戦パイ / 白パイ / オールマイティパイ / 特殊パイ | tile / match tile / white tile / wild tile / special tile |
+| お題パイ / ボーナスパイ | theme tile / bonus tile |
+| 役 / 隠し役 / 役一覧 / ２組役 / ３組役 / 混合役 | hand / secret hand / Hand List / two-set hand / three-set hand / mixed hand |
+| 組 / 上がる / 上がりの形 | set / win, go out / winning hand |
+| ツモ / ロン / リーチ / テンパイ / ノーテン | Tsumo / Ron / Riichi / Tenpai / Noten |
+| ツモ上がり / ロン上がり / オートツモ | Tsumo win / Ron win / Auto Tsumo |
+| 局 / 流局 / 親 / 手番 / 持ち点 | round / drawn round / dealer / turn / points |
+| 対戦相手 / 自由対戦 / パイ編集 / ＬＲトリガー | opponent / Free Match / Edit Tiles / L and R Triggers |
+| 演目【愛ゆえに】 | Play: "All for Love" |
