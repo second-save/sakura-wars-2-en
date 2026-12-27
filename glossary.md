@@ -540,3 +540,26 @@ Accented letters as in Sakura Wars 3 (é è ê ë à â ç ô î ï û ù É À 
 | 局 / 流局 / 親 / 手番 / 持ち点 | round / drawn round / dealer / turn / points |
 | 対戦相手 / 自由対戦 / パイ編集 / ＬＲトリガー | opponent / Free Match / Edit Tiles / L and R Triggers |
 | 演目【愛ゆえに】 | Play: "All for Love" |
+
+### Joint attacks of the Soubu (Sakura Wars 4; cards SLG/UNITS/*_S.GRCT, films *_G.SFD)
+Prefix 狼虎滅却 = Wolf-Tiger Strike. 大神＆さくら = Ogami & Sakura, 双武 = Soubu.
+| Japanese | English |
+|---|---|
+| 桜花絢爛 (Sakura) | Cherry Blossoms Resplendent |
+| 阿吽の舞 (Sumire) | Dance of One Breath |
+| ブードゥシシィ (Maria) | Budushcheye |
+| 白狼拳 (Kanna) | White Wolf Fist |
+| ファンタスティーク・ベゼ (Iris) | Fantastique Baiser |
+| 天地風雲 (Kohran) | Heaven and Earth Storm |
+| ドゥエット (Orihime) | Duetto |
+| グリュックリヒカイト (Leni) | Glücklichkeit |
+| ベネディクスィオン (Erica) | Bénédiction |
+| エテルネル・アムール (Glycine) | Éternel Amour |
+| アムール・ソルシエール (Coquelicot) | Amour Sorcière |
+| アモーレ・センツァ・フィーネ (Lobelia) | Amore Senza Fine |
+| 花鳥風月 (Hanabi) | Blossom, Bird, Wind, Moon |
+| 地神之怒 / 天神之戒 / 五行霊気 (Shikami / Hakushiki / Nagayasu, prefix 千古不易 = Eternally Unchanging) | Earth God's Wrath / Heaven God's Rebuke / Spirit of the Five Elements |
+| 天地神明 (Ogami) / 桜花天昇 (Sakura) / 孔雀の舞 (Sumire) | All the Gods / Cherry Blossoms Ascending / Peacock Dance |
+| リディニーク / 公相君 / イリス・プロディジュー・ジャンポール / チビロボ弐式 | Lednik / Kushanku / Iris Prodigieux Jean-Paul / Mini-Robos Type 2 |
+| オー・ソレ・ミオ / ブラウアー・フォーゲル / エヴァンジル / ゲール・サント | O Sole Mio / Blauer Vogel / Évangile / Guerre Sainte |
+| マルシュ・シャトン / カルド・プリジオーネ / 雪月風花 (Hanabi) | Marche Chaton / Caldo Prigione / Snow, Moon, Wind and Flowers |

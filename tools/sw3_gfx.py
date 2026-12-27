@@ -1,4 +1,4 @@
-"""Redraws the pictures of Sakura 3 in English. Art files: tools/sw3_art_*.py. T[name] = function(RGBA image) that draws into it (or returns a new one);
+"""Redraws the pictures of Sakura 3 and 4 in English. Art files: tools/sw3_art_*.py, sw4_art_*.py. T[name] = function(RGBA image) that draws into it (or returns a new one);
 name = DISC:FILE@offset#number of one copy: every picture with the same content, on every disc, gets the new version.
 CLI: sw3_gfx.py index | sw3_gfx.py OUT.png WIDTH [part of the name..] = before / after sheet"""
 import collections, functools, hashlib, multiprocessing, os, re, struct, sys
@@ -111,9 +111,9 @@ def both(*ops):
 
 
 def load():
-    """fills T from the art files sw3_art_*.py"""
+    """fills T from the art files sw3_art_*.py, sw4_art_*.py"""
     import glob, importlib
-    for p in sorted(glob.glob(ROOT + '/tools/sw3_art_*.py')): importlib.import_module(os.path.basename(p)[:-3])
+    for p in sorted(glob.glob(ROOT + '/tools/sw[34]_art_*.py')): importlib.import_module(os.path.basename(p)[:-3])
 
 
 if __name__ == '__main__':

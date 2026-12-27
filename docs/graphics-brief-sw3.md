@@ -9,3 +9,9 @@ Read `tools/sw3_gfx.py` (drawing helpers `word`, `clear`, `fill`, `rows`, `both`
 - Names and special attacks in French stay French. Leave: lettering inside drawn scenes (signs, banners, seals), pictures of the debug kind, animated kanji effects, words that already are English or French.
 - Do not change other files (other groups work at the same time), no commit, no build, no emulator, no other agents, no web searches. Temporary files: `work/GROUP*`.
 Final message, short: what is done, what was left and why, wording that does not follow the glossary or was shortened, anything to check in the running game.
+
+# Sakura Wars 4: what differs
+- Names come from `work/venv/bin/python work/pic4.py list REGEX` (e.g. `s4:SYSDATA/SYSSELECT.CBD@33b08#0`), pictures enlarged from `work/pic4.py show OUT.png ZOOM WIDTH REGEX-OR-NAME ..`; there is no inventory file: look at every picture of the files of your group and find the Japanese yourself. No picture of Sakura 4 with lettering is shared with Sakura 3.
+- Your file is `tools/sw4_art_GROUP.py` (`from sw3_gfx import *`); view with `tools/sw3_gfx.py`, check with `work/rt.py`. Look at the matching `tools/sw3_art_*.py` first: many sheets have the same layout as in Sakura 3 and the drawing code can be reused by import.
+- Words: glossary.md (Sakura Wars 4 sections), `text/sw4/batch` + `en`, `text/sw4m/batch` + `en` (being written), `text/sw4/exe.tsv`; same wording as the matching picture of Sakura 3.
+- Theater name and other proper names as in the glossary. Signatures of the characters stay. The logo of the title screen: see how Sakura 1 to 3 did it (`tools/sw*_art_titles.py` or `sw*_gfx.py`).

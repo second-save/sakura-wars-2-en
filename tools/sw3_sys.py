@@ -78,16 +78,18 @@ def texts(m, d):
 # heads of the memory card files: 16 bytes name + 32 bytes comment; the program writes chapter (Ａ), part (b) and time (xx:xx) at fixed places
 COMMENT = {'ｻｸﾗ3 ｼｽﾃﾑ ﾌｧｲﾙ  サクラ大戦３': 'SAKURA3 SYSTEM  Sakura Wars 3', 'ｻｸﾗ3 ｾｰﾌﾞ ﾌｧｲﾙ  サクラ大戦３  Ａ話b': 'SAKURA3 SAVE    Sakura 3, Ep. Ａ  b',
            'ｻｸﾗ3 ﾁｭｳﾀﾞﾝﾌｧｲﾙ サクラ大戦３  Ａ話b 戦闘中断ﾌｧｲﾙ': 'SAKURA3 BATTLE  Sakura 3, Ep. Ａ  b Battle Save '}
+COMMENT4 = {'ｻｸﾗ4 ｼｽﾃﾑ ﾌｧｲﾙ  サクラ大戦４': 'SAKURA4 SYSTEM  Sakura Wars 4', 'ｻｸﾗ4 ｹﾞｰﾑ ﾌｧｲﾙ  サクラ大戦４  第Ａ幕  xx:xx': 'SAKURA4 SAVE    Sakura 4,  Act  Ａ    xx:xx',
+            'ｻｸﾗ4 ﾁｭｳﾀﾞﾝﾌｧｲﾙ サクラ大戦４  Ａ    戦闘中断ﾌｧｲﾙ': 'SAKURA4 BATTLE  Sakura 4, Act Ａ    Battle Save '}
 
 
-def patch(d):
-    """SYSLIST.AFS in English"""
+def patch(d, comment=COMMENT, heads=8):
+    """SYSLIST.AFS in English (Sakura 4: only the heads, its menus are elsewhere)"""
     d = bytearray(d); n, = struct.unpack_from('<I', d, 4); k = 0
     for i in range(n):
         o, s = struct.unpack_from('<II', d, 8 + 8 * i)
-        if i in TEXT: b = d[o:o + s]; sw3_exe.pack(b, 0, texts(i, bytes(b))); d[o:o + s] = b
-        for j, t in COMMENT.items():
+        if i in TEXT and comment is COMMENT: b = d[o:o + s]; sw3_exe.pack(b, 0, texts(i, bytes(b))); d[o:o + s] = b
+        for j, t in comment.items():
             j, t = j.encode('cp932'), t.encode('cp932')
             if d[o:o + s].startswith(j): assert len(t) <= 48; d[o:o + max(len(j), len(t))] = t.ljust(len(j)); k += 1; break
-    assert k == 8, k
+    assert k == heads, k
     return bytes(d)

@@ -1,4 +1,4 @@
-"""English for the Sakura 3 movies (.SFD): subtitles from text/sw3/movies.tsv; heading, logo and title card of the previews H301-H311.
+"""English for the Sakura 3 movies (.SFD): subtitles from text/sw3/movies.tsv and text/sw4/movies.tsv (names there: S4_NAME); heading, logo and title card of the previews H301-H311.
 sw3_movie.py NAME SRC DST | sw3_movie.py NAME SRC --preview OUT.png SEC..   (film patching: sfd.py, lettering: sw3_art_titles.py)
 All previews have the same timing (frames): 97-149 heading over the church, 444-517 logo built up and standing (H301: to the end), 518-527 dissolve, 528-596 title card, 597-610 doors.
 The church without letters is frame 96, before the heading, seen from further away; the card's church is the same one, overexposed."""
@@ -22,7 +22,7 @@ LOGO = 1, -1, .9965, 26.8          # place of the title screen's logo in the fil
 
 
 def subs(name):
-    p = ROOT + '/text/sw3/movies.tsv'; L = [l.rstrip('\n').split('\t') for l in open(p, encoding='utf-8') if l.strip() and l[0] != '#'] if os.path.exists(p) else []
+    L = [l.rstrip('\n').split('\t') for g in ('sw3', 'sw4') if os.path.exists(p := '%s/text/%s/movies.tsv' % (ROOT, g)) for l in open(p, encoding='utf-8') if l.strip() and l[0] != '#']
     return [(float(a), float(b), t) for n, a, b, t in L if n == name]
 
 

@@ -251,8 +251,8 @@ def short(s, sjis):
 
 
 def ascii(d, A, table, code):
-    """the parser knows single-byte letters; table = address of 95 free words"""
-    struct.pack_into('<95H', d, table - BASE, *[code(chr(c)) for c in range(32, 127)]); a, e, k = A['ascii'], A['asciiend'], A['skip']
+    """the parser knows single-byte letters, ` = a blank in one byte (sw3_mod.put); table = address of 95 free words"""
+    struct.pack_into('<95H', d, table - BASE, *[code(' ' if c == 96 else chr(c)) for c in range(32, 127)]); a, e, k = A['ascii'], A['asciiend'], A['skip']
     new = sh4(ASCII % (A['put'][0], table - 64), {'signs': e - a, 'next': A['next'] - a}); put(d, a, new, e, d[a - BASE:a - BASE + 2])
     put(d, k, struct.pack('<H', 0xa000 | (a + new.index(bytes.fromhex('20e0')) - k - 4) // 2 & 4095), k + 2, bytes.fromhex('6ca1'))
 

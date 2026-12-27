@@ -1,32 +1,32 @@
-MGJT:3dc17	Summer Joys & Blushes: Seaside
+MGJT:3dc17	Bashful Summer: Seaside
 MGJT:3dc34	Into Santé Prison
-MGJT:3dc45	Three Maid Sisters?
-MGJT:3dc54	Off to the Casino!
-MGJT:3dc63	Uproar! Big Spring Scandal
-MGJT:3dc78	Light from the East
-MGJT:3dc85	Paris Revue Special Coaches
-MGJT:3dc9a	Fukagawa Mansion Search
+MGJT:3dc45	3 Maid Sisters?
+MGJT:3dc54	To the Casino!
+MGJT:3dc63	Uproar! Spring Scandal
+MGJT:3dc78	Light from East
+MGJT:3dc85	Paris Special Coaches
+MGJT:3dc9a	Fukagawa Search
 MGJT:3dca5	Chat Noir Staff
-MGJT:3dcba	Noble Houses of Europe
-MGJT:3dccd	Flower Division Blonde Trio
-MGJT:3dce0	Flower Division Kid Trio
-MGJT:3dcf3	Flower Div. Yamato Nadeshiko Trio
-MGJT:3dd0a	Flower Male-Role Trio
-MGJT:3dd19	Flower Div. Tallest 3
+MGJT:3dcba	Europe's Nobility
+MGJT:3dccd	Flower Blonde Trio
+MGJT:3dce0	Flower Kid Trio
+MGJT:3dcf3	Flower Nadeshiko Trio
+MGJT:3dd0a	Male-Role Trio
+MGJT:3dd19	Flower's Tallest 3
 MGJT:3dd2a	Bookworms
 MGJT:3dd33	Troublemakers
-MGJT:3dd46	Theater Old Guard
-MGJT:3dd51	Theater Transfers
+MGJT:3dd46	Theater Elders
+MGJT:3dd51	Theater Transfer
 MGJT:3dd5c	Paris Revue Recruits
 MGJT:3dd71	Chat Noir Tour
 MGJT:3dd82	Into Notre-Dame!
-MGJT:3dd95	Flower Black-Hair Trio
+MGJT:3dd95	Black Hair Trio
 MGJT:3dda4	Five Revue Girls
-MGJT:3ddb1	Imperial Supporters
+MGJT:3ddb1	Teito Supporters
 MGJT:3ddc2	Paris Supporters
-MGJT:3ddd3	The Hustle-and-Bustle
-MGJT:3dde0	Sword Ace
-MGJT:3dde5	Cherry Blossoms Dance in Heaven
+MGJT:3ddd3	Hustle & Bustle
+MGJT:3dde0	Fencer
+MGJT:3dde5	Sky Cherry Dance
 MGJT:3ddf8	Violet Immortal Iris
 MGJT:3de0f	Smertny Tanets
 MGJT:3de2c	Seienchin
@@ -57,8 +57,8 @@ MGJT:3dff3	Kayama Flush
 MGJT:3e004	Ogami Flush
 MGJT:3e015	Two in Cherry Pink
 MGJT:3e028	Our Love Is Forever
-MGJT:3e03b	Serenada for a Sleepless Night
-MGJT:3e052	With You, on Pure Love's Road!!
+MGJT:3e03b	Sleepless Serenada
+MGJT:3e052	With You on Love Road!!
 MGJT:3e069	Je t'aime, mon amour
 MGJT:3e08d	Sinfonia
 MGJT:3e09c	Erlosung
@@ -78,7 +78,7 @@ MGJT:3e6b8	Lets you Tsumo|one more tile.|(Press the A Button)
 MGJT:3e6f8	Lets you Tsumo|one more tile.|(Collect 3 of this tile)
 MGJT:3e740	Lets you Tsumo|one more tile.|(Can't be used now)
 MGJT:3e780	You can't use special attacks|with the same effect|twice in one turn.
-MGJT:3e7d0	Adds theme tiles.||(Press the A Button)
+MGJT:3e7d0	Adds theme tiles.||(Press A Button)
 MGJT:3e800	Adds theme tiles.||(Collect 3 of this tile)
 MGJT:3e838	Adds theme tiles.||(No more can be added)
 MGJT:3e8b8	Swaps the opponent's tiles|and wrecks the hand.|(Press the A Button)
@@ -103,21 +103,21 @@ MGJT:3eea2	Match 12
 MGJT:3eead	Match 13
 MGJT:3eeb8	Round 1
 MGJT:3eebf	Round 2
-MGJT:3eec6	Last Rd.
-MGJT:40c35	2 of a Kind
-MGJT:40c3e	2 of a Color
+MGJT:3eec6	Final
+MGJT:40c35	Same Kind x2
+MGJT:40c3e	Same Color x2
 MGJT:40c47	All One Color
 MGJT:40c50	Flush
 MGJT:40c5b	Minigame
 MGJT:40c66	Team Attack
-MGJT:40c6f	Heroine Team Attack
+MGJT:40c6f	Heroine Attack
 MOVE:190d0	@fs22,22@fm24,0Entrance
 MOVE:190e6	@fs22,22@fm24,0Lobby
 MOVE:190fc	@fs22,22@fm24,0Staircase Landing
 MOVE:19118	@fs22,22@fm24,0Shop
 MOVE:1912e	@fs22,22@fm24,0Dining Hall
 MOVE:19144	@fs22,22@fm24,0Kitchen
-MOVE:1915a	@fs22,22@fm24,0Business Office
+MOVE:1915a	@fs22,22@fm24,0Office
 MOVE:19170	@fs22,22@fm24,0Manager's Office
 MOVE:19188	@fs22,22@fm24,0Elevator
 MOVE:191a2	@fs22,22@fm24,0Stairs
@@ -127,11 +127,11 @@ MOVE:191e6	@fs22,22@fm24,0Dressing Room
 MOVE:191fc	@fs22,22@fm24,0Stage Wing
 MOVE:19212	@fs22,22@fm24,0Set Room
 MOVE:1922c	@fs22,22@fm24,0Stage
-MOVE:19242	@fs22,22@fm24,01F Seats
+MOVE:19242	@fs22,22@fm24,0 1F Seats
 MOVE:1925a	@fs22,22@fm24,0Courtyard
 MOVE:19270	@fs22,22@fm24,0Terrace
 MOVE:19286	@fs22,22@fm24,0Hall
-MOVE:1929c	@fs22,22@fm24,02F Seats
+MOVE:1929c	@fs22,22@fm24,0 2F Seats
 MOVE:192b4	@fs22,22@fm24,0Salon
 MOVE:192ca	@fs22,22@fm24,0Game Room
 MOVE:192e0	@fs22,22@fm24,0Captain's Room

@@ -48,24 +48,20 @@ def build(key, marker):
     g = 'sw' + key[1]; E = {} if marker else english(g); D = disc.Disc(key, '%s/build/%s/%s' % (ROOT, g, key))
     b = bytearray(D.read('1ST_READ.BIN')); print(key, 'bytes left for program texts', sw3_exe.program(b, g, sw3_font.widths(), sw3_font.sjis, sw3_font.code)); D.replace('1ST_READ.BIN', bytes(b))
     for f, n in sw3_font.SIZES.items(): D.replace(f, sw3_font.paint(D.read(f), n))
-    if g == 'sw4':
-        for f in list(D.g.files):
-            if f[-4:] in ('.SBX', '.SBN'): D.replace(f, script(D.read(f), os.path.basename(f)[:-4], E, marker))
-        print(key, 'done, moved', len(D.moved), 'free sectors', D.gap_n); return
     O = overlays(g)
     for f in sw3_mod.FILES:
-        if f in D.g.files: b = bytearray(D.read(f)); sw3_mod.put(b, f, O); D.replace(f, bytes(b))
+        if f in D.g.files: b = bytearray(D.read(f)); sw3_mod.put(b, f, O, g); D.replace(f, bytes(b))
     pairs = []
     for f in list(D.g.files):
         if f[-4:] in ('.SBX', '.SBN'):
             raw = D.read(f); new = script(raw, os.path.basename(f)[:-4], E, marker)
             if new != raw: D.replace(f, new); pairs.append((raw, new))
-    if not marker:
+    if not marker and g == 'sw3':                                           # the .LIP files of Sakura 4 hold mouth movements only
         f = next(f for f in D.g.files if f.endswith('.LIP')); new, left = sw3_lip.patch(D.read(f), pairs, voiced()); D.replace(f, new); assert not left, left[:9]
-    D.replace('SYSLIST.AFS', sw3_sys.patch(D.read('SYSLIST.AFS')))
+    D.replace('SYSLIST.AFS', sw3_sys.patch(D.read('SYSLIST.AFS'), *(() if g == 'sw3' else (sw3_sys.COMMENT4, 16))))
     if not marker: print(key, 'pictures', sw3_gfx.patch(D, key))
     if not marker:
-        films = {f: os.path.basename(f)[:-4] for f in D.g.files if f.endswith('.SFD')}; films = {f: n for f, n in films.items() if n in sw3_movie.HEAD or sw3_movie.subs(n)}
+        films = {f: ('S4_' if g == 'sw4' else '') + os.path.basename(f)[:-4] for f in D.g.files if f.endswith('.SFD')}; films = {f: n for f, n in films.items() if n in sw3_movie.HEAD or sw3_movie.subs(n)}
         with concurrent.futures.ProcessPoolExecutor(4) as X:
             for f, c in [(f, X.submit(movie, n, D.read(f))) for f, n in films.items()]: D.replace(f, open(c.result(), 'rb').read())
         print(key, 'movies', len(films))
