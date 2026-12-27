@@ -144,6 +144,16 @@ def add(name, i, op):
 
 
 # system screens
+add('WINDOW_A', 0, many(*[label(t, (x, 27, x + 40, 57), bg=(24, 24, 60, 255), fill=(247, 140, 66), font=C, maxs=20, pad=1) for t, x in (('TIME', 199), ('LIMIT', 304))]))
+
+
+def loading(im):
+    blank(im, (272, 24, 367, 425), (0, 0, 0, 255))
+    t = Image.new('RGBA', (400, 94), (0, 0, 0, 255)); text(t, (0, 0, 400, 94), 'Now Loading', WHITE, None, 0, K, maxs=84, hard=False)
+    im.paste(t.rotate(-90, expand=True), (273, 25))
+
+
+add('LOAD', 0, loading)
 add('OP_WIN', 0, many(label('Program', (110, 12, 310, 56), fill=WHITE, font=S, maxs=36), label('Imperial Combat Revue', (90, 352, 320, 374),
     fill=(255, 225, 235), font=S, maxs=20)))
 add('ITEM', 0, many(label('Items', (12, 228, 94, 251), fill=PINK, align='l', maxs=22), label('Back', (344, 196, 378, 214), maxs=15, pad=0)))
@@ -253,6 +263,7 @@ for f, d in (('continue', {0: 'Return to Title', 1: 'Fight Again'}), ('start', {
     for i, t in d.items():
         add('SLG:' + f, i, label(t, maxs=24, font=R, hard=True, **wht))
 IW = dict(bg=NAVY, fill=(215, 215, 215), font=C, maxs=22, hard=False)
+add('infowin', 4, lambda im: blank(im, (0, 0) + im.size, (0, 0, 0, 0)))      # counter after the turn number
 add('infowin', 1, many(label('Health', (34, 67, 108, 94), align='l', **IW), label('Spirit', (34, 99, 108, 126), align='l', **IW),
     *[label(t, (x, 146, x + 60, 171), **IW) for t, x in (('Attack', 92), ('Defense', 154), ('Move', 218))],
     *[label(t, (30, y, 92, y + 25), align='l', **IW) for t, y in (('Pilot', 181), ('Armor', 213), ('Trust', 245), ('Total', 277), ('Special', 325))]))

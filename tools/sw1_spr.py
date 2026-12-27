@@ -107,11 +107,16 @@ class Spr:
         e = s.ent[i]; o, z = e[4] << 16 | e[5], e[6] << 16 | e[7]
         return s.body[o:o + z]
 
+    def _page(s, k):
+        """Offset of atlas page k: u16 page count, 14 bytes, then per page u16 side (64..256), .., u32 offset, u32 size"""
+        n = struct.unpack_from('>H', s.body)[0]
+        return 16 + 16 * n + struct.unpack_from('>I', s.body, 24 + 16 * k)[0]
+
     def _px(s, i):
         """[(palette index or None, setter)] is too slow; returns indices/colours as a flat list plus the palette base per pixel."""
         w, h, ty = s.ent[i][:3]
         if s.kind == 3:
-            pg, x0, y0 = s.ent[i][4:7]; T = twiddle(256); o = 16 + 16 * struct.unpack_from('>H', s.body)[0] + pg * 0x8000
+            pg, x0, y0 = s.ent[i][4:7]; T = twiddle(256); o = s._page(pg)
             return [nib(s.body, o, T[(y0 + y) * 256 + x0 + x]) for y in range(h) for x in range(w)], s.ent[i][3] * 16
         q = s.data(i)
         if s.kind == 2:
@@ -174,7 +179,7 @@ class Spr:
                                                                  for q, (x, y) in enumerate(zip(c[::-1], s.pal[bank + j][::-1])) if not (c[3] < 128 and q)))
                 return memo[c, bank]
             if s.kind == 3:
-                pg, x0, y0 = s.ent[i][4:7]; T = twiddle(256); o = 16 + 16 * struct.unpack_from('>H', s.body)[0] + pg * 0x8000
+                pg, x0, y0 = s.ent[i][4:7]; T = twiddle(256); o = s._page(pg)
                 for k in ch:
                     setnib(s.body, o, T[(y0 + k // w) * 256 + x0 + k % w], near(new[k], base, 16))
                 return
@@ -187,7 +192,7 @@ class Spr:
         s.new[i] = lz(q) if ty & 16 else bytearray(q)
 
     def _put_tiles(s, i, new, ch, near):
-        """Every map cell gets its own tile, so blank or shared cells can be drawn on. The byte per tile = has transparent pixels."""
+        """Every map cell gets its own tile, so blank or shared cells can be drawn on. The byte per tile = uses colour 0 (transparent whatever its alpha)."""
         w, h = s.ent[i][:2]; q = s.data(i)
         mo, to, po, mw, mh, n, ts, x0, x1 = struct.unpack_from('>3I6H', q); T = twiddle(ts); tz = ts * ts // 2
         m = struct.unpack_from('<%dH' % (mw * mh), q, mo)
@@ -200,7 +205,7 @@ class Spr:
         for k in ch:
             y, x = divmod(k, w)
             setnib(tiles[mm[y // ts * mw + x // ts]], 0, T[y % ts * ts + x % ts], near(new[k], 0, 16))
-        flags = bytes(any(b & 15 == clear or b >> 4 == clear for b in t) and s.pal[clear][3] == 0 for t in tiles)
+        flags = bytes(any(b & 15 == 0 or b >> 4 == 0 for b in t) for t in tiles)
         to = mo + (2 * len(mm) + 3 & ~3); po = to + tz * len(tiles)
         s.new[i] = bytearray(struct.pack('>3I6H', mo, to, po, mw, mh, len(tiles), ts, x0, x1)
                              + struct.pack('<%dH' % len(mm), *mm)).ljust(to, b'\0') + b''.join(tiles) + flags

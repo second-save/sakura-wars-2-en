@@ -172,3 +172,30 @@
 | 魔術 | sorcery | |
 | 隊長失格 | unfit to be captain | |
 | すみれ → 隊長 | "Ensign" | even where the Japanese has 隊長 in a stray line |
+| 気力 / 特殊能力 / 耐久値 | morale / special ability / durability | 気合 stays "spirit" |
+| 神機 / 聖域 / 幻の大地 大和 | divine engine / sanctum / the phantom land, Yamato | Houshinki terms |
+| 天帝 叉丹 / 悪魔王サタン / 叉丹様 | Satan, Emperor of Heaven / Satan, King of Devils / Lord Satan | |
+| 帝都日報 | "Imperial Capital Daily" | newspaper |
+| 神崎忠義 / 細川ミロク | Tadayoshi Kanzaki / Miroku Hosokawa | reading of 忠義 is a guess |
+| 対降魔課 / 魔都 | Anti-Demon Section / the demon city | |
+| クサビ | Wedge | the enemy's ritual implement, capital W |
+| 触媒 / 妖力 / 妖気 / 霊気 / 結界 | catalyst / evil energy / evil aura / spirit energy / barrier | |
+| 演算室 / 更衣室 | Computer Room / changing room | |
+| 魔を狩る者 | hunters of evil | |
+| シルスウス鋼 | Silsus steel | |
+| 蒸気スタンド / 蒸気分配機 / 火せん / 電撃装置 | steam stand / steam distributor / fire arrow / shock device | |
+| 反魂の術 / 天使体 / 失楽の園 / 祭器 | the Art of Soul Recall / angelic body / Paradise Lost / ritual objects | |
+| 最高機密 / 最重要機密 | top secret | |
+| 正義の鉄槌 | the hammer of justice | |
+| 浅草寺 / 帝都銀行 | Senso-ji Temple / the Imperial Bank | |
+| 治にいて乱を忘れず | "In times of peace, forget not war" | Yoneda's motto |
+| 北辰一刀流 | the Hokushin Itto school | Sakura's swordsmanship |
+| 初もうで / 年越しソバ | New Year's shrine visit / New Year's Eve soba | |
+| 霊子エンジン / 霊子爆弾 | spiricle engine / spiricle bomb | |
+| 迷子ゲーム / 隠し芸ロボ / ぜっぺきくん | Lost Kids game / party trick robot / Mr. Cliffhanger | |
+| 『三銃士』 / 『マイフェアレディ』 | "The Three Musketeers" / "My Fair Lady" | |
+| 雷様 | the thunder god | |
+| 発明はバクハツや！ | Invention is an explosion! | |
+| 《…》 (whispers) | <...> | |
+| 第N話 | Episode N | |
+| こいこい choices こいこい / やーめた | "Koi-koi!" / "Stop!" | minigame buttons |
