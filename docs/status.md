@@ -1,10 +1,11 @@
 # Status (update at every step)
+All games: film freeze fixed 2026-12-28 (`spread()` in `tools/sfd.py`: filler goes back in front of each picture); every disc rebuilt, sw1 repackaged. No files overlap on any disc (`work/overlap.py`).
+Order of the last tests: Online, Kinematron, Oogami, 4, 3, 2; then `tools/release.py GAME 1.0` for each. The disk is nearly full: keep only the zip in dist/.
 ## Sakura 1: done, v1.0 packaged in dist/ (not published)
 Script, exe, staff roll, lettering, movies, both discs; release zip made with `tools/release.py sw1 1.0`, patches re-applied and verified.
 Seen in game: boot of both discs, menus, save/load, disc change, all 8 minigames' first screens, every battle's opening, story scenes of episodes 1-3, 8-10,
 all 32 translated movies, whole staff roll, bonus mode. Not seen: item screen, team attacks, game over, every line of the script, real hardware.
-Warping to 0202 (save unusable) and 0905 (empty box) misbehaves on the Japanese disc too: it is the warp, not the patch. Japanese reference builds: `build/sw1/o1`, `o2`
-(run with `SAVE=saveo tools/qa.sh o1 ..`).
+Warping to 0202 (save unusable) and 0905 (empty box) misbehaves on the Japanese disc too: it is the warp, not the patch.
 Unsure (from sound only): movies 008, 013-016, 021, 104, 113 (short lines), songs in 111, 112 (112 left without subtitles), 114, 115; movie 103 may have one unheard line.
 Unsure (script): 0900:299b "Kinofuda", 0900:28c5 says February in March (as in the Japanese), 0801:c44d speaker.
 ## Sakura 2: in test
@@ -12,15 +13,17 @@ Everything is translated and built: script, battle messages, exe strings, menus,
 Seen in game (disc 1): boot, openings, title, menus, load, scene SK0403, battle 4 (attack, special, cover, call, orders, info, talks, defeat, game over screen, retry), all 9 minigames: start screens and first moments, card game completely (menus, tutorial, a match, scores).
 Jump to a minigame: `tools/sw2_warp.py s2d1 code c000 c00N c001 840 1 7ffe`, New Game (N: 1 Sakura, 2 Sumire, 3 Maria, 4 Kanna, 5 Iris, 6 Kohran, 7 Orihime, 8 Leni, 9 cards).
 Seen in the emulator: battles 6 to 20 start in English (`work/sc.sh`). To see: saving, end of battle, staff roll, title cards, movies in the game, name insertion (`docs/notes-sw2.md`), minigame results. Then the release zip.
-## Oogami (og1, og2): script, all pictures, play script and credits in English; film subtitles being written; first test
+## Oogami (og1, og2): all translated and built, in test
 Build: `tools/og_build.py og1 og2` -> `build/og/KEY`; text `text/og/en/*.tsv`, credits `text/og/credits.tsv`, printed play script `text/og/playscript.txt`, films `text/og/movies.tsv` (`tools/og_movie.py`); pictures `tools/og_art_*.py`. Formats: `docs/formats-og.md`.
 Test: `SAVE=saveog tools/fc.sh $PWD/build/og/og1/disc.gdi` (delete `work/fc/saveog` after a run stopped while saving).
-Seen in game: warning screens, title, main menu, demo, first scene. To see: theater map, choices, every minigame, album and script pages (page halves!), film menus, options, credits, disc 2, saving.
+Seen: warnings, title, main menu, demo, first scenes, films with subtitles, theater map, flyer minigame and its result, saving. To see: choices, other minigames, album and script pages, film menus, options, credits, disc 2.
 
-## Kinematron (kn): surveyed
-Mail program. Texts: `text/kn/exe.tsv` (973 strings, 7,000 characters, all reached by pointers in 1ST_READ.BIN; the rest of the Japanese is a typing dictionary); menus are pictures (`work/kn_pics.py` -> `work/knp`). Contains leftovers of other mailers (Hello Kitty, Love Hina).
-## Online Teito, Online Paris (ont, onp): surveyed
-The two discs differ in 13 files only. Plain Shift-JIS in 1ST_READ.BIN, the module programs (*.BIN), `*.HOB` layouts, `DPETC/MESSAGE.INI`, `STAFF_ROLL.*`; pictures `*.PVM`, `*.PAK`.
+## Kinematron (kn): all translated and built, not yet run
+Build: `tools/kn_build.py` -> `build/kn/kn`. Texts `text/kn/`, pictures `tools/kn_art_*.py`. Leftovers of other mailers (Hello Kitty, Love Hina) stay.
+
+## Online Teito, Online Paris (ont, onp): all translated and built, in test
+Build: `tools/on_build.py ont|onp` -> `build/on/KEY`. Texts `text/on/en`, pictures `tools/on_art_*.py`, briefs in `docs/`. Window lines are checked against the Japanese width per window type (`tools/on_windows.py`).
+Test: `SAVE=saveon` (holds a registered player). Seen (Teito): title, registration, memory card screens, main menu, windows. To see: offline games, notebook, Paris, staff roll.
 
 ## Later games
 SW3 fonts: `SKFONT.CG` 26x26, `SKFONT2` 24x24, `SKFONT3`, `4` 22x22; linear 4-bit, 3488 glyphs in the order of Sakura 2.
