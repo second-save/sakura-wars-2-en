@@ -23,32 +23,58 @@ def unpack(s):
 
 
 def pack(b):
-    o = bytearray(); F = [0, 8]                 # place of the flag byte, bits used
+    """cheapest way through the data: literal 9 bits, copy of 2-5 from at most 256 back 12, copy of 3-9 from at most 8191 back 18, of 10-256 26"""
+    b = bytes(b); N = len(b); H = {}; far = [(0, 0)] * N; near = [(0, 0)] * N; skip = 0
+    for i in range(N - 1):
+        k2 = b[i:i + 2]; j = b.rfind(k2, max(0, i - 256), i + 1)
+        if j >= 0:
+            best = 0, 0; tries = 0
+            while j >= 0 and tries < 12:
+                k = 2
+                while k < 5 and i + k < N and b[j + k] == b[i + k]: k += 1
+                if k > best[0]: best = k, j - i
+                if k == 5: break
+                j = b.rfind(k2, max(0, i - 256), j + 1); tries += 1
+            near[i] = best
+        L = H.setdefault(b[i:i + 3], [])
+        if i >= skip:
+            best = 0, 0
+            for j in reversed(L[-100:]):
+                if i - j > 0x1fff: break
+                if best[0] and (i + best[0] >= N or b[j + best[0]] != b[i + best[0]]): continue
+                k = 3
+                while k < 256 and i + k < N and b[j + k] == b[i + k]: k += 1
+                if k > best[0]: best = k, j - i
+                if k == 256: break
+            far[i] = best if i + 3 <= N else (0, 0)
+            if best[0] >= 64: skip = i + best[0] - 2            # inside a long copy nothing is searched
+        elif far[i - 1][0] > 3: far[i] = far[i - 1][0] - 1, far[i - 1][1]
+        L.append(i)
+    cost = [0] * (N + 1); how = [None] * N
+    for i in range(N - 1, -1, -1):
+        c, h = cost[i + 1] + 9, None
+        k, d = near[i]
+        for n in range(2, k + 1):
+            if cost[i + n] + 12 < c: c, h = cost[i + n] + 12, (n, d, 1)
+        k, d = far[i]
+        for n in range(3, min(k, 9) + 1):
+            if cost[i + n] + 18 < c: c, h = cost[i + n] + 18, (n, d, 0)
+        for n in (range(10, k + 1) if k < 32 else range(k - 8, k + 1)):
+            if cost[i + n] + 26 < c: c, h = cost[i + n] + 26, (n, d, 0)
+        cost[i], how[i] = c, h
+    o = bytearray(1); F = [0, 0]                 # place of the flag byte, bits used
 
     def bit(x):
         if F[1] == 8: F[0] = len(o); o.append(0); F[1] = 0
         o[F[0]] |= x << F[1]; F[1] += 1
-    H = {}; i = 0; N = len(b)
-
-    def put(j):
-        if j + 3 <= N: H.setdefault(bytes(b[j:j + 3]), []).append(j)
+    i = 0
     while i < N:
-        best = 0, 0
-        for j in reversed(H.get(bytes(b[i:i + 3]), ())[-24:]):
-            if i - j > 0x1fff: break
-            k = 3
-            while k < 256 and i + k < N and b[j + k] == b[i + k]: k += 1
-            if k > best[0]: best = k, j - i
-        k, d = best
-        if k < 3:
-            j = b.rfind(b[i:i + 2], max(0, i - 256), i + 1) if i + 1 < N else -1
-            k, d = (2, j - i) if j >= 0 else (0, 0)
-        if k >= 2 and k <= 5 and d >= -256: bit(0); bit(0); bit(k - 2 >> 1); bit(k - 2 & 1); o.append(d & 255)
-        elif k >= 3:
-            bit(0); bit(1); w = (d + 0x2000) << 3 | (k - 2 if k < 10 else 0); o += struct.pack('<H', w)
+        if how[i] is None: bit(1); o.append(b[i]); i += 1; continue
+        k, d, short = how[i]; bit(0)
+        if short: bit(0); bit(k - 2 >> 1); bit(k - 2 & 1); o.append(d & 255)
+        else:
+            bit(1); o += struct.pack('<H', (d + 0x2000) << 3 | (k - 2 if k < 10 else 0))
             if k >= 10: o.append(k - 1)
-        else: k = 1; bit(1); o.append(b[i])
-        for j in range(i, i + k): put(j)
         i += k
     bit(0); bit(1); o += b'\0\0'
     return bytes(o)
