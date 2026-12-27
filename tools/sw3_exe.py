@@ -133,6 +133,46 @@ nop
 """
 
 
+# 8c0f28ac, in the parser of texts: a byte 20..7e is now a letter too (table of codes), half the size of the full-width codes. The rest works as before
+ASCII = """
+mov r3,r0
+.word 0xc880            ; tst #0x80,r0
+bt signs
+.word 0x51f2            ; mov.l @(8,r15),r1
+.word 0x6014            ; mov.b @r1+,r0
+extu.b r0,r0
+.word 0x1f12            ; mov.l r1,@(8,r15)
+mov r3,r5
+.word 0x4518            ; shll8 r5
+.word 0x250b            ; or r0,r5
+call:
+mov r14,r4
+mov.l cell,r0
+jsr @r0
+nop
+bra next
+nop
+letter:
+mov #32,r0
+cmp/hs r0,r3
+bf none
+mov.l codes,r1
+mov r3,r0
+shll r0
+mov.w.x @r1,r5
+extu.w r5,r5
+bra call
+nop
+none:
+bra next
+nop
+cell:
+.long 0x8c0f2f44
+codes:
+.long %d
+"""
+
+
 def put(d, a, new, end, old):
     o = a - BASE; assert len(new) <= end - a, 'too long: %d of %d' % (len(new), end - a); assert d[o:o + len(old)] == old, hex(a); d[o:o + len(new)] = new
 
@@ -146,14 +186,30 @@ def text(d, widths):
     put(d, 0x8c0f2556, sh4(GRID, {'none': 0x8c0f2592 - 0x8c0f2556}), 0x8c0f2574, bytes.fromhex('15451b8b154d198b20e0'))
 
 
-def messages(d, path, sjis):
+def short(s, sjis):
+    """English of a program text -> bytes: one per letter, full-width where the parser or printf would take the sign for a command"""
+    out = b''
+    for k, p in enumerate(re.split(r'(@[A-Za-z]{1,2}-?\d+(?:,-?\d+)*|%-?\d*[a-z])', s)):
+        if k % 2: out += p.encode(); continue
+        for i, c in enumerate(p): out += c.encode() if c == '\n' or ' ' <= c <= '~' and c not in '@/*&%' and not (i == 0 and k and c in '0123456789,') else sjis(c)
+    return out
+
+
+def ascii(d, table, code):
+    """the parser knows single-byte letters; table = address of 95 free words"""
+    struct.pack_into('<95H', d, table - BASE, *[code(chr(c)) for c in range(32, 127)])
+    new = sh4(ASCII % (table - 64), {'signs': 0x50, 'next': 0x8c0f2bf6 - 0x8c0f28ac}); put(d, 0x8c0f28ac, new, 0x8c0f28fc, bytes.fromhex('3c61'))
+    put(d, 0x8c0f291a, struct.pack('<H', 0xa000 | (0x8c0f28ac + new.index(bytes.fromhex('20e0')) - 0x8c0f291a - 4) // 2 & 4095), 0x8c0f291c, bytes.fromhex('6ca1'))
+
+
+def messages(d, path, sjis, code):
     """Menu, place and memory card texts of exe.tsv, packed into the room of the Japanese ones; every pointer to a text follows it"""
     old, T = bytes(d), {}
     for l in open(path, encoding='utf-8'):
         if l[0] == '#': continue
         a, t = l.rstrip('\n').split('\t'); a = int(a, 16)
         m = re.match(rb'(@fs22,22@fm24,0)?', old[a - BASE:]); c = re.match(r'(@t\d+,\d+)?', t)
-        T[a] = m[0] + c[0].encode() + b'//'.join(map(sjis, t[c.end():].split('/'))) + b'\0'
+        T[a] = m[0] + c[0].encode() + b'//'.join(short(x, sjis) for x in t[c.end():].split('/')) + b'\0'
     free, P = [], {}
     for a in sorted(T):
         e = old.index(b'\0', a - BASE) + 1 + BASE
@@ -171,7 +227,8 @@ def messages(d, path, sjis):
             if T[a] == t:
                 for o in P[a]: struct.pack_into('<I', d, o, f[0])
         f[0] += len(t)
-    return room - need
+    f = next(f for f in free if f[1] - f[0] >= 191); ascii(d, f[0] + f[0] % 2, code)
+    return room - need - 191
 
 
 def words(src): return len([l for l in (x.split(';')[0].strip() for x in src.splitlines()) if l and not l.endswith(':')])
