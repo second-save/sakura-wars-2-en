@@ -61,10 +61,15 @@ def texture(r, a, f, k, w, h):
         return rgba(p, f)
 
 
+def tiles(r):
+    """(data offset, x, y) of the tiles of an ADCG"""
+    n, = struct.unpack_from('<I', r, 4)
+    for i in range(n): o = 24 + 16 * i; a, x, y = struct.unpack_from('<IHH', r, o + 4); yield o + a, x, y
+
+
 def picture(r):
-    n, tws, ths = struct.unpack_from('<IHH', r, 4); f, k = r[16], r[17]; w, h = struct.unpack_from('<HH', r, 20); c = (h + ths - 1) // ths
-    im = np.zeros((c * ths, -(-n // c) * tws, 4), np.uint8); s = size(k, tws, ths); o = len(r) - n * s
-    for i in range(n): im[i % c * ths:i % c * ths + ths, i // c * tws:i // c * tws + tws] = texture(r, o + i * s, f, k, tws, ths)
+    tws, ths = struct.unpack_from('<HH', r, 8); w, h = struct.unpack_from('<HH', r, 20); im = np.zeros((h + ths, w + tws, 4), np.uint8)
+    for a, x, y in tiles(r): im[y:y + ths, x:x + tws] = texture(r, a, r[16], r[17], tws, ths)
     return im[:h, :w]
 
 
@@ -99,11 +104,12 @@ def put(d, o, ims):
     """container at o of the file d with new pictures {number: rgba array}; same length, or None + the packed size if it does not fit"""
     r, packed, s = body(d, o); r = bytearray(r)
     if d[o:o + 4] == b'ADCG':
-        n, tws, ths = struct.unpack_from('<IHH', r, 4); im = ims[0]; h, w = im.shape[:2]; c = (h + ths - 1) // ths; q = size(r[17], tws, ths); at = len(r) - n * q; old = picture(r)
-        big = np.zeros((c * ths, -(-n // c) * tws, 4), np.uint8); big[:h, :w] = im
-        for i in range(n):
-            y, x = i % c * ths, i // c * tws
-            if (big[y:y + ths, x:x + tws][:max(0, h - y), :max(0, w - x)] != old[y:y + ths, x:x + tws]).any(): put_texture(r, at + i * q, r[16], r[17], tws, ths, big[y:y + ths, x:x + tws])
+        tws, ths = struct.unpack_from('<HH', r, 8); h, w = ims[0].shape[:2]; old, new = np.zeros((2, h + ths, w + tws, 4), np.uint8); old[:h, :w] = picture(r); new[:h, :w] = ims[0]; T = list(tiles(r))
+        for a, x, y in T:
+            q = slice(y, y + ths), slice(x, x + tws)
+            if (new[q] != old[q]).any():
+                assert sum(a == b for b, _, _ in T) == 1 or all((new[v:v + ths, u:u + tws] == new[q]).all() for b, u, v in T if b == a), 'shared tile'
+                t = new[q].copy(); t[max(0, h - y):] = texture(r, a, r[16], r[17], tws, ths)[max(0, h - y):]; put_texture(r, a, r[16], r[17], tws, ths, t)
     else:
         for i, a, f, k, w, h in textures(r):
             if i in ims: put_texture(r, a, f, k, w, h, np.asarray(ims[i]))

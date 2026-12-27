@@ -1,0 +1,134 @@
+MGKT:25588	  @fm10,0 @fm20,0@c1<Sakura Roulette Table>@c0|A special table with special|rules.|The payout may be doubled,|three balls may be thrown,|and so on.|You cannot choose the rule|yourself, but you can hope|for high payouts here.
+MGKT:25668	     @c1<Special Rules>@c0|[Too bad! No rule!]|The game is played as usual,|just like at a normal table.||[Win and it's doubled!]|If you win, your payout is|doubled. A win on a single|number pays 72 times.
+MGKT:25728	     @c1<Special Rules>@c0|[Three balls at once!]|Three balls are used, for|three times the odds. If they|all land on one number, the|payout is high.||[1 in 12 odds!]|The wheel has only thirteen|numbers. You can bet on just|one spot.
+MGKT:25840	     @c1<Special Rules>@c0|[1 in 4 odds!]|The wheel has only five|numbers.|You can bet on just one|spot.||[1 in 2 odds!]|The wheel has only three|numbers. You can bet on just|one spot.
+MGKT:25938	      @fm10,0 @fm20,0@c1<Results Table>@c0|The last twenty winning|numbers are recorded for|each dealer.|Use the table to check a|dealer's habits and the way|the numbers are running.
+MGKT:259e8	       @fm10,0 @fm20,0@c1<Lastly>@c0|Roulette is the easiest game|in the casino for winning|more chips,|but in the end|it is luck that decides.|Make good use of multiple|bets and special rules to|build up your chips.
+MGKT:25ad0	              <About the System>|You can choose one of the five members of|the Paris Combat Revue as your partner.|If you give her some of your chips,|she goes off and gambles with them.|If your partner has a good day, she will|come back to you with more chips than|you gave her.
+MGKT:25be0	                @fm11,0 @fm22,0<How to Play>|Choose the member you want to play with|on the partner screen and press the|A Button. Then set aside some of your|chips for her. Press the B Button to cancel|the amount or the partner.|You can hand over chips in units of ten,|up to half of the chips you have.
+MGKT:25d20	                @fm11,0 @fm22,0<How to Play>|When you leave the salon, your partner|goes off to play as she likes.|The Visual Memory shows how she is|doing, so take a look at it.
+MGKT:25dd8	                @fm11,0 @fm22,0<How to Play>|Come back to the salon after a while, and|your partner will return from her games.|The result screen shows how many chips|she has won for you.|But she will not always have won. Some|partners may even use up every last chip,|so please be careful.
+MGKT:25f08	                   @fm11,0 @fm22,0<Lastly>|Each member has her own style of|betting. Try out different ones|as your partner.
+MGKT:25f98	Trade for this?|    Yes|    No
+MGKT:25fc0	Leave the Prize Exchange?|      @fm13,0 @fm26,0Yes|      @fm13,0 @fm26,0No
+MGKT:26018	Erica Bromide
+MGKT:26040	Glycine Bromide
+MGKT:26068	Coquelicot Bromide
+MGKT:26090	Lobelia Bromide
+MGKT:260b8	Hanabi Bromide
+MGKT:260e0	Mell & Cie Bromide
+MGKT:26130	Drama Download Password Card
+MGKT:26158	Drama Download Password Card 2
+MGKT:26180	Special Move Viewer
+MGKT:261a8	Paris Koubu-F2 Special Attacks
+MGKT:261d0	Koubu-F2 Model: Ogami
+MGKT:261f8	Koubu-F2 Model: Erica
+MGKT:26220	Koubu-F2 Model: Glycine
+MGKT:26248	Koubu-F2 Model: Coquelicot
+MGKT:26270	Koubu-F2 Model: Lobelia
+MGKT:26298	Koubu-F2 Model: Hanabi
+MGKT:262c0	Erica Special Bromide
+MGKT:262e8	Glycine Special Bromide
+MGKT:26310	Coquelicot Special Bromide
+MGKT:26338	Lobelia Special Bromide
+MGKT:26360	Hanabi Special Bromide
+MGKT:26388	Dress-Up Set
+MGKT:263b0	Mell & Cie Special Bromide
+MGKT:263d8	Sakura Wars 3 Limited Record
+MGKT:26400	Team Attack Viewer
+MGKT:26428	Model Viewer
+MGKT:26450	Heroine Team Attack: Erica
+MGKT:26478	Heroine Team Attack: Glycine
+MGKT:264a0	Heroine Team Attack: Coquelicot
+MGKT:264c8	Heroine Team Attack: Lobelia
+MGKT:264f0	Heroine Team Attack: Hanabi
+MGKT:26540	Ogami Final Attack
+MGKT:26568	Team Attack: Erica
+MGKT:26590	Team Attack: Glycine
+MGKT:265b8	Team Attack: Coquelicot
+MGKT:265e0	Team Attack: Lobelia
+MGKT:26608	Team Attack: Hanabi
+MGKT:26630	           Exit
+MGKT:26738	Coquelicot
+MGKT:26748	Lobelia
+MGKT:26758	Hanabi
+MGKT:26770	Mell
+MGKT:26778	Cie
+MGKT:26780	Kayama
+MGKT:26798	Ciseaux
+MGKT:267a0	Python
+MGKT:267a8	Léon
+MGKT:267b0	Nadel
+MGKT:267c0	Corbeau
+MGKT:267d0	Salut
+MGKT:267d8	 @fm13,0 @fm26,0Erase Scores
+MGKT:267f8	Total money bet
+MGKT:26810	Total money won
+MGKT:26828	Highest payout
+MGKT:26838	Jackpots won
+MGKT:26850	Favorite machine
+MGKT:26860	Total chips bet
+MGKT:26878	Total chips won
+MGKT:26890	Mell/Cie as dealer
+MGKT:268a8	Rate 1 Normal
+MGKT:268c0	Rate 10 Normal
+MGKT:268d8	Rate 100 Normal
+MGKT:268f0	Rate 1 Sakura
+MGKT:26908	Rate 10 Sakura
+MGKT:26920	Rate 100 Sakura
+MGKT:26938	Erase the records.|@lm0,36@fm13,0 @fm26,0Is that all right?|     Yes|     No@lm0,30
+MGKT:270b0	Play this opponent.|  @fm13,0 @fm26,0Is that all right?
+MGKT:27150	Revue Costume
+MGKT:27160	 Uniform
+MGKT:27170	@fm10,0 @fm20,0Maid Uniform
+MGKT:27190	Restraints
+MGKT:272c0	@fm13,0 @fm26,0System Guide
+MGKT:272e0	    @fm13,0 @fm26,0Back
+MGKT:27300	Leave the salon?
+MGKT:27318	     @fm13,0 @fm26Yes
+MGKT:27338	     @fm13,0 @fm26No
+MGKT:27358	  Make Erica your partner.
+MGKT:27378	  Make Glycine your partner.
+MGKT:273a0	@fm13,0 @fm26Make Coquelicot your partner.
+MGKT:273d0	@fm13,0 @fm26 Make Lobelia your partner.
+MGKT:27400	 @fm13,0 @fm26 Make Hanabi your partner.
+MGKT:27430	      Is that all right?
+MGKT:27450	           @fm13,0 @fm26Yes|           @fm13,0 @fm26No
+MGKT:27d90	Okaaay, here you go!|Which prize is it?
+MGKT:27db8	Here you are. Please take it.
+MGKT:27dd8	You already have|this prize.
+MGKT:27e00	A bromide of Erica|in her revue costume.
+MGKT:27e28	A bromide of Lady Glycine|in her revue costuuume!
+MGKT:27e58	A bromide of Coquelicot|in her revue costume.
+MGKT:27e80	A bromide of Lobelia|in her revue costuuume!
+MGKT:27eb0	A bromide of Hanabi|in her revue costume.
+MGKT:27ed8	It's a bromide of the two|of uuus! It's a rare find!
+MGKT:27f10	A special card with a top|secret website address on it.
+MGKT:27f48	A special card! It gets you|mini dramas from the website!|Try it at your apartmeeent!
+MGKT:28008	See the special attacks of the|Paris Combat Revue and the|fiends. Go to the "Park."
+MGKT:28058	More special attack movies!|But you need the Special|Move Viewer for theeem!
+MGKT:280a0	See your own Koubu-F2, Ogami.|The Model Viewer|is required.
+MGKT:280e8	You can see Erica's Koubu-F2!|But you need|the Model Viewerrr!
+MGKT:28138	See Lady Glycine's Koubu-F2.|The Model Viewer|is required.
+MGKT:28188	You can see Coquelicot's|Koubu-F2! But you need|the Model Viewerrr!
+MGKT:281e0	See Lobelia's Koubu-F2.|The Model Viewer|is required.
+MGKT:28230	You can see Hanabi's|Koubu-F2! But you need|the Model Viewerrr!
+MGKT:28280	A bromide of Erica|in her everyday life.|It is a rare find.
+MGKT:282c8	A bromide of Lady Glycine|in her everyday life!|It's a rare find, you knooow!
+MGKT:28318	A bromide of Coquelicot|in her everyday life.|It is a rare find.
+MGKT:28360	A bromide of Lobelia|in her everyday life!|It's a rare find, you knooow!
+MGKT:283b0	A bromide of Hanabi|in her everyday life.|It is a rare find.
+MGKT:283f0	In the card games of Casino|Wars 3, the Paris girls put|on special outfiiits!
+MGKT:28440	A precious bromide|of the two of us.|It is a rare find.
+MGKT:28480	It's a record with a special|song on it! Go and listen|to it at the "Café"!
+MGKT:284c8	See the team attacks of the|Paris Combat Revue. Go to|the "Waterside Bridge."
+MGKT:28520	You can see models of the|Koubu-F and lots more! Go to|the "Japanese Embassyyy"!
+MGKT:28568	Top secret footage: a heroine|team attack with Erica!|Needs the Team Attack Viewer!!
+MGKT:285b8	Top secret footage: a heroine|team attack with Lady Glycine!|Needs the Team Attack Viewer!!
+MGKT:28608	Top secret footage: a heroine|team attack with Coquelicot!|Needs the Team Attack Viewer!!
+MGKT:28658	Top secret footage: a heroine|team attack with Lobelia!|Needs the Team Attack Viewer!!
+MGKT:286a8	Top secret footage: a heroine|team attack with Hanabi!|Needs the Team Attack Viewer!!
+MGKT:286f8	Adds an amaaazing movie to|the Special Move Viewer!!|It might spoil the fun, though!
+MGKT:28750	Precious footage of your|team attack with Erica!|Needs the Team Attack Viewer!!
+MGKT:287a8	Precious footage of your team|attack with Lady Glyciiine!|Needs the Team Attack Viewer!!
+MGKT:28800	Precious footage of your|team attack with Coquelicot!|Needs the Team Attack Viewer!!
