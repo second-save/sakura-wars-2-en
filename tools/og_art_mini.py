@@ -3,7 +3,7 @@ pictures(read) -> {file name: new bytes}; CLI: check sheets work/ogs/mini-*.png 
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 import og_adc
 from sw3_gfx import B, C, G, K, R, S, fill, word
 from sw3_art_mini import paint
@@ -26,7 +26,6 @@ def let(t, size, ink, rings=(), w=None, font=B, shadow=None, slant=0):
 
 def left(im, x, y, t, size, ink, font=R, w=None):
     """one line of text, its left end at x, the feet of its letters at y"""
-    from PIL import ImageFont
     q = 4; f = ImageFont.truetype(font, size * q); n = f.getlength(t) / q; k = min(1, w / n) if w else 1
     m = Image.new('L', (int(n * q) + 8 * q, size * 2 * q)); ImageDraw.Draw(m).text((q, size * 1.4 * q), t, 255, font=f, anchor='ls'); m = m.resize((max(1, round(m.width / q * k)), size * 2), Image.LANCZOS)
     L = Image.new('RGBA', im.size, ink + (0,)); a = Image.new('L', im.size); a.paste(m, (round(x - k), round(y - size * 1.4))); L.putalpha(a); im.alpha_composite(L); return n * k
@@ -39,6 +38,11 @@ def tones(im, n=6):
     """colours of coloured lettering from top to bottom (without its black and white outlines)"""
     a = np.asarray(im).astype(int); on = (a[..., 3] > 200) & (a[..., :3].max(2) - a[..., :3].min(2) > 60) & (a[..., :3].max(2) > 90); y = np.flatnonzero(on.any(1)); e = np.linspace(y[0], y[-1] + 1, n + 1).astype(int)
     return [tuple(int(v) for v in np.median(a[p:q][on[p:q]][:, :3], 0)) for p, q in zip(e, e[1:]) if on[p:q].any()]
+
+
+def hard(im, c):
+    """flat colour without soft edges (textures of few colours)"""
+    a = np.asarray(im)[..., 3:] > 127; return Image.fromarray((a * (*c, 255)).astype(np.uint8))
 
 
 def pair(read, f): return og_adc.Pair(read(f % 'A'), read(f % 'B'))
@@ -71,10 +75,10 @@ def fresh(*things):
 def rows(P, g, n, pics):
     """frame of separate rows: quad i -> (picture, x, y)"""
     N = range(len(P.G[g].frames[n])); assert len(pics) == len(N), (g, n)
-    for i, (p, x, y) in enumerate(pics): P.text(g, n, p, x, y, keep=set(N) - {i})
+    for (*_, i), (p, x, y) in zip(places(P, g, n), pics): P.text(g, n, p, x, y, keep=set(N) - {i})
 
 
-def ink_rows(P, g, n): return [(-q[2], -q[3], q[0], q[1]) for q in (P.G[g].quads[i] for i in P.G[g].frames[n])]
+def places(P, g, n): return sorted(((-q[2], -q[3], q[0], q[1], i) for i, q in enumerate(P.G[g].quads[i] for i in P.G[g].frames[n])), key=lambda r: r[1])
 
 
 # --- rules, controls and record pages -------------------------------------------------------------------------------------------
@@ -109,20 +113,20 @@ def page(read, stem):
 
 def xxgam(read, stem):
     P, unit, keys = page(read, stem); ink = tones(P.frame(0, 10)); out = []
-    for x, y, w, h in ink_rows(P, 0, 10): p = let(unit, 24, ink, [(BLACK, 2)], w=min(74, 262 - x)); out.append((p, x, y + 6 + (6 if unit == 'pts' else 0) + (28 - 6 - p.height) * (unit != 'pts')))
+    for x, y, w, h, _ in places(P, 0, 10): p = let(unit, 24, ink, [(BLACK, 2)], w=min(74, 262 - x)); out.append((p, x, y + 6 + (6 if unit == 'pts' else 0) + (28 - 6 - p.height) * (unit != 'pts')))
     rows(P, 0, 10, out)
     if stem == 'XXGAM3': b = P.box(0, 9); p = let('m', 28, tones(P.frame(0, 9)), [(BLACK, 2)]); P.text(0, 9, p, b[0] + 4, b[3] - p.height - 4)
-    at = ink_rows(P, 0, 11); out = []
-    for i, (t, (x, y, w, h)) in enumerate(zip(['Controls'] + keys, at)):
+    at = places(P, 0, 11); out = []
+    for i, (t, (x, y, w, h, _)) in enumerate(zip(['Controls'] + keys, at)):
         im = Image.new('RGBA', (230, 40)); left(im, 2, 26, t, 22, BLACK, w=174); out.append((im, x if i else x, y + h // 2 - 18))
     rows(P, 0, 11, out)
-    for j, (t, (x, y, w, h)) in enumerate(zip(('1st', '2nd', '3rd'), ink_rows(P, 0, 8))): redraw(P, 0, 8, lambda im, t=t, j=j: rank(im, t, j), [j])
+    for t, (*_, j) in zip(('1st', '2nd', '3rd'), places(P, 0, 8)): redraw(P, 0, 8, lambda im, t=t: rank(im, t), [j])
     return P.done()
 
 
-def rank(im, t, j):
+def rank(im, t):
     """gold plate: the middle, hidden by the old lettering, is made from the columns beside it"""
-    a = np.asarray(im).copy(); w = a.shape[1]; c = 13 if j < 2 else 8; l, r = 20, w - 20 
+    a = np.asarray(im).copy(); w = a.shape[1]; l, r = 20, w - 20
     k = a[:, l - 3:l].copy(); m = a[:, r:r + 3].copy()
     for x in range(l, r): a[:, x] = k[:, 1] if x < w // 2 else m[:, 1]
     im = Image.fromarray(a); middle(im, let(t, 26, BLACK, [(WHITE, 2.4)])); return im
@@ -136,66 +140,250 @@ GREEN = [(210, 255, 200), (120, 225, 110), (20, 190, 30), (0, 150, 10), (0, 215,
 GOLD = [(255, 255, 235), (255, 250, 90), (255, 235, 0), (255, 190, 0), (240, 120, 10)]
 
 
-def signal(P, g, a, b, t, ink):
+def signal(P, g, a, b, t, ink, big=False):
     """one word over two frames that stand side by side"""
-    p = let(t, 92, ink, [(WHITE if ink is GREEN else (255, 245, 90), 6.5), (BLACK, 4)], w=250, font=K); im = Image.new('RGBA', (256, 128)); middle(im, p)
+    out = [(WHITE, 5.5), ((0, 60, 0), 3.5)] if ink is GREEN else [((255, 245, 90), 6.5), (WHITE, 5), ((50, 45, 0), 3.5)]; p = let(t, 92, ink, out, w=250, font=K); im = Image.new('RGBA', (256, 128)); middle(im, p)
     for n, x in ((a, 0), (b, 128)): redraw(P, g, n, lambda _, x=x: im.crop((x, 0, x + 128, 128)))
 
 
-def units(P, g, L, white=False, size=28, w=40):
-    """units of the counters, in the colours of the old ones; feet on one line"""
+def unit(t, ink, w, shadow=None):
+    n = len(t) == 1; return let(t, 28 if n else 20, ink, [(BLACK, 2)] if shadow is None or isinstance(shadow, tuple) else [(ink, 2)], w=w, font=B if n else C, shadow=shadow or None)
+
+
+def units(P, g, L, white=False, flat=False, w=40):
+    """units of the counters in the colours of the old ones, or their flat shadows; feet on one line"""
     for n, t in L.items():
-        old = P.frame(g, n); b = P.box(g, n); ink = tones(old); p = let(t, size if len(t) == 1 else 17, ink, [(BLACK, 2)], w=w, font=B if len(t) == 1 else C, shadow=(2, 2, (225, 225, 225)) if white else None)
-        P.text(g, n, p, -p.width // 2 if len(t) > 1 else b[0] + 3, b[3] - 5 - p.height + (4 if 'y' in t else 0))
+        old = P.frame(g, n); b = P.box(g, n)
+        if flat: a = np.asarray(old).reshape(-1, 4); c = tuple(int(v) for v in np.median(a[a[:, 3] > 200], 0)[:3]); p = hard(unit(t, c, w, False), c)
+        else: p = unit(t, tones(old), w, (2, 2, (225, 225, 225)) if white else None)
+        P.text(g, n, p, b[0] + (3 if len(t) == 1 else 0), b[3] - 5 - p.height + (5 if t[-1] == 's' and len(t) > 1 and t != 'guests' or t == 'guests' else 0), wide=99)
+
+
+SHADOWS = {10: 'm', 11: 's', 12: 'flyers', 13: 'guests', 14: 'pts'}
 
 
 def game1(read):
-    P = pair(read, 'GAME01_%s.BIN'); signal(P, 7, 15, 16, 'Start!', GREEN); signal(P, 7, 17, 18, 'Finish!', GOLD); U = {10: 'flyers', 11: 'm', 12: 's'}; units(P, 7, U, True)
-    for n, t in {10: 'm', 11: 's', 12: 'flyers', 13: 'guests', 14: 'pts'}.items(): shade(P, 9, n, t)
-    return P.done()
+    P = pair(read, 'GAME01_%s.BIN'); signal(P, 7, 15, 16, 'Start!', GREEN); signal(P, 7, 17, 18, 'Finish!', GOLD); units(P, 7, {10: 'flyers', 11: 'm', 12: 's'}, True, w=54); room(P, 7, 10, 832, 0, 1024, 128)
+    units(P, 9, SHADOWS, flat=True, w=52); room(P, 9, 10, 0, 0, 128, 256); return P.done()
 
 
-def shade(P, g, n, t):
-    """flat shadow under a unit, same place as the unit"""
-    c = tuple(int(v) for v in np.median(np.asarray(P.frame(g, n)).reshape(-1, 4)[np.asarray(P.frame(g, n))[..., 3].ravel() > 200], 0)[:3]); b = P.box(g, n)
-    p = let(t, 28 if len(t) == 1 else 17, c, [(c, 2)], w=40, font=B if len(t) == 1 else C); P.text(g, n, p, -p.width // 2 if len(t) > 1 else b[0] + 3, b[3] - 5 - p.height + (4 if 'y' in t else 0))
+# --- ticket taking --------------------------------------------------------------------------------------------------------------
+PLATE = (205, 205, 205)
+PLATES = {1: ('Show starts in', 'sec'), 2: ('Tickets taken', ''), 3: ('Today’s date', None), 4: ('Target', 'guests')}     # None: the date, no unit
+FAKES = {27: '• Other tickets', 28: '• Wrong date', 29: '• Wrong floor', 30: '• Wrong title', 31: '• Not a ticket', 32: '• None'}
+RANKS = {10: ('Ticket Trainee', (75, 25, 130)), 11: ('Ticket Boss', (0, 165, 235)), 12: ('Ticket Major', (0, 215, 90)), 13: ('Ticket General', (170, 150, 20)), 14: ('Ticket Sage', (225, 0, 0))}
 
 
-PLATES = {1: ('Show starts in', ['sec']), 2: ('Tickets taken', []), 3: ('Today’s date', ['/']), 4: ('Target', ['/', 'guests'])}
-FAKES = {27: '· Other tickets', 28: '· Wrong date', 29: '· Wrong floor', 30: '· Wrong title', 31: '· Not a ticket', 32: '· None'}
-RANKS = {10: 'Ticket Trainee', 11: 'Ticket Boss', 12: 'Ticket Major', 13: 'Ticket General', 14: 'Ticket Sage'}
+def wide_of(t, size, font=R): return ImageFont.truetype(font, size).getlength(t)
 
 
-def erased(im, r, dark=150):
-    c = im.crop(r); fill(c, (0, 0, *c.size), lambda a: a.max(-1) < dark, 3); im.paste(c, r[:2])
+def centred(im, x, y, t, size, ink, w=999, font=R): left(im, x - min(w, wide_of(t, size, font)) / 2, y, t, size, ink, font, w)
+
+
+def plate(im, t, u):
+    w = im.width; im.paste(PLATE + (255,), (16, 8, w - 16, 38)); centred(im, w / 2, 27, t, 16, BLACK, w - 30)
+    if u is not None: im.paste(PLATE + (255,), (w - 54, 40, w - 18, 72))
+    if u: left(im, w - (44 if u == 'sec' else 66), 64, u, 16, BLACK)
+
+
+def fakes(im):
+    im.paste(PLATE + (255,), (20, 14, 192, 46)); centred(im, 106, 38, 'Fakes:', 24, BLACK); red = im.getpixel((106 - 80, 158)); im.paste(PLATE + (255,), (18, 56, 194, 262)); q = 4; L = Image.new('L', (176 * q, 206 * q)); D = ImageDraw.Draw(L); m = 88 * q, 102 * q; r = 81 * q
+    D.ellipse((m[0] - r, m[1] - r, m[0] + r, m[1] + r), outline=255, width=9 * q); k = int(r * .7)
+    for s in (1, -1): D.line((m[0] - k, m[1] - k * s, m[0] + k, m[1] + k * s), fill=255, width=8 * q)
+    L = L.resize((176, 206), Image.LANCZOS); im.paste((214, 160, 160), (18, 56), L)
+    for i, t in enumerate(('BEWARE', 'OF', 'FAKES')): p = let(t, 42, (214, 160, 160), [(PLATE, 4)], font=S, w=168); im.alpha_composite(p, (106 - p.width // 2, 158 - p.height // 2 + (i - 1) * 46))
+
+
+def gold(im, t):
+    im.paste(im.crop((12, 0, 13, 60)).resize((im.width - 28, 60)), (14, 0)); middle(im, let(t, 32, [(70, 70, 70), (10, 10, 10)], [(WHITE, 3)], w=200))
 
 
 def game2(read):
     P = pair(read, 'GAME02_%s.BIN'); signal(P, 10, 4, 5, 'Start!', GREEN); signal(P, 10, 6, 7, 'Finish!', GOLD)
-    for n, (t, u) in PLATES.items():
-        def f(im):
-            w = im.width; erased(im, (14, 10, w - 14, 34)); left(im, w / 2 - min(w - 28, G_len(t, 16)) / 2, 27, t, 16, BLACK, w=w - 28)
-            if n != 3 and n != 4: erased(im, (w - 50, 38, w - 14, 70))
-            if n == 4: erased(im, (w - 50, 38, w - 14, 70)); left(im, w - 62, 66, 'guests', 16, BLACK, w=48)
-            if n == 1: left(im, w - 43, 66, 'sec', 16, BLACK)
-        redraw(P, 7, n, f)
-    def fakes(im):
-        erased(im, (20, 14, 192, 46)); left(im, 106 - G_len('Fakes:', 24) / 2, 38, 'Fakes:', 24, BLACK)
-    redraw(P, 7, 26, fakes); redraw(P, 7, 26, seal(P))
+    for n, (t, u) in PLATES.items(): redraw(P, 7, n, lambda im: plate(im, t, u))
+    redraw(P, 7, 26, fakes)
     for n, t in FAKES.items():
-        im = Image.new('RGBA', (184, 28)); p = let(t, 22, BLACK, [((235, 235, 235), 1.6)], font=R, w=180); h = let('H', 22, BLACK, [((235, 235, 235), 1.6)], font=R).height; im.alpha_composite(p, (1, 3)); redraw(P, 7, n, lambda _: im)
+        im = Image.new('RGBA', (184, 28)); L = im.copy(); left(L, 3, 21, t, 21, BLACK, w=176); halo = L.getchannel('A').filter(ImageFilter.MaxFilter(3)); im.paste((225, 225, 225, 255), (0, 0), halo); im.alpha_composite(L); redraw(P, 7, n, lambda _: im)
+    redraw(P, 10, 0, fresh_like(lambda ink: let('Stage', 37, ink, [(WHITE, 3.5), (BLACK, 2)], w=160, font=K)))
+    # month and day stand at -46 and 14, the number of the show at -62 (figures drawn by the program)
+    ink = tones(P.frame(10, 1)); blue = lambda t, **k: let(t, 34, ink, [((225, 240, 255), 3.2), ((0, 20, 90), 1.6)], font=K, **k); p = blue('/'); P.text(10, 1, p, -16 - p.width // 2, 43 - p.height // 2)
+    for n, t, y in ((2, 'Date', 43), (3, 'Show', 92)): p = blue(t); P.text(10, n, p, -154, y - p.height // 2, wide=99)
+    room(P, 10, 1, 260, 408, 512, 512)
+    redraw(P, 10, 8, lambda im: gold(im, 'Tickets Taken')); redraw(P, 10, 9, lambda im: gold(im, 'Overall Rank'))
+    for n, (t, c) in RANKS.items(): redraw(P, 10, n, fresh_like(lambda ink: let(t, 42, ink, [(WHITE, 3.5), (BLACK, 2)], w=216, font=K, shadow=(3, 3, c))))
+    p = let('guests', 38, tones(P.frame(10, 33)), [(WHITE, 3.5), (BLACK, 2)], font=K); P.text(10, 33, p, 72, -52 + 48 - p.height); return P.done()
+
+
+def fresh_like(f):
+    """for redraw: new lettering in the colours of the old, in the middle"""
+    def g(im): p = f(tones(im)); im = Image.new('RGBA', im.size); middle(im, p); return im
+    return g
+
+
+# --- the inspection of the Koubu: gold letters, one per kana ----------------------------------------------------------------------
+NAMES = {0: ('Sakura', 242), 4: ('Sumire', 242), 7: ('Maria', 242), 10: ('Kanna', 242), 13: ('Iris', 268), 15: ('Kohran', 268), 17: ('Orihime', 268), 19: ('Leni', 268), 21: ('Ogami', 268), 36: ('All Units', 294)}     # frame: (name, where the program puts it)
+
+
+def gilt(t, ink, w, h, size): p = let(t, size, ink, [((25, 15, 0), 3)], font=S, shadow=(2, 2, (25, 15, 0))); return squeeze(p, min(w, p.width), min(h, p.height))
+
+
+def game3(read):
+    P = pair(read, 'GAME03_%s.BIN'); units(P, 0, {10: 'm', 11: 's'}); units(P, 6, SHADOWS, flat=True, w=52); room(P, 6, 10, 0, 0, 128, 256); none = Image.new('RGBA', (8, 8)); ink = [(255, 255, 240), (255, 248, 170), (255, 225, 60), (205, 145, 20), (255, 230, 110)]; dull = [(255, 252, 240), (225, 205, 165), (150, 115, 65), (205, 170, 110)]
+    for n in range(26):
+        if n not in NAMES and n != 23: P.text(4, n, none)
+    for n, (t, x) in NAMES.items(): p = gilt(t, ink, 230, 60, 50); P.text(4, n, p, 320 - x - p.width // 2, -p.height // 2, wide=500)
+    p = gilt('Round', ink, 190, 60, 50); P.text(4, 23, p, 340 - 154 - p.width, -p.height // 2, wide=500); room(P, 4, 0, 0, 0, 512, 512)
+    T = Image.fromarray(P.S[5])
+    # (word, first cell): the program puts the two cells of a word side by side
+    for t, x, y in (('Transport', 0, 280), ('Begins!', 216, 280), ('Complete!', 0, 388), ('Failed...', 216, 388)):
+        p = gilt(t, dull if t[0] == 'F' else ink, 198, 80, 72); im = Image.new('RGBA', (208, 104)); middle(im, p)
+        for i in 0, 1: T.paste(im.crop((104 * i, 0, 104 * i + 104, 104)), (x + 108 * i, y))
+    P.S[5] = np.array(T); return P.done()
+
+
+# --- the bath -------------------------------------------------------------------------------------------------------------------
+def buttons(P, g, a, b):
+    """'back to menu' and 'choose your opponent' """
+    def back(im): im.paste(im.getpixel((20, 28)), (20, 12, im.width - 20, 44)); centred(im, im.width / 2, 36, TO_MENU, 24, BLACK)
+    def pick(im): clean(im, (8, 6, im.width - 8, 42)); shaded(im, PICK, 24, 33)
+    redraw(P, g, a, back); redraw(P, g, b, pick)
+
+
+def clean(im, r, d=16, grow=4):
+    """lettering lighter or darker than its row is taken away"""
+    c = im.crop(r); a = np.asarray(c).astype(int)[..., :3].mean(2); m = np.median(a, 1)[:, None]; hit = abs(a - m) > d; fill(c, (0, 0, *c.size), lambda _: hit, grow); im.paste(c, r[:2])
+
+
+def shaded(im, t, size, y, font=R, ink=WHITE, dark=(20, 50, 75), w=None):
+    L = Image.new('RGBA', im.size, dark + (0,)); centred(L, im.width / 2 + 2, y + 2, t, size, dark, w or im.width - 20, font); L.putalpha(L.getchannel('A').filter(ImageFilter.GaussianBlur(1))); im.alpha_composite(L); im.alpha_composite(L); centred(im, im.width / 2, y, t, size, ink, w or im.width - 20, font)
+
+
+def game4(read):
+    P = pair(read, 'GAME04%s0.BIN'); signal(P, 0, 23, 24, 'Start!', GREEN); signal(P, 0, 25, 26, 'Finish!', GOLD); units(P, 0, {12: 'm', 13: 's'}); buttons(P, 9, 1, 2); P.text(0, 20, Image.new('RGBA', (8, 8)))
+    cyan = [(200, 255, 255), (0, 230, 255), (0, 185, 255), (0, 100, 230)]
+    for n, t, x in ((16, 'G', 165 - 188), (17, 'O', 262 - 285), (18, 'AL', 382 - 359), (19, '!', 480 - 469)):
+        p = let(t, 92, cyan, [(WHITE, 7), ((0, 20, 190), 5)], slant=.3); p = squeeze(p, p.width, 88 if t == 'AL' else 86)      # the widest piece must be placed first
+        P.text(0, n, p, x - p.width // 2, (6 if n == 17 else 5 if n == 19 else 0) - p.height // 2, wide=250)
     return P.done()
 
 
-def G_len(t, size, font=R):
-    from PIL import ImageFont
-    return ImageFont.truetype(font, size).getlength(t)
+# --- cards: Speed ---------------------------------------------------------------------------------------------------------------
+PAPER = {(9, 0): 'Let’s go over the\nrules of Speed.', (9, 1): 'First, split one deck of\ncards into the red cards\nand the black cards.', (9, 2): 'Each half is one\nplayer’s draw pile.',
+         (9, 3): 'Shuffle your draw pile well\nand turn up four cards as\nyour hand. You’re all set!', (9, 4): 'On “Ready, and...!” each\nplayer turns up one card.\nThese are the center cards.',
+         (9, 5): 'Then, as fast as you can, play cards\nfrom your hand that are one higher or\none lower than either center card.', (9, 6): 'This is where you need your\nspeed: it’s the key to the game.',
+         (9, 7): 'When you can’t play any card\nin your hand, refill it from\nyour own draw pile.', (9, 8): 'If neither player can play a card,\ncall “Ready, and...!” again and\neach turn up a new center card\nfrom the draw pile.',
+         (9, 9): 'If your draw pile is already used up,\nyou may put down any card you like\nfrom your hand as the center card.', (9, 10): 'Keep this up. The first player to\nrun out of cards in hand wins.', (9, 11): 'And that’s all!',
+         (10, 0): 'Let’s go over the controls.', (10, 1): 'First, move the cursor with\nthe directional buttons to\nthe card you want to play.', (10, 2): 'Then press the A Button to put\nthe selected card on the table.',
+         (10, 3): 'To rearrange your hand, move the cursor to\nthe card you want to move, then hold down\nthe A Button and press left or right on the\ndirectional buttons.',
+         (10, 4): 'Put your cards in an order that\nis easy to play: it pays off.', (10, 5): 'And that’s all!'}
+MENU = {1: ('Gauntlet Match', 'Gauntlet Match'), 2: ('How to Play', 'How to Play'), 3: ('Controls', 'Controls'), 4: ('Speed with Your Favorite', 'Your Favorite'), 5: ('Card Backs', 'Card Backs'), 6: ('Voices On/Off', 'Voices On/Off'), 7: ('Quit Cards', 'Quit Cards')}
+LADIES = 'Sakura Shinguji', 'Sumire Kanzaki', 'Maria Tachibana', 'Kanna Kirishima', 'Iris Chateaubriand', 'Kohran Li', 'Orihime Soletta', 'Leni Milchstrasse', 'Kaede Fujieda'
 
 
-def seal(P): return lambda im: im
+def paper(im, t, sheet):
+    """the old ink is replaced by a clean piece of the same paper"""
+    a = np.array(im); hit = Image.fromarray(((a[..., :3].astype(int).mean(2) < 212) * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(9)); hit = np.asarray(hit) > 0; hit[:2] = hit[-2:] = False; hit[:, :2] = hit[:, -2:] = False
+    a[hit] = np.pad(sheet, ((0, a.shape[0]), (0, a.shape[1]), (0, 0)), 'symmetric')[:a.shape[0], :a.shape[1]][hit]; im = Image.fromarray(a); w = im.width - 12; L = t.split('\n'); y = 31 + (im.height - 16 - 28 * len(L)) // 2 * (len(L) == 1)
+    soft = Image.new('RGBA', im.size, (150, 135, 110, 0)); 
+    for i, l in enumerate(L): left(soft, 9, y + 28 * i + 2, l, 21, (150, 135, 110), w=w - 4)
+    im.alpha_composite(soft.filter(ImageFilter.GaussianBlur(1)))
+    for i, l in enumerate(L): left(im, 7, y + 28 * i, l, 21, (48, 40, 42), w=w - 4)
+    return im
 
 
-PICTURES = {}
+def strip(t, red=None):
+    """the lettering of an upright name board, read from top to bottom"""
+    def f(im):
+        a = np.asarray(im).astype(int); fill(im, (0, 0, *im.size), lambda c: (c.max(-1) < 178) | (c.max(-1) - c.min(-1) > 70), 4); p = turned(t, 40, [(95, 95, 95), (25, 25, 25), (0, 0, 0)], (im.height if not red else 165) - 14, rings=[((250, 246, 230), 1.2)])
+        im.alpha_composite(p, ((im.width - p.width) // 2, 2 if red else (im.height - p.height) // 2))
+    return f
+
+
+def upright(t):
+    def f(im): p = turned(t, 17, tones2(im), im.height - 2, font=S); im = Image.new('RGBA', im.size); im.alpha_composite(p, ((im.width - p.width) // 2, 0)); return im
+    return f
+
+
+def tones2(im): a = np.asarray(im).reshape(-1, 4); return tuple(int(v) for v in np.median(a[a[:, 3] > 200], 0)[:3])
+
+
+def game5(read):
+    P = pair(read, 'GAME05_%s.BIN'); buttons(P, 5, 1, 2); menu(P, 15, 1, (RESUME, RETRY, QUIT), (-165, 0, 165))
+    hot = [(255, 235, 40), (255, 170, 0), (255, 60, 0), (235, 0, 0)]; redraw(P, 1, 17, fresh((let('Ready, and...!', 60, hot, [(WHITE, 6), (BLACK, 4)], w=262, font=K), 0, 0)))
+    redraw(P, 2, 1, fresh((let('Victory!', 110, [(255, 252, 235), (255, 225, 130), (240, 165, 30), (250, 200, 90)], [(WHITE, 7), (BLACK, 5)], w=300, font=K), 0, 0)))
+    redraw(P, 2, 2, fresh((let('Defeat...', 110, [(80, 150, 240), (20, 80, 210), (10, 20, 120), (20, 90, 190)], [((200, 205, 215), 7), (BLACK, 5)], w=300, font=K), 0, 0)))
+    redraw(P, 2, 9, fresh((let('Draw!', 62, [(190, 255, 180), (0, 215, 40), (0, 130, 20)], [(WHITE, 5), (BLACK, 3.5)], w=262, font=K), 0, 0)))
+    empty = P.frame(6, 0)
+    for n, (t, _) in MENU.items(): redraw(P, 6, n, lambda im: (im.alpha_composite(empty), shaded(im, t, 25, 35))[2:] or None)
+    for q, n in enumerate((1, 2, 3, 4, 5, 6, 7), 2): redraw(P, 6, 10, upright(MENU[n][1]), [q])
+    redraw(P, 7, 0, strip('Challenger', True), [-1])
+    for n, t in enumerate(LADIES, 1): redraw(P, 7, n, strip(t), [-1])
+    for n in range(1, 10): redraw(P, 7, 9 + n, fresh((let(str(n), 56, [(255, 90, 70), (255, 0, 0), (215, 0, 0)], [(WHITE, 4.5), (BLACK, 3)], font=B), 0, 0)))
+    for n, t in ((0, 'Ask for a Rematch'), (1, 'End the Match')): redraw(P, 8, n, fresh((let(t, 24, WHITE, [(BLACK, 2)], font=R, w=206), 0, 0)))
+    sheet = np.asarray(P.frame(10, 3))[78:124, 350:494]
+    for (g, n), t in PAPER.items(): redraw(P, g, n, lambda im: paper(im, t, sheet))
+    return P.done()
+
+
+# --- the demons over Tokyo ------------------------------------------------------------------------------------------------------
+def game6(read):
+    P = pair(read, 'GAME06_%s.BIN'); P.first[8] = 0          # Pair counts one texture too many: this group draws from the first one
+    def labels(im):
+        for t, y in (('CHAIN', 185), ('SCORE', 278), ('KOUBU', 372)): im.paste(im.crop((47, y - 11, 57, y + 13)).resize((92, 24)), (55, y - 11)); L = let(t, 24, (35, 32, 30), font=S, shadow=(1, 1, (235, 235, 235))); im.alpha_composite(L, (101 - L.width // 2, y - L.height // 2))
+    redraw(P, 0, 0, labels, [0]);
+    im = Image.new('RGBA', (340, 88)); middle(im, glowing('Demon Attack!', 66, 334)); cut = 0, 84, 167, 251, 340      # the four cells stand at 260, 341, 426 and 510 and overlap a little
+    for n, x in enumerate((0, 81, 166, 248)):
+        def f(old): new = Image.new('RGBA', old.size); a, b = cut[n], cut[n + 1]; new.paste(im.crop((a, 0, b, 88)), (a - x, 0)); return new
+        redraw(P, 8, n, f)
+    redraw(P, 8, 4, fresh((glowing('Imagination Training', 28, 262), 0, 0))); redraw(P, 8, 5, fresh((glowing('Repel them, quickly!', 26, 224), 0, 0))); return P.done()
+
+
+def glowing(t, size, w):
+    im = Image.new('RGBA', (700, 160)); paint(im, (0, 0, 700, 160), t, WHITE, [(BLACK, 2)], glow=(BLACK, 4, 2.5, 1), size=size, font=K); im = im.crop(im.getbbox()); return squeeze(im, w) if im.width > w else im
+
+
+def cards(read): P = pair(read, 'GAME6_%sC.BIN'); buttons(P, 1, 1, 2); return P.done()
+
+
+# --- tickets ----------------------------------------------------------------------------------------------------------------------
+def inked(im, r, d=16):
+    """darker lettering inside r is taken away; -> its colour"""
+    c = im.crop(r); a = np.asarray(c).astype(int); l = a[..., :3].mean(2); g = np.asarray(Image.fromarray(l.astype(np.uint8)).filter(ImageFilter.MedianFilter(25))).astype(int); hit = l < g - d; k = np.median(a[l <= np.percentile(l, 4)][:, :3], 0); fill(c, (0, 0, *c.size), lambda _: hit, 3); im.paste(c, r[:2]); return tuple(int(v) for v in k)
+
+
+def ticket(T, x, y):
+    im = T.crop((x, y, x + 320, y + 224)); dash = im.crop((228, 0, 240, 36)); ink = inked(im, (60, 12, 190, 70))
+    for r in ((44, 142, 122, 172), (108, 186, 162, 214), (224, 38, 244, 186), (248, 60, 272, 200), (272, 26, 294, 114)): inked(im, r)
+    centred(im, 125, 34, 'Imperial Opera Revue', 19, ink, 190); centred(im, 125, 62, 'On Stage', 19, ink); left(im, 62, 165, 'Date', 21, ink); left(im, 113, 208, 'F Seat', 21, ink)
+    for i in range(1, 5): im.paste(dash, (228, 36 * i))
+    p = turned('VOID IF DETACHED', 13, ink, 116); w, h = p.size; box = 228, 112 - h // 2 - 3, 240, 112 + h // 2 + 3
+    im.paste(im.crop((242, box[1], 248, box[3])).resize((12, box[3] - box[1])), box); im.alpha_composite(p, (234 - w // 2, 112 - h // 2))
+    for t, X, w in (('Imperial Opera Revue', 283, 140), ('3rd Show Admission Ticket', 259, 168)): p = turned(t, 16, ink, w); im.alpha_composite(p, (X - p.width // 2, 30 if X > 270 else 28))
+    T.paste(im, (x, y))
+
+
+def titles(T, x):
+    cell = lambda i: T.crop((x, 52 * i, x + 156, 52 * i + 52)); red = tones(cell(0).crop((0, 0, 50, 52))); old = [cell(i) for i in range(8)]
+    def two(i, a, b, ca, cb, rings, font=S, size=28):
+        im = Image.new('RGBA', (156, 52))
+        for t, c, y in ((a, ca, 13), (b, cb, 39)): p = let(t, size, c, rings, w=150, font=font); p = squeeze(p, min(152, round(p.width * 1.25)), min(p.height, 27)); im.alpha_composite(p, (78 - p.width // 2, y - p.height // 2))
+        T.paste(im, (x, 52 * i))
+    edge = [(WHITE, 2.6), (BLACK, 1.6)]; half = lambda i, l, r: tones(old[i].crop((l, 0, r, 52)))
+    two(0, 'SCARLET', 'LIZARD', red, red, edge); two(1, 'SCARLET', 'SCORPION', red, red, edge); two(2, 'SCARLET', 'SPIDER', (70, 0, 75), (225, 0, 225), edge); two(3, 'SCARLET', 'SALMON', half(3, 0, 60), half(3, 95, 156), edge)
+    thin = [(WHITE, 1.6)]; two(4, 'Scarlet Lizard', 'Samurai', (200, 0, 0), (0, 110, 240), thin, size=25); two(6, 'All for', 'Love', (15, 15, 15), (15, 15, 15), thin)
+    im = Image.new('RGBA', (156, 52)); middle(im, let('Wings', 40, (15, 15, 15), thin, font=S)); T.paste(im, (x, 52 * 7))
+    im = old[5]; im.paste((255, 0, 0), (5, 5, 78, 46)); im.paste(BLACK, (78, 5, 150, 46))
+    for t, c, r, X in (('Scarlet', BLACK, WHITE, 41), ('& Shadow', WHITE, (90, 90, 90), 114)): p = let(t, 25, c, [(r, 1.8)], font=S, w=70); im.alpha_composite(p, (X - p.width // 2, 26 - p.height // 2))
+    T.paste(im, (x, 52 * 5))
+
+
+def tickets(read):
+    P = pair(read, 'GM2TCK_%s.BIN')
+    for i, Y in ((0, (0, 228)), (1, (0,))):
+        T = Image.fromarray(P.S[i])
+        for y in Y: ticket(T, 0, y)
+        titles(T, 324); P.S[i] = np.array(T)
+    return P.done()
 
 
 def pictures(read):
@@ -206,7 +394,7 @@ def pictures(read):
     return out
 
 
-GAMES = {'GAME01_%s.BIN': game1, 'GAME02_%s.BIN': game2}
+GAMES = {'GAME01_%s.BIN': game1, 'GAME02_%s.BIN': game2, 'GAME03_%s.BIN': game3, 'GAME04%s0.BIN': game4, 'GAME05_%s.BIN': game5, 'GAME06_%s.BIN': game6, 'GAME6_%sC.BIN': cards, 'GM2TCK_%s.BIN': tickets}
 
 
 def check(read, out):
@@ -231,7 +419,9 @@ def check(read, out):
 TOUCHED = {}
 
 
-def fix(f, P): pass
+def fix(f, P):
+    """groups whose texture Pair does not find"""
+    if f == 'GAME06_A.BIN': P.first[7] = P.first[8] = 0
 
 
 if __name__ == '__main__':

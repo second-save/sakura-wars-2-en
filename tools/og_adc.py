@@ -73,7 +73,7 @@ def encode(d, t, im, pal=None):
     """write the RGBA array im over the texture at PVRT offset t (same size); d = bytearray"""
     f, k = d[t + 8], d[t + 9]; h, w = im.shape[:2]; a = t + 16
     if k in (5, 6, 7, 8):
-        c = P.rgba(pal, f).reshape(-1, 4).astype(int) if pal is not None else np.repeat(np.arange(16 if k < 7 else 256)[:, None] * (17 if k < 7 else 1), 4, 1); c = c[:16 if k < 7 else 256]
+        c = P.rgba(pal, f).reshape(-1, 4).astype(int) if pal is not None else np.arange(16 if k < 7 else 256)[:, None] * (17 if k < 7 else 1) * (1, 1, 1, 0) + (0, 0, 0, 255) * (np.arange(16 if k < 7 else 256)[:, None] > 0); c = c[:16 if k < 7 else 256]
         v, n = np.unique(im.reshape(-1, 4), axis=0, return_inverse=True); v = v.astype(int); pre = lambda x: np.concatenate([x[:, :3] * x[:, 3:] / 255, x[:, 3:]], 1)
         x, y = pre(v), pre(c); q = np.concatenate([((x[i:i + 4096, None] - y[None]) ** 2).sum(2).argmin(1) for i in range(0, len(x), 4096)])[n.ravel()].reshape(h, w)
         o = np.zeros(w * h, np.uint8); o[P.tw(w, h).ravel()] = q.ravel(); o = o[::2] | o[1::2] << 4 if k < 7 else o; d[a:a + len(o)] = o.tobytes()
@@ -132,7 +132,7 @@ class Pair:
                 H, W = M[i].shape; sx, sy = max(1, W // 256), max(1, H // 256); hh, ww = -(-h // sy) * sy, -(-w // sx) * sx
                 if hh > H or ww > W: continue
                 I = np.pad((~M[i]).astype(np.int32).cumsum(0).cumsum(1), ((1, 0), (1, 0))); R = (I[hh:, ww:] - I[:-hh, ww:] - I[hh:, :-ww] + I[:-hh, :-ww])[::sy, ::sx] == 0; at = np.argwhere(R)
-                if len(at): y, x = at[0] * (sy, sx); M[i][y:y + hh, x:x + ww] = False; s.S[i][y:y + h, x:x + w] = tile; return i, x // sx, y // sy, (x + ww) // sx, (y + hh) // sy, ww, hh
+                if len(at): y, x = at[0] * (sy, sx); M[i][y:y + hh, x:x + ww] = False; s.S[i][y:y + h, x:x + w] = tile; return i, x * 256 // W, y * 256 // H, (x + ww) * 256 // W, (y + hh) * 256 // H, ww, hh
             raise ValueError('no room in group %d for a piece of %dx%d' % (g, w, h))
         job, need = [], {}
         for g, n, im, x0, y0, keep, wide in s.new:

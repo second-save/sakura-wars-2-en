@@ -119,9 +119,10 @@ def album(P):
 
 
 def script_menu(P):
-    im = P.S[0]; x, X = 455, 492
-    im[34:384, x:X] = np.array([im[max(34, y - 4):min(384, y + 5), 451:454].mean((0, 1)) for y in range(34, 384)])[:, None]                                # the banner is a gradient from top to bottom
-    m = turned(ink(mask('The Scarlet Lizard: Script Contents', S, 23, 300))); lay(im, m, 474 - m.width // 2, 208 - m.height // 2, (0, 0, 0), (0, 0, (255, 255, 255), 1, 2), (0, 0, (255, 255, 255), .9, 1))
+    im = P.S[0]; y = np.arange(82, 338)
+    im[82:338, 453:493, :3] = np.stack([np.interp(y, (84, 195, 337), k) for k in ((18, 65, 16), (18, 65, 16), (142, 255, 137))], 1)[:, None]          # the banner is a gradient from top to bottom
+    m = np.pad(np.asarray(turned(ink(mask('The Scarlet Lizard: Script Contents', S, 25, 318)))), 6); m = Image.fromarray(m); x, y = 473 - m.width // 2, 208 - m.height // 2
+    lay(im, m.filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(1.3)), x, y, (255, 255, 255)); lay(im, m, x, y, (0, 0, 0))
     for x, t in (653, 'L   Next Page'), (677, 'R   Previous'):
         r = (x, 118, x + 19, 242); heal(im, r, unlike(im, r, 30, n=2), 4); m = turned(ink(mask(t, R, 17, 118))); lay(im, m, x + 9 - m.width // 2, 121, (24, 24, 28))
     prompt(im, 0, 472, 428, 'Choose a page to start reading.')
@@ -241,7 +242,7 @@ def pages():
 
 def flow(P, z):
     """page -> lines [(kind, height, [(x, words)], rule beside it)]"""
-    F = font(C, z); H = z + 1; o = []; last = ''
+    F = font(C, z); H = z + 1; o = []; last = ''; two = max([230] + [F.getlength(t.partition(' |')[0]) for k, t in P if k == '~' and ' |' in t]) + 56
     def wrap(t, w):
         L = ['']
         for x in t.split(' '):
@@ -256,11 +257,11 @@ def flow(P, z):
         elif c == '^': o += [('head', H, [(16 if not i else 30, l)], False) for i, l in enumerate(wrap('♪ ' + t, 470))]
         elif c == '%': o += [('text', H, [(16, l)], False) for l in wrap(t, 480)] + [('gap', 5, [], False)]
         elif c == '~':
-            a, _, b = t.partition(' | '); a = a if a.strip() else ''; ind = len(a) - len(a.lstrip()); W = wrap(a.lstrip(), 440) if not _ else [a.strip()]
-            for i, l in enumerate(W): o.append(('text', H, [(40 + 5 * ind + 16 * (i > 0), l)] + ([(270, b.strip())] if _ else []), False))
+            a, _, b = (t + ' ').partition(' | '); a = a.rstrip(); ind = len(a) - len(a.lstrip()); W = wrap(a.lstrip(), 440) if not _ else [a.strip()]
+            for i, l in enumerate(W): o.append(('head' if t[0] == '(' and t[-1] == ')' else 'text', H, [(40 + 5 * ind + 16 * (i > 0), l)] + ([(two, b.strip())] if _ else []), False))
         elif c == '-': o += [('text', H, [(132, l)], True) for l in wrap(t, 364)]
         else:
-            n = wrap(k[1:], 92) if k[1:] else []; L = wrap(t, 382)
+            n = k[1:].replace(', ', ',\n').split('\n') if k[1:] else []; L = wrap(t, 382)
             for i in range(max(len(n), len(L))): o.append(('text', H, [(14, x) for x in n[i:i + 1]] + [(114, x) for x in L[i:i + 1]], True))
         last = c
     return o
@@ -273,7 +274,9 @@ def columns(L):
     """the two columns, or None when they don't fit"""
     cols, y = [[]], TOP
     for i, l in enumerate(L):
-        need = l[1] + (L[i + 1][1] + (L[i + 2][1] if i + 2 < len(L) else 0) if l[0] == 'head' and i + 1 < len(L) else 0)
+        j = i
+        while L[j][0] == 'head' and j + 1 < len(L) or L[j][0] == 'gap' and i < j < len(L) - 1: j += 1      # headings stay with what follows them
+        need = sum(x[1] for x in L[i:j + 1])
         if y + need > BOTTOM: cols.append([]); y = TOP
         if l[0] == 'gap' and not cols[-1]: continue
         cols[-1].append((y, l)); y += l[1]
@@ -288,12 +291,14 @@ def script_page(P):
     im = Image.new('L', (1024, 512)); D = ImageDraw.Draw(im); F = font(C, z); N = font(R, z)
     for c, col in enumerate(cols):
         X = 512 - 512 * c
-        for y, (kind, h, W, rule) in col:
-            if rule: D.line((X + 107, y, X + 107, y + h), 150)
+        for y, (kind, high, W, rule) in col:
+            if rule: D.line((X + 107, y, X + 107, y + high), 150)
             for x, t in W:
                 if t.startswith('♪'): D.text((X + x - 4, y - 5), '♪', 255, N); x += 14; t = t[2:]
                 assert X + x + F.getlength(t) <= X + 504, t
-                D.text((X + x, y - 1), t, 255, F)
+                f, h = F, 0
+                while x == 14 and rule and f.getlength(t) > 90: h += 1; f = font(C, z - h)      # long names of speakers
+                D.text((X + x, y - 1 + h), t, 255, f)
     return im, z
 
 
@@ -333,7 +338,9 @@ def check():
         im.crop((0, 0, 1330, y)).save('%s/work/ogs/album-%s.png' % (ROOT, n))
     old, new = read('DTBXXX.AFS'), N['DTBXXX.AFS']; at = lambda i: struct.unpack_from('<I', old, 8 + 8 * i)[0]; done = {i for i, *_ in BROMIDES} | set(range(100, 168))
     for i in range(195):
-        if i not in done: assert old[at(i):at(i) + 4096] == new[at(i):at(i) + 4096]
+        n, = struct.unpack_from('<I', old, 12 + 8 * i); a, b = old[at(i):at(i) + n], new[at(i):at(i) + n]
+        if i not in done: assert a == b, i
+        elif i > 167: _, _, x, y0, y1 = next(k for k in BROMIDES if k[0] == i); c = (og_adc.tex(a, 0xb0) != og_adc.tex(b, 0xb0)).any(2); c[y0:y1, x - 18:x + 18] = False; assert not c.any() and a[0x800d0:] == b[0x800d0:], i      # nothing but the name changes
     im = Image.new('RGB', (290 * 6, 360 * 3))
     for k, (i, *_) in enumerate(BROMIDES):
         for j, d in enumerate((old, new)): im.paste(Image.fromarray(og_adc.tex(d, at(i) + 0xb0)).convert('RGB').crop((0, 0, 280, 355)), ((k % 3 * 2 + j) * 290, k // 3 * 360))
