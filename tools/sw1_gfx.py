@@ -1,7 +1,7 @@
 """Redraws the text images of Sakura 1 in English. patch(name, bytes) -> bytes for any SPR file named in T, else unchanged.
 CLI: sw1_gfx.py OUT.png WIDTH [NAME..] renders the English images of the named files (default all) on a sheet."""
 import collections, os, sys
-from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
+from PIL import ImageOps, Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sw1_spr
 F = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'fonts/')
@@ -368,11 +368,32 @@ def lcd(t):
 
 for i, t in LCD.items():
     add('lcdsp', i, lcd(t))
+
+
+def lcdstr(s):
+    """VMU screen labels, set in the sheet's own 5x7 capitals (A = 29)"""
+    def put(im, t, x, y, step=6, inv=False):
+        for c in t:
+            g = s.get(29 + ord(c) - 65)
+            im.paste(ImageOps.invert(g.convert('RGB')) if inv else g, (x, y)); x += step
+    for i, t in ((6, 'STATUS'), (7, 'ORDERS'), (8, 'TARGET'), (9, 'DANGER'), (10, 'DANGER')):
+        im = s.get(i); hi, lo = max(im.get_flattened_data()), min(im.get_flattened_data()); inv = i == 9
+        blank(im, (5, 0, 43, 12), lo if inv else hi)
+        put(im, t, 6, 3, inv=inv); s.put(i, im)
+    for i, t in ((11, 'HP'), (12, 'SP')):
+        im = s.get(i); blank(im, (0, 0, 13, 9), max(im.get_flattened_data())); put(im, t, 0, 1, 5); s.put(i, im)
+    for i, t, y in ((4, 'OK', 11), (5, 'NO', 3)):
+        im = s.get(i); hi = max(im.get_flattened_data()); blank(im, (0, y - 1, 11, y + 7), hi); put(im, t, 0, y, 5); s.put(i, im)
+
+
+T.setdefault('LCDSTR', {})
 SLG = {'CONTINUE', 'START', 'YES_NO'}
 
 
 def patch(name, d, slg=False):
     k = os.path.splitext(os.path.basename(name))[0].upper()
+    if k == 'LCDSTR':
+        s = sw1_spr.Spr(d); lcdstr(s); return s.save()
     ops = T.get(('SLG:' if slg and k in SLG else '') + k)
     if not ops:
         return d
