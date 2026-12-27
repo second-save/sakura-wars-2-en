@@ -23,7 +23,8 @@ Build: `tools/kn_build.py` -> `build/kn/kn`. Texts `text/kn/`, pictures `tools/k
 
 ## Online Teito, Online Paris (ont, onp): all translated and built, in test
 Build: `tools/on_build.py ont|onp` -> `build/on/KEY`. Texts `text/on/en`, pictures `tools/on_art_*.py`, briefs in `docs/`. Window lines are checked against the Japanese width per window type (`tools/on_windows.py`).
-Test: `SAVE=saveon` (holds a registered player). Seen (Teito): title, registration, memory card screens, main menu, windows. To see: offline games, notebook, Paris, staff roll.
+Test: `work/ontour.sh ont GAME SHEETS` (save folder `work/fc/saveont` holds a registered player). Seen (Teito): title, registration, memory card, menus, all offline games (koi-koi, daifugo, poker, mahjong, special mahjong) with bubbles and result boards. Not reachable without the servers: map, notebook, shop, orders, talk show (only checked as pictures and text).
+Left Japanese: Dream Passport browser, kana keyboard, insult list, debug logs.
 
 ## Later games
 SW3 fonts: `SKFONT.CG` 26x26, `SKFONT2` 24x24, `SKFONT3`, `4` 22x22; linear 4-bit, 3488 glyphs in the order of Sakura 2.
