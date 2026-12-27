@@ -1,0 +1,121 @@
+"""Translation batches: split GAME | check GAME BATCH.. | stats GAME.   Needs text/GAME/units.json; per-game limits in LIM."""
+import glob, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SIZE = 4000                       # Japanese characters per batch
+LIM = {'sw1': dict(dlg=(478, 3), choice=(436, 99), brk='$$')}      # px per line, lines
+_W = {}
+
+
+def width(s):
+    if not _W:
+        import sw1_font
+        _W.update(sw1_font.widths()); _W['♪'] = 26
+    return sum(_W[c] for c in s)
+
+
+def wrap(s, px, lines):
+    """Break at spaces into as few lines as fit, then balance so no line is a stub. None if it does not fit."""
+    out = []
+    for part in s.split('|'):
+        w = part.split(' ')
+
+        def fill(limit):
+            r, cur = [], ''
+            for x in w:
+                t = cur + ' ' + x if cur else x
+                if cur and width(t) > limit:
+                    r.append(cur); cur = x
+                else:
+                    cur = t
+            return r + [cur]
+        best = fill(px)
+        if any(width(x) > px for x in best):
+            return None
+        n, lim = len(best), px
+        while n > 1 and lim > 120:
+            t = fill(lim - 8)
+            if len(t) > n or any(width(x) > lim - 8 for x in t):
+                break
+            best, lim = t, lim - 8
+        out += best
+    return out if len(out) <= lines else None
+
+
+def units(g):
+    return json.load(open('%s/text/%s/units.json' % (ROOT, g)))
+
+
+def split(g):
+    d = '%s/text/%s/batch' % (ROOT, g)
+    os.makedirs(d, exist_ok=True); os.makedirs('%s/text/%s/en' % (ROOT, g), exist_ok=True)
+    assert not glob.glob(d + '/*.tsv'), 'batches exist already'
+    k, cur, size, scene = 1, [], 0, None
+    brk = LIM[g]['brk']
+
+    def flush():
+        nonlocal k, cur, size, scene
+        if cur:
+            open('%s/b%03d.tsv' % (d, k), 'w').write('\n'.join(cur) + '\n'); k += 1
+        cur, size, scene = [], 0, None
+    for u in units(g):
+        n = len(u['jp'])
+        if size + n > SIZE:
+            flush()
+        s = u['id'].split(':')[0]
+        if s != scene:
+            cur.append('== ' + s); scene = s
+        cur.append('\t'.join([u['id'], u['spk'], u['form'], u['jp'].replace(brk, '/').replace('〓', '！？').replace('∈', '！！')])); size += n
+    flush()
+    print(k - 1, 'batches')
+
+
+def rows(p):
+    return [l.split('\t') for l in open(p, encoding='utf-8').read().split('\n') if l and not l.startswith('== ')]
+
+
+def check(g, b):
+    U = {u['id']: u for u in units(g)}
+    src = [r[0] for r in rows('%s/text/%s/batch/%s.tsv' % (ROOT, g, b))]
+    err, got = [], {}
+    for r in rows('%s/text/%s/en/%s.tsv' % (ROOT, g, b)):
+        if len(r) != 2:
+            err.append('%s: need id<TAB>text' % r[0]); continue
+        if r[0] in got:
+            err.append(r[0] + ': twice')
+        got[r[0]] = r[1]
+    err += ['%s: missing' % i for i in src if i not in got] + ['%s: not in batch' % i for i in got if i not in src]
+    for i in src:
+        t = got.get(i)
+        if t is None:
+            continue
+        u = U[i]
+        bad = set(re.findall(r'[^\x20-\x7e♪]', t))
+        if bad or not t.strip():
+            err.append('%s: characters %s' % (i, bad or 'empty')); continue
+        if '$' in t or '....' in t or '  ' in t:
+            err.append('%s: "$", "....", or double blank' % i)
+        px, ln = LIM[g][u['form']]
+        if u['form'] == 'choice':
+            o, j = t.split('|'), u['jp'].split(LIM[g]['brk'])
+            if len(o) != len(j):
+                err.append('%s: %d options, Japanese has %d' % (i, len(o), len(j)))
+            err += ['%s: option %d too wide (%d of %d px)' % (i, k + 1, width(x), px) for k, x in enumerate(o) if width(x) > px]
+        elif wrap(t, px, ln) is None:
+            err.append('%s: does not fit %d lines (%d px of about %d): %s' % (i, ln, width(t.replace('|', ' ')), px * ln - 60, t))
+        if re.search(r'\b\w+-(san|kun|chan|sama|dono|han)\b', t):
+            err.append('%s: honorific' % i)
+    print('\n'.join(err[:60])); print('%s: %s' % (b, 'OK' if not err else '%d errors' % len(err)))
+    return not err
+
+
+if __name__ == '__main__':
+    c, g = sys.argv[1:3]
+    if c == 'split':
+        split(g)
+    elif c == 'check':
+        sys.exit(0 if all([check(g, b) for b in sys.argv[3:]]) else 1)
+    else:
+        al = sorted(os.path.basename(p)[:-4] for p in glob.glob('%s/text/%s/batch/*.tsv' % (ROOT, g)))
+        done = {os.path.basename(p)[:-4] for p in glob.glob('%s/text/%s/en/*.tsv' % (ROOT, g))}
+        print('%d of %d done; left: %s' % (len(done), len(al), ' '.join(x for x in al if x not in done)))
