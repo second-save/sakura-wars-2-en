@@ -3,11 +3,19 @@ import glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SIZE = 4000                       # Japanese characters per batch
-LIM = {'sw1': dict(dlg=(478, 3), choice=(436, 99), brk='$$')}      # px per line, lines
+LIM = {'sw1': dict(dlg=(478, 3), choice=(436, 99), brk='$$'),
+       'sw2': dict(dlg=(424, 3), choice=(424, 99), label=(424, 1), brk='$$')}      # px per line, lines
+TAG = re.compile(r'\{(?:s|w|page)\d*\}')       # Sakura 2: speed, wait, new page
+GAME = 'sw1'
 _W = {}
+GAIJI = str.maketrans({'〓': '！？', '∈': '！！', '∩': '翔', '∝': '璧', '∃': '爛', '⌒': '冑'})       # own characters in the games' fonts
 
 
 def width(s):
+    if GAME == 'sw2':
+        import sw2_text
+        s = TAG.sub('', s); u = sw2_text.split(s)
+        return sum(map(sw2_text.advance, u)) if len(u) <= 20 else 999
     if not _W:
         import sw1_font
         _W.update(sw1_font.widths()); _W['♪'] = 26
@@ -42,6 +50,12 @@ def wrap(s, px, lines):
     return out if len(out) <= lines else None
 
 
+def pages(s):
+    """text of each page and the page tag that ends it"""
+    p = re.split(r'(\{page\d*\})', s)
+    return [(a, b) for a, b in zip(p[::2], p[1::2] + ['']) if a or b]
+
+
 def units(g):
     return json.load(open('%s/text/%s/units.json' % (ROOT, g)))
 
@@ -67,7 +81,7 @@ def split(g):
         s = u['id'].split(':')[0]
         if s != scene:
             cur.append('== ' + s); scene = s
-        cur.append('\t'.join([u['id'], u['spk'], u['form'], u['jp'].replace(brk, '/').replace('〓', '！？').replace('∈', '！！')])); size += n
+        cur.append('\t'.join([u['id'], u['spk'], u['form'], u['jp'].replace(brk, '/').translate(GAIJI)])); size += n
     flush()
     print(k - 1, 'batches')
 
@@ -79,18 +93,24 @@ def rows(p):
 def judge(g, u, i, t):
     """Problems of one English line"""
     err = []
+    if g == 'sw2':
+        a, b = TAG.findall(u['jp']), TAG.findall(t)
+        if [x for x in a if 'page' in x] != [x for x in b if 'page' in x] or sorted(a) != sorted(b):
+            err.append('%s: tags %s, Japanese has %s' % (i, b, a))
+        if re.search(r'[{}<>\\^`]', TAG.sub('', t)):
+            err.append('%s: stray bracket' % i)
     bad = set(re.findall(r'[^\x20-\x7e♪]', t))
     if bad or not t.strip():
         return ['%s: characters %s' % (i, bad or 'empty')]
     if '$' in t or '....' in t or '  ' in t:
         err.append('%s: "$", "....", or double blank' % i)
-    px, ln = LIM[g][u['form']]
+    px, ln = LIM[g][u['form']]; px = u.get('px', px)
     if u['form'] == 'choice':
         o, j = t.split('|'), u['jp'].split(LIM[g]['brk'])
         if len(o) != len(j):
             err.append('%s: %d options, Japanese has %d' % (i, len(o), len(j)))
         err += ['%s: option %d too wide (%d of %d px)' % (i, k + 1, width(x), px) for k, x in enumerate(o) if width(x) > px]
-    elif wrap(t, px, ln) is None:
+    elif any(wrap(p.strip(), px, ln) is None for p, _ in pages(t)):
         err.append('%s: does not fit %d lines (%d px of about %d): %s' % (i, ln, width(t.replace('|', ' ')), px * ln - 60, t))
     if re.search(r'\b\w+-(san|kun|chan|sama|dono|han)\b', t):
         err.append('%s: honorific' % i)
@@ -135,7 +155,7 @@ def check(g, b):
 
 
 if __name__ == '__main__':
-    c, g = sys.argv[1:3]
+    c, g = sys.argv[1:3]; GAME = g
     if c == 'split':
         split(g)
     elif c in ('fixes', 'apply'):

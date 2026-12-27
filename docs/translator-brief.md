@@ -33,3 +33,11 @@ Check until it says OK: `work/venv/bin/python tools/batches.py check <game> <bat
 
 ## Report (final message, short)
 `NEW TERM: jp -> en` for recurring names/terms/attacks missing from the glossary; `UNSURE: id - why`; nothing else.
+
+## Sakura Wars 2 extras
+- Forms: `dlg` = 3 lines of about 34 characters: aim for 90 characters or less. `choice` = ONE option per id here (up to 34 characters). `label` = one short line (quiz
+  answers, names, commands). `item` as speaker = item note.
+- Tags in braces are timing codes: `{s3}` speed, `{w12}` wait, `{page90}` / `{page}` = end of a page (the text after it starts in an empty box, 3 lines again).
+  Keep every tag exactly as it is, same order of pages, at the matching place in the sentence; a page tag usually ends the line.
+- Speaker `?` or a name can be wrong when a scene branches: trust the way of talking (少尉さん/でーす = Orihime, ボク/flat = Leni, わ/少尉 = Sumire, あたい = Kanna).
+- Quiz (SK1303): the answers must match the glossary and the wording in the questions.

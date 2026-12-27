@@ -199,3 +199,95 @@
 | 《…》 (whispers) | <...> | |
 | 第N話 | Episode N | |
 | こいこい choices こいこい / やーめた | "Koi-koi!" / "Stop!" | minigame buttons |
+
+## Sakura Wars 2: people
+| JP | EN | Notes |
+|---|---|---|
+| 織姫 / ソレッタ・織姫 | Orihime Soletta / Orihime | Italian-Japanese pianist; sunny, haughty, gushing; broken-cheerful Japanese (〜でーす) = breezy English with stretched words ("sooo good!"), never bad grammar; calls Ogami "Mister Ensign" (少尉さん), later "Mister Lieutenant" (中尉さん); contempt for "Japanese men" early on |
+| レニ・ミルヒシュトラーセ | Leni Milchstrasse | German; flat, terse, factual, says ボク = plain "I"; "Captain"; taken for a boy until episode 3: no pronoun until the reveal, then she |
+| 藤枝かえで | Kaede Fujieda | vice commander; brisk, warm; "Ogami" |
+| 加山雄一 | Yuichi Kayama | captain of the Moon Division; guitar, white suit, absurd breezy musings (海はいいなあ = "Ah, the sea is grand."); "Ogami" |
+| 影山サキ / サキ | Saki Kageyama | Yoneda's secretary; sultry, teasing; calls him "Ensign" |
+| 野々村つぼみ / つぼみ | Tsubomi Nonomura | trainee of the Maiden Academy (乙女学園); gushing schoolgirl |
+| 清流院琴音 / 琴音 (琴介) | Kotone Seiryuin / Kotone | Rose Division leader, army major; he lives as a lady: florid, vain, "beauty" on every breath; Yoneda says 琴介 = "Kotosuke" |
+| 太田斧彦 / 斧彦 | Onohiko Ota | Rose Division; huge, burly, sweet as sugar |
+| 丸山菊之丞 / 菊之丞 / 菊ちゃん | Kikunojo Maruyama / Kikunojo / Kiku | Rose Division; shy, demure |
+| 神崎重樹 / 雛子 / 忠義 | Shigeki / Hinako / Tadayoshi Kanzaki | Sumire's father, mother, grandfather (御前 = "my lord") |
+| 宮田 (恭青) | Miyata | the Kanzakis' butler |
+| 巻菱 (洋一郎) | Yoichiro Makibishi | Sumire's suitor |
+| 緒方星也 | Seiya Ogata | Orihime's father, a painter; mild, sad |
+| カリーノ・ソレッタ | Carino Soletta | Orihime's mother |
+| 真宮寺若菜 / 桂 | Wakana / Katsura Shinguji | Sakura's mother / grandmother |
+| ロベール / マルグリット・シャトーブリアン | Robert / Marguerite Chateaubriand | Iris's parents |
+| パーシー・ホワード | Percy Howard | Kohran's foster father in Kobe |
+| 山口和豊 | Kazutoyo Yamaguchi | Navy Minister; plain-spoken, sly |
+| 松本タケシ | Takeshi Matsumoto | Sakura's childhood friend |
+| 湯川博士 / 黒金博士 | Dr. Yukawa / Dr. Kurogane | |
+| フント | Hund | the dog (Leni's name for it); the other choices シロ/花丸/ダイ etc. = Shiro/Hanamaru/Dai |
+| ポンパドゥール・近松 | Pompadour Chikamatsu | fortune teller |
+| 山崎少佐 / 真宮寺大佐 | Major Yamazaki / Colonel Shinguji | |
+
+## Sakura Wars 2: enemies, machines, magic
+| JP | EN | Notes |
+|---|---|---|
+| 黒鬼会 | the Black Demon Society | not the Black Nest Society of game 1 |
+| 五行衆 | the Five Elements | its five officers; 黒鬼会五行衆・水狐 = "Suiko of the Five Elements, Black Demon Society" |
+| 京極慶吾 | Keigo Kyogoku | Army Minister; icy, courteous, contemptuous; 閣下 = "Your Excellency", 京極様 = "Lord Kyogoku" |
+| 鬼王 | Oni-Oh | masked swordsman; few, heavy words |
+| 金剛 | Kongo | metal; loud brawler, オレ |
+| 土蜘蛛 | Tsuchigumo | earth; she, six arms, savage and mocking |
+| 木喰 | Mokujiki | wood; old scientist, "Fwoh hoh hoh", ワシ/じゃ |
+| 火車 | Kasha | fire; polite, sadistic arsonist |
+| 水狐 | Suiko | water; she; = Saki (don't reveal before 0603) |
+| 太正維新軍 / 太正維新 | Taisho Restoration Army / the Taisho Restoration | |
+| 降魔兵器 | demon weapon(s) | |
+| 武蔵 | the Musashi | airborne fortress |
+| 八鬼門封魔陣 | the Eight Demon Gates Seal | |
+| 鳥居 | torii gate(s) | |
+| 新皇 / 闇神威 | Shinnou / Yami Kamui | Kyogoku's machine / Yamazaki's, Oni-Oh's |
+| 大日剣 / 八葉 / 宝形 / 智拳 / 五鈷 | Dainichi Sword / Hachiyou / Houkei / Chiken / Goko | the Five Elements' machines |
+| 脇侍・改 | Wakiji Kai | イ/ロ/ハ/ニ型 = Type A/B/C/D; 乙 = Mk. II; 軽 = Light; 特 = Special; エル特 = Type L Special |
+| 黄童子 / 焼塵 / 任侠脇侍 / 近衛 | Yellow Boys / Ashes / Chivalrous Wakiji / Imperial Guard | personal units |
+| 雷撃砲 | Thunder Cannon | |
+| 光武・改 / 天武 / 双武 | Koubu Kai / Tenbu / Soubu | |
+| アイゼンクライト | Eisenkleid | the Star Division's machine |
+| ヴァックストゥーム | the Wachstum Project | experiments that made Leni |
+| 反魂の術 | the Art of Soul Recall | |
+| 二剣二刀の儀 | the Rite of Two Swords, Two Blades | |
+| 都市エネルギー | city energy | |
+| 魔来器 | demon caller | |
+
+## Sakura Wars 2: battle orders and attacks
+| JP | EN | Notes |
+|---|---|---|
+| 風 / 林 / 火 / 山 (作戦) | Wind / Forest / Fire / Mountain (Tactics) | Ogami's orders: speed / normal / attack / defense |
+| 隊長命令 | captain's orders | |
+| 合体攻撃 | team attack | |
+| 気合値 / 必殺攻撃力 | spirit / special attack power | |
+| 狼虎滅却・天狼転化 / 天地一矢 / 三刃成虎 / 無双天威 | Wolf-Tiger Strike: Sirius Transformed / One Arrow, Heaven and Earth / Three Blades Make a Tiger / Peerless Might of Heaven | |
+| 破邪剣征・百花斉放 / 桜花霧翔 / 桜花爛漫 | Evil-Smiting Sword: All Flowers Abloom / Cherry Blossoms in the Mist / Cherry Blossoms in Full Glory | |
+| 神崎風塵流・連雀の舞 / 飛竜の舞 / 鳳凰の舞 | Kanzaki Wind-and-Dust Style: Waxwing Dance / Flying Dragon Dance / Phoenix Dance | |
+| 五行相克・〜 | Five Elements in Strife: ... | enemy attacks; 鬼神轟天殺 = Fierce God's Heaven-Rending Kill |
+| チャクラム etc. | keep Italian/German names | Orihime, Leni |
+
+## Sakura Wars 2: places, plays, things
+| JP | EN | Notes |
+|---|---|---|
+| キネマトロン | Kinematron | portable videophone; 通信番号 = call number |
+| 帝劇防御壁 / 帝都防御壁 | Theater Shield Wall / Capital Shield Wall | |
+| 赤坂 / 熱海 / 鴬谷 / 池袋 | Akasaka / Atami / Uguisudani / Ikebukuro | |
+| 料亭・むらさめ | the Murasame | exclusive restaurant in Fukagawa |
+| 陸軍省 / 海軍大臣 / 陸軍大臣 / 参謀本部 | Army Ministry / Navy Minister / Army Minister / General Staff | |
+| 乙女学園 | the Maiden Academy | |
+| 『青い鳥』 / チルチル / ミチル | "The Blue Bird" / Tyltyl / Mytyl | |
+| 『リア王』 / コーデリア / ゴネリル / リーガン | "King Lear" / Cordelia / Goneril / Regan | |
+| 『奇跡の鐘』 / 聖母(役) | "The Bells of Miracle" / (the role of) the Holy Mother | |
+| 少年レッド / どくろＸ / シグマ号 | Kid Red / Skull X / the Sigma | paper theater (紙芝居) and radio drama hero |
+| 春/夏/秋公演 / クリスマス特別公演 | spring/summer/autumn show / special Christmas show | |
+| えんまくくん / ばくちくくん | Mr. Smokescreen / Mr. Firecracker | |
+| 帝都ニュース | Capital News | |
+| ゴーヤチャンプルー / ラフテー / ミミガー | goya champuru / rafute / mimiga | Okinawan food |
+| シェスタ / チャオ | siesta / ciao | Orihime |
+| スペシャルブロマイド | special bromide | |
+| 中尉 | Lieutenant | Ogami's rank at the end; Sumire then says "Lieutenant" |
+| 帝劇前 | the front of the Theater | |
