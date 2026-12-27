@@ -8,8 +8,8 @@ import s8c, sw1_gfx as G, sw2_atlas as A
 from sw2_gfx import write
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # kind: (background, ink, shadow, biggest size, font, align)
-K = {'cmd': (10, 13, None, 23, G.R, 'c'), 'name': (10, 13, 4, 24, G.S, 'l'), 'short': (1, 11, None, 23, G.S, 'c'), 'win': (1, 11, None, 22, G.R, 'l'), 'head': (1, 11, None, 17, G.C, 'c'),
-     'plate': (10, 13, 2, 21, G.R, 'c'), 'attack': (10, 13, 2, 21, G.R, 'l'),
+K = {'cmd': (10, 13, None, 23, G.R, 'c'), 'name': (10, 13, None, 24, G.S, 'l'), 'short': (1, 11, None, 23, G.S, 'c'), 'win': (1, 11, None, 22, G.R, 'l'), 'head': (1, 11, None, 17, G.C, 'c'),
+     'plate': (10, 13, None, 21, G.R, 'c'), 'attack': (10, 13, None, 21, G.R, 'l'),
      'mod': (10, 13, None, 18, G.C, 'c'), 'dark': (10, 2, None, 18, G.C, 'c'), 'seal': (9, 14, 3, 18, G.C, 'c'), 'one': (1, 14, None, 24, G.B, 'c')}
 UI = [('cmd', x, y, 64, 32, t) for x, y, t in ((576, 260, 'Team'), (640, 268, 'Special'), (704, 272, 'Attack'), (768, 272, 'Heal'), (880, 256, 'Move'), (496, 288, 'Defend'), (560, 292, 'Order'), (624, 300, 'Info'),
           (688, 304, 'End'), (752, 304, 'Call'), (864, 288, 'Up'), (944, 276, 'Charge'), (928, 308, 'Orders'), (496, 320, 'Cover'), (864, 320, 'Undo'), (512, 448, 'Suspend'))] + \
@@ -30,7 +30,10 @@ def letters(p, kind, x, y, w, h, t):
     bg, ink, dark, big, font, al = K[kind]; p[y:y + h, x:x + w] = bg
     im = Image.fromarray((p[y:y + h, x:x + w] * 17).astype(np.uint8)).convert('RGBA'); m = 3 if al == 'l' else 1 if w > 40 else 0
     if t: write(im, (m, 1, w - m, h), t, ink * 17, big, font, al, **({'stroke': (dark * 17,) * 3, 'sw': 1} if dark else {}))
-    p[y:y + h, x:x + w] = np.array(im.convert('L')).astype(int) // 17
+    a = np.array(im.convert('L')).astype(int) // 17
+    if kind == 'dark': a = np.where(a < 6, 2, np.where(a < 10, 11, a))
+    if bg == 10 and kind != 'dark': assert a.min() >= 10        # 10-13 is the navy to white ramp; 2-9 are other colours
+    p[y:y + h, x:x + w] = a
 
 
 def ui(u):
@@ -71,7 +74,7 @@ def info(d):
         assert u[:0x1d80] in N, k; b = bytearray(u)
         for (at, row, w, h), t in zip(PLATES, N[u[:0x1d80]]):
             a = np.frombuffer(bytes(b[at:at + row * h // 2]), np.uint8); a = np.stack([a >> 4, a & 15], 1).reshape(h, row).astype(int)
-            letters(a, 'attack' if w > 200 else 'plate', 0, 0, w, h, t); a = a.reshape(-1, 2); b[at:at + row * h // 2] = (a[:, 0] << 4 | a[:, 1]).astype(np.uint8).tobytes()
+            letters(a, 'attack' if w > 200 else 'plate', 0, 0, w, h, t); a[:, w:][a[:, w:] > 0] = 10; a = a.reshape(-1, 2); b[at:at + row * h // 2] = (a[:, 0] << 4 | a[:, 1]).astype(np.uint8).tobytes()
         out[o] = bytes(b)
     return out
 
