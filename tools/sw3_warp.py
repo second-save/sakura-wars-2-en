@@ -7,10 +7,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 def hook(b, what):
     """patches the program b: the routine that asks for a mode (r4) turns 'Adv Main (game)' into a battle (G05) or mode number (#25); returns {offset: new bytes}"""
-    B = 0x8c010000; row = lambda n: b.index(struct.pack('<I', B + b.index(n))) - 0x38; t = row(b'  Sequence Ctrl'); num = lambda n: (row(n) - t) // 64
+    B = 0x8c010000; row = lambda n: b.index(struct.pack('<I', B + b.index(n))) - 0x38; t0 = row(b'  Sequence Ctrl'); num = lambda n: (row(n) - t0) // 64
     game, to = num(b'  Adv Main (game)'), int(what[1:]) if what[0] == '#' else num(b'  Slg Main(%s)' % what.encode())
-    f = b.index(struct.pack('<I', B + t)) + 0x30; assert b[f:f + 12] == bytes.fromhex('436502d402d02b4009000000'), b[f:f + 12].hex()
-    s = b.index('越前浩介'.encode('cp932')) + 3 & ~3                         # room: a test text
+    f = b.index(struct.pack('<I', B + t0)) + 0x30; assert b[f:f + 12] == bytes.fromhex('436502d402d02b4009000000'), b[f:f + 12].hex()
+    t = '越前浩介'.encode('cp932'); s = b.index(t if t in b else b'ACLoadFile alloc failed.') + 3 & ~3          # room: a test text, or error messages
     P = {s: struct.pack('<10H', 0x6043, 0x8800 | game, 0x8b00, 0xe400 | to, 0x6543, 0xd402, 0xd002, 0x402b, 9, 9) + b[f + 12:f + 20], f: struct.pack('<4HI', 0xd001, 0x402b, 9, 9, B + s)}
     if what[0] == 'G': n = b.index(bytes.fromhex('02c708f59df402d02b400900c3f5683f')) - 12; assert b[n:n + 2] == b'\x01\xd0'; P[n] = struct.pack('<3H', 0xe000 | int(what[1:]) - 1, 11, 9)          # "which battle"
     for a, c in P.items(): b[a:a + len(c)] = c

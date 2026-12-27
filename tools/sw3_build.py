@@ -20,9 +20,9 @@ def overlays(g):
     return {u['id']: E[u.get('same', u['id'])] for u in batches.units(g + 'm') if u.get('same', u['id']) in E}
 
 
-def voiced():
-    """{voice: English} of the lines that have their text only in the LIP file"""
-    return {int(r[0]): b'//'.join(map(sw3_font.sjis, batches.lines('sw3', {'id': r[0], 'form': 'dlg'}, r[1]))) for r in batches.rows(ROOT + '/text/sw3/lip.tsv') if r[0].isdigit()}
+def voiced(g):
+    """{voice: English} of the lines that have their text only in the LIP files"""
+    return {int(r[0]): b'//'.join(map(sw3_font.sjis, batches.lines(g, {'id': r[0], 'form': 'dlg'}, r[1]))) for r in batches.rows('%s/text/%s/lip.tsv' % (ROOT, g)) if r[0].isdigit()}
 
 
 def script(raw, name, E, marker):
@@ -56,8 +56,8 @@ def build(key, marker):
         if f[-4:] in ('.SBX', '.SBN'):
             raw = D.read(f); new = script(raw, os.path.basename(f)[:-4], E, marker)
             if new != raw: D.replace(f, new); pairs.append((raw, new))
-    if not marker and g == 'sw3':                                           # the .LIP files of Sakura 4 hold mouth movements only
-        f = next(f for f in D.g.files if f.endswith('.LIP')); new, left = sw3_lip.patch(D.read(f), pairs, voiced()); D.replace(f, new); assert not left, left[:9]
+    if not marker:
+        for f in [f for f in D.g.files if f.endswith('.LIP')]: new, left = sw3_lip.patch(D.read(f), pairs, voiced(g), g == 'sw4'); D.replace(f, new); assert not left, left[:9]
     D.replace('SYSLIST.AFS', sw3_sys.patch(D.read('SYSLIST.AFS'), *(() if g == 'sw3' else (sw3_sys.COMMENT4, 16))))
     if not marker: print(key, 'pictures', sw3_gfx.patch(D, key))
     if not marker and g == 'sw4':                                           # remembered lines before the staff roll

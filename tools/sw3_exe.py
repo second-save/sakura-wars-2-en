@@ -285,6 +285,7 @@ def options(d):
     R = 0x8c22a048 - BASE; get = lambda r: struct.unpack_from('<I', d, R + 16 * r)[0]; on, off = get(25), get(24)
     void = d.index(b'\0', on - BASE) + BASE
     def put(r, t, x): assert struct.unpack_from('<h', d, R + 16 * r + 4)[0] in (310, 320), r; struct.pack_into('<Ih', d, R + 16 * r, t, x)
+    for r, x in ((-3, 200), (-2, 320), (-1, 440)): put(r, get(r), x)
     for r in (0, 2): put(r, get(r), 245)
     for r in (1, 3): put(r, get(r), 395)
     for r in (6, 11, 15, 19, 23, 27, 31, 35, 39): put(r, void, 320)

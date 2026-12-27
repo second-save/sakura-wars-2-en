@@ -1,10 +1,10 @@
-"""Sakura 3: LIPSYNCn.LIP = text and mouth movements of the voiced lines. The game shows this text, not the script's.
+"""Sakura 3 and 4 (four files): LIPSYNCn.LIP = text and mouth movements of the voiced lines. The game shows this text, not the script's.
 'ALPD', size, count, then count x (voice, offset of the text, offset of the mouth nibbles), offsets from byte 8;
 after it POF0 (where the pointers are: the table keeps its place, so it stays) and EOFC."""
 import os, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sw3_db
-ROOM = 0x57800                          # what the program sets aside for the file
+ROOM = 0x577fc                          # what the program sets aside for the file (Sakura 3: 4 bytes more)
 
 
 def load(d):
@@ -41,13 +41,21 @@ def half(b):
     return bytes(out)
 
 
+def squeeze(b):
+    """English: blanks in one byte (` is a blank for the parser, sw3_exe.ascii)"""
+    out, i = bytearray(), 0
+    while i < len(b):
+        n = 2 if 0x81 <= b[i] <= 0x9f or b[i] >= 0xe0 else 1; c = b[i:i + n]; out += b'`' if c == b'\x81\x40' else c; i += n
+    return bytes(out)
+
+
 def norm(b):
     """the same sentence is written with other signs here and there: signs and line breaks don't count"""
     return ''.join(c for c in b.decode('cp932', 'replace') if c.isalnum() or c == 'ー') or b
 
 
-def patch(d, scripts, own={}):
-    """scripts = [(original script, new script)]; every voiced text that belongs to a translated message is replaced; own = {voice: text} for the others"""
+def patch(d, scripts, own={}, blank=False):
+    """scripts = [(original script, new script)]; every voiced text that belongs to a translated message is replaced; own = {voice: text} for the others; blank = one-byte blanks, for room"""
     E = {}
     for old, new in scripts:
         a, b = sw3_db.load(old)[1], sw3_db.load(new)[1]
@@ -60,6 +68,7 @@ def patch(d, scripts, own={}):
         t = text(d, a); e = E.get((v, norm(t))) or E.get(norm(t)) or E.get(v) or own.get(v)
         if e is None: left.append((v, t)); e = t
         else: e = half(e)
+        if blank: e = squeeze(e)
         lip = d[b:next(x for x in ends if x > b)]; out.append((v, base + len(body), base + len(body) + len(e) + 1)); body += e + b'\0' + lip
     new = d[:4] + b''.join(struct.pack('<3I', *x) for x in out) + body; new += b'@' * (-len(new) % 4)
     new = b'ALPD' + struct.pack('<I', len(new)) + new + tail; assert len(new) <= ROOM, len(new); return new, left
