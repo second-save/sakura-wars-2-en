@@ -18,3 +18,8 @@ SW3 scripts `ADVDATA/SCRIPT/*.SBX` (battle `*.SBN` and minigames: `ASCR`, size, 
 Formats seen, nothing started: SW3/4 `ADVDATA/*.DAT`, `SKFONT.CG`, `.CBD/.BC/.GDO`; Oogami `.BIN/.PVX/.PVR/.SFD`; Kinematron `LH_MAILER` PVR; Online `.DAT/.PAK/.CNK/.CSD`.
 SW3 text codes: `@fsW,H` letter size, `@fmX,Y` advance, `@tN,N` position; system messages and place names are in `1ST_READ.BIN` (0x20c000-0x224000).
 SW3 script code (u16): `8xxx` = number or string index, a line ends with `0001`; `WHO a b c 0 1000` = face (who: 1 Ogami, 3 Glycine, 7 Grand Mere), `STRING 0 1200` = message (speaker = last 1000). Reader/writer `tools/sw3_db.py`.
+
+## Sakura 3: script translated and reviewed (32,404 lines, staff roll and letters included), first run fine
+Done: script, fonts, dialogue engine, program texts of `1ST_READ.BIN` (`text/sw3/exe.tsv`; the parser also knows one-byte letters, `sw3_exe.ascii`).
+To do: texts of the overlays (`work/s3mod.tsv`: minigames `MINIGAME/MG*.BIN`, `ADVDATA/APPEND/APPEND.BIN` viewer, `EYECATCH.BIN`, `CINEMA.BIN`, `SLG/GKK/KKNUCKLE.BIN`; load address 8c6386c0, MGKT 8c6886c0, KKNUCKLE 8cb5b6c0),
+pictures (memory card screen, main menu poster, title cards, battle interface, minigames), movies, discs 2 and 3. `LIPSYNC*.LIP` (text + mouth timing per voice) and Dream Passport stay as they are.
