@@ -33,8 +33,12 @@ def pixels(a, f):
 def body(d, o):
     """(data, packed?, length in the file) of the container at o"""
     s, u, c = struct.unpack_from('<III', d, o + 4)
+    if d[o:o + 4] == b'PVRT': return bytes(d[o + 8:o + 8 + s]), False, s
     if 8 < u < 1 << 24 and c <= s: return prs.unpack(d[o + 16:o + 16 + c], u), True, s
     return bytes(d[o + 8:o + 8 + s]), False, s
+
+
+def pvrt(r): return [(0, 8, r[0], r[1], *struct.unpack_from('<HH', r, 4))]          # plain texture: colour, layout, w, h, data
 
 
 def textures(r):
@@ -101,7 +105,7 @@ def put_texture(r, a, f, k, w, h, im):
 
 
 def put(d, o, ims):
-    """container at o of the file d with new pictures {number: rgba array}; same length, or None + the packed size if it does not fit"""
+    """file d with new pictures {number: rgba array} in the container at o; later containers may move, so work from the end of the file"""
     r, packed, s = body(d, o); r = bytearray(r)
     if d[o:o + 4] == b'ADCG':
         tws, ths = struct.unpack_from('<HH', r, 8); h, w = ims[0].shape[:2]; old, new = np.zeros((2, h + ths, w + tws, 4), np.uint8); old[:h, :w] = picture(r); new[:h, :w] = ims[0]; T = list(tiles(r))
@@ -111,17 +115,24 @@ def put(d, o, ims):
                 assert sum(a == b for b, _, _ in T) == 1 or all((new[v:v + ths, u:u + tws] == new[q]).all() for b, u, v in T if b == a), 'shared tile'
                 t = new[q].copy(); t[max(0, h - y):] = texture(r, a, r[16], r[17], tws, ths)[max(0, h - y):]; put_texture(r, a, r[16], r[17], tws, ths, t)
     else:
-        for i, a, f, k, w, h in textures(r):
+        for i, a, f, k, w, h in pvrt(r) if d[o:o + 4] == b'PVRT' else textures(r):
             if i in ims: put_texture(r, a, f, k, w, h, np.asarray(ims[i]))
     if not packed: return d[:o + 8] + bytes(r) + d[o + 8 + s:]
     z = prs.pack(bytes(r))
-    if len(z) > s - 8: raise ValueError('packed %d bytes, room for %d' % (len(z), s - 8))
+    if len(z) > s - 8:           # chunks follow each other up to EOFC: move them, into the padding of the disc sector or by a longer file
+        e = o + 8 + s; n = len(z) + 8 + 3 & ~3
+        while d[e:e + 4] != b'EOFC': assert d[e:e + 4].isalnum(), 'no chain'; e += 8 + struct.unpack_from('<I', d, e + 4)[0]
+        e += 8; new = d[o:o + 4] + struct.pack('<I', n) + d[o + 8:o + 12] + struct.pack('<I', len(z)) + z + bytes(n - 8 - len(z)) + d[o + 8 + s:e]
+        if e == len(d): return d[:o] + new
+        room = -e % 2048
+        if any(d[e:e + room]) or n - s > room: raise ValueError('packed %d bytes, room for %d + %d' % (len(z), s - 8, room))
+        return d[:o] + new + bytes(room - n + s) + d[e + room:]
     return d[:o + 12] + struct.pack('<I', len(z)) + z + bytes(s - 8 - len(z)) + d[o + 8 + s:]
 
 
 def find(d):
     """offsets of all pictures in a file"""
-    return [m.start() for m in re.finditer(rb'ADCG|BPV1', d)]
+    return [m.start() for m in re.finditer(rb'ADCG|BPV1|PVRT', d)]
 
 
 def check():
@@ -137,7 +148,7 @@ def scan1(t):
     try:
         r = body(d, 0)[0]
         if d[:4] == b'ADCG': return [(0, r[16], r[17], picture(r))]
-        return [(i, f, k, texture(r, a, f, k, w, h)) for i, a, f, k, w, h in textures(r) if 0 < w <= 1024 and 0 < h <= 1024]
+        return [(i, f, k, texture(r, a, f, k, w, h)) for i, a, f, k, w, h in (pvrt(r) if d[:4] == b'PVRT' else textures(r)) if 0 < w <= 1024 and 0 < h <= 1024]
     except Exception as e: return type(e).__name__
 
 

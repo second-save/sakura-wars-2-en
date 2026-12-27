@@ -1,7 +1,7 @@
 """Sakura 3 English build: sw3_build.py s3d1 [s3d2 s3d3] [--marker] -> build/sw3/DISC/disc.gdi. --marker: every message shows its id instead of the text"""
 import glob, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import batches, disc, sw3_db, sw3_exe, sw3_font, sw3_mod, sw3_text
+import batches, disc, sw3_db, sw3_exe, sw3_font, sw3_gfx, sw3_mod, sw3_text
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -40,6 +40,7 @@ def build(key, marker):
         if f[-4:] in ('.SBX', '.SBN'):
             raw = D.read(f); new = script(raw, os.path.basename(f)[:-4], E, marker)
             if new != raw: D.replace(f, new)
+    if not marker: print(key, 'pictures', sw3_gfx.patch(D, key))
     print(key, 'done, moved', len(D.moved), 'free sectors', D.gap_n)
 
 
