@@ -295,4 +295,4 @@ D_WINDOW:005100.63	06301111000061Rooms for another product only.
 D_WINDOW:005100.64	06400111000060The game has begun, so|you couldn't enter.
 D_WINDOW:005100.65	06501111000061These rooms are for staff only.
 D_WINDOW:005100.66	06600111000061These rooms have a point|limit. You need|%s - %s|points to enter.
-D_WINDOW:005100.67	06700111000060This room is for staff only.|You can't enter.
+D_WINDOW:005100.67	06700111000060This room is for|staff only.|You can't enter.

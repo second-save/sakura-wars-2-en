@@ -12,17 +12,19 @@ JP = re.compile('[ぁ-んァ-ヶ一-龥ー０-９Ａ-Ｚａ-ｚ]'); PRE = re.com
 FILTER = 0x177400, 0x179600           # 1ST_READ: insults the chat refuses
 
 
-def program(d, f):
-    """{address of string: (text, [addresses of its pointers])}"""
+def program(d, f, extra=()):
+    """{address of string: (text, [addresses of its pointers])}; extra: texts taken although they look like data (text/on/extra.tsv)"""
     base = BASES.get(f, BASE); P, S = {}, {}
     for i in range(0, len(d) - 3, 4):
         v = struct.unpack_from('<I', d, i)[0] - base
         if 0 < v < len(d): P.setdefault(v, []).append(i)
     for a, p in P.items():
-        if d[a - 1] or f == '1ST_READ' and FILTER[0] <= a < FILTER[1]: continue
+        if f == '1ST_READ' and FILTER[0] <= a < FILTER[1] or d[a - 1] and not extra: continue
         s = d[a:d.index(b'\0', a)] if 0 in d[a:a + 4000] else b''
         try: t = s.decode('cp932')
         except UnicodeDecodeError: continue
+        if t in extra: S[a] = t, p; continue
+        if d[a - 1]: continue
         j = len(JP.findall(t))
         if len(s) < 2 or len(t) == 1 and a % 4 or not j or j * 4 < len(t) or re.search('[\x01-\x08\x0b-\x1f｡-ﾟ]', t) or t.endswith('\n') or not re.search('[ぁ-んァ-ヶ一-龥]', t): continue
         S[a] = t, p

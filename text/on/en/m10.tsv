@@ -44,11 +44,11 @@ D_WINDOW:005100.214	21400322000270The game will be|auto-saved here.|Is that OK?
 D_WINDOW:005100.215	21504322000270A file already exists.|Overwrite it?
 D_WINDOW:005100.216	21606111000270There isn't enough free space|on the Memory Card.|You need 34 free blocks to|create a System File.
 D_WINDOW:005100.217	21700412000270Create a Card File|to save the Cards|you exchange?
-D_WINDOW:005100.218	21800111000270During the game, you can|create a Card File from the|Diary in My Room.
+D_WINDOW:005100.218	21800111000270You can create a Card|File during the game,|from the Diary|in My Room.
 D_WINDOW:005100.219	21906111000270There isn't enough free|space on the Memory Card.|You need 94 free blocks to|create a Card File.
 D_WINDOW:005100.220	22004322000270A file already exists.|Overwrite it?
 D_WINDOW:005100.221	22100311000270The System File will|be loaded.|Is that OK?
-D_WINDOW:005100.222	22200111000270The System File was loaded.|The game will be|auto-saved here.
+D_WINDOW:005100.222	22200111000270System File loaded.|The game will be|auto-saved here.
 D_WINDOW:005100.223	22304111000270Failed to load|the System File.
 D_WINDOW:005100.224	22400000000270Loading the|Card File...
 D_WINDOW:005100.225	22500111000270From the Card File|%s,|"%s"|was loaded.

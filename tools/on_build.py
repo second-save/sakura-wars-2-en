@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import batches, disc, ex
 import on_text as O
 from gdi import Gdi
-ROOT = O.ROOT; NL = '%%%%'
+ROOT = O.ROOT; NL = '%%%%'; EXTRA = set()
 
 
 def english():
@@ -18,6 +18,10 @@ def english():
         if a[0] == 'EVENTCHAT' and 0x3595c <= int(a[1].lstrip('p').split('.')[0], 16) < 0x36a00: e = e.rstrip() + ' '          # when, where and who of the party game: the program joins them
         if u['form'] == 'voice': V[O.WHO.index(u['spk']), u['jp']] = padded([x for p in e.split('|') for x in batches.fold(p, 12)], 12)
         else: M[u['jp']] = coded(u['jp'], e), u['cols']
+    for l in open(ROOT + '/text/on/extra.tsv', encoding='utf8'):
+        j, e = l.rstrip('\n').split('\t'); EXTRA.add(j)
+        if e != '=': M[j] = e, 99
+        assert j in M, j
     print(len(M), 'texts,', len(V), 'voice lines, without English:', miss)
     return M, V
 
@@ -63,7 +67,7 @@ def moved(b, base, L, extra=()):
 
 
 def program(d, f, M, V):
-    b = bytearray(d); base = O.BASES.get(f, O.BASE); S = O.program(d, f); L = []; v = O.voices(d, S) if f not in O.BASES else None; mine = {}
+    b = bytearray(d); base = O.BASES.get(f, O.BASE); S = O.program(d, f, EXTRA); L = []; v = O.voices(d, S) if f not in O.BASES else None; mine = {}
     if v:
         for i, a in enumerate(v[1]):
             t = d[a:d.index(b'\0', a)]; e = V.get((O.role(i)[0], t.decode('cp932')))

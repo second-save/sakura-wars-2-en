@@ -2,7 +2,7 @@ D_WINDOW:005100.372	37201000000270Initializing the swap data|of "VM Card Pal".
 D_WINDOW:005100.373	37301110000270The swap data of "VM Card Pal"|has been initialized.
 D_WINDOW:005100.374	37401320000270Update and save the profile data|of "VM Card Pal"?
 D_WINDOW:005100.375	37501110000270The profile update of "VM Card Pal"|was canceled.
-D_WINDOW:005100.376	37605110000270The profile data of "VM Card Pal"|could not be updated.
+D_WINDOW:005100.376	37605110000270The profile of "VM Card Pal"|could not be updated.
 D_WINDOW:005100.377	37701000000270Updating the profile data|of "VM Card Pal".
 D_WINDOW:005100.378	37806100000270No Card File was found.|To save the Cards you receive,|create a Card File from the|diary in My Room.
 D_WINDOW:005100.379	37901111000270The Card File has been updated.
@@ -24,7 +24,7 @@ D_WINDOW:005100.410	41000312010270Show the other|player the bromide|you want to 
 D_WINDOW:005100.411	41100000000070Waiting for the|other player's|trade offer.
 D_WINDOW:005100.412	41200000000270Waiting for the|other player's|answer.
 D_WINDOW:005100.413	41300111010270The other player did|not respond.|Going back for now.
-D_WINDOW:005100.414	41400111010270The other player's bromide|has been withdrawn.
+D_WINDOW:005100.414	41400111010270The other player's|bromide was withdrawn.
 D_WINDOW:005100.415	41502000000270The bromide trade is settled.|Updating the bromide data and|saving it to the Memory Card|and the server.|(Please do not remove|the Memory Card.)
 D_WINDOW:005100.416	41600111010270Saved successfully.
 D_WINDOW:005100.417	41702311010270Could not save to the|Memory Card.||Your data may be damaged.|Please end the game from|the bed in My Room and|make an emergency save.
@@ -57,8 +57,8 @@ D_WINDOW:005100.487	48701000000171Updating target Memory Card %s
 D_WINDOW:005100.488	48800111000170The Card Files|have been updated.
 D_WINDOW:005100.489	48901111000170Select the Memory Card that the Card File|will be autosaved to.
 D_WINDOW:005100.490	49004322000170Finish without saving|your Card File edits?
-D_WINDOW:005100.491	49106322000170That person's Card already exists. Overwrite?
-D_WINDOW:005100.492	49205322000170From the Card File on Memory Card|%s, delete the Card of %s?
+D_WINDOW:005100.491	49106322000170That person's Card exists.|Overwrite it?
+D_WINDOW:005100.492	49205322000170From the Card File on|Memory Card %s,|delete the Card of %s?
 D_WINDOW:005100.493	49301111000170From the Card File on Memory Card|%s, the Card of %s was deleted.
 D_WINDOW:005100.494	49404322000170The selected ADV data|will be overwritten.|Is that all right?
 D_WINDOW:005100.495	49505111010170The Memory Card was removed.|Card File editing is canceled.

@@ -1,10 +1,10 @@
 D_WINDOW:005100.68	06800111000060This room has a|point limit.|You can't join with|your current points.
-D_WINDOW:005100.69	06900111000060Someone has already joined.|You can't close the room.
+D_WINDOW:005100.69	06900111000060Someone has already|joined. You can't close|the room.
 D_WINDOW:005100.70	07000111000061You can't close the room|in random matching.
-D_WINDOW:005100.71	07100111000060This room is for staff only.|You can't enter.
-D_WINDOW:005100.72	07200111000061This room can't be closed.|You can't close it|and join.
-D_WINDOW:005100.73	07300111000241In a room, you currently|can't send messages in a row|within %s seconds.
-D_WINDOW:005100.74	07400111000241In a lobby, you currently|can't send messages in a row|within %s seconds.
+D_WINDOW:005100.71	07100111000060This room is for|staff only.|You can't enter.
+D_WINDOW:005100.72	07200111000061This room can't be|closed, so you can't|close it and join.
+D_WINDOW:005100.73	07300111000241You can't send messages|in a row in a room|within %s seconds.
+D_WINDOW:005100.74	07400111000241You can't send messages|in a row in a lobby|within %s seconds.
 D_WINDOW:005100.75	07500511000060You will leave the room.|Is that OK?
 D_WINDOW:005100.76	07600000000061 | |Moving...
 D_WINDOW:005100.77	07702111000061To enter this floor, you|must sign up for the|Tournament. Go back to the|Information Desk and choose|"Join Tournament".

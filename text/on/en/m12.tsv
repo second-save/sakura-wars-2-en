@@ -28,7 +28,7 @@ D_WINDOW:005100.345	34506111000270Please note that the network|won't be cut auto
 D_WINDOW:005100.346	346071000003F0Failed to read the disc.| |Please check that the disc has no scratches|or dirt on it, and that the lens inside the|disc door is clean.| |Returning to the console's main menu.
 D_WINDOW:005100.347	34704111003270This function can't be|chosen at the moment.
 D_WINDOW:005100.351	35101110000270The Memory Card you chose has|another VM application on it.
-D_WINDOW:005100.352	35204110000270This Memory Card can't be used.
+D_WINDOW:005100.352	35204110000270This Memory Card|can't be used.
 D_WINDOW:005100.353	35301110000270The Memory Card you chose already|has "VM Card Swapper" on it.
 D_WINDOW:005100.354	35402110000270There isn't enough free|space on the Memory Card.|You need 68 free blocks|to create|"VM Card Swapper".
 D_WINDOW:005100.355	35501310000270"Card Swapper" will be saved to the Memory Card.|Is that OK?
