@@ -69,6 +69,100 @@ def draw(a, n, S):
     return im
 
 
+def encode(d, t, im, pal=None):
+    """write the RGBA array im over the texture at PVRT offset t (same size); d = bytearray"""
+    f, k = d[t + 8], d[t + 9]; h, w = im.shape[:2]; a = t + 16
+    if k in (5, 6, 7, 8):
+        c = P.rgba(pal, f).reshape(-1, 4).astype(int) if pal is not None else np.repeat(np.arange(16 if k < 7 else 256)[:, None] * (17 if k < 7 else 1), 4, 1); c = c[:16 if k < 7 else 256]
+        v, n = np.unique(im.reshape(-1, 4), axis=0, return_inverse=True); v = v.astype(int); pre = lambda x: np.concatenate([x[:, :3] * x[:, 3:] / 255, x[:, 3:]], 1)
+        x, y = pre(v), pre(c); q = np.concatenate([((x[i:i + 4096, None] - y[None]) ** 2).sum(2).argmin(1) for i in range(0, len(x), 4096)])[n.ravel()].reshape(h, w)
+        o = np.zeros(w * h, np.uint8); o[P.tw(w, h).ravel()] = q.ravel(); o = o[::2] | o[1::2] << 4 if k < 7 else o; d[a:a + len(o)] = o.tobytes()
+    else: P.put_texture(d, a, f, k, w, h, im)
+
+
+def words(arr, most, gap=5):
+    """columns [from, to) of the words of a line; the closest ones are joined until there are at most `most`"""
+    on = np.pad(arr[..., 3].any(0), 1); e = np.flatnonzero(on[1:] != on[:-1]); W = [list(p) for p in zip(e[::2], e[1::2])]
+    while len(W) > 1:
+        k = min(range(len(W) - 1), key=lambda i: W[i + 1][0] - W[i][1])
+        if W[k + 1][0] - W[k][1] >= gap and len(W) <= most: break
+        W[k][1] = W.pop(k + 1)[1]
+    return W if all(b - a <= 254 for a, b in W) else []
+
+
+def line(t, font, fill=(0, 0, 0, 255), space=7, **kw):
+    """one line of text; words start on whole dots, so that equal words are equal pictures"""
+    B = [font.getbbox(w, anchor='ls', stroke_width=kw.get('stroke_width', 0)) for w in t.split(' ')]; up = max(int(font.getbbox('Áj', anchor='ls')[3] * 0 - font.getbbox('Áj', anchor='ls')[1]) + 4, 1); h = up + font.getbbox('Áj', anchor='ls')[3] + 4; im = Image.new('RGBA', (sum(b[2] - b[0] + space + 2 for b in B), h), fill[:3] + (0,)); x = 1
+    for w, b in zip(t.split(' '), B): ImageDraw.Draw(im).text((x - b[0], up), w, font=font, fill=fill, anchor='ls', **kw); x += b[2] - b[0] + space
+    return im
+
+
+class Pair:
+    """A and B file of one screen. text() replaces the picture of a frame; done() packs the new pictures into the texture area that only replaced frames used -> (A, B)"""
+    def __init__(s, a, b=None):
+        s.a, s.b = bytearray(a), bytearray(b if b is not None else a); s.one = b is None; s.G = adcs(s.a); s.T = sheets(s.b); s.S = [t.copy() for _, t in s.T]; s.new = []; k = 0; s.first = []
+        for g in s.G: s.first.append(k); k += g.ntex if k + g.ntex < len(s.S) else 0
+
+    def frame(s, g, n): return draw(s.G[g], n, s.S[s.first[g]:])
+    def box(s, g, n): return box(s.G[g], n)
+
+    def text(s, g, n, im, x=None, y=None, keep=(), wide=0):
+        """im (RGBA) at x, y (screen position from the origin of the frame; default: where the old picture starts); keep = numbers (within the frame) of quads that stay;
+        the picture is cut at the gaps between words (equal words share their place), or with `wide` into strips of that many dots (at most 254)"""
+        b = s.box(g, n); s.new.append((g, n, im.convert('RGBA'), b[0] if x is None else x, b[1] if y is None else y, set(keep), wide))
+
+    def done(s):
+        old = {(g, q) for g, n, _, _, _, keep, _ in s.new for j, q in enumerate(s.G[g].frames[n]) if j not in keep}; free = []
+        def area(g, q):
+            w, h, _, _, u, v, u2, v2, t, _ = s.G[g].quads[q]; i = s.first[g] + t
+            if i >= len(s.S): return None
+            ky, kx = s.S[i].shape[0] / 256, s.S[i].shape[1] / 256; u, v = u & 255, v & 255; u2, v2 = (u2 - 1 & 255) + 1, (v2 - 1 & 255) + 1; return i, int(min(u, u2) * kx), int(min(v, v2) * ky), int(max(u, u2) * kx), int(max(v, v2) * ky)
+        M = [np.zeros(t.shape[:2], bool) for t in s.S]
+        for g, q in old:
+            if r := area(g, q): i, x, y, X, Y = r; M[i][y:Y, x:X] = True
+        for g, a in enumerate(s.G):
+            used = {q for F in a.frames for q in F}
+            for q in range(a.nq):
+                if (g, q) not in old and q in used and (r := area(g, q)): i, x, y, X, Y = r; M[i][y:Y, x:X] = False
+        for i, m in enumerate(M): s.S[i][m] = 0
+        def place(g, tile):
+            """room for a tile in a texture of the group (first fit)"""
+            h, w = tile.shape[:2]
+            for i in range(s.first[g], s.first[g] + s.G[g].ntex):
+                H, W = M[i].shape; sx, sy = max(1, W // 256), max(1, H // 256); hh, ww = -(-h // sy) * sy, -(-w // sx) * sx
+                if hh > H or ww > W: continue
+                I = np.pad((~M[i]).astype(np.int32).cumsum(0).cumsum(1), ((1, 0), (1, 0))); R = (I[hh:, ww:] - I[:-hh, ww:] - I[hh:, :-ww] + I[:-hh, :-ww])[::sy, ::sx] == 0; at = np.argwhere(R)
+                if len(at): y, x = at[0] * (sy, sx); M[i][y:y + hh, x:x + ww] = False; s.S[i][y:y + h, x:x + w] = tile; return i, x // sx, y // sy, (x + ww) // sx, (y + hh) // sy, ww, hh
+            raise ValueError('no room in group %d for a piece of %dx%d' % (g, w, h))
+        job, need = [], {}
+        for g, n, im, x0, y0, keep, wide in s.new:
+            slots = [q for j, q in enumerate(s.G[g].frames[n]) if j not in keep]; arr = np.asarray(im); L = []
+            xs = np.flatnonzero(arr[..., 3].any(0)); cuts = words(arr, len(slots)) if not wide else [(i, min(i + wide, xs[-1] + 1)) for i in range(xs[0], xs[-1] + 1, wide)] if len(xs) else []
+            if len(cuts) > len(slots) or len(xs) and not cuts: raise ValueError('group %d frame %d has %d quads' % (g, n, len(slots)))
+            for i, j in cuts:
+                t = arr[:, i:j]; ys = np.flatnonzero(t[..., 3].any(1))
+                if len(ys): t = t[ys[0]:ys[-1] + 1]; k = s.first[g], t.tobytes(), t.shape; need[k] = g, t; L.append((k, x0 + i, y0 + ys[0]))
+            job.append((g, slots, L))
+        have = {k: place(*need[k]) for k in sorted(need, key=lambda k: (-k[2][0], -k[2][1]))}
+        for g, slots, L in job:
+            a = s.G[g]
+            for k, q in enumerate(slots):
+                Q = a.quads[q]
+                if k < len(L): (i, u, v, u2, v2, w, h), x, y = have[L[k][0]], *L[k][1:]; Q[:9] = [w, h, -x, -y, u, v, u2, v2, i - s.first[g]]
+                else: Q[:2] = [0, 0]
+                struct.pack_into('<8h2H', s.a, a.at + a.q + 20 * q, *Q)
+        if s.one: s.b = s.a
+        for i, (t, was) in enumerate(s.T):
+            if (s.S[i] != was).any(): encode(s.b, t, s.S[i], s.pal(t))
+        return bytes(s.a), bytes(s.b)
+
+    def pal(s, t):
+        d = s.b
+        if d[t + 9] not in (5, 6, 7, 8): return None
+        size = int(np.prod(struct.unpack_from('<HH', d, t + 12))) // (2 if d[t + 9] < 7 else 1); l = [m.start() for m in re.finditer(b'PVPL', d) if m.start() >= t + 16 + size and struct.unpack_from('<H', d, m.start() + 14)[0] in (16, 32, 256)]
+        return np.frombuffer(bytes(d), '<u2', struct.unpack_from('<H', d, l[0] + 14)[0], l[0] + 16) if l else None
+
+
 if __name__ == '__main__':
     import ex; from gdi import Gdi
     g = Gdi(ex.disc(sys.argv[1])); os.makedirs('work/ogf', exist_ok=True)
