@@ -121,7 +121,7 @@ def d8000(s):
 def x124800(s):
     import sw1_gfx as G
     for i, t in enumerate(NAMES, 3): free(s, [i], t, G.R, 1, shadow=1, maxs=25)
-    over(s, 19, (10, 6, 66, 28), lambda v: (v.min(-1) > 175) | (v.max(-1) < 90), 'Pass', G.R, (250, 250, 240), (50, 45, 40), shadow=1, maxs=22)
+    over(s, 19, (11, 7, 63, 27), lambda v: v[..., 0] >= 0, 'Pass', G.R, (250, 250, 240), (50, 45, 40), tone=(124, 120, 100), grow=0, shadow=1, maxs=22)
     free(s, [39], 'Pass', G.B, 3, maxs=74); free(s, [40], 'Keep Playing', G.R, 1, shadow=1, maxs=25); free(s, [41], 'Quit Game', G.R, 1, shadow=1, maxs=25); free(s, [42], 'Pass', G.R, 1, shadow=1, maxs=25)
     free(s, [43], 'Revolution!!', G.B, 6, dark=False, maxs=80)
     free(s, [44, 45, 46], 'Millionaire', G.B, 6, dark=False, maxs=80); free(s, [48, 49, 50], 'Beggar', G.B, 6, dark=False, maxs=100)

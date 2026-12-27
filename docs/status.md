@@ -9,8 +9,9 @@ Unsure (from sound only): movies 008, 013-016, 021, 104, 113 (short lines), song
 Unsure (script): 0900:299b "Kinofuda", 0900:28c5 says February in March (as in the Japanese), 0801:c44d speaker.
 ## Sakura 2: in test
 Everything is translated and built: script, battle messages, exe strings, menus, title cards, minigames, battle interface, staff roll, 55 movies (songs excepted). Build: `tools/sw2_build.py` (4 min, 90 s without movies).
-Seen in game (disc 1): boot, title, menus, save and load, scene SK0403, battle 4 up to the first turn: menus, Info window.
-To see: attacks, end of battle, game over, minigames, discs 2 and 3, staff roll, title cards, movies in the game, name insertion (`docs/notes-sw2.md`). Then the release zip.
+Seen in game (disc 1): boot, openings, title, menus, load, scene SK0403, battle 4 (attack, special, cover, call, orders, info, talks, defeat, game over screen, retry), all 9 minigames: start screens and first moments, card game completely (menus, tutorial, a match, scores).
+Jump to a minigame: `tools/sw2_warp.py s2d1 code c000 c00N c001 840 1 7ffe`, New Game (N: 1 Sakura, 2 Sumire, 3 Maria, 4 Kanna, 5 Iris, 6 Kohran, 7 Orihime, 8 Leni, 9 cards).
+To see: saving, end of battle, discs 2 and 3, staff roll, title cards, movies in the game, name insertion (`docs/notes-sw2.md`), minigame results. Then the release zip.
 ## Later games
 SW3 fonts: `SKFONT.CG` 26x26, `SKFONT2` 24x24, `SKFONT3`, `4` 22x22; linear 4-bit, 3488 glyphs in the order of Sakura 2.
 SW3 scripts `ADVDATA/SCRIPT/*.SBX` (battle `*.SBN` and minigames: `ASCR`, size, then the script unpacked): header `ASCR`, u32 packed area, u32 unpacked size, u32 PRS size, then PRS data (`tools/prs.py`); unpacked `BA AF 55 CC` script: u32 [1] = string area (u32 offsets from its start, then NUL-ended Shift-JIS strings), [2] = number of strings, [3] = 24, [4] = functions (16 bytes each); `//` = new line, function names kept.
