@@ -133,7 +133,13 @@ def job(a):
     if kind == 'screen':
         return sw2_screens.patch(name, raw)
     if kind == 'pic':
-        z = s8c.head(raw); d, n = sw2_gfx.patch(s8c.unpack(raw) if z else raw); return raw if not n else s8c.pack(d, raw) if z else d
+        z = s8c.head(raw); u, e = s8c.unpack(raw, True) if z else (raw, 0); d, n = sw2_gfx.patch(u)
+        if not n: return raw
+        if not z: return d
+        p = s8c.pack(d, raw)
+        if not any(raw[e:]): return p
+        assert len(p) <= e, (name, 'would run into the data behind it')     # MGKNDATA: more members at fixed offsets
+        return p.ljust(e, b'\0') + raw[e:]
     if kind == 'vdp1':
         d = sw2_battle.vdp1(s8c.unpack(raw)); return s8c.pack(d, raw) if d else raw
     if kind == 'page': return s8c.pack(sw2_pages.patch(name, s8c.unpack(raw)), raw)

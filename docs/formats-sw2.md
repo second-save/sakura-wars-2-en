@@ -22,3 +22,4 @@
   Battles: disc 1 SK0103 b0, 0203 b1, 0207 b2, 0304 b3, 0403 b4, 0504 b5; disc 2 0605 b6, 0705 b8, 0706 b9, 0803 b10, 0805 b11, 0807 b12/13, 1006 b14; disc 3 1101/1106 b15, 1102 b16, 1104 b17, 1201 b18, 1202 b19, 1203 b20.
 - Battle programs in memory: SK2_SLG 0x8cec0000, EV????? 0x8cf3e000, M??DC 0x8cf4e000 (`tools/ram.py` takes the memory out of a Flycast state, `tools/ghidra/DecompAt.java`).
 - **Flycast without a BIOS (reios) hangs at every unit's turn** (files never finish loading), on the Japanese disc too. `tools/fc.sh` uses `work/fc/bios/dc_boot.bin`.
+- `MGKNDATA.BIN` = packed font, then more members at fixed byte offsets (0x718, 0x5ea4, 0x8fa4) known to `0000KANN.BIN`: only the first block is rewritten, in place, the rest is kept (once lost: Kanna's minigame hung on a black screen).
