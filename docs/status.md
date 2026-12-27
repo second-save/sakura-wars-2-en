@@ -12,6 +12,16 @@ Everything is translated and built: script, battle messages, exe strings, menus,
 Seen in game (disc 1): boot, openings, title, menus, load, scene SK0403, battle 4 (attack, special, cover, call, orders, info, talks, defeat, game over screen, retry), all 9 minigames: start screens and first moments, card game completely (menus, tutorial, a match, scores).
 Jump to a minigame: `tools/sw2_warp.py s2d1 code c000 c00N c001 840 1 7ffe`, New Game (N: 1 Sakura, 2 Sumire, 3 Maria, 4 Kanna, 5 Iris, 6 Kohran, 7 Orihime, 8 Leni, 9 cards).
 Seen in the emulator: battles 6 to 20 start in English (`work/sc.sh`). To see: saving, end of battle, staff roll, title cards, movies in the game, name insertion (`docs/notes-sw2.md`), minigame results. Then the release zip.
+## Oogami (og1, og2): script, all pictures, play script and credits in English; film subtitles being written; first test
+Build: `tools/og_build.py og1 og2` -> `build/og/KEY`; text `text/og/en/*.tsv`, credits `text/og/credits.tsv`, printed play script `text/og/playscript.txt`, films `text/og/movies.tsv` (`tools/og_movie.py`); pictures `tools/og_art_*.py`. Formats: `docs/formats-og.md`.
+Test: `SAVE=saveog tools/fc.sh $PWD/build/og/og1/disc.gdi` (delete `work/fc/saveog` after a run stopped while saving).
+Seen in game: warning screens, title, main menu, demo, first scene. To see: theater map, choices, every minigame, album and script pages (page halves!), film menus, options, credits, disc 2, saving.
+
+## Kinematron (kn): surveyed
+Mail program. Texts: `text/kn/exe.tsv` (973 strings, 7,000 characters, all reached by pointers in 1ST_READ.BIN; the rest of the Japanese is a typing dictionary); menus are pictures (`work/kn_pics.py` -> `work/knp`). Contains leftovers of other mailers (Hello Kitty, Love Hina).
+## Online Teito, Online Paris (ont, onp): surveyed
+The two discs differ in 13 files only. Plain Shift-JIS in 1ST_READ.BIN, the module programs (*.BIN), `*.HOB` layouts, `DPETC/MESSAGE.INI`, `STAFF_ROLL.*`; pictures `*.PVM`, `*.PAK`.
+
 ## Later games
 SW3 fonts: `SKFONT.CG` 26x26, `SKFONT2` 24x24, `SKFONT3`, `4` 22x22; linear 4-bit, 3488 glyphs in the order of Sakura 2.
 SW3 scripts `ADVDATA/SCRIPT/*.SBX` (battle `*.SBN` and minigames: `ASCR`, size, then the script unpacked): header `ASCR`, u32 packed area, u32 unpacked size, u32 PRS size, then PRS data (`tools/prs.py`); unpacked `BA AF 55 CC` script: u32 [1] = string area (u32 offsets from its start, then NUL-ended Shift-JIS strings), [2] = number of strings, [3] = 24, [4] = functions (16 bytes each); `//` = new line, function names kept.
@@ -22,7 +32,7 @@ SW3 script code (u16): `8xxx` = number or string index, a line ends with `0001`;
 ## Sakura 3: script translated and reviewed (32,404 lines, staff roll and letters included), first run fine
 Done and built on all 3 discs (`tools/sw3_build.py`): script, voiced lines (`text/sw3/lip.tsv`), program and overlay texts, options and file lists, all pictures, movies (songs excepted). Formats: `docs/formats-sw3.md`.
 Test: `tools/sw3_warp.py s3d1 S0203|MGTEST|EBG_VIEWER|G05` (New Game starts that scene or battle), then `SAVE=save3 tools/fc.sh $PWD/build/warp3/disc.gdi`.
-Seen in game: title, memory card, main menu, options, all minigames, opening scene, battle 1 with voiced lines and an attack film. To see: other battles, viewer, title cards, saving, disc 2 and 3, staff roll.
+Seen in game: title, memory card, main menu, options, all minigames, opening scene, battle 1 with voiced lines and an attack film. Discs 2 and 3: title and menus seen; battles 2-6 seen up to the first turn, 7-17 not seen (the jump works on disc 1 only). To see: viewer, title cards, saving, disc 2 and 3, staff roll.
 Left as is: Dream Passport.
 
 ## Sakura 4: script translated and reviewed (18,800 lines), first run fine
