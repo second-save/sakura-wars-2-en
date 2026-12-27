@@ -9,6 +9,8 @@ batches.GAME = 'sw2'
 CTL = {'s': 0xfffc, 'w': 0xfffb, 'page': 0xfffa}
 WIN_PX, WIN_CODE = 504, {'{n}': 2, '{p}': 3, '{s}': 4}      # system windows: text width; codes of sw2_exe.MSG
 
+# minigame archives: members with words
+GAMES = {'MGMRSPR.ALL': (0, 0x3800, 0x12000), 'MGKR_DAT.ALL': (0x63000,), 'MGOH_DAT.ALL': (0x35000,), 'MGRNDATA.ALL': (0, 0x5800, 0x12000), 'IRIS_DAT02.ALL': (0x60000,), 'SUMI_DAT02.ALL': (0x5a000,)}
 
 DATA = None         # what english() returned, the same in every process
 
@@ -120,7 +122,12 @@ def job(a):
     if kind == 'screen':
         return sw2_screens.patch(name, raw)
     if kind == 'pic':
-        d, n = sw2_gfx.patch(s8c.unpack(raw)); return s8c.pack(d, raw) if n else raw
+        z = s8c.head(raw); d, n = sw2_gfx.patch(s8c.unpack(raw) if z else raw); return raw if not n else s8c.pack(d, raw) if z else d
+    if kind == 'game':
+        N = {}
+        for o in GAMES[os.path.basename(name)]:
+            d, n = sw2_gfx.patch(s8c.unpack(raw[o:])); assert n, (name, o); N[o] = d
+        return sw2_screens.archive(raw, N)
     return font(raw, DATA[1])
 
 
@@ -131,19 +138,20 @@ def build(key, pool):
         if re.fullmatch(r'SK\d{4}\w*\.CMP', b) and b[:6] not in sw2_db.SKIP: jobs.append(('adv', f, D.read(f)))
         elif re.fullmatch(r'(SYS\d+|EV\d+)\.MES', b): jobs.append(('mes', f, D.read(f)))
         elif sw2_pal.wanted(f): jobs.append(('pal', f, D.read(f)))
-        elif re.fullmatch(r'(PBOOK_|SINRAI|M_NAME|T_MARK|CMD_WIN|LIPS_[NT]|SAKUSENW)\w*\.CMP', b): jobs.append(('pic', f, D.read(f)))
+        elif re.fullmatch(r'(PBOOK_|SINRAI|M_NAME|T_MARK|CMD_WIN|LIPS_[NT]|SAKUSENW|MINIGAME|INST_|MGSKDATA|MGKNDATA)\w*\.(CMP|CG|BIN)', b): jobs.append(('pic', f, D.read(f)))
+        elif b in GAMES: jobs.append(('game', f, D.read(f)))
         elif re.match(r'LOAD(DK)?\d', b) or b.split('.')[0] in sw2_screens.names(): jobs.append(('screen', f, D.read(f)))
         elif b == 'FNT4B.CMP': jobs.append(('font', f, D.read(f)))
     for (k, f, d), o in zip(jobs, pool.imap(job, jobs, 1)):
-        if k == 'screen': o, t = o; table.update(t)
+        if k in ('screen', 'game'): o, t = o; table.update(t)
         if o != d:
             D.replace(f, o)
     win, digits = DATA[2:]
     D.replace('1_SK2.BIN', sw2_exe.boot(D.read('1_SK2.BIN')))
-    adv, card = sw2_exe.windows(sw2_exe.adv(D.read('SAKURA1/SK2_ADV.BIN')), win, digits), D.read('SAKURA3/0000DAIF.BIN')
+    S = {f: D.read(f) for f in D.g.files if re.search(r'SAKURA3/0000\w+\.BIN$', f)}; S['SAKURA1/SK2_ADV.BIN'] = sw2_exe.windows(sw2_exe.adv(D.read('SAKURA1/SK2_ADV.BIN')), win, digits)
     for old, new in table.items():      # where the archives' members are now
-        assert adv.count(old) + card.count(old) == 1, old.hex(); adv, card = adv.replace(old, new), card.replace(old, new)
-    D.replace('SAKURA1/SK2_ADV.BIN', adv); D.replace('SAKURA3/0000DAIF.BIN', card)
+        L = [f for f in S if old in S[f]]; assert len(L) == 1 and S[L[0]].count(old) == 1, (old.hex(), L); S[L[0]] = S[L[0]].replace(old, new)
+    for f, d in S.items(): D.replace(f, d)
     D.replace('SAKURA2/SLGNTSV.BIN', sw2_exe.windows(D.read('SAKURA2/SLGNTSV.BIN'), win, digits))
     for f in D.g.files:
         if re.search(r'/(M(?!90)\d\dDC|SLGGOVER)\.BIN$', f):

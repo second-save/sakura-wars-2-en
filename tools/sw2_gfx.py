@@ -85,6 +85,12 @@ def plate(a, t, same=()):
     return grey(im)
 
 
+def plain(a, t, para):
+    """white words on black; several lines = text at the left"""
+    im = rgba(a * 0); h, w = a.shape; ink = int(a.max() if w > 90 else np.bincount(a[a > 0]).argmax())
+    write(im, (4, 1, w - 3, h - 1), t, ink, 26 if para else 24, align='l' if para or 60 < w < 288 else 'c'); return grey(im)
+
+
 def dial(a, t):
     """two words on the machinery at the sides of a clock"""
     im = rgba(a); light = a[40, 40] > 100 if a.shape[0] == 80 else False
@@ -99,7 +105,7 @@ def dial(a, t):
 def piece(a, t):
     """big letters of the Tactics sign, one half of the word in each 48 x 48 piece"""
     b = a.copy(); lit = a.max() > 240; b[3:33] = 0; b[(a > 150) if lit else (a > 0) & (a < 60)] = 0; im = rgba(b)
-    G.text(im, (0, 4, 48, 34), t, (255,) * 3 if lit else (51,) * 3, (170,) * 3, 1.6, G.C, 'c', 30, hard=False); return grey(im)
+    G.text(im, (0, 4, 48, 34), t, (255,) * 3 if lit else (51,) * 3, (170,) * 3, 1.6, G.C, {'SE': 'r', 'T!': 'l'}.get(t, 'c'), 30, hard=False); return grey(im)
 
 
 def profile(a, t):
@@ -126,12 +132,12 @@ def pictures(only=()):
     for (f, prog, place, opt), E in groups():
         if only and f.split('.')[0] not in only:
             continue
-        u = T.load(f); t = layout(prog, place)
+        u = T.load(f); base = next((int(o[1:], 16) for o in opt if o[0] == '+'), 0); t = [(w, h, o + base) for w, h, o in layout(prog, place)]
         for k, txt in E.items():
             w, h, o = t[k]
             a = T.pixels(u, w, h, o, 4).astype(int) * 17
             if 'rot' in opt: a = np.rot90(a)
-            b = plate(a, txt, [T.pixels(u, w, h, p[2], 4).astype(int) * 17 for p in t if p[:2] == (w, h) and p[2] != o]) if 'plate' in opt else profile(a, txt) if w == 144 and h == 240 else dial(a, txt) if 'dial' in opt else piece(a, txt) if 'piece' in opt else arrow(a, txt) if 'arrow' in opt else tab(a, txt) if 'tab' in opt else words(a, txt, 'c' if 'center' in opt else 'l')
+            b = plate(a, txt, [T.pixels(u, w, h, p[2], 4).astype(int) * 17 for p in t if p[:2] == (w, h) and p[2] != o]) if 'plate' in opt else profile(a, txt) if w == 144 and h == 240 else plain(a, txt, h == 128) if 'plain' in opt else dial(a, txt) if 'dial' in opt else piece(a, txt) if 'piece' in opt else arrow(a, txt) if 'arrow' in opt else tab(a, txt) if 'tab' in opt else words(a, txt, 'c' if 'center' in opt else 'l')
             q = np.clip((b + 8) // 17, 0, 15).astype(np.uint8)
             if 'rot' in opt: q = np.rot90(q, -1)
             q = q.reshape(-1); new = bytes(q[::2] << 4 | q[1::2]); out.append((u[o:o + len(new)], new, (f, place, k), a, b))
@@ -158,4 +164,4 @@ if __name__ == '__main__':
             D.text((x, y), str(k), fill=(255, 255, 0))
             for j, p in enumerate((a, b)): im.paste(Image.fromarray(p.astype(np.uint8)), (x, y + 11 + j * (p.shape[0] + 1)))
             x += a.shape[1] + 5; row = max(row, 2 * a.shape[0] + 12)
-        n = 'work/gfx/%s_%s.png' % (f.split('.')[0], place[:12]); im.crop((0, 0, 1500, y + row + 4)).save(n); print(n, len(L))
+        n = 'work/gfx/%s_%s.png' % (f.split('.')[0], place.replace('0x', '')[:12]); im.crop((0, 0, 1500, y + row + 4)).save(n); print(n, len(L))

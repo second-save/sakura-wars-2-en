@@ -402,3 +402,108 @@
 @ SAKUSENW.CMP SK2_ADV.BIN 0x4a78c piece
 47	SE
 48	T!
+@ MINIGAME.CMP 0000IRIS.BIN 0x790c plain
+17	Start Game
+18	Practice
+19	Quit
+20	Resume
+21	Retry
+22	Clear Records
+23	1st
+24	2nd
+25	3rd
+26	 
+27	m
+28	s
+29	pt
+30	Practicing...
+@ INST_IR.CG 0000IRIS.BIN 0x7e38 plain
+1	Capital Holiday
+2	Take Iris where she\nwants to go without\nbumping into people!\nIt's the glowing spot!
+3	Move Iris
+4	Not used
+5	Run
+6	Not used
+@ INST_KN.CMP 0000KANN.BIN 0x11e70 plain
+1	Climber vs. Climber
+2	I'm fast on my feet, and\nyou can jump high,\nCaptain. Let's hurry\nand not fall off!
+3	Not used
+4	Switch
+5	Not used
+6	Jump!
+@ INST_KR.CMP 0000KORA.BIN 0xb450 plain
+1	The Birds!
+2	Crows are swarmin' all\nover my tomatoes! Pelt\n'em with smoke balls and\nprotect the crop!
+3	Move Sights
+4	Fire!
+5	Not used
+6	Fire!
+7	Move Sights Fast
+@ INST_OH.CG 0000ORIH.BIN 0x66d4 plain
+1	The Piano Lesson?
+2	Raise with a sharp,\nlower with a flat, and\nmatch the note and the\nframe by colorrr!
+3	Move Ogami
+4	Play Sharp
+5	Not used
+6	Play Flat
+7	Move Cursor
+@ INST_RN.CG 0000RENI.BIN 0x7728 plain
+1	Lady Jaws!
+2	Catch the targets\nmoving on the seabed.\nThe mines keep\nincreasing, so beware.
+3	Dive Left/Right
+4	Dive Left
+5	Not used
+6	Dive Right
+@ MGMRSPR.ALL@3800 0000MARI.BIN 0xb200 plain
+1	Runnin' in the Rain
+2	Mind the wind and the\nangle of the umbrella,\nand let us get back to\nthe Theater dry.
+3	Not used
+4	Go Left (tap fast)
+5	Not used
+6	Go Right (tap fast)
+@ INST_SM.CG 0000SUMI.BIN 0x5c14 plain
+1	My Dancing Girl
+2	My dance... Move the\nspotlight and light me\nup splendidly,\nif you please.
+3	Move Light
+4	Light Up
+5	Light Up
+6	Light Up
+@ MGSKDATA.CMP 0000SAKU.BIN 0x8878 plain +1c800
+1	Slash Toward Tomorrow!
+2	Please slash the straw\nbundles that fly at you.\nSlash several at once\nfor a high score!
+3	Not used
+4	Slash!
+5	Slash!
+6	Slash!
+@ MGKR_DAT.ALL@63000 0000KORA.BIN 0xf884 plain
+13	m
+14	s
+15	Left
+16	pt
+@ MGRNDATA.ALL@5800 0000RENI.BIN 0x7728 plain
+1	Lady Jaws!
+2	Catch the targets\nmoving on the seabed.\nThe mines keep\nincreasing, so beware.
+3	Dive Left/Right
+4	Dive Left
+5	Not used
+6	Dive Right
+@ MGMRSPR.ALL@0 0000MARI.BIN 0xacd4 plain
+17	Start Game
+18	Practice
+19	Quit
+20	Resume
+21	Retry
+22	Clear Records
+23	1st
+24	2nd
+25	3rd
+26	 
+27	m
+28	s
+29	pt
+30	Practicing...
+@ MGMRSPR.ALL@12000 0000MARI.BIN 0xb4c4 plain
+13	m
+14	s
+15	Left
+16	pt
