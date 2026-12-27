@@ -318,6 +318,18 @@
 2	New System File
 3	Copy System File: Destination
 4	Delete System File
+@ PBOOK_FL72.CMP 0x4000 416x32,416x32,416x32,416x32,416x32
+0	Select System File
+1	Load System File
+2	New System File
+3	Copy System File: Destination
+4	Delete System File
+@ PBOOK_FL73.CMP 0x4000 416x32,416x32,416x32,416x32,416x32
+0	Select System File
+1	Load System File
+2	New System File
+3	Copy System File: Destination
+4	Delete System File
 @ PBOOK_FLB0.CMP 0x2000 96x32,96x32 tab
 0	L  Prev Page
 1	Next Page  R

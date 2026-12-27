@@ -38,6 +38,10 @@ def boot(d):
         j = old.encode('cp932'); n = len(j) + 1
         while d[o + n] == 0: n += 1
         assert d[o:o + len(j)] == j and len(new) < n; d[o:o + n] = new.encode().ljust(n, b'\0')
+    # comments of the files in the console's own memory card screen: 16 half-width characters
+    for o, old, new in ((0x332c4, 'ｻｸﾗ2 ｼｽﾃﾑ ﾌｧｲﾙ', 'SakuraWars2 Sys.'), (0x332d4, 'ｻｸﾗ2 ｾｰﾌﾞﾌｧｲﾙ', 'SakuraWars2 Save'), (0x332e4, 'ｻｸﾗ2 ﾁｭｳﾀﾞﾝﾌｧｲﾙ', 'Sakura2 Suspend'),
+                        (0x332f4, 'ｻｸﾗ2 ﾂｲｶｼﾅﾘｵﾃﾞｰﾀ', 'Sakura2 Extra'), (0x33304, 'ｻｸﾗ2 ﾎﾞﾘｭｰﾑｱｲｺﾝ', 'Sakura2 Icon'), (0x3c4ec, 'ｻｸﾗ2ｾｰﾌﾞ', 'SakuraWars2 Save')):
+        j = old.encode('cp932').ljust(16, b'\0'); assert d[o:o + 16] == j, old; d[o:o + 16] = new.encode().ljust(16, b'\0')
     return bytes(d)
 
 
