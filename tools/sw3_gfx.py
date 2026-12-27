@@ -62,7 +62,7 @@ def patch(D, dk):
     N = {names(n.split(':')[0])[n]: n for n in T}; W = collections.defaultdict(lambda: collections.defaultdict(dict)); done = 0
     for f, o, i, k in index(dk):
         if k in N: W[f][o][i] = N[k]
-    for f, O in W.items():
+    for f, O in sorted(W.items(), key=lambda x: -D.g.files[x[0]][1]):          # large files first: they need the free area in one piece
         d = D.read(f)
         for o, I in sorted(O.items(), reverse=True):
             try: d = sw3_pic.put(d, o, {i: english(n) for i, n in I.items()}); done += len(I)

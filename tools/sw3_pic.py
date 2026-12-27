@@ -101,6 +101,11 @@ def put_texture(r, a, f, k, w, h, im):
     elif k in (3, 16):
         n = books(k, w)
         B, I = vq(p, n, f); out = np.zeros(w * h // 4, 'u1'); out[tw(w // 2, h // 2)] = I; r[a:a + n * 8 + w * h // 4] = B.tobytes() + out.tobytes()
+    elif k == 4:            # one code book for the picture and its smaller copies (data of the w copy starts after the smaller ones)
+        L = [w >> i for i in range(w.bit_length() - 1)]; P = [pixels(np.asarray(Image.fromarray(im).resize((x, x), Image.BOX)), f) for x in L]
+        B, I = vq(np.vstack([q.reshape(-1, 2, x // 2, 2).transpose(0, 2, 1, 3).reshape(-1, 2, 2).reshape(-1, 2) for q, x in zip(P, L)]), 256, f); I = I.ravel(); r[a:a + 2048] = B.tobytes(); n = 0
+        for x in L:
+            out = np.zeros(x * x // 4, 'u1'); out[tw(x // 2, x // 2)] = I[n:n + x * x // 4].reshape(x // 2, x // 2); b = a + 2048 + 1 + (x * x // 4 - 1) // 3; r[b:b + len(out)] = out.tobytes(); n += len(out)
     else: raise ValueError('layout %d cannot be written' % k)
 
 
@@ -109,16 +114,17 @@ def put(d, o, ims):
     r, packed, s = body(d, o); r = bytearray(r)
     if d[o:o + 4] == b'ADCG':
         tws, ths = struct.unpack_from('<HH', r, 8); h, w = ims[0].shape[:2]; old, new = np.zeros((2, h + ths, w + tws, 4), np.uint8); old[:h, :w] = picture(r); new[:h, :w] = ims[0]; T = list(tiles(r))
-        for a, x, y in T:
+        for i, (a, x, y) in enumerate(T):
             q = slice(y, y + ths), slice(x, x + tws)
             if (new[q] != old[q]).any():
-                assert sum(a == b for b, _, _ in T) == 1 or all((new[v:v + ths, u:u + tws] == new[q]).all() for b, u, v in T if b == a), 'shared tile'
+                if sum(a == b for b, _, _ in T) > 1:          # equal tiles are stored once: this one gets its own data at the end
+                    n = size(r[17], tws, ths); struct.pack_into('<I', r, 24 + 16 * i + 4, len(r) - 24 - 16 * i); T[i] = len(r), x, y; r += r[a:a + n]; a = T[i][0]
                 t = new[q].copy(); t[max(0, h - y):] = texture(r, a, r[16], r[17], tws, ths)[max(0, h - y):]; put_texture(r, a, r[16], r[17], tws, ths, t)
     else:
         for i, a, f, k, w, h in pvrt(r) if d[o:o + 4] == b'PVRT' else textures(r):
             if i in ims: put_texture(r, a, f, k, w, h, np.asarray(ims[i]))
     if not packed: return d[:o + 8] + bytes(r) + d[o + 8 + s:]
-    z = prs.pack(bytes(r))
+    z = prs.pack(bytes(r)); d = d[:o + 8] + struct.pack('<I', len(r)) + d[o + 12:]
     if len(z) > s - 8:           # chunks follow each other up to EOFC: move them, into the padding of the disc sector or by a longer file
         e = o + 8 + s; n = len(z) + 8 + 3 & ~3
         while d[e:e + 4] != b'EOFC': assert d[e:e + 4].isalnum(), 'no chain'; e += 8 + struct.unpack_from('<I', d, e + 4)[0]

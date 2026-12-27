@@ -17,13 +17,14 @@ class Disc:
             os.chmod(f, 0o644)
         self.g = Gdi(os.path.join(out, 'disc.gdi'))
         used = sorted((l, l + (s + 2047) // 2048) for l, s, _ in self.g.files.values())
-        end, gaps = 45016 + 512, []          # 45000..: IP.BIN, volume descriptors, directories
+        end, self.gaps = 45016 + 512, []          # free areas [start, end]; 45000..: IP.BIN, volume descriptors, directories
         for a, b in used:
-            if a > end:
-                gaps.append((a - end, end))
+            if a > end: self.gaps.append([end, a])
             end = max(end, b)
-        self.gap_n, self.gap = max(gaps)
         self.moved = []
+
+    @property
+    def gap_n(self): return sum(b - a for a, b in self.gaps)
 
     def read(self, name):
         return self.g.read(name)
@@ -32,10 +33,13 @@ class Disc:
         lba, size, rec = self.g.files[name]
         need, have = (len(data) + 2047) // 2048, (size + 2047) // 2048
         if need > have:
-            # keep the original data's distance from the hub as is; only grown files move to the free area
-            assert need <= self.gap_n, 'free area full at ' + name
-            self.gap_n -= need
-            lba = self.gap + self.gap_n
+            # a grown file moves to the end of the smallest free area that holds it; its old place becomes free
+            G = []
+            for x, y in sorted(self.gaps + [[lba, lba + have]]):
+                if G and G[-1][1] == x: G[-1][1] = y
+                else: G.append([x, y])
+            fit = [g for g in G if g[1] - g[0] >= need]; assert fit, 'free area full at %s: %d sectors, free %s' % (name, need, sorted(y - x for x, y in G)[-4:])
+            g = min(fit, key=lambda g: g[1] - g[0]); g[1] -= need; lba = g[1]; self.gaps = [g for g in G if g[1] > g[0]]
             self.moved.append(name)
         self.g.write_at(lba, data)
         s, o = divmod(rec, 2048)

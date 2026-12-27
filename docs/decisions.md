@@ -5,7 +5,7 @@ From the user (2026-12):
 - Translate everything, staff roll and lettering in pictures included where it makes sense. One glossary for all games.
 Made on the way:
 - Movies: burnt-in subtitles for speech and songs, redrawn title cards. No subtitle where the title card shows what is being said.
-- Signs, posters, handwriting and logos inside the artwork stay Japanese; the title gets "Sakura Wars" beside the logo.
+- Signs, posters, handwriting and logos inside the artwork stay Japanese; the title gets "Sakura Wars" beside the logo (Sakura 1 and 2). Sakura 3: the logo itself is redrawn in English.
 - The flashing kanji of the final team attack stay; a subtitle carries them.
 - Dream Passport (the "Internet" menu's browser, service long dead) is not translated.
 - Staff names: romanized; readings of less known people are guesses.

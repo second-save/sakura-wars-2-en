@@ -77,7 +77,7 @@ def texts(m, d):
 
 # heads of the memory card files: 16 bytes name + 32 bytes comment; the program writes chapter (Ａ), part (b) and time (xx:xx) at fixed places
 COMMENT = {'ｻｸﾗ3 ｼｽﾃﾑ ﾌｧｲﾙ  サクラ大戦３': 'SAKURA3 SYSTEM  Sakura Wars 3', 'ｻｸﾗ3 ｾｰﾌﾞ ﾌｧｲﾙ  サクラ大戦３  Ａ話b': 'SAKURA3 SAVE    Sakura 3, Ep. Ａ  b',
-           'ｻｸﾗ3 ﾁｭｳﾀﾞﾝﾌｧｲﾙ サクラ大戦３  Ａ話b 戦闘中断ﾌｧｲﾙ': 'SAKURA3 BATTLE  Sakura 3, Ep. Ａ  b Battle Save  '}
+           'ｻｸﾗ3 ﾁｭｳﾀﾞﾝﾌｧｲﾙ サクラ大戦３  Ａ話b 戦闘中断ﾌｧｲﾙ': 'SAKURA3 BATTLE  Sakura 3, Ep. Ａ  b Battle Save '}
 
 
 def patch(d):
@@ -88,6 +88,6 @@ def patch(d):
         if i in TEXT: b = d[o:o + s]; sw3_exe.pack(b, 0, texts(i, bytes(b))); d[o:o + s] = b
         for j, t in COMMENT.items():
             j, t = j.encode('cp932'), t.encode('cp932')
-            if d[o:o + s].startswith(j): d[o:o + max(len(j), len(t))] = t.ljust(len(j)); k += 1; break
+            if d[o:o + s].startswith(j): assert len(t) <= 48; d[o:o + max(len(j), len(t))] = t.ljust(len(j)); k += 1; break
     assert k == 8, k
     return bytes(d)
