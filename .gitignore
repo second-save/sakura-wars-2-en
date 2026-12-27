@@ -1,0 +1,9 @@
+*/\[GDI\]*/
+work/
+build/
+dist/
+.DS_Store
+__pycache__/
+*.state
+*.bin
+*.raw
