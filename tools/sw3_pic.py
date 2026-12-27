@@ -54,8 +54,8 @@ def size(k, w, h): return books(k, w) * 8 + w * h // 4 if k in (3, 16) else w * 
 
 
 def texture(r, a, f, k, w, h):
-    if k == 2: a += 6 + 2 * ((w * w - 1) // 3)            # smaller copies first
-    if k in (1, 2, 13): return rgba(np.frombuffer(r, '<u2', w * h, a)[tw(w, h)], f)
+    if k in (2, 18): a += 6 + 2 * ((w * w - 1) // 3)            # smaller copies first
+    if k in (1, 2, 13, 18): return rgba(np.frombuffer(r, '<u2', w * h, a)[tw(w, h)], f)
     if k == 9: return rgba(np.frombuffer(r, '<u2', w * h, a).reshape(h, w), f)
     if k in (3, 4, 16, 17):
         n = books(k, w)
@@ -98,6 +98,9 @@ def put_texture(r, a, f, k, w, h, im):
     p = pixels(im, f)
     if k in (1, 13): out = np.zeros(w * h, '<u2'); out[tw(w, h)] = p; r[a:a + w * h * 2] = out.tobytes()
     elif k == 9: r[a:a + w * h * 2] = p.tobytes()
+    elif k == 18:            # smaller copies first, each half the size of the next
+        I = Image.fromarray(np.asarray(im)); a += 6 + 2 * ((w * w - 1) // 3)
+        while w: put_texture(r, a, f, 1, w, w, np.asarray(I.resize((w, w), Image.BOX))); w //= 2; a -= w * w * 2
     elif k in (3, 16):
         n = books(k, w)
         B, I = vq(p, n, f); out = np.zeros(w * h // 4, 'u1'); out[tw(w // 2, h // 2)] = I; r[a:a + n * 8 + w * h // 4] = B.tobytes() + out.tobytes()
