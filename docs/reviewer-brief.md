@@ -21,3 +21,11 @@ Final message (short): number of fixes by kind, new recurring decisions other re
 - The game inserts a dog's or heroine's name between some lines: the piece before ends with a blank or `|`, the piece after starts with its punctuation. In the fix file such edge blanks are kept.
 - Answers for the player filed as `dlg` in EV files must be one short line, at most 32 letters.
 - Read the last glossary section ("settled after the first pass") and `docs/notes-sw2.md`, and bring your sheet in line with them.
+
+## Sakura Wars 3 differences
+- Text width 420 px: `dlg` = 3 lines of about 36 letters (105 characters a box), `label` = one line (answers, commands), some shorter. Codes `@c2`, `%s032`, `%t1`, `%xt2` stay. No forced breaks needed.
+- The speaker column comes from the face shown last, so it is often wrong or missing (interleaved scenes, stored lines at the end of a script): judge by content and way of talking.
+- Sheets are `work/rev3/bNNN.tsv` (id, speaker, form, Japanese, English); your fix file is `text/sw3/review/rNNN.tsv` (number of your first batch). Batches follow each other: read them in order as one story.
+- Ten translators worked at the same time, so look above all for: the same term, running joke or quoted line worded differently (grep `text/sw3/en`), "Miss/Monsieur/Mr." used unevenly for the same person, and voices that drift.
+- Coquelicot and Iris are children, Erica, Glycine and Hanabi are teenagers: lines that sexualise them were deliberately made innocent. Leave those, and fix any that remains (shower rooms, bodies, "date" for Coquelicot), so that the scene still makes sense and its lines fit each other.
+- Straight quotes `"` and `'`, three dots `...`, accents as in the glossary.

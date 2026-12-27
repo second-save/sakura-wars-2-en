@@ -9,7 +9,7 @@ WHO = {1: 'Ogami', 2: 'Erica', 3: 'Glycine', 4: 'Coquelicot', 5: 'Lobelia', 6: '
 JP = re.compile('[ぁ-んァ-ヶ一-龠０-９！？…]')
 
 
-STAFF = 0x2603, 0x2502                          # commands of the staff roll: translated in text/sw3/staff.tsv
+STAFF = 0x2603, 0x2502                          # commands of the staff roll: translated in text/sw3/en/staff.tsv (batch 'staff')
 
 
 def form(op, t):
@@ -54,6 +54,7 @@ if __name__ == '__main__':
         for k, who, op, t in strings(open(p, 'rb').read()):
             u = {'id': '%s:%d' % (f.replace('.SBX', '').replace('.SBN', ''), k), 'spk': who, 'op': op, 'jp': t, **form(op, t)}
             if op in STAFF: u['staff'] = 1
+            if f.startswith('S1106') and 'px' in u: u['px'] = 420       # letters and staff roll: the whole screen is free
             if (who, t) in first and first[who, t][1] == u['form']: u['same'] = first[who, t][0]
             else: first[who, t] = u['id'], u['form']
             U.append(u)
