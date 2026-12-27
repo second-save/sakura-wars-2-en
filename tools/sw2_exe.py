@@ -80,7 +80,7 @@ def sh4(src, labels=None):
         if l.endswith(':'): at[l[:-1]] = pc
         else: pc += 4 if l.startswith('.long') else 2
     pc = 0
-    two = {'mov': 0x6003, 'add': 0x300c, 'extu.w': 0x600d, 'extu.b': 0x600c, 'cmp/eq': 0x3000, 'cmp/hs': 0x3002, 'sub': 0x3008, 'tst': 0x2008, 'cmp/gt': 0x3007, 'swap.b': 0x6008}
+    two = {'mov': 0x6003, 'add': 0x300c, 'extu.w': 0x600d, 'extu.b': 0x600c, 'cmp/eq': 0x3000, 'cmp/hs': 0x3002, 'sub': 0x3008, 'tst': 0x2008, 'cmp/gt': 0x3007, 'cmp/ge': 0x3003, 'swap.b': 0x6008}
     for l in lines:
         if l.endswith(':'): continue
         op, _, a = l.partition(' '); a = [x.strip() for x in a.split(',')] if a else []
@@ -109,6 +109,11 @@ def sh4(src, labels=None):
         elif op == 'mov.l': w = 0x6002 | R(a[1]) << 8 | R(a[0]) << 4
         elif op == 'mov.w': w = 0x6001 | R(a[1]) << 8 | R(a[0]) << 4
         elif op == 'mov.b.x': w = 0x000c | R(a[1]) << 8 | R(a[0]) << 4   # mov.b @(r0,rm),rn
+        elif op == 'mov.w.to': w = 0x0005 | R(a[1]) << 8 | R(a[0]) << 4  # mov.w rm,@(r0,rn)
+        elif op == 'mul.l': w = 0x0007 | R(a[1]) << 8 | R(a[0]) << 4
+        elif op == 'sts.macl': w = 0x001a | R(a[0]) << 8
+        elif op == 'cmp/pl': w = 0x4015 | R(a[0]) << 8
+        elif op == 'shlr16': w = 0x4029 | R(a[0]) << 8
         elif op == 'mov.w.x': w = 0x000d | R(a[1]) << 8 | R(a[0]) << 4   # mov.w @(r0,rm),rn
         else: raise ValueError(l)
         out.append(w); pc += 2
