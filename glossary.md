@@ -471,3 +471,11 @@ French names keep their accents (the game font has é è ê ë à â ç ô î ï
 | ノートルダム要塞寺院 | the Notre-Dame fortress | |
 | 花ムコ検定試験 / 超宴会くん | Bridegroom Examination / Super Party Pal | |
 | ポーンⅡ / 近距離モード | Pawn II / "Close Range" (camera mode) | |
+| 希望を捨ててはダメだ / 生きて未来をつくれ | "You mustn't give up hope" / "Live, and make the future." | Ogami's words, quoted back by every heroine |
+| 「巴里は燃えているか」発動 | Commence "Is Paris Burning?"!! | |
+| 欧州防衛構想 / 盟約 / 大いなる古の意思 | European Defense Initiative / the ancient covenant / the great ancient will | |
+| パリシィの怨念 | the grudge of the Parisii | |
+| 許すものか！！ | "Never will I forgive!!" | |
+| 巴里の恋人 / 本当の女 | "Paris sweetheart" (Erica) / "a true lady" (Glycine) | |
+| 迫水支部長 / 凱旋門支部 / モーリス所長 | Chief Sakomizu / the Arc de Triomphe Branch / Warden Maurice | |
+| 射出カプセル / 蒸気ユニット / 防御シャッター | launch capsule / steam unit / defense shutter | |
