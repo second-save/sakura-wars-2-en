@@ -1,0 +1,400 @@
+# Staff rolls of Oogami, drawn by tools/og_art_credits.py. @END frames [stack]: pages of the stage show, role<TAB>name<TAB>company (stack = lines one below the other: small<TAB>big).
+# @END2 frame: the game's own roll, one line per line of the frame from top to bottom. Readings of less known people are guesses.
+@END 2 stack
+Written, Directed and Produced by	Oji Hiroi
+@END 4 stack
+Musical Director	Kohei Tanaka
+@END 8 stack
+- Imperial Opera Revue -
+Sakura Shinguji	Chisa Yokoyama
+Sumire Kanzaki	Michie Tomizawa
+@END 10 stack
+Maria Tachibana	Urara Takano
+Iris	Kumiko Nishihara
+@END 12 stack
+Kohran Li	Yuriko Fuchizaki
+Kanna Kirishima	Mayumi Tanaka
+@END 14 stack
+Orihime Soletta	Maya Okamoto
+Leni Milchstrasse	Kazue Ikura
+@END 16 stack
+Kaede Fujieda	Ai Orikasa
+Ichiro Ogami	Akio Suyama
+@END 18 stack
+- Rose Division -
+Kotone Seiryuin	Kazuki Yao
+Kikunojo Oka	Taiki Matsuno
+@END 20 stack
+Boss Dandy	Shintaro Sonooka
+Underling Nishimura	Yoichi Nishimura
+Underling Takeda	Shigehiro Takeda
+@END 22 stack
+Kinshiro Kaneda	Yukijiro Hotaru
+The Boss	Toshihiko Nakajima
+Harmonica Man	Hiroshi Kitadani
+@END 24
+Male Dancers	Kenji Tsurumaru
+	Akira Komine
+	Kiyotaka Yokoyama
+Female Dancers	Eiki Kanda
+	Miho Nakata
+	Fumiko Kumagai
+@END 26
+Female Dancers	Megumi Sato
+	Nori Yamazawa
+	Ayumi Koike
+	Yuka Yamanishi
+	Makiko Tamura
+	Mariko Osone
+	Fumiko Kezuka
+@END 30
+Drums	Norio Shiba
+Bass	Satoshi Sugaya
+Guitar	Mamoru Takaishi
+Piano	Hiromi Daigo
+Percussion	Wakako Masuda
+Chorus	Saeko Suzuki
+	Yuko Uchida
+	Chizuru Katsube
+@END 32
+Keyboards	Akifumi Tada
+	Chokoku Yamamoto
+Saxophone	Masato Morita
+	Keiji Shitara
+Trumpet	Tetsuo Takeuchi
+	Kenji Nakazawa
+Trombone	Tsugeru Suzuki
+@END 36,37
+Choreography	Ryuko Hatakeyama	Risk
+Fight Director	Kazuyoshi Yamada	Japan Action Club
+Set Design	Jun Matsuno
+Lighting	Satoru Tsukamoto	ASG
+Sound	Yoichi Yamanaka	Sound Craft
+	Jiro Yano	Sound Craft
+@END 38,39
+Costumes	Miyako Kishiki	Doldoldrani
+Wigs & Makeup	Hiromi Oya	Doldoldrani
+Assistant Directors	Hiroyuki Kusaka	Studio AD
+	Toshihiko Nakajima	21st Century FOX
+	Akito Hara	Raynet
+@END 40,41
+Stage Manager	Kiyotaka Kobayashi	The Act Connection
+Music Production	Yuji Saito	Imagine
+	Hajime Toma	Imagine
+Set Construction	Toshiro Sakurai	C-COM
+Props	Erito Nakamura	Takatsu Film Props
+Footwear	Hiroaki Kasumi	Kandaya
+Special Effects	Masashi Itoda	Tokko
+Electric Signs	Shuichi Odagiri	Illumica Tokyo
+@END 42,43
+Musical Instruments	Takeshi Sano	Symphonics
+Lighting Operator	Nobuyuki Hayashi	ASG
+Moving Light Operator	Hiroyuki Kawatani	Illumica Tokyo
+Sound Operators	Katsuji Fushie	Sound Craft
+	Hironori Adachi	Sound Craft
+	Eiko Furuhata	Sound Craft
+@END 44,45
+Costume Staff	Teruo Suzuki	Tokyo Costume
+	Keiko Ito	Backstage
+	Akiko Ishino	Backstage
+	Aki Tanaka	Backstage
+Wig & Makeup Staff	Eriko Ono	Studio AD
+	Yumie Kondo	Studio AD
+	Yoshie Takefushi	Studio AD
+@END 46
+Assistant Stage Managers	Yasuko Tokunaga
+	Shuji Harada
+	Hisako Takihara
+@END 48,49
+Recording Directors	Yoshiaki Matsumoto	Marvelous Entertainment
+	Kosuke Tamura	Marvelous Entertainment
+Video Recording	Shoichiro Natsuyama	Cinema Paradise
+	Takashi Shimizu	Eiko
+Music Recording Director	Hirofumi Murasaki	Sega Enterprises
+@END 50,51
+Production Managers	Takayuki Kamikawa	Aoni Production
+	Ai Isogawa	Aoni Production
+	Junichi Mizumura	Remax
+	Hiroaki Mashiko	Sigma Seven
+	Keiichi Ishii	Office Kyosen Ohashi
+	Izumi Machida	Production Baobab
+	Kyoko Naito	Production Baobab
+@END 52,53
+Production Managers	Yoshimitsu Hiroe	21st Century FOX
+	Miyuki Yamada	M Company
+	Tatsuro Iizuka	MT Project
+	Satoshi Kurihara	Japan Action Club
+	Minoru Hashimoto	Space Craft
+	Kazuma Hatakeyama	Risk
+@END 54
+Production Producer	Yuki Dosho	Raynet
+Assistant Producer	Naoko Harukawa	Raynet
+@END 56
+Planning Supervision	Yasuaki Nagoshi	Red Company
+	Keisaku Okumura	Red Company
+	Toshi Ueno	Red Company
+@END 58
+Executive Producer	Shuji Utsumi	Sega Enterprises
+Producer	Nobuhiko Shimizu	Sega Enterprises
+Assistant Producer	Yumiko Ueda	Sega Enterprises
+@END 60
+Sponsored by	Weekly Dreamcast Magazine
+	Marvelous Entertainment
+Supported by	TBS
+	TOKYO FM
+@END 62
+In Cooperation with	Music League
+	Kyodo Tokyo
+	Taisho Roman Club
+@END 64 stack
+With the Encouragement of	Asakusa Okamisan Association
+@END 66 stack
+Planning Supervision	Red Company
+@END 68 stack
+Presented by	Sega Enterprises
+@END2 0
+General Producer
+Oji Hiroi
+<CAST>
+Sakura Shinguji
+Chisa Yokoyama
+Sumire Kanzaki
+Michie Tomizawa
+Maria Tachibana
+Urara Takano
+@END2 1
+Iris
+Kumiko Nishihara
+Kohran Li
+Yuriko Fuchizaki
+Kanna Kirishima
+Mayumi Tanaka
+Orihime Soletta
+Maya Okamoto
+Leni Milchstrasse
+Kazue Ikura
+@END2 2
+Ichiro Ogami
+Akio Suyama
+Kaede Fujieda
+Ai Orikasa
+<Planning Supervision>
+~Red Company~
+Producer
+Keisaku Okumura
+Supervisors
+Hitoshi Ii
+Naoki Morita
+@END2 3
+Publicity
+Yasuo Morito
+Cooperation
+Utaro Kanno
+Supervisor
+Yasuaki Nagoshi
+<Music>
+Music Composed and Directed by
+Kohei Tanaka
+~Imagine~
+Producers
+Yuji Saito
+@END2 4
+Hajime Toma
+~T's Music~
+In-Game Music Producer
+Taro Hara
+Music Data
+Tsuyoshi Sato
+Sound Effect Data
+Yoshiyuki Kadooka
+Assistant
+Yumi Asada
+Voice Data
+Naoki Ogane
+@END2 5
+<Voice and Sound>
+Voice Producers
+Kazuhiro Terasawa
+Hiroyuki Inage
+Tohokushinsha
+Voice Director
+Toshio Sato
+Voice Coordinator
+Soichiro Kubo
+Tohokushinsha
+Sound Studio
+Omnibus Japan
+@END2 6
+<Video Staff>
+Executive Producer
+Haruki Nakayama
+Marvelous Entertainment
+Coordinator
+Mariko Takeda
+Sega Enterprises
+Producers
+Yoshiaki Matsumoto
+Marvelous Entertainment
+Shoichiro Natsuyama
+Cinema Paradise
+@END2 7
+Directors
+Shuichiro Muto
+Akinobu Horii
+Sound Director
+Hirofumi Murasaki
+Sega Enterprises
+Recording Coordinators
+Yuko Sasaki
+ON AIR
+Tsuyoshi Asano
+ON AIR
+Recording Engineer
+Takahiro Gomura
+ON AIR
+@END2 8
+TD
+Takayuki Otsuka
+SW
+Masanori Shojikawa
+CAM
+Keiji Yamamoto
+Kazuya Sakahashi
+Hidekazu Hiruta
+Teruyuki Shimokado
+Kentaro Furuike
+@END2 9
+Satoshi Senzaki
+AUD
+Mitsuhisa Saguchi
+Masayasu Fukino
+VE
+Masami Yoshida
+Katsuhiro Yoshimoto
+Yasuhisa Shimada
+Chiaki Ishii
+CA
+Masayuki Sata
+@END2 10
+Shinya Suzuki
+Koji Shintaku
+Toshikazu Sasai
+Ayako Watanabe
+Editing
+Toshiro Matsutake
+VTR Editing
+Kazunari Kurusu
+Naoko Yanase
+MA
+@END2 11
+Hiroaki Nakata
+Eriko Shimizu
+Production Assistant
+Yasue Kato
+Assistant Producers
+Kosuke Tamura
+Marvelous Entertainment
+Hiroshi Tsuji
+Marvelous Entertainment
+Takashi Shimizu
+Eiko
+<MPEG Sofdec Data>
+@END2 12
+~CSK Research Institute~
+Misao Matsushita
+Yasuhide Tanaka
+Katsumi Yabuno
+Taizan Suzuki
+<Still Pictures>
+@END2 13
+Yoji Kawada
+mosa
+Yasuaki Nagoshi
+Red Company
+<Development>
+~Japan Vistec~
+Development Producer
+Mitsuharu Inoue
+Director
+Junichi Yoshizawa
+Planners
+Hironori Iriuchi
+@END2 14
+Shigeru Okada
+Ryuichi Tsurumi
+Ryo Misawa
+Designers
+Minoru Yoshida
+Shinichi Uzawa
+Ayumi Ishikawa
+Kuniyuki Kobayashi
+Yoichi Yoshida
+Shigeki Sugimoto
+@END2 15
+Miho Sato
+Yasuko Yamauchi
+Programmers
+Junichi Ono
+Yoshitaka Yamauchi
+Tomoyuki Uno
+Daigo Nishikawa
+Movies
+Daisuke Nakamura
+Yoshifusa Ogawa
+Tamayo Kosugi
+@END2 16
+Cooperation
+Tamotsu Fujiwara
+Ryoma Nakamura
+<Production Cooperation>
+~Raynet~
+Yuki Dosho
+Naoko Harukawa
+~Eighty-One Entertainment~
+Masatoshi Kawaguchi
+Kazuhiro Hanatani
+@END2 17
+~Sega Enterprises~
+Publicity
+Tadashi Takezaki
+Junji Yamazaki
+Marketing and Promotion
+Kenichi Sato
+Seijiro Sannabe
+Naoko Ooka
+Toyohisa Hiwatashi
+Packaging and Manual Design
+Kaoru Ichigozaki
+@END2 18
+Naohiko Iida
+Chieko Nakamura
+Supervisors
+Noriyoshi Oba
+Tomoyuki Ito
+Ryutaro Nonaka
+Yusuke Yoshida
+Cooperation
+Software R&D Department No. 7
+Sakura Team
+@END2 19
+Special Thanks
+Yukifumi Makino
+Hirokazu Kojima
+Ikuo Ishizaka
+Akira Nishikawa
+Hideki Yokaichiya
+Akinori Ono
+Masahiro Nakayama
+Taisho Romando
+Shinji Kawahira
+Assistant Producer
+Yumiko Ueda
+@END2 20
+Producer
+Nobuhiko Shimizu
+Executive Producer
+Shuji Utsumi
+Chief Executive Producer
+Shoichiro Irimajiri
+Production
+Sega Enterprises, Ltd.

@@ -195,6 +195,18 @@ def _(im):
     im.paste(old, (0, 0), ImageChops.invert(area(OLD).filter(ImageFilter.MaxFilter(3)))); ribbon(im); im.alpha_composite(logo()[0])
 
 
+def title(im):
+    """the title screens of discs 2 and 3: same logo on another picture, so what is equal to disc 1 is logo"""
+    r = 44, 142, 432, 294; old = im.copy(); cut = lambda a: np.asarray(a)[r[1]:r[3], r[0]:r[2]]; d = np.abs(np.asarray(im.convert('RGB')).astype(int) - np.asarray(Image.fromarray(original(TITLE)).convert('RGB'))).max(-1)
+    m = wide(cut(d) < 14, 3) & (cut(area(OLD)) > 100) | (cut(area(WING + BLOB)) > 0); fill(im, r, lambda a: m, 4)
+    g = np.asarray(old.convert('RGB')).astype(float); g = (g - np.asarray(old.convert('RGB').filter(ImageFilter.GaussianBlur(6))))[:152, r[0]:r[2]]; g[:, 281:] = g[:, 280:173:-1]; b = np.array(im)     # grain from above, left of the wing
+    k = (np.abs(cut(b)[..., :3].astype(int) - cut(old)[..., :3]).sum(-1) > 0)[..., None]; b[r[1]:r[3], r[0]:r[2], :3] = (cut(b)[..., :3] + k * g.clip(-24, 24)).clip(0, 255); im.paste(Image.fromarray(b))
+    im.paste(old, (0, 0), ImageChops.invert(area(OLD).filter(ImageFilter.MaxFilter(3)))); ribbon(im); im.alpha_composite(logo()[0])
+
+
+for d in 's3d2', 's3d3': T[d + ':SYSLIST.AFS@a0800#0'] = title
+
+
 @functools.partial(T.__setitem__, GLOW)
 def _(im):
     _, sil, rib = logo(); white = Image.new('RGBA', FULL, WH + (255,)); ribbon(im); near = area(OLD).filter(ImageFilter.MaxFilter(5))

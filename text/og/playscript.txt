@@ -1,0 +1,1608 @@
+# The printed script of "The Scarlet Lizard" (DTBXXX.AFS members 100-167), drawn by tools/og_art_album.py.
+# "#n" page (member 100 + n)   "@" heading   "-" stage direction   "Name: words"   ": words" goes on from the page before
+# "^" song title   "~" line of a song ("left | right" = two voices)   "%" plain text over the whole width   empty line = gap
+#0
+@Draft Manifesto - Oji Hiroi
+%"Revue Show 3" is our first wholly original work, and so it is no exaggeration to call it the stage on which the Imperial Opera Revue will be put to the test.
+%For this reason the directing staff means to devote its utmost effort and wisdom to seeing that the Imperial Opera Revue and every member of the cast may exist in comfort upon the stage.
+%All staff are to rally under the directing staff to bring this about.
+%This draft manifesto shall be observed until the final curtain, and dissenting opinions shall be eliminated.
+%For the sake of the Imperial Opera Revue, I pledge myself to the above.
+#1
+@Introduction
+%The theme I chose for this show is how much people are held up by other people. I believe a town comes alive only when the people in it are full of life.
+%It is just when there is so much gloomy talk about that we should think of bright and happy things. I want this stage to make harsh reality even the slightest bit brighter.
+%Now, take heart and have hope!
+%It may be a trivial thing, but I want to make a show in which stage and audience can share the kind of thrill that is the miracle of people meeting people.
+
+@First, the Story
+%An accident on stage during the opening number leaves Sumire with an injured foot.
+%The Boss of the stage crew feels responsible, hands Kaede his resignation and storms out of the theater.
+%The next show is to be "The Scarlet Lizard" with Sumire in the lead. Tickets are sold out.
+%The Flower Division wants Sumire to play the lead somehow. Kanna and Sakura hatch a plan to hold up the script of Kaneda, the playwright; Iris and Ogami cheer her up with songs and flowers. In their own ways, they are all thinking of Sumire.
+%But in fact, Sumire's injured foot is a lie.
+%The Boss takes the blame and quits, and some even talk of an understudy, or of another play. Sumire is beside herself, but she can hardly say now that it was all a lie.
+%And then Leni sees Sumire at her wits' end...
+%How will the members of the Imperial Opera Revue get through this crisis? Can they raise the curtain on "The Scarlet Lizard"? And will Sumire carry off the leading role?
+%Look forward to Revue Show 3, a tale of love and friendship!
+#2
+@The House Before the Show
+-Vendors in the happi coats of the Grand Imperial Theater are selling programs.
+-First of all: this is the Taisho era. Create the atmosphere of the Grand Imperial Theater.
+-The warm-up man comes out and gets the audience going.
+-(He also explains the house rules in brief.)
+-Curtain time draws near.
+-The orchestra takes its place.
+-Announcement by Sakura.
+Sakura: Thank you very much for coming to the Grand Imperial Theater in this hot weather. Thanks to you, the Imperial Opera Revue, Flower Division, is able to present its third special performance.
+: We owe it all to your kind support, and we thank you from the bottom of our hearts.
+: And now, the curtain rises. Please enjoy the show to the very end.
+-The conductor, Kohei Tanaka, takes his position.
+-A short overture.
+Voice: "The Flower Division Revue Show!"
+#3
+@Act I, Scene 1 - The Stage of the Grand Imperial Theater
+-With perfect timing, light and brilliant music.
+-The cherry-pink curtain drops away.
+-A dazzling flood of light.
+-The Flower Division and the dancers invite us into the gorgeous world of the show.
+-A revue danced by the Flower Division and the Star Division, with Sakura and Sumire at the center.
+-(All in revue costumes.)
+
+^M1: "This Is the Revue!" - Imperial Opera Revue
+~(Trio)
+~Overflowing with light, a song is born
+~Welcome to our theater, again this year
+~Come, revue! A wonderful show begins
+~Come, revue! Let's go to a world of dreams
+-In the middle of the song Sumire bumps into Sakura, but Sakura sings on with a smile.
+~(Sakura)
+~Two in love, let's dance the cha-cha-cha
+~Cha-cha-cha, cha-cha-cha, cha-cha-cha
+~Cha-cha-cha, cha-cha-cha, cha-cha-cha
+~Sing it cheerfully, cha-cha-cha
+-Sumire and Sakura collide yet again.
+-Sumire sulks, gives up dancing and leans on the pillar of the set at stage left.
+-The Flower Division notices that Sumire isn't in her position. At that moment, the pillar she is leaning on falls over.
+Maria: Stop the music a moment! ...What's the matter, Sumire?
+#4
+-Embarrassed by everyone's stares, Sumire can only...
+Sumire: Aaaaah!
+-...make a great show of being in pain.
+-The dancers and the Flower Division gather around her, worried.
+-Kanna pushes her way through them.
+Kanna: Hey, you all right, pillar?
+-So saying, she lifts the pillar back up with ease.
+Sumire: Well, I never! The pillar?!
+Orihime: Are you all right? But a lead who bumps into a pillar is not cool at aaall.
+Kohran: Ya ain't hurt, are ya?
+Iris: That scared me so much! I didn't know what was gonna happen!
+Maria: We'll take a break for now. Back in thirty minutes! Close the curtain!
+-They all leave the stage, relief on their faces.
+-The scrim falls.
+
+@Before the Scrim - A Backstage Passage
+-Enter Kaede from stage right, looking through some papers.
+Kaede: Honestly, that Kaneda. Only half of the script is done... and rehearsals have already started...
+-Enter Sumire from stage left, seething.
+Kaede: Oh, what are you so angry about, Sumire?
+#5
+Sumire: I am simply furious! What do they take the lead for?!
+Kaede: Ah, that's right. You have the lead in "The Scarlet Lizard" this time, don't you? You finally won it in the drawing of lots.
+Sumire: I beg your pardon! Luck in the draw is also a talent, Kaede!
+Kaede: I suppose it is. But do take the rehearsals seriously...
+-Exit Kaede, stage left.
+-Sumire feels that, lead or not, everyone is making light of her.
+Sumire: Really! What is the meaning of this? When I tell them that I am the lead... they all trip me up, the lead...
+: The lead? The lead...? Why, of course... I am the lead... Hu hu hu... Ohohohoho!
+-Exit Sumire, stage left.
+-Enter Kanna, stage left.
+Kanna: Huh? Just now I heard Sumire cackling like an idiot... That selfish slacker of a cat... We gotta fix the choreography now... Where'd she go off to...?
+-She runs off, stage right.
+#6
+@Act I, Scene 2 - Inside the Grand Imperial Theater
+Sumire (off): It hurts! It huuurts!
+-The scrim rises on the Lobby of the Grand Imperial Theater.
+-Sumire has collapsed on the sofa in agony.
+-Sakura hears her voice and comes running.
+Sakura (off): What's the matter, Sumire?!
+-Leni comes from the stairs at stage left and listens.
+Sumire: My foot... My foot hurts so much I cannot move it...
+Sakura: Is it here?
+Sumire: Ouch!
+Leni: Better not to touch it without knowing what you're doing.
+Sakura: Y-You're right. Um, for a bruise or a sprain you put on... miso, was it? ...Or was it a pickled plum...?
+Leni: You should leave off the home remedies.
+Sakura: ...Y-Yes, you're right. Oh?! Is it because I bumped into you on stage just now? Is that why it hurts?
+Sumire: That is it.
+Sakura: What am I going to do...?
+-Maria and Kaede come from the stairs at stage right.
+Maria: What happened?
+Sakura: Just now on stage, I bumped into her, and...
+-Sakura hangs her head.
+Kaede: Does it hurt?
+-She touches the foot.
+#7
+Sumire: It hurts... It hurts so much that I cannot move my foot...
+-Orihime comes from the stairs at stage left.
+Orihime: What is the matter? Is Sumire making a big fuss again? She exaggerates.
+Sumire: I exaggerate? That pillar fell over just now and caught my leg, slender as a gazelle's... and then...
+Maria: You hurt it back then...?
+Sumire: That is it.
+Sakura: Huh? Before, you said it was because I bumped into you...
+Sumire: I believe that played a part, too. But in the end, the pillar fell over, and that is what my foot...
+Orihime: I have never seen or heard of a lead who bumps into pillars. Have you? No, you haven't! In all times and places, a lead who bumps into pillars does not exiiist.
+: A bit player, maybe, if I am generous. A bit player might trip and fall over in a corner of the stage. Because on the stage, anything can happen. But the lead, no, not the lead!
+: She must not get her lines wrong. She must not get the lyrics wrong. She must not get the steps wrong. Because the audience watches the lead's every move, full of expectation!
+: You want to see a lead bump into a pillar? Then you are better off going to a bullring!
+: Listen, the lead must keep half of her head cool on the stage, always! Everything on the stage, this, that and all the rest, she must know and control as if it were a part of her own body!
+#8
+Sumire: Do be silent! I have no use for lectures on theater from an Italian who can hardly even speak Italian! In any case, it is the pillar that is at fault. Who would make a pillar that falls over at a mere touch?!
+Kohran: So that'd make it the set crew's fault.
+Sumire: Exactly!
+Orihime: Then you are saying the stage manager is responsible?
+Sumire: Yes, I am!
+Maria: Is that the truth...? Sumire...?
+-They all stare at Sumire. Enter Iris and Kanna from stage right.
+Kanna: Listen, Iris. If you don't eat plenty, you'll never get as big as me.
+Iris: Whaaat? As big as Kanna?
+Sumire: It hurts! I am sure I shall die...!
+Kanna: Huh? What's this? What happened?
+Sakura: Sumire bumped into me and hurt her foot...
+Kanna: What? Seriously? You all right, Sumire?
+Kaede: Somebody, call the doctor.
+Sakura: Yes, ma'am!
+Leni: I'll go, too.
+-Exit Sakura and Leni.
+Orihime: We cannot fix the choreography like this, can we? Then I will have a siesta. Siesta is Italian for a naaap. Ciao!
+-Exit Orihime.
+Kohran: I'll go whip up some crutches! Yeah, I'll call 'em the Self-Walking Crutches!
+#9
+Kaede: Kohran. If you're making some, make them normal ones, please.
+Kohran: ...Yes, maaa'am.
+-Exit Kohran. Running after her:
+Iris: Iris will keep an eye on her!
+Maria: We won't get anywhere like this. Let's take her to her room.
+Kanna: Gotcha. C'mon, Sumire, I'll take you to your room. Grab my shoulder.
+Sumire: Are you sure?
+Kanna: Can you reach? I'm two meters tall.
+Sumire: Much obliged.
+Kanna: Sumire, you're the lead. Take care of yourself. Hey, don't put so much weight on that foot.
+Sumire: ...Very well.
+-Exit Sumire, holding on to Kanna's shoulder.
+-On stage, Maria and Kaede look at a loss: "What a mess."
+-The lights narrow down to a blackout.
+-Scrim.
+
+-The Boss comes from stage right, carrying props and tools. Orihime stops him.
+Orihime: Boss!
+Boss: Ah, Orihime. What is it?
+Orihime: I have one thing to ask youuu.
+Boss: Huh?
+Orihime: It is about that pillar on the stage. Boss, did you make a pillar that falls over?
+Boss: I sure didn't.
+Orihime: A pillar fell over on the stage just now and Sumire got hurt. Boss, did you know that?
+#10
+Boss: What? No... It can't be... I'm awful sorry!
+-He bows his head and runs off.
+Orihime: Boss, no, that is not it... Oh! Boss! You have it wroooong!
+-Exit Orihime after the Boss.
+-Enter the Rose Division from the audience.
+Kikunojo: Kotone! Kotone! It's a crisis! A crisis!
+Kotone: What a racket. Sissies, sissies! Yes, yes, we are a pair of queens, and what of it?
+Kikunojo: That's not what I said! Sumire has been hurt!
+Kotone: Sumire is hurt...?
+Kikunojo: Yes, and there's no hope of recovery, it seems. They say she can't even stand.
+Kotone: Wh-What did you say? Why, that is a sissy... I mean, a crisis! There are hardly any days left until "The Scarlet Lizard" opens! What will they do? The Imperial Opera Revue is in deep trouble!
+Kikunojo: Yes. And that is why now is the time...
+Kotone: What do you mean by "now is the time," Kikunojo?
+Kikunojo: Think, Kotone. All this time we've lived in secret under the Grand Imperial Theater, wishing to bask in the spotlight of the stage. Now is the time for that wish to come true.
+Kotone: (Catching on) Of course! We need only play the lead ourselves!
+Kikunojo: Yes. Oh, those bitter days! (In tears) B-But at last we shall be rewarded!
+Kotone: Those days of humiliation, scorned as neither man nor woman, will be rewarded now!
+Kikunojo: They will! Now we of the Rose Division, who hardly had any existence at all, are going to shine! For all the world to see!
+#11
+Kotone: Yes, that's it. We shall shine, and save the Imperial Combat Revue from its greatest crisis!
+Kikunojo: Yes!
+Kotone: I always believed that a day like this would come... (Tearfully)
+Kikunojo: Let's do our best.
+-They take each other's hands.
+Kotone: (As if remembering) That's right. For this very day, I have given some dancers special training!
+Kikunojo: That's our Kotone!
+Kotone: Then we have no time to lose! Off to rehearsal!
+-Both go off into the wings, stage left.
+-The scrim rises, and...
+#12
+@Act I, Scene 3 - Backstage at the Grand Imperial Theater
+-The lights come up backstage.
+-The dancers are practicing as they please when Iris and Kohran arrive. Kohran is looking for materials for the crutches she wants to make.
+-After some banter with the dancers, exit Kohran and Iris.
+-In their place, the Rose Division bursts in.
+Kotone: Come now, everyone! Back to your special training!
+Kikunojo: Just as we practiced!
+-The dancers look unwilling.
+Kotone: No complaints! We are doing this!
+Kikunojo: "Ucha! Song of Joy"! Music, start!
+
+^M2: "Ucha! Song of Joy" - The Rose Division
+~(Kotone)
+~Who is it that calls for the two of us
+~(Kikunojo)
+~For us, with our fragrance of roses
+
+~(Kotone) | (Kikunojo)
+~In the smell of sweat | In the smell of sweat
+~Now, to joy | Now, to joy
+~(Both)
+~Heart and body tremble at the cry of Ucha!
+
+~Uuu, ucha, ucha
+~Ucha is the roar of the wild
+~Ucha, ucha
+~Ucha is the roar of us all
+~Ucha, ucha, ucha, ucha
+~Ucha, ucha, ucha, ucha
+~Come, let's shout together, a joyful
+~U~~~~~~ ucha!
+#13
+-The Rose Division orders the flustered dancers about and makes them dance.
+-Iris and Kohran try to stop them, but they won't listen: it is now all but the Rose Division's own show.
+-Some good slapstick between Kohran, Iris and the Rose Division.
+-At the end of the song Kohran brings out a bazooka and lets fly.
+-The Rose Division is blown away.
+-Kohran and Iris roar with laughter.
+-Blackout.
+#14
+@Act I, Scene 4 - The Manager's Office
+-The Manager's Office, at stage right.
+-Kaede sits in the chair. In front of her, the Boss is on his hands and knees.
+-Kaede is holding his letter of resignation.
+Boss: I'm terribly sorry!
+Kaede: Never mind that now. Come, lift your head. Take this resignation and go home.
+Boss: No, ma'am! When a man's handed something in, he can't just say "right you are" and take it back! You've gotta accept it.
+Kaede: Listen, Boss. Everybody makes mistakes...
+Boss: O-On the stage... there's no room for mistakes...
+-The Boss weeps.
+-Kaede sees his point, but doesn't know what to do with him.
+Kaede: I think Sumire is to blame as well, for bumping into the pillar... so...
+Boss: Bump or no bump, the fact is I built a pillar that falls over. This here's my own blunder... Unless I pay for it with my life, I can't face Sumire, the top star of the Theater...
+Kaede: Aren't you being a little too dramatic...? Come on, take this and go home.
+Boss: No, ma'am. Please keep it.
+-And so it goes between the two.
+-In front of the Manager's Office: Maria and Sakura.
+Maria: But Sakura... I doubt they can postpone the show.
+Sakura: Let's at least ask Kaede. Just ask! Please, Maria!
+Maria: ...You're right. For Sumire's sake, too.
+#15
+Sakura: Yes.
+-And Sakura opens the door of the office.
+-The Boss is weeping.
+Sakura: Kaede! ...Oh...
+-Maria and Sakura look from Kaede to the Boss and grasp the situation.
+Sakura: I'm sorry.
+Maria: We'll come back later...
+-The Boss gets up, hiding his tears and wiping them away.
+Boss: Ah, no, we're done talking.
+: ...I can't tell you... how sorry I am for all this...
+Maria: ......
+-There is no getting through to him. The Boss leaves the room.
+-Kaede worries about him, but turns to the two: "Well, what is it?"
+Sakura: Um, well... It's about the show!
+-(Sakura is worried about the Boss.)
+Kaede: What about "The Scarlet Lizard"?
+-(Maria is thinking of the Boss as well.)
+Sakura: Yes, you see...
+Maria: I'm a little worried about the Boss. I'll go after him, Sakura.
+Sakura: Oh, y-yes.
+Kaede: Please do, Maria.
+-Maria nods and leaves.
+#16
+Kaede: So? What is it, Sakura?
+Sakura: Well...
+Kaede: Are you asking me to postpone "The Scarlet Lizard"?
+Sakura: Yes! That's it! That's just it! Then we could see how Sumire's foot is doing and start rehearsing again...
+Kaede: I'm afraid we can't.
+Sakura: B-But...
+Kaede: Now, think about it carefully...
+-Just as Kaede is about to go on, Kanna bursts in.
+Kanna: Kaede! Can't we postpone "The Scarlet Lizard"...?
+Sakura: K-Kanna, you too?
+Kanna: What, you too, Sakura...?
+Kaede: "The Scarlet Lizard" cannot be postponed. The tickets are already sold out... For the sake of all the people looking forward to it, we have to do everything we can to raise that curtain.
+Kanna: I see... Guess you're right...
+Kaede: Mr. Kaneda will have the script done soon, too.
+Sakura: Really...? So what is the play about?
+Kanna: Yeah. All we ever do is rehearse the dances, I've got no clue what the play's about.
+Kaede: Let me see... The Scarlet Lizard, leader of a gang of phantom thieves, abducts beautiful women night after night and adds them to her collection...
+-Kaede tells them the story, leafing through the script.
+Kanna: Sumire as the Scarlet Lizard... Wonder what that's gonna look like...
+#17
+-A spotlight on Kanna, her head filling with fantasies.
+-Blackout.
+-The scene she imagines appears at center stage.
+-Sumire, dressed in a stuffed lizard suit, stands among her henchmen (the Rose Division) and cracks a whip.
+
+^M3: "The Scarlet Lizard's Theme" - Sumire & the Rose Division Chorus
+~(Sumire) | (Rose Division)
+~I'm so beautiful |
+~The Scarlet Lizard | Yeah yeah, yeah yeah, yeah!
+~Terribly selfish |
+~That's my charm, though (hee hee) | Yeah yeah, yeah yeah, yeah!
+~Even in a stuffed suit
+~I'm beautiful all the same
+~The gentlemen of this world
+~fall for me in one second flat
+~I lure you to my trap | Masquerade, bewitching
+~And you will writhe | Masquerade, maddening
+~ | Yeah yeah, yeah yeah, yeah!
+
+-Blackout.
+-The lights come up in the Manager's Office.
+Kanna: Ahahahaha! Sumire in a stuffed lizard suit...! That's too much... Ahahaha! Ahahaha!
+Sakura: You're laughing, Kanna!
+Kanna: I'm crying. I feel so sorry for Sumire...
+Sakura: And what comes after that?
+#18
+Kaede: Next... Enter Kojiro Akechi, the great detective... "To be continued."
+Sakura: Huh? "To be continued"...?
+Kaede: It isn't finished, not by a long way... the script...
+Kanna: That Kaneda, he's been slacking off... In that case, let's postpone it. C'mon. Till Sumire's foot is good and healed...
+Kaede: I will make absolutely sure that Mr. Kaneda finishes the script! As for Sumire, we'll see how she does and consider all options, including an understudy.
+Kanna: Hold it right there! Aren't you being kinda cold, Kaede...? I get that you're in charge while the Manager's away. But look, it's flesh-and-blood people who make a play and act in it. We're not machines...
+: So... I can't put it right, but... think about Sumire a little more, too... Don't go talking about understudies...
+Kaede: We have a responsibility to the people who bought tickets.
+Sakura: Kanna... Let's just go.
+-She pulls Kanna by the sleeve.
+Kanna: Yeah... Okay... Guess I went too far... Sorry, Kaede. See you. We're counting on you.
+-Sakura and Kanna leave the Manager's Office.
+-Kaede is left all by herself.
+-She sighs.
+Kaede: ...Another trial has come upon the Imperial Opera Revue...
+-Blackout.
+-Kanna and Sakura step before the scrim.
+#19
+Sakura: Our responsibility to the audience... Those are heavy words...
+Kanna: Yeah. But don't let it get to you. We just gotta do the best we can. That's our responsibility...
+Sakura: The best we can...
+Kanna: That's it! Let's do our best! ...Hmm. Didn't she say something about a great detective, Akechi, just now?
+Sakura: Yes. Kojiro Akechi or something...
+Kanna: That's gotta be my part...
+Sakura: Probably...
+Kanna: Aaaaaah!
+Sakura: What's the matter, Kanna...?
+Kanna: Don't you see, Sakura?! "Kojiro"! That means "little"! Little...
+Sakura: Oh!
+Kanna: We're gonna kill this script, no matter what! Good! Help me out here, Sakura.
+Sakura: Wh-What are you going to do?
+Kanna: Sakura, you know where that Kaneda lives, right?
+Sakura: Y-Yes...
+Kanna: Then take him out to Asakusa.
+Sakura: Huh? Why?
+Kanna: Kaneda's crazy about Asakusa. And when you ask him, "Shall we go have some fun?", he'll say, "Let's go!" before you're done talking. Ahahaha.
+Sakura: B-But... isn't that...
+Kanna: Just do it! Don't let him finish that script! Or you and me are through, Sakura!
+Sakura: Y-Yes! I'll go.
+Kanna: Good girl! Off you go!
+Sakura: Yes!
+-Exit Sakura.
+#20
+Kanna: Nice and obedient, our Sakura. ...Okay, now I gotta think over what comes next. ...But what's there to think about? Hmmm... I know! I gotta eat first. Can't wage a good war on an empty stomach, they say. Feels like I say that every time. Ah, who cares. C'mon, food, food!
+-Exit Kanna.
+-Blackout.
+#21
+@Act I, Scene 5 - Sumire's Room and the Hallway
+-Sumire is asleep in bed. Leni is nursing her.
+-Kohran comes in with a pair of crutches.
+Leni: Kohran...
+Kohran: Thanks for lookin' after her. I made some crutches...
+Leni: That was quick.
+Kohran: Hey, get a load of this. Look, I put a pogo stick on 'em.
+Leni: A-Amazing...
+Kohran: And then, here, I put a broom on 'em.
+Leni: Haha. You can clean with them, too.
+Kohran: And here's the clincher! I put on a light.
+Leni: So you're safe at night, too...
+Kohran: Ain't it so? Ain't it so?!
+Leni: But, Kohran, how about making another pair, a perfectly normal one...?
+Kohran: Normal?
+Leni: ...Perfectly...
+Kohran: Perfectly...
+Leni: (Looking at Sumire) She seems to be asleep. Let's leave her alone.
+-Leni sees Kohran out of the room. Just then, Orihime comes storming in. Her momentum pins Leni behind the door, where she cannot move.
+Orihime: Sumire! Is this a time to be sleeping? You are so carefree! The lead can just lie in bed? They are getting on and on with preparing the stage. Pretending to be asleep? Oh, that is just perfect. Then I will only say what I want to say and go home.
+: Even with a bad foot you can practice the songs, no? You are the lead, after all. If you cannot do that, I can play the lead, you know.
+#22
+: Is that okay? It is okay! Then I will do "The Scarlet Lizard." That is okaaay!
+-Having said what she wanted, Orihime leaves, but opens the door again at once.
+Orihime: I was only jokiiing. (Saying a proverb, "Every cracked pot has its lid," she leaves)
+Sumire: What is that? Saying whatever she likes! She gets on my nerves! And what sort of doctor have they called? Putting a cast on a foot that has nothing wrong with it...
+-And Sumire takes off the cast.
+-Leni notices, but watches in silence.
+-Unaware of Leni, Sumire is quite at ease, having a cup of tea.
+Sumire: And the others are no better... Making such a great fuss of it... It is really quite comical... Well, without me the curtain cannot rise, so I suppose it is only natural...
+-Just then, Iris and Ogami appear in the hallway.
+Iris: Big Brother, hurry, hurry!
+Ogami: I feel kind of embarrassed...
+-Ogami is holding a big bouquet of get-well flowers.
+-Sumire has not noticed anything in the hallway.
+Iris: No, you can't! This is gonna make Sumire happy!
+#23
+Ogami: Right... But I'm really just the ticket taker here...
+Iris: It'll be fine! We practiced so much! You can do it, Big Brother! You're so cool! You're the best, Big Brother!
+Ogami: Okay. If Sumire doesn't get better, we can't raise the curtain.
+Iris: That's right! Let's do our best and cheer her up!
+-Iris knocks on the door.
+Sumire: Ah, yes...
+-In a hurry, Sumire puts the tea set back on the side table.
+Sumire: Come in. (Noticing the cast she has taken off) Aaaaah! Wait just a moment!
+-Sumire hides the cast.
+Sumire: You may come in now.
+Iris: Sumire, I brought Big Brother.
+Sumire: Why, Iris.
+Ogami: Um... We brought you some flowers...
+Sumire: Oh, Lieutenant, I am so pleased by your concern.
+Ogami: Get well soon and let us see you on stage. You'll be great.
+Sumire: Yes. And what lovely flowers these are...
+Iris: Aren't they? They're perfect for you, Sumire. They're "Violet Labyrinth."
+Sumire: Do you know what they mean in the language of flowers?
+Iris: Huh...?
+Sumire: "Self-willed." "Haughty." "High-handed." "Insincere." Hohohohohoho.
+All three: Hahahahahaha...
+#24
+Iris, Ogami: Eeeek!
+Iris: U-Um, there's one more present...
+Sumire: What might it be?
+Iris: Big Brother! Just like we practiced! Abra-abra-cadabra!
+
+^M4: "Abra-Abra-Cadabra" - Iris
+~(Iris)
+~Abracadabra makes it all well
+~"Okaaay!"
+~Abracadabra makes it all well
+~"Right, Jean-Paul?"
+
+~I will heal any illness at all
+~It's all in the mind, or so they say
+~Think only of things that are fun
+~Have fun and laugh, just you try it!
+~The magic words: abra-abra-cadabra!
+~"Now, laugh..."
+~"Huh...? You're not better?"
+~"Then one more time."
+-Sumire takes to her bed.
+~(Iris)
+~Abracadabra, oh what a wonder
+~"See?"
+~Abracadabra, oh what a wonder
+~"Right, Big Brother?"
+
+~Any illness, oh what a wonder
+~is going to change right now
+~See, right now the illness is gone
+~Have fun and dance, let's give it a try!
+~The magic words: abra-abra-cadabra!
+
+~Abracadabra makes it all well
+~Abracadabra, oh what a wonder
+~Abracadabra makes you laugh
+#25
+~Abracadabra makes you dance
+~"Oh?!"
+~Ahahahahaha, let's laugh
+~Twirly-whirly-whirl, let's dance
+~Ahahahahaha, let's laugh
+~Twirly-whirly-whirl, let's dance
+~Kyahahahaha, let's laugh
+~Twirly-whirly-whirl, let's dance
+~Kyahahahaha, let's laugh
+~Twirly-whirly-whirl, let's dance
+~"Kyahahahaha! Iris is getting dizzy!"
+
+-(* From the middle of the song on, Iris makes Ogami dance.)
+-Iris and Ogami fall over.
+-Sumire holds her head in her hands.
+Sumire: I am terribly sorry, but I believe I am about to feel even worse...
+Iris: Whaaat?
+Ogami: Iris, it's about time we left.
+Iris: Whaaat? But, but, Iris's abracadabra works on everybody, and for everything! Look!
+-It seems she has done something to Sumire.
+-Sumire starts moving strangely.
+Sumire: What is this?
+Ogami: Iris, stop it!
+Iris: Stoooop!
+Ogami: Iris, if we stay too long it'll be bad for Sumire. Let's say goodbye.
+Iris: Okay. Get well soon! Abra-abra-cadabra!
+Sumire: Aah...
+-Exit Iris and Ogami.
+#26
+Sumire: What was that? Singing such a silly song without a thought for how I feel! If "abra-abra-cadabra" could cure everything, I wish they would do something about Kanna's height instead.
+: ...Could it be that they only pretend to worry about me? That in truth they are all glad that I can no longer appear on stage...? That must be it! They are jealous of a top star! I am sure of it. Aah, I can trust no one anymore...
+: Nobody understands how I feel... I am all alone... Aah, why is this world so full of sorrow...?
+-She buries her face in the bed.
+-Leni sings.
+
+^M5: "Wonderful Stage" - Leni
+~In this wide world, all by yourself
+~Looking at the sad night, gathering broken dreams
+~You really are so lonely
+~You've lost the light; how long will you be alone
+
+~Remember it once more: you are the lead
+~The dazzling lead who makes the great flower bloom
+~So believe, believe in us all
+~Don't just stand there, holding back your tears
+~To make your flower bloom
+~all of us are here
+
+~"Now, a spotlight!
+~The lead is you!
+~You are not alone.
+~So many friends are there for you...
+~And the god of the stage is watching you."
+
+~Stand up, take heart: you are the lead
+~The shining lead who makes dreams of joy bloom
+~So believe, believe in us all
+#27
+~There is a place where you belong
+~To make the dreams of us all bloom
+~you are here
+~In the light, you stand alone
+~So many people shine their light on you
+~That is the stage, the wonderful stage
+~In the light, you stand alone
+~So many people shine their light on you
+~That is the stage, the wonderful stage
+-Her song over, Leni leaves Sumire's room.
+-Sumire catches sight of her from behind.
+Sumire: ...Leni...?
+-Blackout.
+#28
+@Act I, Scene 6 - Asakusa Rokku
+-Enter Dandy and his underlings (Nishimura and Takeda) from the audience.
+Takeda: Chief! What are we eatin' today? Monjayaki?
+Dandy: You moron!
+Nishimura: You moron!
+Takeda: S-Sorry.
+Dandy: Takeda! Can't you picture something a little more luxurious?
+Nishimura: That's right! Picture it, picture it! Right, Chief?
+Dandy: Yes. And what would you like to eat, Nishimura?
+Nishimura: Let's see. Something real luxurious: how about a seaweed roll?
+Dandy: Nishimura!
+Nishimura: Y-Yes!
+Dandy: Why can you not picture a jumbo sushi roll?!
+Nishimura: Sorry.
+-The lights come up on Asakusa. Bright and lively Asakusa!
+-At the front, a two-story sideshow booth.
+Takeda: Chief! We're in Asakusa.
+Dandy: Oh, Asakusa! How I love Asakusa...
+Takeda: Wow, there's one food joint after another. Aah, I'm gettin' hungry, Chief.
+Dandy: All right, let's eat something.
+Nishimura: Aye, Chief.
+-The Boss comes tottering along, regretting his blunder.
+Boss: Aah, I just wanna die, I really do...
+-Dandy bumps into the Boss.
+-His underlings shout at the Boss.
+-The Boss is limp as a rag. A pitiful sight.
+#29
+Dandy: What's the matter? Some kind of trouble?
+Boss: I'm fine! Leave me be!
+-He shakes off Dandy's hand and runs away.
+-Dandy watches him go.
+-These are hard times in town.
+Dandy: Hey! That gloomy mug doesn't suit Asakusa!
+-Dandy speaks to the Boss's back.
+-Nishimura nods.
+Takeda: Never mind that guy. C'mon, food, food!
+-Dandy and his underlings look into a restaurant and go in.
+-Enter Sakura, pulling Mr. Kaneda by the hand.
+Sakura: We're here, sir! It's Asakusa! Asakusa!
+Kaneda: Now, now, Sakura, m'dear. I say, Sakura, m'dear! W-Wait a moment, will you? My script isn't finished yet, indeedy...
+Sakura: Oh, sir, everybody needs a break now and then!
+Kaneda: That is easy for you to say, m'dear... but the script...
+Sakura: Never mind, never mind! Let's eat loooots of Asakusa's good food! Okay?
+Kaneda: Never mind, you say...
+Sakura: Forget the difficult things and let's eat loooots of good food! Okay?
+Kaneda: I suppose so, indeedy. Let us eat something good.
+Sakura: Gotcha...
+Kaneda: What was that, indeedy?
+Sakura: Ehehe. Oh, nothing...
+#30
+-Just then, Dandy spots Sakura.
+Dandy: Aaaah! M-Miss Sakura! Is that you?
+Sakura: Oh, Dandy...
+Dandy: What in the world are you doing here? And who's this fellow?
+Sakura: This is Mr. Kaneda. He writes the plays for the Flower Division.
+Kaneda: Kinshiro Kaneda...
+Dandy: Kosuke Dan... known as Dandy. Just a small-time yakuza.
+Sakura: And where are you going, Dandy?
+Dandy: We came to Asakusa for a bite of something good...
+Sakura: We came to eat something good in Asakusa, too...
+Kaneda: Yes, it's lovely, indeedy! Asakusa is lovely! Gay and tasty and cheap!
+Nishimura, Takeda: Tasty and cheap, that's Asakusa! There's so much, we can't make up our minds!
+Sakura: Let me see... A hot pot would be nice, too.
+Kaneda: Lovely, indeedy! A hot pot in summer has a charm all its own!
+Nishimura, Takeda: Ooh, sounds goood!
+
+^* M6: "Come On-a Asakusa!" - Sakura & Dandy
+~(Dandy)
+~How nice, hot pots are so nice, and Asakusa has them
+~Merry pots, all kinds of pots
+~Loach and boar and clams from Fukagawa
+~(Sakura)
+~How nice, good things to eat, and Asakusa has them
+~Scattered sushi, eel deluxe
+~Hot-pot udon, duck and noodles
+~(Sakura)
+~Come-on-a duck, come-on-a duck
+~Come-on-a duck, come-on-a duck
+~Come on-a here to fun Asakusa
+#31
+~(Both)
+~Come-on-a duck, come-on-a duck
+~Come-on-a duck, come-on-a duck
+~Come on-a Asakusa, with a light step
+~Our hearts dance as if in a dream
+~Shining bright by day and night
+~Come, let's all dance, one, two, three!
+~(All)
+~Come on-a here to tasty Asakusa
+~Come on-a Asakusa, it's a cheerful town
+~Come on-a here to joyful Asakusa
+~Come on-a Asakusa, it's everybody's town
+
+~(Interlude)
+
+~(Dandy)
+~I know, Western food, and Asakusa has it
+~Spaghetti, hashed beef and rice
+~Potage and salad and cutlets
+~(Sakura)
+~I know, let's float ice cream on soda pop
+~Lovers gazing at each other
+~Today's the day we eat a steak
+~(Sakura)
+~Steaky, steaky, steaky-steak
+~Steaky, steaky, steaky-steak
+~Lovely Asakusa, fun Asakusa
+~(Both)
+~Steaky, steaky, steaky-steak
+~Steaky, steaky, steaky-steak
+~Lovely Asakusa, a little bit chic
+~Our hearts dance as if in a dream
+~Shining bright by day and night
+~Come, let's all dance, one, two, three!
+~(All)
+~Lovely, modern, dazzling Asakusa
+~Lovely Asakusa, it's a shining town
+~Lovely, modern, the world's Asakusa
+~Lovely Asakusa, it's everybody's town
+#32
+~(Chorus)
+~Come on-a here
+~Tasty Asakusa
+~Lovely Asakusa
+~It's a modern town
+~(Sakura)
+~Come on-a, come on-a, come on-a Asakusa
+~Lovely, lovely Asakusa
+~Come on-a, come on-a, come on-a Asakusa
+~Lovely, lovely Asakusa
+~(Dandy)
+~[1] Merry pots
+~     Loach and boar and clams
+~     Hot-pot udon
+~     Duck and noodles
+~[2] Western food
+~     Potage
+~     Salad and cutlets
+~     Today's the day we eat
+~     a steak
+
+~(All)
+~* Come on-a here to tasty Asakusa
+~Come on-a Asakusa, it's a cheerful town
+~Come on-a here to joyful Asakusa
+~Come on-a Asakusa, it's everybody's town
+
+~* (Repeat)
+
+~(Both)
+~Come on-a Asakusa, with a light step
+~Our hearts dance as if in a dream
+~Shining bright by day and night
+~Come, let's all dance, one, two, three!
+~(Sakura)
+~Come on-a, come on-a, come on-a
+~Come on-a, come on-a, come on-a
+
+~Asakusa, come to Asakusa, Asakusa, play in Asakusa
+~Asakusa, lovely Asakusa, Asakusa, come on-a Asakusa
+~(HEY!)
+#33
+Kaneda: Let's go and eat duck and noodles!
+-During the song, Kaneda, Nishimura, Takeda and the people of Asakusa join in the singing and dancing.
+-Songs and dances and high spirits that blow the hard times away! The whole stage is filled with them.
+-Everybody strikes a final pose!
+-Curtain.
+
+%(End of Act I)
+#34
+@Intermission - 20 Minutes
+-There is a short show during the intermission.
+
+^T1: "What a Merry World" - Ogami & a Different Flower Division Member Every Day
+~When the curtain rises, a dazzling world
+~The stage is a pageant of light
+~Dream and dance, it's a merry world
+~Lalala, drama is a rendezvous of love
+
+~Come, come, to the theater
+~Welcome, welcome, to the theater
+
+~Act Two, and the drums roll high
+~The stage is dancing to jazz
+~Dream and dance, it's a merry world
+~Lalala, a rendezvous of love with the Muse
+
+~(Interlude)
+
+~Love and dreams are shining
+~It's all fun if you take it for a play
+
+~Come, come, to the theater
+~Welcome, welcome, to the theater
+
+~This is a place of dreams, a paradise
+~Lalala, la-la-lalala~~
+~Lalala, la-la-lalala~~
+~Welcome to the theater~
+#35
+-The bell for the start of Act II.
+Sakura (narr.): Act II is about to begin. Please return to your seats.
+-Enter the conductor.
+-The house lights go down.
+
+^M7: "Prelude to Act II"
+
+@Act II, Scene 1 - Back-Alley Row Houses in Asakusa
+-Sunset. A row house at the foot of a hill.
+-On top of the hill, a man plays a sad tune on a harmonica.
+-In the yard of his home, the Boss looks quite lost.
+-Maria comes along, carrying a work coat of the Imperial Opera Revue.
+Maria: Boss...
+Boss: M-Maria.
+-Without a word, Maria holds out the coat.
+Boss: Maria...
+Maria: I'll leave it here.
+Boss: ...No. I've taken my leave of the Theater, I was thinkin' I might go traveling...
+Maria: I see... So you're running away.
+Boss: Maria... Do you know why the head referee in grand sumo wears a dagger at his side?
+Maria: What?
+Boss: I heard it's for cutting his belly open, should he ever make a wrong call. This business, too... By rights I'd have to slit my belly to make up for it... I'd do it if I could, but then I'd blacken the name of the Imperial Combat Revue... Have mercy. Won't you let me just quietly
+#36
+: disappear?
+Maria: Boss, you disappoint me. I can't work with a stagehand who drops his job halfway through.
+Boss: Now hold on, Maria. I didn't drop my job halfway through. I've handed everything over, proper and all. I've taken my responsibility.
+Maria: Is quitting really taking responsibility...? Don't put on airs for your own sake. You love the stage, don't you, Boss? Is there anywhere else where you can live, other than the stage?
+: The Imperial Opera Revue needs you, Boss. With our stagehands, and with you, and with everybody, only then is it the Imperial Opera Revue. Come back, for Sumire's sake as well.
+Boss: Maria... I... I...
+-The harmonica player is playing his sad melody.
+-Some punks come by and pick a fight with him.
+-One of the punks pulls a knife.
+Maria: Stop! Isn't it cowardly to draw a blade?
+Punk 1: What?! Keep out of this, woman!
+Boss: No, Maria! Leave this to me!
+Punk 2: What do you want, you old octopus?!
+-The Boss stands up to the punks, but is easily beaten.
+Punk 3: Butt out, baldy!
+#37
+-The Boss is thrown and caught by Punk 2.
+Maria: Let go of the Boss.
+Punk 2: Hey, lady... Now that I look at you, you're quite a catch.
+Punk 3: How about a dance with us? Heh heh heh.
+Maria: If you want to dance, I'll make you dance.
+-She draws her gun and shoots at the punks' feet.
+-The punks jump up with a "Whoaaa!"
+Maria: Go on, dance... Now!
+-She fires another shot.
+Punk: Eeeek!
+-He dances, crying.
+Maria: Smile. When you dance, you smile!
+Punk: Y-Yes, ma'am. Ahahahaha.
+-He dances.
+Maria: Now go home, and keep dancing...
+Punk: Ahahahaha, yeees, ma'am...
+-Exit the punks.
+Boss: Ahahahaha. That's our Maria for you.
+Maria: Oh dear, now you've seen a side of me that you shouldn't have.
+Boss: "When you dance, you smile"... Even telling that to a bunch of punks, that's just like you, Maria.
+Maria: Hu hu hu... I suppose it is.
+#38
+Boss: Aah, watching you, Maria, I'm startin' to feel like a real fool for moping around like this.
+Maria: I went too far, too. I'm sorry. But you know, the people of the Imperial Opera Revue are special... Nobody there is afraid of anyone's mistakes. We know how to put a mistake to good use the next time.
+Boss: Yeah.
+
+^M8: "Beyond the Sunset" - Maria
+~"Look, the western sky is so beautiful.
+~It dyes everything bright red,
+~the hard things and the sad things,
+~and tomorrow we'll feel better..."
+~Beyond the sunset there's a tomorrow that awaits
+~Bathed in the rising sun, a shining tomorrow
+~The faded today disappears
+~The tomorrow of hope runs on and on
+~Tomorrow, there beyond the sunset
+~You are smiling
+
+~Beyond the sunset there's a tomorrow that awaits
+~You cannot chase it and catch it
+~Stand still for a while and look back
+~A dazzling tomorrow is suddenly there, right there
+~"This sunset is going to turn into the morning sun.
+~...And then."
+~Though I wake from dream after dream, in this hand I hold a dream
+~A tomorrow I can believe in turns into a new today
+
+~Tomorrow, there beyond the sunset
+~You are smiling
+~That is today, on the far side of a dream
+~The future that will soon come true
+~You are there
+
+-Slow blackout.
+-The scrim falls.
+-Before the scrim: Sakura, pushing Kaneda along.
+#39
+Sakura: Pull yourself together, sir.
+Kaneda: Aah, it's no use, indeedy. I'm so full that I could die, indeedy...
+Sakura: That's because you had duck and noodles, an eel box deluxe and an omelet with rice, all at once!
+Kaneda: Urgh... Haah...
+-And there they run into Kanna.
+Kanna: Yo, what's up, Mr. Kaneda? Huh, Sakura's with you...?
+-Sakura is a little taken aback by Kanna's playacting.
+Kaneda: Oh, Kanna, m'dear! Always so lively... Now, this time you'll be doing Kojiro Akechi. It's a good part... Oh, I mustn't, indeedy... I have to write the script, write, write, write.
+Kanna: Whoa there... You're not going home yet, Mr. Kaneda...
+-Kanna grabs Kaneda's arm.
+Kaneda: Ooooh, such strength...!
+Kanna: Let's go to Ginza and grab a big ol' meal! Right, Sakura?
+-Sakura backs away.
+Kaneda: No more food, indeedyyyy!
+Kanna: Don't be shy! C'mon, let's go!
+-Kaneda is dragged off by Kanna.
+Sakura: Kanna! Mr. Kaneda is...
+-Kaneda, gone into the wings: "Bleurgh!"
+-Kanna, gone into the wings: "Aah, that's filthy! Why, you...!"
+-On Sakura's face: "Oh no!"
+-Blackout.
+#40
+@Act II, Scene 2 - Sumire's Room
+-Sumire is sitting on the bed.
+Sumire: Aah, whatever am I to do? Has Leni already told everyone? If it comes out now that I was only shamming, I shall be the laughingstock of them all... And yet, if this goes on, the leading role... Aah, no, either way I am finished... It is over...
+Leni: Sumire, I'm coming in.
+-Leni comes into the room.
+Sumire: Leni...
+-Sumire feels awkward.
+Sumire: Leni, I believe you know it already, but... to tell the truth, my foot...
+Leni: Hurts a lot! Your foot, does it still hurt?
+-Sumire stands there stiffly. Out of concern for her, Leni brings a chair.
+Leni: Here, sit down!
+Sumire: Huh...?
+-Sumire doesn't understand what Leni is saying. (She is sure that Leni knows she is shamming.)
+Leni: Where does it hurt?
+Sumire: But my foot is...
+Leni: It'll be fine! (Holding out some medicine) Ta-daaa! "Miracle Violet Labyrinth"!
+: A new medicine I had sent from Germany!
+Sumire: ......
+#41
+Leni: This medicine heals any injury in just one day. Amazing, isn't it? It's incredible. The thing about this medicine is...!
+Sumire: ...Leni...
+Leni: Listen, I'll say it one more time. This medicine heals any injury in just one day.
+-And she gives the medicine to Sumire.
+Sumire: ...Leni...
+Leni: ...Sumire... it was Kaede who told me to give you that medicine...
+Sumire: I see... Kaede did...
+Leni: Everyone is very worried. Because we all think of you as a precious friend...
+Sumire: ...I shall get well. Without fail.
+Leni: See you.
+-And Leni leaves the room.
+-Sumire clutches the medicine.
+Sumire: Thank you...
+-Outside the door, Kaede has been waiting for Leni.
+-Leni nods to Kaede and goes.
+-The scrim falls in the blackout.
+-Kaede steps out into the wings at stage right.
+Kaede: Girls who have lived in such different worlds, and now they live like this under one roof, the Grand Imperial Theater. There are so many sad things and hard things. And yet...
+
+^M9: "To Believe" - Kaede
+~You should not tell a lie
+~And least of all, "you must not lie to yourself"
+~A lie makes your heart look backward
+#42
+~"The important thing is that life isn't half bad.
+~In your life
+~there is the love of so many people, layer upon layer."
+
+~You should not tell a lie
+~You should not, you should not
+~Lie upon lie, and one day the love will be gone
+~An honest smile is the signpost to knowing love
+
+~"Now, smile. Honestly. Just like yourself."
+
+~(* The scrim rises)
+#43
+@Act II, Scene 3 - Inside the Imperial Theater
+-The whole Flower Division has gathered in the Lobby.
+-Kaede dances. The Flower Division joins her dance.
+~If you have failed, say, "I'm sorry"
+~See, everyone becomes kind
+~If only you can say, "forgive me"
+~See, before you know it, everyone
+~has opened their heart to you
+~It's a wonder, isn't it
+~If your feelings are honest
+~everyone will believe in you
+~When we can all believe in each other
+~see, the whole world is shining
+~The power to believe in each other makes miracles
+
+~If your feelings are honest
+~everyone will believe in you
+~When we can all believe in each other
+~see, the whole world is shining
+~The power to believe in each other makes miracles
+~The power to believe in each other makes miracles
+-At the end of the song, Kaede and the others drop onto the sofa.
+Kaede: There, everything's all right now. Sumire's foot will be better tomorrow.
+Iris: I'm so glad.
+Leni: It's an amazing medicine.
+Ogami: That's really good news.
+Kohran: Sure is... I was wonderin' for a while there how it'd all turn out...
+Orihime: Really! It is exactly... no use crying over spilled milk... No, I got that wrong. Excuse me. ...Look before you leap?
+Kaede: No, that's not it. ...Anyone can fall down. But when you fall, what matters is the courage to get up again.
+Orihime: I understand. Fall down seven times, stay down eight!
+#44
+Kaede: ...Well, close enough. Now we're only waiting for Mr. Kaneda's script. But he is late... I'll go and give him a call...
+-As she goes, Kanna, Sakura and Mr. Kaneda come in.
+Kanna: C'mon, don't say that. The food in the dining room of the Theater is great!
+Kaneda: I can't, indeedy. I can't eat another bite, indeedy...
+Sakura: Mr. Kaneda isn't like you, Kanna.
+Kanna: What's that supposed to mean, Sakura? You saying I'm some kinda bottomless pit?
+Kohran: Aaah! Mr. Kaneda!
+Kanna: Hey, what's this? You all came out to meet us?
+Iris: Mr. Kaneda, you finished the script!
+Ogami: What a relief... I'll go and get Kaede.
+Kanna: Hold it right there!
+Ogami: ...?
+Kanna: There's no script finished here. Right, Sakura?
+Sakura: Yes! ...Right?
+Kaneda: Right. It isn't finished...
+Kanna: 'Cause Sakura got in Mr. Kaneda's way and wouldn't let him write it.
+Sakura: ......
+: Kanna!
+-Kaneda glares at them.
+Kaneda: Wh-What did you say?! So that was the plot, was it, indeedyyy!
+Orihime: Then the script is not done yeeet?
+Kaneda: It's not even half dooooone! Boo hoo hoo. (Thud!)
+#45
+-Kaneda plays dead.
+Kanna: It's fine, isn't it? For Sumire's sake... Postpone it, postpone it! And Kojiro goes out the window, too!
+Leni: Sumire's foot is healed.
+Kanna: Oh, it's healed?
+Sakura: Whaaaat?! It's healed? Sumire's foot?!
+Kanna: Oh yeah? Good, that's good. It's healed. Ahahahaha... Huh?
+Sakura: Wh-What are we going to do...?
+Kanna: Wh-What are we gonna do...?
+Sakura: Mr. Kaneda! Pull yourself together!
+Kanna: Hey! Kaneda!
+Sakura: Please write the script! Mr. Kaneda!
+Kaneda: I can't write another line, indeedy... I haven't got one single ideaaaa!
+Kohran: I know! Hey, sit Mr. Kaneda down over there.
+-And Kohran runs off.
+Kanna: What? What?
+Orihime: Anyway, we are going to sit him dooown. Kanna, you are strong! Do it!
+Kanna: Whaaat? ...Okay, okay.
+Ogami: I'll help!
+-They all sit Kaneda down on the sofa.
+-Kaneda is limp as a rag.
+-Kohran is back in a flash. In her hands, a silver helmet with coils and whatnot on it.
+Kohran: This is it!
+All: What is that?
+Kohran: This here is the invention of the century! "Bright Idea Boy No. 2"! Now, we just stick this on his head...
+#46
+-And Kohran puts "Bright Idea Boy No. 2" on Kaneda's head.
+Kanna: Is that safe, that Slight Idea Boy?
+Kohran: It's Bright!
+Kanna: As long as it's not a Fright.
+Sakura: Kanna!
+Kanna: Sorry...
+Kohran: Blast ooooff! ...No, that ain't it. Power ooooon!
+-And electricity crackles through Kaneda's head.
+Kaneda: Aaaaaaaah! Wh-What is this...? This is... amazing... Whoaaa, I have an idea! I have it! The Scarlet Lizard's lines... Writing paper!
+Kohran: Here ya go!
+-She deftly puts it on the desk.
+-Kaneda writes away smoothly.
+-Beaming with pride, Kohran sings.
+
+^M10: "The Bright Idea Song" - Kohran
+~"All right, here we go!
+~Everybody, nice and lively!"
+~Failure's the mother of success, ideas the father of invention
+~Invention! It's science
+~Invention! It's happiness for us all
+
+~But any invention, however wonderful
+~will have its share of failures
+~And any invention, however wonderful
+~comes in a flash from a failure
+
+~The steam bike and the Kinematron, too
+~were born of a mountain of failures
+
+~So I'm not afraid, not afraid of failure
+~Yes, a bright idea is the future
+#47
+~Failure's the mother of success, ideas the father of invention
+~Invention! A future of dreams
+~Invention! It's what everyone longs for
+
+~But any invention, however wonderful
+~will have its share of failures
+~And any invention, however wonderful
+~comes in a flash from a failure
+
+~The mahjong robot and Party Boy, too
+~were born of a mountain of failures
+
+~So I'm not afraid, not afraid of failure
+~So I'm not afraid, not afraid of explosions
+~Yes, a bright idea is the future
+-Everybody dances.
+-And as they pose at the end of the song:
+Kaneda: It's fiiiinished!
+Kohran: We did it!
+-That very moment, KABOOOM! The helmet explodes.
+All: Waaaaah!
+Kohran: I've gone and done it again!
+-Blackout.
+
+@Before the Scrim - A Back Corridor of the Theater
+-The two of the Rose Division pass from stage right to stage left, gossiping.
+Kotone: Their lead Sumire is hurt, so why don't they just make it a stage for us, the Rose Division? Honestly! (Grumble, grumble)
+Kikunojo: (Running after) Kotone, terrible news! They say Sumire's foot is healed!
+#48
+Kotone: Wh-What did you say? B-But the Boss has quit...
+Kikunojo: He has come back!
+Kotone: B-But they have no script, do they?!
+Kikunojo: That's finished, too, I hear. ...The Flower Division has already started rehearsing!
+Kotone: Then... Then... what was our theme song, "Ucha!", all about?!
+Kikunojo: I'm sure... they felt sorry for us...
+Kotone: Wh-What? Y-You're saying it was pity?
+Kikunojo: Y-Yes...
+Kotone: This is so vexiiing!
+Kikunojo: Boo hoo hooo. (Crying)
+Kotone: That's it! Next year! Next year, we'll make them give us the lead!
+Kikunojo: Yes! We will!
+Kotone: And for that, we start rehearsing now for next year's Revue Show 4! Kikunojo!
+Kikunojo: Yes, I'll do my best!
+-Exit both.
+#49
+@Act II, Scene 4 - Asakusa
+-A passing shower. The sound of fireworks. The lights come up. Festival music. The summer festival in Asakusa. Women in matching happi coats.
+-Enter Sakura, Maria and Kaede in cotton yukata, on the way back from the public bath.
+Kaede: That was a nice bath.
+Maria: It was. ...But the Boss, now! He was polishing the stage till you could lick it. "I can't leave this place," he said. "Backstage is where my life is!"
+Kaede: The stagehands are holding us up, that's why we can put on such a dazzling stage.
+Maria: By the way, how is Mr. Kaneda?
+Kaede: Ah, Mr. Kaneda is quite all right again.
+Sakura: Really?
+-Just then, Kaneda comes out of a soba shop.
+Kaede: Oh, speak of the devil!
+Kaneda: Well, well. Three beauties in yukata, fresh from the bath, indeedy. Most alluring, indeedy. Ahahaha.
+Kaede: Thank you for the wonderful script.
+Kaneda: Aah, don't mention it. I'm looking forward to a wonderful show.
+Kaede: And where are you off to, sir?
+Kaneda: Me? I'm going to help carry the portable shrine.
+Kaede: Do mind your back, sir.
+Kaneda: Fine, I'll be fine! Ahahahahahaha.
+-And Mr. Kaneda goes off to carry the shrine.
+Kaede: Well, shall we eat something, too, before we go home?
+#50
+-And the three go into the soba shop.
+-As they leave, enter Orihime.
+Orihime: Festival music is niiice.
+-Dandy's gang of three hurries by, on the way to carry the shrine.
+Orihime: Aah!
+Dandy: Ah, it's Orihime of the Imperial Opera Revue!
+Orihime: It is Dandy and his merry friends! Where are you going?
+Dandy: To carry the shrine!
+Orihime: You look cool!
+Dandy: Want to come?
+Orihime: I will come later.
+Dandy: Okay, see you!
+Orihime: (Dandy's gang leaves) Good luck! ...Summer is so nice. And the Flower Division, too, after the rain the ground gets haaard.
+-Enter Sumire, Iris, Kohran and Leni.
+Iris: Ah, Orihime!
+Orihime: Iris! You are so cute. Kohran, it suits you, too. Leni, you are here, too? Oh, Sumire.
+Kohran: Looks good on you, too, Orihime.
+Sumire: Fine feathers make fine beards, I suppose. Ohohohohoho.
+Orihime: A Japanese actress, and she gets the word wrong! It is "fine feathers make fine birds," that is the right one.
+Sumire: How vexing!
+-Sakura, Maria and Kaede come out of the soba shop.
+Kaede: Oh, I was wondering what was so lively. You're all here!
+#51
+Iris: Ahaha. Iris went to Hanayashiki with Kohran and Leni.
+-Enter Mr. Kaneda and Dandy's gang, carrying the portable shrine, and Kanna, waving a big fan. People cheer the shrine on.
+Kaede: A portable shrine is a fine thing, isn't it?
+Orihime: Summer in Japan is sooo nice!
+
+^M11: "My Summer" - Orihime
+~The seasons go round, and the hot time has come again
+~It is the same thing over and over, always
+~and yet I feel a new summer in this body
+
+~* Summer: love, love, love, lala, a feeling
+~In summer, heart, heart, heart, lala, bouncing
+~Now, a merry heart, a time of dreams
+~Let us find a love for the two of us
+~Summer, all ablaze
+
+~OH! Brava estate in giappone!
+~Everything shines, season of miracles, love, new love
+~OH! Brava estate in giappone!
+~The season of a blink of an eye
+~Right now, I hold you tight
+~My summer
+
+~(Interlude)
+~Che splendido estate giapponese!
+~Brava! Brava!
+
+~You, full of passion: carve this season into your heart
+~For soon it will be gone, and it is now
+~With body and soul, with everything, I feel this summer
+
+~(* Repeat)
+
+~OH! Brava estate in giappone!
+~I need no memories, I want to shine now
+~Love, new love
+~OH! Brava estate in giappone!
+#52
+~Amore, amore mio
+~Season of miracles, love, new love
+~OH! Brava estate in giappone!
+~Summer of song and dance, let's enjoy it with all our hearts
+~With you, summer
+-Fireworks go up.
+-Everybody cheers at the fireworks.
+Kaneda: Flower Division, I'm counting on you!
+-And Mr. Kaneda and Dandy's gang go into the shop.
+Maria: Let's head back to the theater. Tomorrow is opening day.
+Sumire: So it is.
+Orihime: I want to play mooore, but let us go home.
+Sakura: Then let's do as always... and walk back to Ginza.
+Iris: Yes, let's!
+Kohran: Let's go, let's go!
+Leni: Walking is good for the health.
+Kanna: That's right. You walk, you get hungry, the food tastes great!
+-Laughing, they all go down into the audience.
+
+@The Walk Home
+-Sumire and Kanna lead. The Flower Division follows them, walking past the audience toward the Grand Imperial Theater.
+Iris: Isn't it great that Sumire's foot got better so fast?
+Leni: Yes.
+Sumire: Thank you. I owe it to you all...
+Kanna: You're finally getting it, huh, Sumire?
+Maria: And the Boss has come back to us...
+Kohran: And the script's just perfect, too!
+#53
+Maria: Yes. We've rehearsed as well as we could... I'm sure it's going to be a good show.
+Orihime: We must advertise more and more, so that looots of people see it!
+Sakura: Oh!
+Kanna: What is it?
+Sakura: But... the tickets are sold out.
+Orihime: Then we just do extra shows! Sumire is a top staaar.
+Sumire: Well! You do say something nice once in a while. Ohohoho!
+-In high spirits, Sumire goes on ahead.
+Kanna: Look at Sumire, all fired up 'cause she's the lead. ...Well then, let's go home, too. Shall we take the Azuma Bridge in Honjo?
+Sakura: Not the Azuma Bridge: the Komagata Bridge.
+Kohran: Not the Azuma Bridge: the Komagata Bridge.
+Maria: Not the Azuma Bridge: the Komagata Bridge.
+Leni: Not the Azuma Bridge: the Komagata Bridge.
+Iris: Not the Azuma Bridge: the Komagata Bridge.
+Orihime: Not the Azuma Bridge: the Komagata Bridge.
+-They all go off and leave Kaede behind.
+Kaede: Not a roach from the fridge: a stag beetle from the ridge. ...Hey, wait for me!
+-And she runs after them.
+-Enter Dandy's gang and Kaneda.
+Dandy: Break a leg on opening day tomorrow!
+-They call out to the members of the Imperial Opera Revue.
+Dandy: Aaah, how wonderful. The Imperial Opera Revue... lovely maidens, all of them...
+#54
+Nishimura: Chief! What's this new play of theirs?
+Kaneda: It's "The Scarlet Lizard," indeedy.
+Takeda: The Scarlet... Blizzard? Red snow...?
+Kaneda: A red lizard, indeedy.
+Takeda: Ah... A snake with legs.
+Kaneda: The leader of a gang of phantom thieves, and the great detective, Kojiro...
+Takeda: Kojiro Sasaki, the swordsman?
+Dandy: You moron!
+Takeda: Sorry...
+Kaneda: Kojiro Akechi! Theirs is a breathtaking duel...
+Dandy: A duel?
+Kaneda: Mm-hmm...
+: Now then. This is the Imperial Capital, a city in full bloom, steeped in the culture of the West. Hinako Yumeno, 29 years of age, is a beauty hailed as the flower of the Capital's nights.
+: But she loves beauty and art too much, until she can no longer forgive the beautiful women of this world.
+: And so she becomes the phantom thief, the Scarlet Lizard, and plunges the nights of the Capital into terror.
+: Yet Hinako falls in love with the great detective Kojiro Akechi, just back from America.
+: It is a love that can never be. As the Scarlet Lizard, Hinako challenges him to a duel, with her life at stake.
+: The final act. The Scarlet Lizard has laid her trap and waits for Akechi. In her hideout, an uncanny theme begins to play...
+#55
+@Act II, Scene 5 - The Play of the Scarlet Lizard
+
+^M12: "Dance of the Scarlet Lizard"
+-The Scarlet Lizard's theme begins to play.
+-The lights come up.
+-Roman columns. Sumptuous crimson curtains.
+-The Scarlet Lizard's henchmen pay homage to the dais, and dance, dance, dance wildly.
+-The Scarlet Lizard (Sumire) appears on the dais.
+-The dancers dance. The show unfolds with all the witchery it can muster.
+Scarlet Lizard: O Venus, I hear thy lament. A lament for beauty that is lost to this world.
+: I shall not forgive the poverty of spirit and the idle ignorance of shameless mankind! The folly of humans who do not love beauty and art, blessed by the gods!
+: Now, with destruction and terror, I stand in the way of that folly. Beauty and art are all that matters in this world. Even in the moment of death, one must be beautiful!
+
+^("The Scarlet Lizard's Theme")
+Scarlet Lizard: Now, drag out the living sacrifice of tonight!
+Henchman 1: Yes, mistress!
+-Music. The crack of a whip rings out.
+-From stage left, Henchman 2 brings in Masae (Sakura).
+-The dancing grows still more bewitching.
+-Her hands are in chains. Masae trembles with fear.
+#56
+Masae: Stop it!
+-The whip cracks again.
+Masae: Let me go home!
+-The Scarlet Lizard rushes down from the dais and strokes the girl's face.
+Scarlet Lizard: Be silent!
+Masae: Wh-Why... Why me...?
+Scarlet Lizard: Hu hu hu, Masae... Because you are the daughter of Dr. Yukawa, Akechi's old teacher!
+Masae: What?!
+Scarlet Lizard: You are the bait! The bait that will lure Kojiro Akechi here! Ohohohohoho!
+Henchman 3: Akechi has come!
+Masae: Akechi! You mustn't come here...!
+Scarlet Lizard: Quiet!
+-She slaps Masae across the cheek.
+Masae: Ah...
+Scarlet Lizard: Is everything ready?!
+Henchman 1: Yes!
+-They bring the magic box to the center.
+Scarlet Lizard: Come, my sweet servants. Amuse me tonight!
+-The henchmen blindfold Masae and put her in handcuffs.
+-They push her into the box and close the lid.
+-And then...
+Akechi (off): Where are you, Scarlet Lizard?!
+-Kojiro Akechi (Kanna) comes running in.
+#57
+Akechi: The police have this place surrounded! Give yourself up, Scarlet Lizard!
+-Akechi levels his gun.
+Scarlet Lizard: I have been waiting for you. Now the show really begins.
+Akechi: What?!
+Scarlet Lizard: Behold!
+-The magic box. She shows him Masae.
+Akechi: Masae!
+Masae: Akechi!
+-The lid is closed.
+Scarlet Lizard: Don't move! Now, Akechi, drop your gun!
+Akechi: Damn!
+Scarlet Lizard: If you do not drop it, this blade will go right through Masae!
+-He puts down the gun and falls to his knees.
+-The henchmen hold Akechi down.
+Scarlet Lizard: Ohohohohoho.
+-She laughs in triumph.
+Akechi: Let Masae go...
+Scarlet Lizard: Akechi! What an utter fool you are!
+Akechi: Wh-What?!
+Scarlet Lizard: A villain is a villain to the very end!
+-She thrusts a sword into the box.
+Akechi: Stop!
+Masae: Aaaaaaaah!
+Akechi: Masaeeee!
+Scarlet Lizard: Ohohohohohoho.
+#58
+-A gunshot!
+
+^Just then: T5, "Kid Red's Theme"
+-Kid Red's laugh.
+Scarlet Lizard: Who's there?!
+Akechi: It's Kid Red!
+-Beside the audience (stage right), Kid Red (Kohran) and Masae appear.
+-Red fires at the henchmen as they move.
+Kid Red: Ha ha ha ha! I've saved Masae!
+-They open the box. There is no Masae in it! The Scarlet Lizard and her henchmen are thrown into a panic.
+Akechi: Masae!
+Masae: Akechi, I'm all right!
+Akechi: Kid Red! Look after Masae!
+Kid Red: The rest is up to you.
+Akechi: Leave it to me.
+-Exit Red and Masae.
+Akechi: Give up, Scarlet Lizard!
+Scarlet Lizard: Curse you, Akechi...! Get him!
+-The Scarlet Lizard gives her henchmen a sign.
+-A fight between Akechi and the henchmen.
+-Akechi's fury drives the henchmen back.
+Scarlet Lizard: Come forth, Skull X!
+-At her call, white smoke rises before Akechi.
+-For an instant, Akechi flinches.
+-Enter the black phantom, Skull X (Maria).
+#59
+Skull X: Ha ha ha ha! Skull X is here!
+Scarlet Lizard: Tear this man limb from limb!
+Skull X: Leave him to me.
+-Skull X draws the blade hidden in his cane.
+-Glaring at each other, the two of them take their distance.
+-The Scarlet Lizard withdraws to the back of the stage.
+-And Skull X and Akechi cross swords. It is decided in an instant.
+-Skull X, beaten, leaves with the henchmen.
+Akechi: Wait!
+-Akechi runs after him.
+-Two gunshots from the wings.
+-Akechi comes back on stage with his gun drawn.
+-The Scarlet Lizard comes out from the back of the stage with her gun drawn.
+Scarlet Lizard: I expected no less... Kojiro Akechi.
+-So she murmurs.
+Akechi: Scarlet Lizard!
+Scarlet Lizard: Don't move!
+-She points her gun at him.
+Akechi: ......
+Scarlet Lizard: You have done well, Akechi. It would be a pity to just shoot you dead... And yet, I shall punish you well for making light of the Scarlet Lizard. Shall I put a bullet through each of your legs...?
+Akechi: Damn!
+Scarlet Lizard: Yes, you are bitter, aren't you? I am so happy that you have taken me on in earnest. And so, by way of thanks... I shall give you just a tiny little
+#60
+: chance. Listen: on one, two, three, we shoot at each other. Now, you may draw your gun...
+-Akechi hesitates.
+Scarlet Lizard: One... Two...
+-Akechi draws his gun.
+Scarlet Lizard: Three.
+-The Scarlet Lizard fires into the air.
+-At the same time, Akechi's gun is fired at the Scarlet Lizard.
+-Clutching her breast, the Scarlet Lizard staggers.
+Akechi: Scarlet... Scarlet Lizard...
+-Akechi is stunned.
+Scarlet Lizard: Aah... I could not shoot...
+-And the Scarlet Lizard sinks down upon the stairs.
+Akechi: Why?!
+Scarlet Lizard: It's better this way...
+Akechi: Why did you let yourself be shot?!
+Scarlet Lizard: I knew that such evil deeds could not go on forever... But I did not want to be caught.
+Akechi: But why?!
+Scarlet Lizard: From the very first time I saw you... I loved you... But you and I are two who can never be together...
+Akechi: What madness!
+Scarlet Lizard: And so I wished at least to be shot by you... and fall like a petal, still beautiful...
+#61
+^M13: "Love Forever" - Sumire & Kanna
+~(Sumire)
+~Because you are here, it is bitter, and my breast aches
+~The rose-colored sunlight falls
+~In the night sky of love, I shine
+~(Kanna)
+~You are a crimson flower, but though I pluck you with my hand
+~why is my heart so sad? The eyes of night are wet this evening
+
+~(Sumire) | (Kanna)
+~There is a love | There is a love
+~never to be | never to be
+~A love I seek | A love that won't be
+~at the cost of life | though I throw away life
+~For just a moment | I take in my arms
+~held in your arms | the falling flower
+~My love will shine | And I have known
+~forevermore | a love forevermore
+
+~(Both)
+~A love never to be, and yet this love is forever
+~Though the flowers fall, though the summer dies
+~I have known the truth of your love
+~(Sumire)
+~"I am happy.
+~Held in your arms like this,
+~I can become a memory while I am beautiful."
+~(Kanna)
+~"Aah, how cruel fate is.
+~I want to meet you once more, in a different world..."
+~(Sumire)
+~"Thank you.
+~Those words are enough for me...
+~Aah, tears... It has been so long
+~since I shed any tears..."
+~(Kanna)
+~"I promise you. I will not forget
+~your warmth, nor your love."
+#62
+~(Sumire) | (Kanna)
+~There is a love | There is a love
+~never to be | never to be
+~A love I seek | A love that won't be
+~at the cost of life | though I throw away life
+~Ah, held | I take in my arms
+~in your arms | the falling flower
+~I have known a love | And I have known
+~forevermore | a love forevermore
+
+~(Both)
+~A love never to be, and yet this love is forever
+~(Chorus)
+~    Held by the sun of love, two are forever
+~Though the flowers fall, though the summer dies
+~I have known the truth of your love
+~A love never to be, and yet this love is forever
+~Though the flowers fall, though the summer dies
+~I have known the truth of your love
+~Forever, this love, forever
+~in full bloom, the dream of love
+-The song ends, and the Scarlet Lizard dies in Kojiro's arms.
+-Curtain.
+-The conductor and the band bow and leave.
+-Applause from the audience.
+-The conductor and the band come back.
+-On a sign from the conductor, the curtain opens to music.
+#63
+@Grand Finale
+-Revue costumes.
+-A gorgeous, brilliant revue unfolds.
+
+^M14: "This Is the Revue!" (Long Version) - Imperial Opera Revue
+~(All)
+~Overflowing with light, a song is born
+~Welcome to our theater, again this year
+~Come, revue! A wonderful show begins
+~Come, revue! Let's go to a world of dreams
+
+~(Sakura)
+~Two in love, let's dance the cha-cha-cha
+~Cha-cha-cha, cha-cha-cha, cha-cha-cha
+~Cha-cha-cha, cha-cha-cha, cha-cha-cha
+~Sing it cheerfully, cha-cha-cha
+
+~(Sumire)
+~Two in love, let's dance the mambo
+~Mambo, mambo, papaya
+~Mambo, mambo, papaya
+~All together now, ooh-ooh-ooh~~~ mambo
+
+~(Kohran)
+~Two in love, let's dance to a march
+~Zun-taka-ta, zun-taka-ta
+~Zun-taka-ta-ta
+~Zun-taka-ta, zun-taka-ta
+~Zun-taka-ta-ta
+~Let's go, full of cheer
+~Zun-taka-ta, ta-ta-ta-ta-ta
+
+~(Sakura)
+~Aah, this is the revue
+~(Sumire)
+~A wonderful revue
+~(All)
+~A dream of joy is here tonight
+#64
+~(Iris)
+~Two good friends, let's do a folk dance
+~Ma-im, ma-im, ressasson
+~Ma-im, ma-im, ressasson
+~I'm a bit shy, doing a folk dance
+
+~(Orihime)
+~Two good friends, let's dance a canzone
+~La la la la la la la
+~La, la, amore mio
+~A song of passion, canzone
+
+~(Leni)
+~Two good friends, let's dance the bolero
+~Of dreams and the future, of love and sorrow
+~let us sing here, bolero~
+
+~(Sakura)
+~Aah, this is the revue
+~(Sumire)
+~A wonderful revue
+~(All)
+~A dream of joy is here tonight
+
+~(Interlude)
+
+~(Maria)
+~Two in love, let's ride the rhythm
+~Shooby-doobah, shooby-doo, shooby-doobah
+~Shooby-doobah, shooby-doo, shooby-doobah
+~In my hot heart, rhythm and blues
+
+~(Kanna)
+~Two in love, let's dance the yunta
+~Haisa, haisa-haisa, haisassa
+~Haisa, haisa-haisa, haisassa
+~The island wind blows, yunta
+
+~(All)
+~Two in love, let's dance the rumba
+~Rumba, rumba, run-run-run
+~Rumba, rumba, run-run-run
+#65
+~Let's dance merrily, rumba
+
+~(Sakura)
+~Aah, this is the revue
+~(Sumire)
+~A wonderful revue
+~(All)
+~A dream of joy is here tonight
+
+~(All)
+~Overflowing with light, a song is born
+~Welcome to our theater, again this year
+~Come, revue! A wonderful show begins
+~Come, revue! Let's go to a world of dreams
+~Come, revue, here tonight
+~Come, revue, to a world of dreams
+~Overflowing with light, a song is born
+~Welcome to our theater, again this year
+~Come, revue! A wonderful show begins
+~Come, revue! Let's go to a world of dreams
+~Come, revue, here tonight
+~Come, revue, to a world of dreams
+-They strike a pose at the end of the song.
+-Curtain.
+-Applause from the audience.
+-On a sign from the conductor, music.
+-("This Is the Revue!", instrumental)
+-The curtain rises.
+-Greetings from the stage.
+-The whole cast in a line strikes a pose and bows to all sides.
+-On a sign from the conductor, music!
+-Fireworks shoot up from both wings.
+
+^M15: "To Arms! Imperial Combat Revue (New Version)" - All
+~The darkness we tore apart howls, and the Capital trembles
+~Loudly singing a song of love, the warriors leap forth
+~Maidens armed in steel to their very hearts
+~kick evil aside and show what justice is
+#66
+~* Run at the speed of light, Imperial Combat Revue
+~Roar and strike, Imperial Combat Revue
+
+~The lights go out in the streets, and the Capital is in fear
+~Dyeing all in rainbow colors, the warriors leap forth
+~Maidens who light up the dawn with their passion
+~destroy all evil and show what justice is
+
+~* (Repeat)
+
+Sakura: "We fight for justice."
+Maria: "Even if it is a fight that costs us our lives."
+Kanna: "We won't give an inch!"
+Iris: "Until the day..."
+Kohran: "...there's no more evil in this Capital."
+Sumire: "We shall go on fighting."
+All: "That is the Imperial Combat Revue!"
+
+~Even dreams are blown to pieces, and the Capital freezes
+~Holding fast the light of love, the warriors leap forth
+~Maidens who swear upon the steel, their lives as well,
+~cut evil down and show what justice is
+
+~* (Repeat)
+
+~* (Repeat)
+Sakura: Thank you very much for coming today!
+: And a salute to all our Lieutenant Ogamis across the country!
+-Silver streamers fly.
+-Curtain.
+-The end.
+#67
+@Announcement as the Audience Leaves
+Sumire: We are loath to part from you, but today's performance has come to its end.
+: Please take care not to leave any of your belongings behind.
+: We look forward to the day when we shall meet you all again.
+: And now, I bid you farewell. Ohohohoho...

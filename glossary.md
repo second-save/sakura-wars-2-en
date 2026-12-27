@@ -583,3 +583,10 @@ Prefix 狼虎滅却 = Wolf-Tiger Strike. 大神＆さくら = Ogami & Sakura, �
 | 超音速マッハもぎり | Supersonic Mach Ticket-Taking | minigame |
 | エピソード | Episode | chapter |
 | 終演後の感想 | After the Show | cast comments |
+| 編集プレイ / テロップ / メイン・サブモニター | Edit Play / caption / main, sub monitor |
+| 舞台 / リハーサル / 特別 / ストーリーダイジェスト映像 / 連続再生 | Stage / Rehearsal / Special / "Story Digest" Footage / Continuous Play |
+| 第一幕 其の一 / 愛は永久に / 檄！帝国華撃団（改II） | Act 1, Part 1 / Love Is Forever / To Arms! Imperial Combat Revue (Kai II) |
+| ダンディのボス / 子分・西村、武田 / ハーモニカの男 | Boss Dandy / Underlings Nishimura, Takeda / Harmonica Man |
+| 明智小次郎 / 髑髏X / マサエ | Kojiro Akechi / Skull X / Masae |
+| 太正浪漫倶楽部 / 太正浪漫堂 | Taisho Roman Club / Taisho Romando |
+| 炎のビラ配り / 休憩時間ショウ | The Blazing Flyer Handout / Intermission Show |
