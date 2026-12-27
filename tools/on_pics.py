@@ -3,7 +3,7 @@ P = Pics(name, data); P.S = {key: RGBA array}; change arrays; P.done() -> new fi
 import os, re, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
-import og_adc, prs
+import og_adc, on_prs as prs
 
 
 def chunks(d):

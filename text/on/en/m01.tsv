@@ -679,7 +679,7 @@ BROMIDESWAP:03523f	: card trade
 BROMIDESWAP:03524a	Save the Card File
 BROMIDESWAP:0352d0	Save the|Card File?
 BROMIDESWAP:0352fc	Saving the|Card File
-BROMIDESWAP:035444	|Lock| is |now |open
+BROMIDESWAP:035444	Unlocking the door
 BROMIDESWAP:054cac	Nothing is written here,|so it can't be attached.
 BROMIDESWAP:054cf8	Bad PH No.
 BROMIDESWAP:054ea4	Card File
@@ -688,7 +688,7 @@ DAIFUGO:041fb4	Koi-koi
 DAIFUGO:041fc4	Pair Koi-koi
 DAIFUGO:041fd4	Daifugo
 DAIFUGO:041fe4	Poker
-DAIFUGO:041ff4	|Mah-|jong
+DAIFUGO:041ff4	Mahjong
 DAIFUGO:042004	Sp.Mahjong
 DAIFUGO:0633d8	Unpack err
 EVENTCHAT:032320	-
