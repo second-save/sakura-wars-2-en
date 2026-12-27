@@ -347,7 +347,7 @@ French names keep their accents (the game font has é è ê ë à â ç ô î ï
 | ドミニク / ジュルジュ | Dominique / Georges | Chat Noir ushers |
 | ダニエル | Daniel | he; vain young nobleman |
 | リッシュ伯爵 / リッシュ伯 | Count Riche | Glycine's suitor |
-| フィリップ・ド・ブルジュレー | Philippe de Bourgeley | Hanabi's late fiancé |
+| フィリップ・ディ・マールブランシュ | Philippe de Malebranche | Hanabi's late fiancé |
 | ロラン・ロランス / ロランス卿 | Laurent Laurence / Lord Laurence | jeweler |
 | レイモン卿 | Lord Raymond | |
 | コレット | Colette | girl of the flower shop |
@@ -437,3 +437,8 @@ French names keep their accents (the game font has é è ê ë à â ç ô î ï
 | レイモン邸 / 軍事博物館 | the Raymond residence / the Army Museum | |
 | ここで二人で暮らしましょう……この扉が開くまで | "Let's live here, just the two of us... until the day this door opens..." | Erica, repeated |
 | 減刑 | years off (your) sentence | |
+| 運命の水晶 | Crystal of Destiny | Catherine's Kinematron fortune program |
+| シトラス・プレッセ | citron pressé | |
+| レナード | Leonard | bartender, Lobelia's acquaintance |
+| 巴里防衛会議 | the Paris Defense Council | |
+| 引越しそば / パジャマパーティ | moving-day soba / pajama party | |
