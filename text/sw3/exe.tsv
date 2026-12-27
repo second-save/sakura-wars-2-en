@@ -1,0 +1,164 @@
+# Player-visible texts of 1ST_READ.BIN: address on disc 1, English. / = new line. Developers' error texts are left alone.
+8c224c00	Downtown
+8c224c2c	Lobby
+8c224c42	1F Seats
+8c224c9c	Backstage
+8c224cb2	Stage
+8c224cca	Prop Room
+8c224ce2	Secretary's Office
+8c224d0e	VIP Room
+8c224d26	Manager's Office
+8c224d3e	Elevator
+8c224d58	2F Seats
+8c224d72	Attic
+8c224d8e	Chat Noir
+8c224daa	Waterside Bridge
+8c224dc2	Circus
+8c224dda	Café
+8c224df0	Ogami's Apartment
+8c224e0e	Restaurant
+8c224e3e	Erica's Room
+8c224e5a	Police Station
+8c224eb2	Place du Tertre
+8c224ece	Japanese Embassy
+8c224ee8	Bleumer Entrance
+8c224f0a	Glycine's Room
+8c224f2a	Hanabi's Room
+8c224f44	Library
+8c224f9c	Dueling Ground
+8c224fb2	Great Hall
+8c224ff4	Entrance Hall
+8c22500e	Warden's Office
+8c22503a	Special Cell Block
+8c22fceb	There is no memory card with an LCD/in expansion socket 1 of the/controller in Port A.//If you go on like this, some effects/that use the LCD will be left out.
+8c22fdfe	There is no memory card/in the controller.//At least
+8c22fe59	Please change to Disc 1.//Open the disc door,/change to Disc 1,/then close the disc door.
+8c22ff4c	Please change to Disc 2.//Open the disc door,/change to Disc 2,/then close the disc door.
+8c23003f	Please change to Disc 3.//Open the disc door,/change to Disc 3,/then close the disc door.
+8c230132	This is not Disc 1/of Sakura Wars 3.//To go on with the game,/please change to Disc 1/of Sakura Wars 3.
+8c230223	This is not Disc 2/of Sakura Wars 3.//To go on with the game,/please change to Disc 2/of Sakura Wars 3.
+8c230314	This is not Disc 3/of Sakura Wars 3.//To go on with the game,/please change to Disc 3/of Sakura Wars 3.
+8c230405	Checking./Please wait.
+8c230470	Your memory card does not have/enough free space/to save the game data.//Saving needs at least
+8c230519	To use this feature, you must be/registered with Sega Provider/(Isao Net).//Please register with the latest/Dream Passport.
+8c230622	A memory card was/removed or inserted./Checking./Please wait.
+8c2306d9	The clear data/was not saved.
+8c230724	Please put back the memory card/that holds the system file/you selected.
+8c230793	The system file you selected/was not found./Please create/a new system file.
+8c23082c	Saving the system file./Do not turn off the power/or touch the memory card.
+8c2308f1	The system file/could not be saved.
+8c230942	No system file is selected,/so the clear data/cannot be saved.
+8c2309df	No system file is selected./Please create/a system file.
+8c230a70	This is a different system file./Please put the memory card/you selected back/in its port.
+8c230b09	The system file/could not be saved.
+8c230b5a	The system file/could not be loaded.
+8c230bad	Start the game without/a system file?//(Some features that use/the system file will not/be available.)
+8c230c34	No system file is selected,/so the clear data/cannot be saved.//Select a system file/and save the clear data?
+8c230d13	If you go online without saving/the system file, your progress/in "An Elegant Day in Paris"/will be lost.//Save the system file?
+8c230dc4	Your record in "An Elegant Day"/will be saved to the system file.//Is that all right?
+8c230e35	The clear data will be saved/to the system file.//Is that all right?
+8c230e7e	Play the game without/a system file?/(Some features/will not be available.)
+8c230eef	Loading the system file./Do not turn off the power/or touch the memory card.
+8c230fb7	Loading the save file./Do not turn off the power/or touch the memory card.
+8c23107c	Saving the save file./Do not turn off the power/or touch the memory card.
+8c23113f	The system file was created./Please do not remove/this memory card/from the controller/during the game.
+8c23120c	The save file/was saved.
+8c231257	Copying the system file./Do not turn off the power/or touch the memory card.
+8c23131e	The system file/was copied.
+8c23136f	Deleting the system file./Do not turn off the power/or touch the memory card.
+8c231434	Deleting the save file./Do not turn off the power/or touch the memory card.
+8c2314f7	The system file/was deleted.
+8c231546	The save file/was deleted.
+8c231593	The system file/cannot be created./
+8c2315da	The save file/cannot be saved./
+8c23161f	The system file/could not be loaded.
+8c231670	The save file/could not be loaded.
+8c2316bf	The save file/could not be saved.
+8c23170e	The VM program file/cannot be saved./A Visual Memory is needed.
+8c231791	The VM program file/cannot be saved./
+8c2317d8	The VM program file/could not be saved.
+8c231829	Open the disc door/and change to Disc 1/of Sakura Wars 3.
+8c2318d2	Open the disc door/and change to Disc 2/of Sakura Wars 3.
+8c23197b	Open the disc door/and change to Disc 3/of Sakura Wars 3.
+8c231a24	This is not Disc 1/of Sakura Wars 3./Please insert/the correct disc.
+8c231ac3	This is not Disc 2/of Sakura Wars 3./Please insert/the correct disc.
+8c231b62	This is not Disc 3/of Sakura Wars 3./Please insert/the correct disc.
+8c231c01	The VM was removed from/the controller in use./If you go on like this,/effects that use the LCD/will be left out.
+8c231c78	There is a problem/with the save data./It could not be loaded.
+8c231d01	There is no memory card./Please insert a memory card/into the controller.
+8c231d90	This system file is in use,/so it cannot be deleted.
+8c231e0d	The system file/could not be copied.
+8c231e58	The system file/could not be deleted.
+8c231ea1	The save file/could not be deleted.
+8c231ee8	The data could not be merged/with Sakura Wars 3.
+8c231f37	Merging the data/into the system file./Do not turn off the power/or touch the memory card.
+8c231ffe	The data was merged.
+8c232043	Choose "Merge Data" from the menu/to merge data from Sakura Wars/and Sakura Wars 2.
+8c2320d4	Loading the VM program file./Do not turn off the power/or touch the memory card.
+8c23219b	The VM program file was saved./To be safe, end/"An Elegant Day in Paris"/before you remove the VM/and play.
+8c2322a0	The suspended battle file/cannot be saved./At least
+8c2322eb	The drama file/cannot be saved./At least
+8c232334	No system file is selected,/so the suspended battle file/cannot be saved.
+8c2323c5	Saving the VM program file./Do not turn off the power/or touch the memory card.
+8c2324aa	The VM program file will be saved./Please select the VM/to save it to.
+8c23252d	The date data will be loaded/from the VM program file.//Please select a VM.
+8c2325bc	Deleting the VM program file./Do not turn off the power/or touch the memory card.
+8c232681	The VM program file/was deleted.
+8c2326d0	The VM program file/could not be deleted.
+8c232719	The data could not be loaded/from the VM program file.
+8c232770	A memory card was/removed or inserted./Please start again/from the memory card selection.
+8c232813	The data in this VM program file/is not Erica's date data,/so it cannot be loaded.
+8c2328ba	The data in this VM program file/is not Glycine's date data,/so it cannot be loaded.
+8c232965	The data in this VM program file/is not Coquelicot's outing data,/so it cannot be loaded.
+8c232a0e	The data in this VM program file/is not Lobelia's date data,/so it cannot be loaded.
+8c232ab7	The data in this VM program file/is not Hanabi's date data,/so it cannot be loaded.
+8c232b5c	The system file you selected/is not on this memory card./Please change to/the correct memory card.
+8c232c2d	A system file will be/overwritten or created./Please select a memory card.
+8c232cc0	Returning to the title screen.
+8c232cf9	The clear data was not saved./The clear data is lost.
+8c232d8c	This system file is in use,/so it cannot be selected/as the file to copy to.
+8c232e45	A new system file/will be loaded./Please select a memory card.
+8c232ed4	If you connect to the network,/your record in "An Elegant Day"/will be lost.
+8c232f39	The system file you selected/is not on this memory card./The clear data/could not be saved.
+8c23300c	The save file/could not be saved.
+8c23305b	The save file/could not be loaded.
+8c2330ac	The suspended battle file/could not be saved.
+8c2330fd	The suspended battle file/could not be loaded.
+8c233150	The data could not be/loaded from the disc.
+8c233185	There is no memory card./Please insert a memory card/into the controller./Saving a system file/needs 4 blocks.
+8c233208	There is no system file./Create a system file?
+8c233299	Copy the system file/to this memory card?
+8c2332f4	There is another system file/on the memory card to copy to./Overwrite it?
+8c233373	Delete this system file?
+8c2333c6	Merge this data into the/Sakura Wars 3 system file/you selected?
+8c233417	Play the game/with this system file?
+8c233448	Play the game without/a system file?/(Some features/will not be available.)
+8c2334b1	Continue the game/from this save file?
+8c2334e6	Save to this save file?
+8c233515	Overwrite this save file?
+8c23354c	Delete this save file?
+8c23357b	Save the VM program file/to this memory card?
+8c2335e0	There is already another/VM program file./If you overwrite it, the old game/will be erased. Is that all right?
+8c23364d	Select a system file/and save the clear data?
+8c2336b0	There is no memory card./Stop selecting a system file/and start without one?
+8c23373d	There is already another system file/on this memory card./Overwrite it?
+8c2337e4	Return to the title screen?
+8c23382f	The game data has not been saved./Go on with the game anyway?
+8c2338a2	Delete this/VM program file?
+8c2338d3	Play this drama file?
+8c2338f8	Save the system file?
+8c23391b	Create or overwrite/a system file on/another memory card?
+8c233962	Resume the game from this/suspended battle file?/(The file will be erased/when you resume.)
+8c2339c9	Your record in "An Elegant Day"/will be saved to the system file./Is that all right?
+8c233a18	To get ready to connect/to the network, your record/will be saved to the system file./Is that all right?
+8c233a95	Create a new system file/and save the clear data?
+8c233b00	Suspend the battle/and save your progress?/(You will return to/the title screen.)
+8c233b69	There is already another system file/on this memory card./Overwrite it and go on/with the game?
+8c233bca	Overwrite this/suspended battle file?/(You will return to/the title screen.)
+8c233c37	Save the clear data?
+8c233c5c	@t4,6Yes
+8c233c6e	@t9,6No
+8c233c7a	Yes
+8c233c87	@t5,0No
+8c233c93	 free blocks on a memory card/are needed/to save a save file.
+8c233ce8	 free blocks/are needed.

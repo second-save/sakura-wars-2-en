@@ -1,5 +1,5 @@
 """Program changes of Sakura 3 (1ST_READ.BIN at 8c010000): letters placed by their width, wider text grids."""
-import os, struct, sys
+import os, re, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sw2_exe import sh4
 BASE = 0x8c010000
@@ -144,6 +144,34 @@ def text(d, widths):
     src = PUT + 'nop\n' * (words(PUT) % 2)      # literals on a multiple of 4
     put(d, 0x8c0f2f44, sh4(src + LIT % table), 0x8c0f300c, bytes.fromhex('e62fd62f224f436d536e'))
     put(d, 0x8c0f2556, sh4(GRID, {'none': 0x8c0f2592 - 0x8c0f2556}), 0x8c0f2574, bytes.fromhex('15451b8b154d198b20e0'))
+
+
+def messages(d, path, sjis):
+    """Menu, place and memory card texts of exe.tsv, packed into the room of the Japanese ones; every pointer to a text follows it"""
+    old, T = bytes(d), {}
+    for l in open(path, encoding='utf-8'):
+        if l[0] == '#': continue
+        a, t = l.rstrip('\n').split('\t'); a = int(a, 16)
+        m = re.match(rb'(@fs22,22@fm24,0)?', old[a - BASE:]); c = re.match(r'(@t\d+,\d+)?', t)
+        T[a] = m[0] + c[0].encode() + b'//'.join(map(sjis, t[c.end():].split('/'))) + b'\0'
+    free, P = [], {}
+    for a in sorted(T):
+        e = old.index(b'\0', a - BASE) + 1 + BASE
+        if free and free[-1][1] == a: free[-1][1] = e
+        else: free.append([a, e])
+        d[a - BASE:e - BASE] = bytes(e - a)
+    for o in range(0, len(old) - 3, 4):
+        v = struct.unpack_from('<I', old, o)[0]
+        if v in T: P.setdefault(v, []).append(o)
+    assert set(P) == set(T), 'no pointer: ' + ' '.join('%x' % a for a in set(T) - set(P))
+    need = sum(map(len, set(T.values()))); room = sum(e - a for a, e in free); assert need <= room, 'texts of the program: %d bytes, room for %d' % (need, room)
+    for t in sorted(set(T.values()), key=lambda t: (-len(t), t)):       # equal texts are stored once
+        f = next(f for f in free if f[1] - f[0] >= len(t)); d[f[0] - BASE:f[0] - BASE + len(t)] = t
+        for a in T:
+            if T[a] == t:
+                for o in P[a]: struct.pack_into('<I', d, o, f[0])
+        f[0] += len(t)
+    return room - need
 
 
 def words(src): return len([l for l in (x.split(';')[0].strip() for x in src.splitlines()) if l and not l.endswith(':')])

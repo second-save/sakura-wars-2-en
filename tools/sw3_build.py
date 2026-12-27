@@ -25,7 +25,7 @@ def script(raw, name, E, marker):
 
 def build(key, marker):
     E = {} if marker else english(); D = disc.Disc(key, '%s/build/sw3/%s' % (ROOT, key))
-    b = bytearray(D.read('1ST_READ.BIN')); sw3_exe.text(b, sw3_font.widths()); D.replace('1ST_READ.BIN', bytes(b))
+    b = bytearray(D.read('1ST_READ.BIN')); sw3_exe.text(b, sw3_font.widths()); print(key, 'bytes left for program texts', sw3_exe.messages(b, ROOT + '/text/sw3/exe.tsv', sw3_font.sjis)); D.replace('1ST_READ.BIN', bytes(b))
     for f, n in sw3_font.SIZES.items(): D.replace(f, sw3_font.paint(D.read(f), n))
     for f in list(D.g.files):
         if f[-4:] in ('.SBX', '.SBN'):
