@@ -87,7 +87,7 @@
 158	Episode 4\nGo Wild!\nGreat Balls of Geisha
 159	Episode 5\nHappy, Bashful\nSummer Vacation
 160	Episode 6\nLeni,\nTake Up Your Gun
-161	Episode 7\nTanabata\nOut of Season
+161	Episode 7\nStar Festival\nOut of Season
 162	Episode 8\nThe Longest Day\nin the Capital!?
 163	Episode 9\nMerry Christmas\nat the Theater
 164	Episode 10\nLike Snow Falling\non the Streets
@@ -298,3 +298,87 @@
 12	↓ Rose Division's Room
 13	↓ Hangar
 14	↓ Command Room
+@ PBOOK_FL71.CMP 0x1880 80x32,80x32,80x32 center
+0	Copy
+1	Delete
+2	Start
+@ PBOOK_FL71.CMP 0x4000 416x32,416x32,416x32,416x32,416x32
+0	Select System File
+1	Load System File
+2	New System File
+3	Copy System File: Destination
+4	Delete System File
+@ PBOOK_FLB0.CMP 0x2000 96x32,96x32 tab
+0	L  Prev Page
+1	Next Page  R
+@ PBOOK_FL4.CMP 0x3800 256x32,+20,224x32,224x32,224x32,+60,256x32,64x32,32x32,+20,96x32
+0	Overwrite this file?
+1	Save here?
+2	Copy this file?
+3	Delete this file?
+4	Load this file?
+5	Yes
+7	No
+@ PBOOK_FL4.CMP 0xbb40 128x32,144x32,+20,96x32 center
+0	Items
+1	Options
+2	Back
+@ PBOOK_FL4.CMP 0x11300 64x48,64x48 arrow
+0	Prev
+1	Next
+@ CMD_WIN.CMP 0x7a00 128x32,160x32
+0	Settings
+1	Fine Tuning
+@ T_MARK.CMP SK2_ADV.BIN 0x498c0
+113	Save
+114	Load
+115	Battle Record
+116	Unit Status
+117	Back to Game
+@ PBOOK_BT2.CMP 0x0 48x176,32x192,16x32,32x32,32x32,32x32,32x32,32x32,32x128,32x112,16x32,32x112,32x64,32x64,32x64,32x192,32x64,32x64,32x128,32x96,32x192,32x160,48x160 rot
+0	Settings
+1	Cursor Speed
+3	Slow
+7	Fast
+8	Sound
+9	Stereo
+11	Mono
+12	Voices
+13	On
+14	Off
+15	Battle Walk Speed
+16	Normal
+17	Fast
+18	Buttons
+19	Change>
+20	Back to Battle
+21	Settings
+22	Buttons
+@ PBOOK_BT2.CMP 0xb380 32x64,32x64,32x64,32x64,32x64,32x64,32x64,32x128,32x128,32x64,32x64,32x96,32x64,32x128,16x176,32x128,16x48,32x128,16x16,64x48,64x48,64x48,64x96,32x64,32x64,16x176,32x64 rot
+0	Move
+1	Defend
+2	End
+3	Charge
+4	Heal
+5	Sky View
+6	OK
+7	Attack
+8	Special
+9	Order
+10	Captain
+11	Protect
+12	Call
+13	Not Set
+15	Right-Handed
+17	Left-Handed
+22	ADV:\nBattle:
+23	OK
+24	Info
+26	Cancel
+@ PBOOK_BT2.CMP 0x14480 48x64,48x64 rot arrow
+0	Prev
+1	Next
+@ PBOOK_BT2.CMP 0x15080 32x224,32x96,16x160,32x224 rot
+0	Ogami's Traits Gauge
+1	Back
+3	Jump Pack

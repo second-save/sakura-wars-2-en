@@ -14,7 +14,8 @@ def head(d):
         return d[0] - 0x80, struct.unpack_from('>I', d)[0] & 0xffffff, 4
 
 
-def unpack(d):
+def unpack(d, used=False):
+    """used: also the packed length"""
     k, n, i = head(d); B = 12 - k; o = bytearray(4096); end = 4096 + n
     while len(o) < end:
         f = d[i]; i += 1
@@ -27,7 +28,7 @@ def unpack(d):
                 v = d[i] << 8 | d[i + 1]; i += 2; s = len(o) - (v & (1 << B) - 1)
                 for k in range((v >> B) + 3):
                     o.append(o[s + k])
-    return bytes(o[4096:end])
+    return (bytes(o[4096:end]), i) if used else bytes(o[4096:end])
 
 
 def pack(d, like):

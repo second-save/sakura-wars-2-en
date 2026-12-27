@@ -1,7 +1,7 @@
 """Build the English Sakura 2 discs: sw2_build.py [--draft] [DISC..] (s2d1 s2d2 s2d3) -> build/sw2/DISC/disc.gdi.   --draft: lines without English show their number"""
 import glob, multiprocessing, os, re, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import batches, s8c, sw2_db, sw2_exe, sw2_gfx, sw2_text as T
+import batches, s8c, sw2_db, sw2_exe, sw2_gfx, sw2_screens, sw2_text as T
 from disc import Disc
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DRAFT = '--draft' in sys.argv
@@ -115,30 +115,37 @@ def job(a):
         return script(raw)
     if kind == 'mes':
         return mes(raw)
+    if kind == 'screen':
+        return sw2_screens.patch(name, raw)
     if kind == 'pic':
         d, n = sw2_gfx.patch(s8c.unpack(raw)); return s8c.pack(d, raw) if n else raw
     return font(raw, DATA[1])
 
 
 def build(key, pool):
-    D = Disc(key, '%s/build/sw2/%s' % (ROOT, key)); jobs = []
+    D = Disc(key, '%s/build/sw2/%s' % (ROOT, key)); jobs, table = [], {}
     for f in D.g.files:
         b = os.path.basename(f)
         if re.fullmatch(r'SK\d{4}\w*\.CMP', b) and b[:6] not in sw2_db.SKIP: jobs.append(('adv', f, D.read(f)))
         elif re.fullmatch(r'(SYS\d+|EV\d+)\.MES', b): jobs.append(('mes', f, D.read(f)))
         elif re.fullmatch(r'(PBOOK_|SINRAI|M_NAME|T_MARK|CMD_WIN)\w*\.CMP', b): jobs.append(('pic', f, D.read(f)))
+        elif re.match(r'LOAD(DK)?\d', b) or b.split('.')[0] in sw2_screens.names(): jobs.append(('screen', f, D.read(f)))
         elif b == 'FNT4B.CMP': jobs.append(('font', f, D.read(f)))
     for (k, f, d), o in zip(jobs, pool.imap(job, jobs, 1)):
+        if k == 'screen': o, t = o; table.update(t)
         if o != d:
             D.replace(f, o)
     win, digits = DATA[2:]
     D.replace('1_SK2.BIN', sw2_exe.boot(D.read('1_SK2.BIN')))
-    D.replace('SAKURA1/SK2_ADV.BIN', sw2_exe.windows(sw2_exe.adv(D.read('SAKURA1/SK2_ADV.BIN')), win, digits))
+    adv, card = sw2_exe.windows(sw2_exe.adv(D.read('SAKURA1/SK2_ADV.BIN')), win, digits), D.read('SAKURA3/0000DAIF.BIN')
+    for old, new in table.items():      # where the archives' members are now
+        assert adv.count(old) + card.count(old) == 1, old.hex(); adv, card = adv.replace(old, new), card.replace(old, new)
+    D.replace('SAKURA1/SK2_ADV.BIN', adv); D.replace('SAKURA3/0000DAIF.BIN', card)
     D.replace('SAKURA2/SLGNTSV.BIN', sw2_exe.windows(D.read('SAKURA2/SLGNTSV.BIN'), win, digits))
     for f in D.g.files:
         if re.search(r'/(M(?!90)\d\dDC|SLGGOVER)\.BIN$', f):
             D.replace(f, sw2_exe.battle(D.read(f)))
-    print(key, len(jobs), 'text files, moved:', len(D.moved))
+    print(key, len(jobs), 'text and picture files, moved:', len(D.moved))
 
 
 if __name__ == '__main__':
