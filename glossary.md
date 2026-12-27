@@ -467,3 +467,7 @@ French names keep their accents (the game font has é è ê ë à â ç ô î ï
 | 神崎風塵流 奥義・不死鳥の舞 | Kanzaki Wind-and-Dust Style, Secret Art: Dance of the Undying Bird | |
 | 成り金 / 天使の口止め / 愛の花の日 | upstart / the Angel's Hush / "Flowers of Love Day" | |
 | ブローニュの森 / 天使の分け前 | Bois de Boulogne / the angels' share | |
+| 紅豚号 / てんてこ舞い | the Crimson Pig / the Hustle-and-Bustle | Kohran's vehicle / Orihime's fake dance |
+| ノートルダム要塞寺院 | the Notre-Dame fortress | |
+| 花ムコ検定試験 / 超宴会くん | Bridegroom Examination / Super Party Pal | |
+| ポーンⅡ / 近距離モード | Pawn II / "Close Range" (camera mode) | |
