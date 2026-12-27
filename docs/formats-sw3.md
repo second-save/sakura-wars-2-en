@@ -1,4 +1,4 @@
-# Sakura 3 formats (see also status.md until this file is complete)
+# Sakura 3 formats (scripts: see status.md)
 Ghidra: `GP=work/ghidra4 tools/dec.sh sw3 OUT.c ADDR|in:ADDR|ref:ADDR`, `1ST_READ.BIN` at 8c010000 (addresses without 0x).
 ## Text drawing (1ST_READ.BIN)
 - `8c0f287c(obj, text)` parses every message: Shift-JIS pairs -> `8c0f2f44(obj, code)`, `//` or 0x0a -> new line `8c0f2e10`, `@c` colour, `@fs` size, `@fm` advance, `@fi` offset, `@lm/@li` line, `@s`, `@t` position, `@x` clear; other single bytes are skipped (free for ASCII).
@@ -11,3 +11,15 @@ Ghidra: `GP=work/ghidra4 tools/dec.sh sw3 OUT.c ADDR|in:ADDR|ref:ADDR`, `1ST_REA
 - Card sheet 128x128, all pieces edge to edge (no overlap), sheet rectangle -> screen: name (0,0 96x24) -> 180,80; machine (0,24 112x24) -> 172,108; special attack 208 wide from 100,328 = (112,24 16x24) + (0,48 64x24) + (0,72 64x24) + (0,96 64x24); face (64,48 64x80).
 - Ogami with several moves: texture 0 name (0,80 96x24), machine (0,104 112x24); texture 1 (0,0 104x24) -> 100,328 shared by all moves + (0,24n 104x24) -> 204,328 for move n.
 - UNITS/*.BC, chunk `BTLA`: number of parts, their offsets from +8; the first BPV1 = full name in the cut-in, 3 rows of 128x32 that continue each other (384x32), text from x = 16. No sprite table in the file (the program places it).
+## Voiced lines (ADVDATA/LIPSYNCn.LIP, `tools/sw3_lip.py`)
+A message with a voice (`1200` in the script, voice number before it) shows the text of this file, not the script's. ~870 lines exist only here (battle shouts, casino, hub, scenes whose script string is empty): `text/sw3/lip.tsv`. The program sets aside 0x57800 bytes, so letters are written with one byte.
+## Lists of answers
+`8c117df0` centres them by the number of characters; `sw3_exe.WIDTH` replaces the count by the real width.
+## Modes
+Table at `8c22850c`, 64 bytes each: +0 parameter, +4 module (0x18 scenes, 0x19 battles), +8 preloads, +38 name ("Slg Main(G01)"). `tools/sw3_warp.py` copies a battle's entry over "Adv Main (game)".
+## SYSLIST.AFS (`tools/sw3_sys.py`)
+Modules 100 (options; the NUL at 0x2692 is used as an empty text), 101 (memory card help), 102 (file list) hold texts; 130-137 = heads of the memory card files.
+## Pictures (`tools/sw3_pic.py`, `sw3_gfx.py`, `sw3_art_*.py`)
+ADCG (tiles, may be shared between places), BPV1, PVRT; layouts that can be written: 1, 13, 9, 3, 16, 4 (code book + smaller copies), 18 (twiddled + smaller copies).
+## Movies (SFDDATA/*.SFD, `tools/sw3_movie.py`)
+Subtitles `text/sw3/movies.tsv`; Japanese lettering only in the previews H301-H311 (redrawn) and the poem of HAN_G2 (subtitle). The build keeps encoded films in `build/cache3`.

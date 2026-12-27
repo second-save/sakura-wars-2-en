@@ -20,6 +20,7 @@ SW3 text codes: `@fsW,H` letter size, `@fmX,Y` advance, `@tN,N` position; system
 SW3 script code (u16): `8xxx` = number or string index, a line ends with `0001`; `WHO a b c 0 1000` = face (who: 1 Ogami, 3 Glycine, 7 Grand Mere), `STRING 0 1200` = message (speaker = last 1000). Reader/writer `tools/sw3_db.py`.
 
 ## Sakura 3: script translated and reviewed (32,404 lines, staff roll and letters included), first run fine
-Done: script, fonts, dialogue engine, program texts of `1ST_READ.BIN` (`text/sw3/exe.tsv`; the parser also knows one-byte letters, `sw3_exe.ascii`).
-To do: texts of the overlays (`work/s3mod.tsv`: minigames `MINIGAME/MG*.BIN`, `ADVDATA/APPEND/APPEND.BIN` viewer, `EYECATCH.BIN`, `CINEMA.BIN`, `SLG/GKK/KKNUCKLE.BIN`; load address 8c6386c0, MGKT 8c6886c0, KKNUCKLE 8cb5b6c0),
-pictures (memory card screen, main menu poster, title cards, battle interface, minigames), movies, discs 2 and 3. `LIPSYNC*.LIP` (text + mouth timing per voice) and Dream Passport stay as they are.
+Done and built on all 3 discs (`tools/sw3_build.py`): script, voiced lines (`text/sw3/lip.tsv`), program and overlay texts, options and file lists, all pictures, movies (songs excepted). Formats: `docs/formats-sw3.md`.
+Test: `tools/sw3_warp.py s3d1 S0203|MGTEST|EBG_VIEWER|G05` (New Game starts that scene or battle), then `SAVE=save3 tools/fc.sh $PWD/build/warp3/disc.gdi`.
+Seen in game: title, memory card, main menu, options, minigame menu and "Pathfinder" start screen, opening scene, battle 1 opening with plates. To see: other minigames, battles, viewer, title cards, saving, disc 2 and 3, staff roll.
+Left as is: Dream Passport.
