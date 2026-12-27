@@ -42,10 +42,11 @@ def half(b):
 
 
 def squeeze(b):
-    """English: blanks in one byte (` is a blank for the parser, sw3_exe.ascii)"""
+    """English: blanks, commas and full stops in one byte (` is a blank for the parser, sw3_exe.ascii)"""
+    one = {b'\x81\x40': b'`', b'\x81\x43': b',', b'\x81\x44': b'.'}
     out, i = bytearray(), 0
     while i < len(b):
-        n = 2 if 0x81 <= b[i] <= 0x9f or b[i] >= 0xe0 else 1; c = b[i:i + n]; out += b'`' if c == b'\x81\x40' else c; i += n
+        n = 2 if 0x81 <= b[i] <= 0x9f or b[i] >= 0xe0 else 1; c = b[i:i + n]; out += one.get(c, c); i += n
     return bytes(out)
 
 
@@ -63,12 +64,15 @@ def patch(d, scripts, own={}, blank=False):
             if s < len(a) and a[s]: E.setdefault((v, norm(a[s])), b[s]); E.setdefault(v, b[s])
         for x, y in zip(a, b): E.setdefault(norm(x), y)
     size, = struct.unpack_from('<I', d, 4); T = load(d); d, tail = d[8:8 + size], d[8 + size:]
-    out, body, left = [], b'', []; base = 4 + 12 * len(T); ends = sorted([x for _, a, b in T for x in (a, b)] + [len(d)])
+    out, body, left, at = [], bytearray(), [], {}; base = 4 + 12 * len(T); ends = sorted([x for _, a, b in T for x in (a, b)] + [len(d)])
     for v, a, b in T:
         t = text(d, a); e = E.get((v, norm(t))) or E.get(norm(t)) or E.get(v) or own.get(v)
         if e is None: left.append((v, t)); e = t
         else: e = half(e)
         if blank: e = squeeze(e)
-        lip = d[b:next(x for x in ends if x > b)]; out.append((v, base + len(body), base + len(body) + len(e) + 1)); body += e + b'\0' + lip
+        lip = d[b:next(x for x in ends if x > b)]
+        for x in (e + b'\0', lip):
+            if x not in at: at[x] = base + len(body); body += x                # equal texts and equal movements are stored once
+        out.append((v, at[e + b'\0'], at[lip]))
     new = d[:4] + b''.join(struct.pack('<3I', *x) for x in out) + body; new += b'@' * (-len(new) % 4)
     new = b'ALPD' + struct.pack('<I', len(new)) + new + tail; assert len(new) <= ROOM, len(new); return new, left
