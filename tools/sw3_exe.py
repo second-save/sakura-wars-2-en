@@ -3,6 +3,7 @@ import os, re, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sw2_exe import sh4
 BASE = 0x8c010000
+TABLE, ROOM = 0x8c22d574, 96            # table of the widths; room for the routine WIDTH
 FIRST, COUNT = 0x8140, 0x313            # codes with a width: 8140 (space, signs) .. 829a (letters) .. 8452 (accents, see sw3_font); 0 = keep the advance of the text
 CELL = 26                               # widths are for letters of this size; other sizes are scaled
 
@@ -173,6 +174,58 @@ codes:
 """
 
 
+# r4 = text -> r0 = its width in dots, for the lists of answers (8c117df0), which centred by number of characters
+WIDTH = """
+mov #0,r0
+mov.l first,r5
+mov.l count,r6
+mov.l table,r7
+loop:
+.word 0x6144            ; mov.b @r4+,r1
+extu.b r1,r1
+tst r1,r1
+bt end
+mov #64,r2
+shll r2
+cmp/hs r2,r1             ; one-byte signs have no width
+bf loop
+.word 0x6244            ; mov.b @r4+,r2
+extu.b r2,r2
+.word 0x4118            ; shll8 r1
+.word 0x212b            ; or r2,r1
+sub r5,r1
+cmp/hs r6,r1
+bt wide
+add r7,r1
+.word 0x6110            ; mov.b @r1,r1
+extu.b r1,r1
+tst r1,r1
+bf sum
+wide:
+mov #28,r1
+sum:
+add r1,r0
+bra loop
+nop
+end:
+rts
+nop
+first:
+.long %d
+count:
+.long %d
+table:
+.long %d
+"""
+
+
+def answers(d, at):
+    """lists of answers centred by their real width; at = free room for the routine"""
+    code = sh4(WIDTH % (FIRST, COUNT, TABLE)); assert len(code) <= ROOM; d[at - BASE:at - BASE + len(code)] = code
+    put(d, 0x8c117ef0, struct.pack('<I', at), 0x8c117ef4, struct.pack('<I', 0x8c0d56b0))
+    for a, old in (0x8c117e40, 0x4001), (0x8c117e4e, 0x00c7), (0x8c117e50, 0x001a): put(d, a, struct.pack('<H', 9), a + 2, struct.pack('<H', old))
+
+
 def put(d, a, new, end, old):
     o = a - BASE; assert len(new) <= end - a, 'too long: %d of %d' % (len(new), end - a); assert d[o:o + len(old)] == old, hex(a); d[o:o + len(new)] = new
 
@@ -180,7 +233,7 @@ def put(d, a, new, end, old):
 def text(d, widths):
     """d = bytearray of the program; widths = {code: advance at size 26}. The table replaces the texts of the developers' battle map selector"""
     o = d.index('No.01 : シャンゼリゼ(昼)'.encode('cp932')); end = d.index(b'Map Selector', o); assert end - o >= COUNT
-    table = BASE + o; d[o:end] = bytes(int(widths.get(FIRST + i, 0)) for i in range(COUNT)).ljust(end - o, b'\0')
+    table = BASE + o; assert table == TABLE; d[o:end] = bytes(int(widths.get(FIRST + i, 0)) for i in range(COUNT)).ljust(end - o, b'\0')
     src = PUT + 'nop\n' * (words(PUT) % 2)      # literals on a multiple of 4
     put(d, 0x8c0f2f44, sh4(src + LIT % table), 0x8c0f300c, bytes.fromhex('e62fd62f224f436d536e'))
     put(d, 0x8c0f2556, sh4(GRID, {'none': 0x8c0f2592 - 0x8c0f2556}), 0x8c0f2574, bytes.fromhex('15451b8b154d198b20e0'))
@@ -234,9 +287,9 @@ def messages(d, path, sjis, code):
         v = struct.unpack_from('<I', old, o)[0]
         if v in T: T[v][1].append(o)
     assert all(P for _, P in T.values()), 'no pointer: ' + ' '.join('%x' % a for a in T if not T[a][1])
-    free = pack(d, BASE, T, 191)
-    f = next(f for f in free if f[1] - f[0] >= 191); ascii(d, f[0] + f[0] % 2, code)
-    return sum(e - a for a, e in free) - 191
+    need = 191 + ROOM + 3; free = pack(d, BASE, T, need); f = next(f for f in free if f[1] - f[0] >= need); at = f[0] + 3 & ~3
+    answers(d, at); ascii(d, at + ROOM, code)
+    return sum(e - a for a, e in free) - need
 
 
 def words(src): return len([l for l in (x.split(';')[0].strip() for x in src.splitlines()) if l and not l.endswith(':')])
