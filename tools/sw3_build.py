@@ -1,7 +1,7 @@
 """Sakura 3 English build: sw3_build.py s3d1 [s3d2 s3d3] [--marker] -> build/sw3/DISC/disc.gdi. --marker: every message shows its id instead of the text"""
-import glob, os, sys
+import concurrent.futures, glob, hashlib, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import batches, disc, sw3_db, sw3_exe, sw3_font, sw3_gfx, sw3_mod, sw3_sys, sw3_text
+import batches, disc, sw3_db, sw3_exe, sw3_font, sw3_gfx, sw3_lip, sw3_mod, sw3_movie, sw3_sys, sw3_text
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -20,6 +20,11 @@ def overlays():
     return {u['id']: E[u.get('same', u['id'])] for u in batches.units('sw3m') if u.get('same', u['id']) in E}
 
 
+def voiced():
+    """{voice: English} of the lines that have their text only in the LIP file"""
+    return {int(r[0]): b'//'.join(map(sw3_font.sjis, batches.lines('sw3', {'id': r[0], 'form': 'dlg'}, r[1]))) for r in batches.rows(ROOT + '/text/sw3/lip.tsv') if r[0].isdigit()}
+
+
 def script(raw, name, E, marker):
     d, S = sw3_db.load(raw); n = 0
     for k, _, _, jp in sw3_text.strings(raw):
@@ -29,6 +34,16 @@ def script(raw, name, E, marker):
     return sw3_db.save(raw, S) if n else raw
 
 
+def movie(name, d):
+    """English movie, encoded once per change of its subtitles or the tools -> its place in build/cache3"""
+    src = b''.join(open('%s/tools/%s.py' % (ROOT, t), 'rb').read() for t in ('sfd', 'sw3_movie')); os.makedirs(ROOT + '/build/cache3', exist_ok=True)
+    c = '%s/build/cache3/%s-%s.sfd' % (ROOT, name, hashlib.sha1(src + repr(sw3_movie.subs(name)).encode() + d).hexdigest())
+    if not os.path.exists(c):
+        for old in glob.glob('%s/build/cache3/%s-*.sfd' % (ROOT, name)): os.remove(old)
+        t = '%s.%d' % (c, os.getpid()); open(t + '.in', 'wb').write(d); sw3_movie.sfd.patch(t + '.in', t, sw3_movie.Edit(name, t + '.in')); os.remove(t + '.in'); os.replace(t, c)
+    return c
+
+
 def build(key, marker):
     E = {} if marker else english(); D = disc.Disc(key, '%s/build/sw3/%s' % (ROOT, key))
     b = bytearray(D.read('1ST_READ.BIN')); sw3_exe.text(b, sw3_font.widths()); print(key, 'bytes left for program texts', sw3_exe.messages(b, ROOT + '/text/sw3/exe.tsv', sw3_font.sjis, sw3_font.code)); D.replace('1ST_READ.BIN', bytes(b))
@@ -36,12 +51,20 @@ def build(key, marker):
     O = overlays()
     for f in sw3_mod.FILES:
         if f in D.g.files: b = bytearray(D.read(f)); sw3_mod.put(b, f, O); D.replace(f, bytes(b))
+    pairs = []
     for f in list(D.g.files):
         if f[-4:] in ('.SBX', '.SBN'):
             raw = D.read(f); new = script(raw, os.path.basename(f)[:-4], E, marker)
-            if new != raw: D.replace(f, new)
+            if new != raw: D.replace(f, new); pairs.append((raw, new))
+    if not marker:
+        f = next(f for f in D.g.files if f.endswith('.LIP')); new, left = sw3_lip.patch(D.read(f), pairs, voiced()); D.replace(f, new); assert not left, left[:9]
     D.replace('SYSLIST.AFS', sw3_sys.patch(D.read('SYSLIST.AFS')))
     if not marker: print(key, 'pictures', sw3_gfx.patch(D, key))
+    if not marker:
+        films = {f: os.path.basename(f)[:-4] for f in D.g.files if f.endswith('.SFD')}; films = {f: n for f, n in films.items() if n in sw3_movie.HEAD or sw3_movie.subs(n)}
+        with concurrent.futures.ProcessPoolExecutor(4) as X:
+            for f, c in [(f, X.submit(movie, n, D.read(f))) for f, n in films.items()]: D.replace(f, open(c.result(), 'rb').read())
+        print(key, 'movies', len(films))
     print(key, 'done, moved', len(D.moved), 'free sectors', D.gap_n)
 
 

@@ -2,7 +2,7 @@
 sw3_movie.py NAME SRC DST | sw3_movie.py NAME SRC --preview OUT.png SEC..   (film patching: sfd.py, lettering: sw3_art_titles.py)
 All previews have the same timing (frames): 97-149 heading over the church, 444-517 logo built up and standing (H301: to the end), 518-527 dissolve, 528-596 title card, 597-610 doors.
 The church without letters is frame 96, before the heading, seen from further away; the card's church is the same one, overexposed."""
-import os, sys
+import functools, os, sys
 import numpy as np
 from PIL import Image, ImageChops, ImageFilter, ImageFont
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -59,13 +59,13 @@ class Edit:
     def small(s, a): return a if (s.w, s.h) == (640, 480) else np.stack([f32(Image.fromarray(a[..., c].astype(np.float32)).resize((s.w, s.h), Image.LANCZOS)) for c in range(a.shape[-1])], -1)
 
     def preview(s, src):
-        fr = {n: f.astype(np.float32) for n, f in zip(range(591), sfd.frames(src)) if n in (96, 130, 436, 482, 517, 570)}
+        fr = {n: f.astype(np.float32) for n, f in zip(range(591), sfd.frames(src)) if n in (96, 130, 436, 456, 481, 482, 517, 570)}
         s.near, d = big(fr[96]), big(fr[130]); c = np.clip((Y[..., None] - 143) / 185, 0, 1); m = box(128, 146, 512, 326, 3)
         st = np.where((c > 0) & (c < 1), d[143:144] * (1 - c) + d[328:329] * c, d); s.church = st * (1 - m) + zoom(s.near, *FAR) * m; s.heading(d)
-        s.bg = fr[436]; L = f32(A.mapped(A.logo()[0], LOGO, A.FULL)); rib = box(153, 314, 482, 345, 0)
+        s.bg = fr[436]; L = f32(A.mapped(A.logo()[0], LOGO, A.FULL)); rib = box(153, 314, 482, 353, 0)
         s.rib = s.small(rib); s.text = s.small(L[..., 3:] * rib / 255); k = L[..., 3:] * (1 - rib); L = s.small(np.concatenate([L[..., :3] * k / 255, k], -1)); s.logo = L[..., :3], L[..., 3:] / 255
-        s.old = s.small(soft(f32(ImageChops.lighter(A.area(A.OLD, LOGO), A.area(A.WING + A.BLOB, LOGO)).filter(ImageFilter.MaxFilter(5))) / 255, .7)); s.wing = s.small(f32(A.area(A.WING, LOGO))[..., None] / 255); s.x = s.small(X[..., None])
-        s.halo = np.maximum(s.old, s.small(box(14, 150, 110, 300))); s.trail = s.small(box(20, 158, 480, 292, 0)); s.lit = big(s.logoed(482, fr[482])); s.last = s.logoed(517, fr[517]); s.jp = fr[570]
+        s.old = s.small(soft(f32(functools.reduce(ImageChops.lighter, [A.area(p, LOGO) for p in (A.OLD, A.WING, A.BLOB)]).filter(ImageFilter.MaxFilter(5))) / 255, .7)); s.wing = s.small(f32(A.area(A.WING, LOGO).filter(ImageFilter.MaxFilter(7)))[..., None] / 255); s.x, s.y = s.small(X[..., None]), s.small(Y[..., None])
+        s.halo = np.maximum(s.old, s.small(box(14, 150, 110, 300))); s.trail = s.small(box(225, 150, 396, 196, 1)), s.small(box(425, 232, 475, 300, 1)); s.foot = s.small(box(50, 296, 102, 328, 1)); s.band = s.small(box(110, 300, 500, 366, 1)); s.start, s.three, s.stand, s.jp = (fr[n] for n in (456, 481, 517, 570)); s.lit = big(s.logoed(482, fr[482])); s.last = s.logoed(517, fr[517])
         s.card = s.logoed(570, s.jp) if s.film else s.title(big(s.jp)); s.new = (np.abs(s.card - s.jp).max(-1, keepdims=True) > 0) * 1.
 
     def heading(s, d):
@@ -90,23 +90,26 @@ class Edit:
     def logoed(s, n, f):
         """frame with the English logo; its letters are uncovered from left to right while the original one is built up"""
         x = 40 + (n - 457) * 17; k = np.clip((x - s.x) / 14, 0, 1) if n < 488 else 1; hot = np.clip(1 - (x - s.x) / 90, 0, 1) if n < 488 else 0
-        P, a = s.logo; w = s.wing * np.clip((n - 463) / 4, 0, 1); b = s.bg * (1 - w) + np.float32((255, 251, 246)) * w; b = b * (1 - a * k) + (P + (255 * a - P) * hot) * k
-        if 461 < n < 478: g = f - s.bg; f = np.where((s.trail > .5) & (f.min(-1, keepdims=True) < 238) & (g.min(-1, keepdims=True) > -12) & (g.max(-1, keepdims=True) > 5), s.bg, f)       # afterimages of the Japanese letters
+        P, a = s.logo; w = s.wing * (s.y > {461: 290, 462: 268, 463: 205, 464: 168}.get(n, 999 if n < 461 else 0)); b = s.bg * (1 - w) + np.float32((255, 251, 246)) * w; b = b * (1 - a * k) + (P + (255 * a - P) * hot) * k
+        if 470 < n < 480:       # afterimages of the Japanese letters above the English ones and where the 3 comes up
+            u, v = s.trail; f = f * (1 - u) + s.stand * u; f = f * (1 - v) + (s.bg + (s.three - s.bg) * max(0, (n - 476) / 5)) * v
+        if 456 < n < 483: u = s.foot; f = f * (1 - u) + s.start * u              # foot of the first Japanese letter, at the scroll
+        if s.film and 504 < n < 536: u = s.band; f = f * (1 - u) + s.jp * u      # light that runs along with the Japanese subtitle
         m = s.halo if n < 488 else s.old; f = f * (1 - m) + b * m
         if n < 488: return f
-        c0 = round(151 * s.w / 640); row = f[:, c0 - 1:c0]; x = 150 + (n - 510) * 16 if s.film else 999
+        c0 = round(151 * s.w / 640); row = (s.jp if s.film else f)[:, c0 - 1:c0]; x = 150 + (n - 510) * 16 if s.film else 999
         t = s.text * np.clip((x - s.x) / 14, 0, 1); return f * (1 - s.rib) + (row + (255 - row) * t) * s.rib
 
     def title(s, J):
         """card: the church overexposed as in the film (fitted to what is visible of it) and the lettering of the still card"""
-        hole = ((X >= 226) & (X < 414) & (Y >= 128) & (Y < 194)) | ((X >= 20) & (X < 620) & (Y >= 199) & (Y < 286)) | ((X >= 40) & (X < 600) & (Y >= 286) & (Y < 346)); st = s.church; P = np.empty_like(st)
+        hole = ((X >= 226) & (X < 414) & (Y >= 128) & (Y < 194)) | ((X >= 14) & (X < 626) & (Y >= 194) & (Y < 286)) | ((X >= 40) & (X < 600) & (Y >= 286) & (Y < 346)); st = s.church; P = np.empty_like(st)
         V = np.concatenate([st] + [M.blur(st, r) for r in (2, 5, 12, 30)] + [st[..., :1] * 0 + 1], -1)
         for c in range(3):
             p = J[..., c] * 0
             for _ in range(6): ok = ~hole & ~((J[..., c] >= 250) & (p >= 250) | (J[..., c] >= 250) & (p == 0)); p = V @ np.linalg.lstsq(V[ok][::3], J[..., c][ok][::3], rcond=None)[0]
             P[..., c] = p
         w = box(285, 84, 355, 304, 1); P = (P * (1 - w) + (M.blur(st, 2) * 1.5 + 40) * w).clip(0, 255); P += M.fill(np.where(hole[..., None], 0, J - P) + 128, hole) - 128
-        c = A.CARDS[int(s.name[2:]) - 1] if s.name != 'H302' else A.CARDS[1][:3] + ((214, 34, 62), (240, 90, 110), A.WH, A.WH); m = np.maximum(box(228, 131, 412, 192), box(24, 201, 616, 285, 1)); L = A.lettering(c)
+        c = A.CARDS[int(s.name[2:]) - 1] if s.name != 'H302' else A.CARDS[1][:3] + ((214, 34, 62), (240, 90, 110), A.WH, A.WH); m = np.maximum(box(228, 131, 412, 192), box(18, 195, 622, 285, 1)); L = A.lettering(c)
         a = s.small(np.maximum(m, soft(f32(L)[..., 3] > 0, 1))); return s.jp * (1 - a) + s.small(over(J * (1 - m) + P.clip(0, 255) * m, L)) * a
 
     def doors(s, n, f):
