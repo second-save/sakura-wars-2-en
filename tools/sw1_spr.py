@@ -95,7 +95,7 @@ class Spr:
         s.ent = [list(struct.unpack_from('>8H', c, 16 + 16 * i)) for i in range(s.n)]
         s.body, s.new = c[16 + 16 * s.n:], {}
         raw = next(c for t, _, c in s.sec if t == 1)[16:]
-        if s.kind in (1, 16):
+        if s.kind not in (2, 3):
             s.pal = [(C5[c & 31], C5[c >> 5 & 31], C5[c >> 10 & 31], 255) for c in struct.unpack('>%dH' % (len(raw) // 2), raw)]
         else:
             s.pal = [(raw[k + 1], raw[k + 2], raw[k + 3], raw[k]) for k in range(0, len(raw) - 3, 4)]
@@ -120,7 +120,7 @@ class Spr:
             for y in range(h):
                 for x in range(w):
                     v = m[y // ts * mw + x // ts]
-                    out.append(-1 if v >= n else nib(q, to + v * ts * ts // 2, T[y % ts * ts + x % ts]) + 16 * q[po + v])
+                    out.append(-1 if v >= n else nib(q, to + v * ts * ts // 2, T[y % ts * ts + x % ts]))
             return out, 0
         if ty & 16:
             q = unlz(q, size(w, h, ty))
@@ -148,22 +148,30 @@ class Spr:
     def put(s, i, im):
         """Write a picture back; unchanged pixels keep their original value, the others take the nearest colour the image may use."""
         w, h, ty = s.ent[i][:3]
-        assert im.size == (w, h) and s.kind != 16
+        assert im.size == (w, h)
         new, old = list(im.convert('RGBA').get_flattened_data()), list(s.get(i).get_flattened_data())
         v, base = s._px(i); v += [0] * (w * h - len(v))
         ch = [k for k in range(w * h) if new[k] != old[k]]
-        if s.kind in (1, 16) and ty & 15 == 5:
+        if s.kind not in (2, 3) and ty & 15 == 5:
             clear = next((c for c in v if c >> 15), 0x83ff)
             for k in ch:
                 r, g, b, a = new[k]
                 v[k] = clear if a < 128 else (r * 31 + 127) // 255 << 10 | (g * 31 + 127) // 255 << 5 | (b * 31 + 127) // 255
             q = struct.pack('<%dH' % len(v), *v)
         else:
-            memo = {}
+            memo, cnt = {}, {}
+            for k, c in zip(v, old):      # a colour already in the picture keeps the index it has there
+                cnt.setdefault(c, {}); cnt[c][k] = cnt[c].get(k, 0) + 1
+            pref = {c: max(d, key=d.get) for c, d in cnt.items() if max(d, key=d.get) >= 0}
 
             def near(c, bank, n):
+                if c in pref:
+                    return pref[c]
+                if s.grey:
+                    return min(c[0] // (17 if max(v) < 16 else 1), n - 1)
                 if (c, bank) not in memo:
-                    memo[c, bank] = min(range(n), key=lambda j: sum((x - y) ** 2 for x, y in zip(c, s.pal[bank + j])))
+                    memo[c, bank] = min(range(n), key=lambda j: sum((x - y) ** 2 * (1 if q else 64 if c[3] < 128 or s.pal[bank + j][3] < 128 else 1)
+                                                                 for q, (x, y) in enumerate(zip(c[::-1], s.pal[bank + j][::-1])) if not (c[3] < 128 and q)))
                 return memo[c, bank]
             if s.kind == 3:
                 pg, x0, y0 = s.ent[i][4:7]; T = twiddle(256); o = 16 + 16 * struct.unpack_from('>H', s.body)[0] + pg * 0x8000
@@ -179,24 +187,23 @@ class Spr:
         s.new[i] = lz(q) if ty & 16 else bytearray(q)
 
     def _put_tiles(s, i, new, ch, near):
-        """Every map cell gets its own tile, so blank or shared cells can be drawn on."""
+        """Every map cell gets its own tile, so blank or shared cells can be drawn on. The byte per tile = has transparent pixels."""
         w, h = s.ent[i][:2]; q = s.data(i)
         mo, to, po, mw, mh, n, ts, x0, x1 = struct.unpack_from('>3I6H', q); T = twiddle(ts); tz = ts * ts // 2
         m = struct.unpack_from('<%dH' % (mw * mh), q, mo)
-        full = next((q[po + v] for v in m if v < n), 0)
-        tiles, banks, mm, touched = [], bytearray(), [], {(k // w // ts) * mw + k % w // ts for k in ch}
+        clear = next((j for j in range(16) if s.pal[j][3] == 0), 0)
+        tiles, mm, touched = [], [], {(k // w // ts) * mw + k % w // ts for k in ch}
         for c, v in enumerate(m):
             if v >= n and c not in touched:
                 mm.append(v); continue
-            blank = near((0, 0, 0, 0), full * 16, 16) if v >= n else 0
-            mm.append(len(tiles)); banks.append(q[po + v] if v < n else full)
-            tiles.append(bytearray(q[to + v * tz:to + v * tz + tz]) if v < n else bytearray([blank * 17]) * tz)
+            mm.append(len(tiles)); tiles.append(bytearray(q[to + v * tz:to + v * tz + tz]) if v < n else bytearray([clear * 17]) * tz)
         for k in ch:
-            y, x = divmod(k, w); c = mm[y // ts * mw + x // ts]
-            setnib(tiles[c], 0, T[y % ts * ts + x % ts], near(new[k], banks[c] * 16, 16))
+            y, x = divmod(k, w)
+            setnib(tiles[mm[y // ts * mw + x // ts]], 0, T[y % ts * ts + x % ts], near(new[k], 0, 16))
+        flags = bytes(any(b & 15 == clear or b >> 4 == clear for b in t) and s.pal[clear][3] == 0 for t in tiles)
         to = mo + (2 * len(mm) + 3 & ~3); po = to + tz * len(tiles)
         s.new[i] = bytearray(struct.pack('>3I6H', mo, to, po, mw, mh, len(tiles), ts, x0, x1)
-                             + struct.pack('<%dH' % len(mm), *mm)).ljust(to, b'\0') + b''.join(tiles) + banks
+                             + struct.pack('<%dH' % len(mm), *mm)).ljust(to, b'\0') + b''.join(tiles) + flags
 
     def save(s):
         if s.kind == 3 or not s.new:
