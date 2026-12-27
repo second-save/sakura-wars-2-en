@@ -23,3 +23,5 @@
 - Battle programs in memory: SK2_SLG 0x8cec0000, EV????? 0x8cf3e000, M??DC 0x8cf4e000 (`tools/ram.py` takes the memory out of a Flycast state, `tools/ghidra/DecompAt.java`).
 - **Flycast without a BIOS (reios) hangs at every unit's turn** (files never finish loading), on the Japanese disc too. `tools/fc.sh` uses `work/fc/bios/dc_boot.bin`.
 - `MGKNDATA.BIN` = packed font, then more members at fixed byte offsets (0x718, 0x5ea4, 0x8fa4) known to `0000KANN.BIN`: only the first block is rewritten, in place, the rest is kept (once lost: Kanna's minigame hung on a black screen).
+- Card game (`0000DAIF.BIN`, `tools/sw2_cards.py`): sprites in `CARD_DAT.ALL` (SEGA SPR), shown from `CARD_HI.ALL` at twice the size; two 20x14 tile maps there (motto, Showdown); 166 tutorial messages at its end (0x3f1000), English in `text/sw2/cards.txt`, drawn by the program with 16 units a letter -> patched to the letter widths (`sw2_exe.cards`).
+- `tools/sw2_left.py`: Shift-JIS Japanese left on the built discs, packed members included.

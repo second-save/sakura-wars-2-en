@@ -1,7 +1,7 @@
 """Build the English Sakura 2 discs: sw2_build.py [--draft] [DISC..] (s2d1 s2d2 s2d3) -> build/sw2/DISC/disc.gdi.   --draft: lines without English show their number"""
 import glob, hashlib, multiprocessing, os, re, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import batches, s8c, sw2_battle, sw2_db, sw2_exe, sw2_gfx, sw2_lcd, sw2_movie, sw2_pages, sw2_pal, sw2_screens, sw2_sizes, sw2_staff, sw2_text as T
+import batches, s8c, sw2_battle, sw2_cards, sw2_db, sw2_exe, sw2_gfx, sw2_lcd, sw2_movie, sw2_pages, sw2_pal, sw2_screens, sw2_sizes, sw2_staff, sw2_text as T
 from disc import Disc
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DRAFT = '--draft' in sys.argv
@@ -30,6 +30,7 @@ def english():
             miss.append(i)
         out[u['jp'], u['spk']] = lay(P, u['form'], E.get(i, '[%s]' % i))
     win = windows(P); digits = [P.units(c)[0] for c in '0123456789ABCD']
+    sw2_cards.tutorial(sw2_cards.raw('CARD_HI.ALL')[sw2_cards.TEXT:], P.units)       # its letter pairs belong in the font too
     assert DRAFT or not miss, '%d lines have no English: %s' % (len(miss), miss[:5])
     print(len(P.code), 'letter pairs,', len(miss), 'lines without English')
     return out, P, win, digits
@@ -148,6 +149,10 @@ def job(a):
         o, t = sw2_screens.archive(raw, sw2_battle.info(raw)); return o, t
     if kind == 'lcd': return sw2_lcd.patch(raw)
     if kind == 'staff': return sw2_screens.archive(*sw2_staff.roll(raw))
+    if kind == 'cards':
+        t = sw2_cards.TEXT; new = sw2_cards.tutorial(raw[t:], DATA[1].units); assert len(new) < 0x20000
+        o, T = sw2_screens.archive(raw[:t], {**sw2_cards.members(raw, sw2_cards.raw()), 0x17e000: sw2_screens.member('CARD_HI', 0x17e000, s8c.unpack(raw[0x17e000:]))})
+        a = len(o) + 2047 & ~2047; T[struct.pack('<2I', t >> 11, 0x2938)] = struct.pack('<2I', a >> 11, len(new) + 3 & ~3); return (o.ljust(a, b'\0') + new).ljust(a + len(new) + 2047 & ~2047, b'\0'), T
     if kind == 'game':
         N = {}
         for o in GAMES[os.path.basename(name)]:
@@ -171,17 +176,19 @@ def build(key, pool):
         elif b == 'LCD.ALL': jobs.append(('lcd', f, D.read(f)))
         elif b == 'EDSTF.ALL': jobs.append(('staff', f, D.read(f)))
         elif b in GAMES: jobs.append(('game', f, D.read(f)))
+        elif b == 'CARD_HI.ALL': jobs.append(('cards', f, D.read(f)))
         elif re.match(r'LOAD(DK)?\d', b) or b.split('.')[0] in sw2_screens.names(): jobs.append(('screen', f, D.read(f)))
         elif b == 'FNT4B.CMP': jobs.append(('font', f, D.read(f)))
     for (k, f, d), o in zip(jobs, pool.imap(job, jobs, 1)):
         if k == 'info': o, info = o
-        elif k in ('screen', 'game', 'staff'): o, t = o; table.update(t)
+        elif k in ('screen', 'game', 'staff', 'cards'): o, t = o; table.update(t)
         if o != d:
             D.replace(f, o)
             if k not in ('adv', 'mes', 'movie') and not f.endswith('.ALL') and len(o) != len(d): size[os.path.basename(f).split('.')[0]] = len(d), len(o)
     win, digits = DATA[2:]
     D.replace('1_SK2.BIN', sw2_exe.boot(D.read('1_SK2.BIN')))
     S = {f: D.read(f) for f in D.g.files if re.search(r'SAKURA3/0000\w+\.BIN$', f)}; S['SAKURA1/SK2_ADV.BIN'] = sw2_exe.windows(sw2_exe.adv(D.read('SAKURA1/SK2_ADV.BIN')), win, digits)
+    S['SAKURA3/0000DAIF.BIN'] = sw2_exe.cards(S['SAKURA3/0000DAIF.BIN'])
     for old, new in table.items():      # where the archives' members are now
         L = [f for f in S if old in S[f]]; assert len(L) == 1 and S[L[0]].count(old) == 1, (old.hex(), L); S[L[0]] = S[L[0]].replace(old, new)
     S['SAKURA2/SLGNTSV.BIN'] = sw2_exe.windows(D.read('SAKURA2/SLGNTSV.BIN'), win, digits)

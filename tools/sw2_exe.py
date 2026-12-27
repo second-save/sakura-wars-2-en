@@ -76,7 +76,7 @@ def sh4(src, labels=None):
         if l.endswith(':'): at[l[:-1]] = pc
         else: pc += 4 if l.startswith('.long') else 2
     pc = 0
-    two = {'mov': 0x6003, 'add': 0x300c, 'extu.w': 0x600d, 'extu.b': 0x600c, 'cmp/eq': 0x3000, 'cmp/hs': 0x3002, 'sub': 0x3008, 'tst': 0x2008}
+    two = {'mov': 0x6003, 'add': 0x300c, 'extu.w': 0x600d, 'extu.b': 0x600c, 'cmp/eq': 0x3000, 'cmp/hs': 0x3002, 'sub': 0x3008, 'tst': 0x2008, 'cmp/gt': 0x3007, 'swap.b': 0x6008}
     for l in lines:
         if l.endswith(':'): continue
         op, _, a = l.partition(' '); a = [x.strip() for x in a.split(',')] if a else []
@@ -92,6 +92,8 @@ def sh4(src, labels=None):
         elif op == 'shll2': w = 0x4008 | R(a[0]) << 8
         elif op == 'shll': w = 0x4000 | R(a[0]) << 8
         elif op == 'shlr': w = 0x4001 | R(a[0]) << 8
+        elif op == 'shlr8': w = 0x4019 | R(a[0]) << 8
+        elif op == 'shar': w = 0x4021 | R(a[0]) << 8
         elif op == 'sts.l': w = 0x4022 | R(a[1]) << 8
         elif op == 'lds.l': w = 0x4026 | R(a[0]) << 8
         elif op == 'mov' and a[0][0] == '#': w = 0xe000 | R(a[1]) << 8 | int(a[0][1:], 0) & 255
@@ -292,3 +294,102 @@ if __name__ == '__main__':
     for f in sorted(glob.glob('work/s2d?/SAKURA2/M[0-9][0-9]DC.BIN') + glob.glob('work/s2d?/SAKURA2/SLGGOVER.BIN')):
         try: battle(open(f, 'rb').read())
         except AssertionError as e: print(f, e)
+
+
+# card game tutorial (0000DAIF.BIN): draws message r4 at r5, r6 (320x240 units) and its box. The original steps 16 units a letter;
+# here r14 counts pixels and every letter has the width of the table in the font sheet
+CARD = """
+mov.l r14,@-r15
+mov.l r13,@-r15
+mov.l r12,@-r15
+mov.l r11,@-r15
+mov.l r10,@-r15
+mov.l r9,@-r15
+mov.l r8,@-r15
+sts.l pr,@-r15
+mov.l r6,@-r15
+mov r5,r11
+bsr text
+mov r6,r12
+mov r0,r10
+mov r11,r14
+shll r14
+mov r14,r13
+mov #0,r8
+mov #0x2f,r9
+next:
+mov.w @r10+,r0
+extu.w r0,r0
+mov r0,r1
+shlr8 r1
+cmp/eq r9,r1
+bt line
+mov #16,r2
+cmp/hs r2,r1
+bf end
+swap.b r0,r0
+mov.l first,r1
+sub r1,r0
+mov.l widths,r1
+mov.b.x r1,r7
+mov r14,r5
+add r7,r14
+shar r5
+mov r8,r4
+mov r12,r6
+bsr letter
+add #1,r8
+bra next
+nop
+line:
+cmp/gt r13,r14
+bf less
+mov r14,r13
+less:
+mov r11,r14
+shll r14
+bra next
+add #16,r12
+end:
+cmp/gt r13,r14
+bf last
+mov r14,r13
+last:
+shar r13
+mov r13,r6
+mov r12,r7
+add #15,r7
+mov.l @r15+,r5
+mov #63,r2
+mov.l r2,@-r15
+mov.l r3,@-r15
+bsr box
+mov r11,r4
+add #8,r15
+lds.l @r15+,pr
+mov.l @r15+,r8
+mov.l @r15+,r9
+mov.l @r15+,r10
+mov.l @r15+,r11
+mov.l @r15+,r12
+mov.l @r15+,r13
+rts
+mov.l @r15+,r14
+%s
+first:
+.long 0x8140
+widths:
+.long %d
+"""
+
+
+def cards(d):
+    d = bytearray(d); at, end = 0x16cbc, 0x16d62; assert d[at:at + 16] == bytes.fromhex('e62fd62fc62fb62fa62f962f862f224f') and d[end:end + 4] == bytes.fromhex('e62fd62f')
+    lab = {'text': 0x16ace - at, 'letter': 0x16ade - at, 'box': 0x16b80 - at}; grey = '.word 0x%04x' % (0x9300 | (0x16dce - at - (0x74 + 4)) // 2)
+    src = CARD.replace('mov.l r3,@-r15', grey + '\nmov.l r3,@-r15')
+    for pad in ('', 'nop'):
+        try: code = sh4(src % (pad, ADV_W), lab)
+        except AssertionError: continue
+        break
+    assert len(code) <= end - at, len(code); assert code[0x74:0x74 + 2] == struct.pack('<H', int(grey[6:], 0)); d[at:at + len(code)] = code
+    return bytes(d)
