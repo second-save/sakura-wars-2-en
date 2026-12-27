@@ -147,13 +147,13 @@ def add(name, i, op):
 add('WINDOW_A', 0, many(*[label(t, (x, 27, x + 40, 57), bg=(24, 24, 60, 255), fill=(247, 140, 66), font=C, maxs=20, pad=1) for t, x in (('TIME', 199), ('LIMIT', 304))]))
 
 
-def loading(im):
-    blank(im, (272, 24, 367, 425), (0, 0, 0, 255))
+def loading(im, y=24):
+    blank(im, (272, y, 367, y + 401), (0, 0, 0, 255))
     t = Image.new('RGBA', (400, 94), (0, 0, 0, 255)); text(t, (0, 0, 400, 94), 'Now Loading', WHITE, None, 0, K, maxs=84, hard=False)
-    im.paste(t.rotate(-90, expand=True), (273, 25))
+    im.paste(t.rotate(-90, expand=True), (273, y + 1))
 
 
-add('LOAD', 0, loading)
+add('LOAD', 0, loading); add('NOWLOADI', 0, lambda im: loading(im, 40))
 add('OP_WIN', 0, many(label('Program', (110, 12, 310, 56), fill=WHITE, font=S, maxs=36), label('Imperial Combat Revue', (90, 352, 320, 374),
     fill=(255, 225, 235), font=S, maxs=20)))
 add('ITEM', 0, many(label('Items', (12, 228, 94, 251), fill=PINK, align='l', maxs=22), label('Back', (344, 196, 378, 214), maxs=15, pad=0)))
@@ -254,16 +254,17 @@ for i, t in {0: 'Koubu', 7: 'Jinbu', 14: 'Wakiji', 17: 'Demon', 20: 'Kamui', 23:
 for i, j, t in ((5, 6, 'Move'), (7, None, 'Move'), (8, 9, 'ATK'), (10, 11, 'Attack'), (12, 13, 'Special'), (14, 15, 'Team'), (16, 17, 'DEF'), (18, 19, 'Charge'),
                 (20, 21, 'Defend'), (22, 23, 'Heal'), (24, None, 'Info'), (25, None, 'Status'), (26, None, 'Map'), (27, None, 'Advice'), (28, None, 'End'),
                 (29, None, 'Wait'), (30, 31, 'SP'), (32, None, 'Cover'), (46, None, 'Back')):
-    add('newcom', i, label(t, pad=0, font=C, maxs=20, hard=True, bg=(0, 0, 0, 0), **wht))
+    z = 15 if i in (5, 7, 8, 16, 24, 28) else 20        # the bar's five words sit side by side
+    add('newcom', i, label(t, pad=0, font=C, maxs=z, hard=True, bg=(0, 0, 0, 0), **wht))
     if j:
-        add('newcom', j, label(t, pad=0, font=C, maxs=20, hard=True, bg=(0, 0, 0, 0), **dim))
+        add('newcom', j, label(t, pad=0, font=C, maxs=z, hard=True, bg=(0, 0, 0, 0), **dim))
 for f, d in (('continue', {0: 'Return to Title', 1: 'Fight Again'}), ('start', {1: 'Retry', 2: 'Controls', 4: 'Suspend'}),
              ('yes_no', {1: 'Suspend battle?', 2: 'Fight again?', 3: 'Yes', 4: 'No', 6: 'Save the data?'})):
     for i, t in d.items():
         add('SLG:' + f, i, label(t, maxs=24, font=R, hard=True, **wht))
 IW = dict(bg=NAVY, fill=(215, 215, 215), font=C, maxs=22, hard=False)
 add('infowin', 4, lambda im: blank(im, (0, 0) + im.size, (0, 0, 0, 0)))      # counter after the turn number
-add('infowin', 1, many(label('Health', (34, 67, 108, 94), align='l', **IW), label('Spirit', (34, 99, 108, 126), align='l', **IW),
+add('infowin', 1, many(label('Durability', (34, 67, 108, 94), align='l', **IW), label('Spirit', (34, 99, 108, 126), align='l', **IW),
     *[label(t, (x, 146, x + 60, 171), **IW) for t, x in (('Attack', 92), ('Defense', 154), ('Move', 218))],
     *[label(t, (30, y, 92, y + 25), align='l', **IW) for t, y in (('Pilot', 181), ('Armor', 213), ('Trust', 245), ('Total', 277), ('Special', 325))]))
 
@@ -311,11 +312,12 @@ for i, t in enumerate(('Sakura Shinguji', 'Kanna Kirishima', 'Sumire Kanzaki', '
     add('MC_NAME', i, label(t, (20, 20, 204 if i in (4, 5) else 140, 364), bg=(230, 222, 214, 255), font=S, rot=-90, maxs=74, hard=False))
 RY = dict(fill=[(250, 20, 0), (255, 235, 40)], stroke=(40, 0, 0), sw=3, font=K, bg=(0, 0, 0, 0))
 add('MC_SHOUB', 0, label('Win! ', maxs=100, pad=12, **RY)); add('MC_SHOUB', 1, label('Lose ', maxs=100, pad=10, **RY))
+add('MC_MOJI1', 8, label('D', (4, 4, 27, 27), bg=(0, 98, 222, 255), fill=WHITE, font=B, maxs=24, pad=0, hard=False))       # dealer
 add('TSTTITLE', 0, label('Koi-Koi Wars', (120, 440, 520, 478), fill=(200, 20, 40), stroke=WHITE, sw=2, bg=None, font=S, maxs=36, hard=False))
 for i, t in enumerate(('Akihiko', 'Masamichi', 'Keisuke', 'Takeshi', 'Yuichi', 'Koichi', 'Toru', 'Chie', 'Kiyomi', 'Masako', 'Tomoko', 'Toshie', 'Masami', 'Ayumi', 'Mitsuko'), 1):
     add('NAME%02d' % i, 0, label(t, fill=WHITE, maxs=27, align='l', font=R))
-for f, L in (('CMDHANA', ('Select Card', 'Confirm', 'Cancel')), ('CMDMAIGO', ('Select Child', 'Confirm')), ('CMDRYORI', ('Select', 'Confirm')), ('CMDSETSU', ('Next Hand', 'End Guide')),
-             ('CMDSHOT', ('Move Sight', 'Fire!')), ('CMDSLOT', ('Spin Reels', 'Stop', 'Stop', 'Stop')), ('CMDSOUJI', ('Left / Right',)), ('CMDSWIM', ('Swim', 'Swim'))):
+for f, L in (('CMDHANA', ('Select Card', 'Confirm', 'Cancel')), ('CMDMAIGO', ('Select Child', 'Confirm', 'Confirm')), ('CMDRYORI', ('Select', 'Confirm', 'Confirm')), ('CMDSETSU', ('Next Hand', 'End Guide')),
+             ('CMDSHOT', ('Move Sight', 'Fire!', 'Fire!')), ('CMDSLOT', ('Spin Reels', 'Stop', 'Stop', 'Stop')), ('CMDSOUJI', ('Left / Right',)), ('CMDSWIM', ('Left / Right', 'Swim', 'Swim'))):
     for i, t in enumerate(L):
         add(f, i, card(t, maxs=24, align='l', pad=6))
 J = {'J_HANA0': "Right, Ogami, time for some hanafuda!\nBest of three rounds!\nSee \"Guide to the Hands\" for the hands.",
@@ -343,7 +345,7 @@ for i, t in {1: 'And then?', 2: 'Controls', 3: 'Practice', 4: 'Try Again', 5: 'P
     add('MM_FONTA', i, card(t, maxs=24, font=R, pad=0))
 add('MM_FONTA', 20, label('No', (6, 5, 58, 27), maxs=20, hard=False)); add('MM_FONTA', 21, label('Rankings', **BL))
 add('MM_PLAY', 0, label('Practice Mode...', fill=WHITE, stroke=(8, 8, 24), sw=1.2, maxs=25, align='l'))
-for f in ('MM_TIME', 'MM_TIME2'):
+for f in ('MM_TIME', 'MM_TIME2', 'MM_TIME3'):
     for i, t in ((13, 'm'), (14, 's'), (15, 'Left')):
         add(f, i, label(t, fill=(225, 255, 255), stroke=(8, 8, 24), sw=1, font=C, maxs=25, pad=0))
 def sign(t):

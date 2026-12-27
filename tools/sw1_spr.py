@@ -107,6 +107,10 @@ class Spr:
         e = s.ent[i]; o, z = e[4] << 16 | e[5], e[6] << 16 | e[7]
         return s.body[o:o + z]
 
+    def _tiled(s, i):
+        """Tile map + tiles of a kind 2 image; type bit 4 = the whole of it is compressed"""
+        return unlz(bytes(s.data(i)), 1 << 22) if s.ent[i][2] & 16 else s.data(i)
+
     def _page(s, k):
         """Offset of atlas page k: u16 page count, 14 bytes, then per page u16 side (64..256), .., u32 offset, u32 size"""
         n = struct.unpack_from('>H', s.body)[0]
@@ -118,7 +122,7 @@ class Spr:
         if s.kind == 3:
             pg, x0, y0 = s.ent[i][4:7]; T = twiddle(256); o = s._page(pg)
             return [nib(s.body, o, T[(y0 + y) * 256 + x0 + x]) for y in range(h) for x in range(w)], s.ent[i][3] * 16
-        q = s.data(i)
+        q = s.data(i) if s.kind != 2 else s._tiled(i)
         if s.kind == 2:
             mo, to, po, mw, mh, n, ts = struct.unpack_from('>3I4H', q); T = twiddle(ts)
             m = struct.unpack_from('<%dH' % (mw * mh), q, mo); out = []
@@ -193,7 +197,7 @@ class Spr:
 
     def _put_tiles(s, i, new, ch, near):
         """Every map cell gets its own tile, so blank or shared cells can be drawn on. The byte per tile = uses colour 0 (transparent whatever its alpha)."""
-        w, h = s.ent[i][:2]; q = s.data(i)
+        w, h = s.ent[i][:2]; q = s._tiled(i)
         mo, to, po, mw, mh, n, ts, x0, x1 = struct.unpack_from('>3I6H', q); T = twiddle(ts); tz = ts * ts // 2
         m = struct.unpack_from('<%dH' % (mw * mh), q, mo)
         clear = next((j for j in range(16) if s.pal[j][3] == 0), 0)
@@ -205,10 +209,14 @@ class Spr:
         for k in ch:
             y, x = divmod(k, w)
             setnib(tiles[mm[y // ts * mw + x // ts]], 0, T[y % ts * ts + x % ts], near(new[k], 0, 16))
+        uniq = {}                               # cells that look the same share a tile again
+        mm = [v if m[c] >= n and c not in touched else uniq.setdefault(bytes(tiles[v]), len(uniq)) for c, v in enumerate(mm)]; tiles = list(uniq)
         flags = bytes(any(b & 15 == 0 or b >> 4 == 0 for b in t) for t in tiles)
         to = mo + (2 * len(mm) + 3 & ~3); po = to + tz * len(tiles)
         s.new[i] = bytearray(struct.pack('>3I6H', mo, to, po, mw, mh, len(tiles), ts, x0, x1)
                              + struct.pack('<%dH' % len(mm), *mm)).ljust(to, b'\0') + b''.join(tiles) + flags
+        if s.ent[i][2] & 16:
+            s.new[i] = lz(s.new[i])
 
     def save(s):
         if s.kind == 3 or not s.new:

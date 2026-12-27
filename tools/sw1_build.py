@@ -5,6 +5,8 @@ import batches, pfs, sw1_db, sw1_exe, sw1_font, sw1_gfx, sw1_movie, sw1_text
 from disc import Disc
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = ROOT + '/work/cache'
+# read once, with the modules: editing a tool during a build must not store old pictures under the new key
+SRC = {t: open('%s/tools/%s.py' % (ROOT, t), 'rb').read() for t in ('sw1_gfx', 'sw1_spr', 'sfd', 'sw1_movie')}
 
 
 @functools.cache
@@ -43,8 +45,7 @@ def gfx(job):
     k = os.path.splitext(os.path.basename(name))[0].upper()
     if k not in sw1_gfx.T and 'SLG:' + k not in sw1_gfx.T:
         return None
-    src = open(ROOT + '/tools/sw1_gfx.py', 'rb').read() + open(ROOT + '/tools/sw1_spr.py', 'rb').read()
-    c = '%s/%s' % (CACHE, hashlib.sha1(src + name.encode() + b'\1' * slg + d).hexdigest())
+    c = '%s/%s' % (CACHE, hashlib.sha1(b'2' + SRC['sw1_gfx'] + SRC['sw1_spr'] + name.encode() + b'\1' * slg + d).hexdigest())
     if not os.path.exists(c):
         o = sw1_gfx.patch(name, d, slg)
         open(c + '.tmp%d' % os.getpid(), 'wb').write(o); os.replace(c + '.tmp%d' % os.getpid(), c)
@@ -58,8 +59,7 @@ def movie(job):
     lines = sw1_movie.subs(num)
     if not lines and num not in sw1_movie.TITLES:
         return None
-    src = b''.join(open(ROOT + '/tools/' + t, 'rb').read() for t in ('sfd.py', 'sw1_movie.py'))
-    c = '%s/%s.sfd' % (CACHE, hashlib.sha1(src + repr((num, lines)).encode() + d).hexdigest())
+    c = '%s/%s.sfd' % (CACHE, hashlib.sha1(SRC['sfd'] + SRC['sw1_movie'] + repr((num, lines)).encode() + d).hexdigest())
     if not os.path.exists(c):
         t = '%s.%d' % (c, os.getpid())
         open(t + '.in', 'wb').write(d); sw1_movie.sfd.patch(t + '.in', t, sw1_movie.Edit(num, t + '.in')); os.remove(t + '.in'); os.replace(t, c)
