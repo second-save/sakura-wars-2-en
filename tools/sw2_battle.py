@@ -30,18 +30,19 @@ METAL = np.array([(999, 999, 999), (24, 24, 57), (255, 255, 255), (206, 214, 206
 
 
 def letters(p, kind, x, y, w, h, t):
-    bg, ink, dark, big, font, al = K[kind]; p[y:y + h, x:x + w] = bg
+    bg, ink, dark, big, font, al = K[kind]; p[y:y + h, x:x + w] = bg; full = w; w = w * 7 // 5 if t == 'Mountain' else w       # drawn wide, then squeezed to the height of its neighbours
     if bg < 10:
         im = Image.new('RGBA', (w, h), tuple(int(c) for c in METAL[bg]) + (255,)); m = 3 if al == 'l' else 1 if w > 40 else 0
         size = lambda z: next(z for z in range(z, 5, -1) if G.lines(t, font, z, 1 if dark else 0, 1.12)[2] <= w - 2 * m)
         if t: G.text(im, (m, 1, w - m, h), t, tuple(int(c) for c in METAL[ink]), font=font, align=al, size=size(big), hard=False, **({'stroke': tuple(int(c) for c in METAL[dark]), 'sw': 1} if dark else {}))
-        p[y:y + h, x:x + w] = ((np.array(im)[:, :, None, :3].astype(int) - METAL) ** 2).sum(-1).argmin(-1); return
-    im = Image.fromarray((p[y:y + h, x:x + w] * 17).astype(np.uint8)).convert('RGBA'); m = 3 if al == 'l' else 1 if w > 40 else 0
+        im = im.resize((full, h), Image.LANCZOS); p[y:y + h, x:x + full] = ((np.array(im)[:, :, None, :3].astype(int) - METAL) ** 2).sum(-1).argmin(-1); return
+    im = Image.new('RGBA', (w, h), (bg * 17,) * 3 + (255,)); m = 3 if al == 'l' else 1 if w > 40 else 0
     if t: write(im, (m, 1, w - m, h), t, ink * 17, big, font, al, **({'stroke': (dark * 17,) * 3, 'sw': 1} if dark else {}))
-    a = np.array(im.convert('L')).astype(int) // 17
+    a = np.array(im.convert('L').resize((full, h), Image.LANCZOS)).astype(int) // 17
+    if bg == 10 and kind != 'dark': a = a.clip(10)
     if kind == 'dark': a = np.where(a < 6, 2, np.where(a < 10, 11, a))
     if bg == 10 and kind != 'dark': assert a.min() >= 10        # 10-13 is the navy to white ramp; 2-9 are other colours
-    p[y:y + h, x:x + w] = a
+    p[y:y + h, x:x + full] = a
 
 
 def ui(u):
