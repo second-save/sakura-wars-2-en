@@ -10,7 +10,7 @@ a stretch with none (v0.9) played in slow motion. The video PES timestamps insid
 import re, subprocess
 import numpy as np
 
-W, H, TICK = 480, 336, 3000   # 30 fps in 90 kHz units
+W, H, TICK, FPS = 480, 336, 3000, 30   # set per movie by info(); TICK = one frame in 90 kHz units
 
 
 def video_slots(d):
@@ -35,6 +35,16 @@ def video_slots(d):
             out.append((p + tl, i + 6 + ln - p - tl, p, tl))
         i += 6 + ln
     return out
+
+
+def info(d):
+    """(width, height, frames per second) from the first sequence header; also sets the module's values"""
+    global W, H, TICK, FPS
+    d, i = next(d[o:o + n] for o, n, _, _ in video_slots(d) if n > 8), 0      # the audio may contain header look-alikes
+    assert d[:4] == b'\0\0\1\xb3'
+    W, H = d[i + 4] << 4 | d[i + 5] >> 4, (d[i + 5] & 15) << 8 | d[i + 6]
+    FPS = {1: 24000 / 1001, 2: 24, 3: 25, 4: 30000 / 1001, 5: 30}[d[i + 7] & 15]; TICK = 90000 / FPS
+    return W, H, FPS
 
 
 def gops(es):
@@ -81,24 +91,28 @@ def matrices(hdr):
     return out
 
 
-def encode(raw, q, mats):
+# natural position of the k-th zigzag coefficient
+ZZ = sorted(range(64), key=lambda i: (i // 8 + i % 8, (i // 8 if (i // 8 + i % 8) % 2 else i % 8)))
+
+
+def encode(raw, q, mats, bf=2):
     extra = []
     for opt, m in zip(('-intra_matrix', '-inter_matrix'), mats):
         if m:
-            extra += [opt, ','.join(map(str, m))]
-    r = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '%dx%d' % (W, H), '-r', '30', '-i', '-',
-                        '-c:v', 'mpeg1video', '-q:v', str(q), '-g', '300', '-bf', '2', '-b_strategy', '0', '-sc_threshold', '1000000000'] + extra + ['-f', 'mpeg1video', '-'],
+            extra += [opt, ','.join(str(m[ZZ.index(i)]) for i in range(64))]      # streams store zigzag order, ffmpeg takes rows
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '%dx%d' % (W, H), '-r', '%.3f' % FPS, '-i', '-',
+                        '-c:v', 'mpeg1video', '-q:v', str(q), '-g', '300', '-bf', str(bf), '-b_strategy', '0', '-sc_threshold', '1000000000'] + extra + ['-f', 'mpeg1video', '-'],
                        input=raw, stdout=subprocess.PIPE, check=True).stdout
     return r[:-4] if r.endswith(b'\0\0\1\xb7') else r
 
 
-def fit(raw, budget, seq):
+def fit(raw, budget, seq, bf=2):
     # the stream has one sequence header: later GOPs keep whatever matrices the last header loaded, so ours must load the same
     mats = matrices(seq)
     lo, hi, best = 2, 31, None
     while lo <= hi:                                   # smallest quantiser that fits
         q = (lo + hi) // 2
-        e = encode(raw, q, mats)
+        e = encode(raw, q, mats, bf)
         if len(e) <= budget:
             best, hi = e, q - 1
         else:
@@ -122,7 +136,7 @@ def read_stamp(b):
 
 
 def patch(src, dst, edit):
-    d = bytearray(open(src, 'rb').read())
+    d = bytearray(open(src, 'rb').read()); info(d)
     slots = video_slots(d)
     es = bytearray(b''.join(d[o:o + n] for o, n, _, _ in slots))
     gl, pics = gops(bytes(es))
@@ -143,10 +157,13 @@ def patch(src, dst, edit):
         if tl > 1:
             disp = first_pic(a, a + n)
             tot += 1
-            ok += disp is not None and read_stamp(d[to:to + 5]) == pts0 + disp * TICK
+            if disp is None:                    # some streams stamp the packet after the one a picture starts in
+                disp = pics[max(0, bisect.bisect_left(ppos, a) - 1)][1]
+            ok += abs(read_stamp(d[to:to + 5]) - pts0 - disp * TICK) < 300
         a += n
     print('timestamp convention holds for %d/%d stamped packets' % (ok, tot))
     assert ok > tot * 0.98
+    bf = 2 if any(es[p + 5] >> 3 & 7 == 3 for p in ppos) else 0      # Sakura Taisen's movies have no B pictures at all
     # re-encode the dirty GOPs
     dirty, buf, gi, n = [], [], 0, 0
     src_frames = frames(src)
@@ -160,7 +177,7 @@ def patch(src, dst, edit):
             changed |= new is not None
             chunk.append(fr if new is None else new)
         if changed and len(chunk) == cnt:
-            es[ga:gb] = fit(b''.join(c.tobytes() for c in chunk), gb - ga, seq)
+            es[ga:gb] = fit(b''.join(c.tobytes() for c in chunk), gb - ga, seq, bf)
             dirty.append((ga, gb, first_disp, bisect.bisect_left(ppos, ga), cnt))
             if len(dirty) % 20 == 0:
                 print('  re-encoded %d GOPs (frame %d)' % (len(dirty), first_disp), flush=True)
@@ -170,7 +187,7 @@ def patch(src, dst, edit):
         hits = [ga + m.start() for m in re.finditer(rb'\x00\x00\x01\x00', bytes(es[ga:gb]))]
         refs = [es[q + 4] << 2 | es[q + 5] >> 6 for q in hits]
         kinds = [es[q + 5] >> 3 & 7 for q in hits]    # 1 I, 2 P, 3 B
-        assert sorted(refs) == list(range(cnt)) and kinds.count(1) == 1 and kinds.count(3) >= (cnt - 2) // 3, (first_disp, kinds)
+        assert sorted(refs) == list(range(cnt)) and kinds.count(1) == 1 and (not bf or kinds.count(3) >= (cnt - 2) // 3), (first_disp, kinds)
         for k, (q, r) in enumerate(zip(hits, refs)):
             newpics[q] = first_disp + r, coded + k
     npos = sorted(newpics)
@@ -181,7 +198,7 @@ def patch(src, dst, edit):
         if tl > 1 and k >= 0 and (dirty[k][1] > a):          # packet overlaps a re-encoded GOP
             j = bisect.bisect_left(npos, a)
             if j < len(npos) and npos[j] < a + n:
-                pts, dts = (pts0 + x * TICK for x in newpics[npos[j]])
+                pts, dts = (round(pts0 + x * TICK) for x in newpics[npos[j]])
                 d[to:to + tl] = stamp(pts, 2) if tl == 5 else stamp(pts, 3) + stamp(dts, 1)      # as the original does
             elif first_pic(a, a + n) is None or dirty[k][0] <= a:
                 # no picture starts here any more; stuffing must come before the STD buffer field

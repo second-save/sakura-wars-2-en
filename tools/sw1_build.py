@@ -1,7 +1,7 @@
 """Build the English Sakura 1 discs: sw1_build.py [DISC..] (s1d1 s1d2) -> build/sw1/DISC/disc.gdi"""
 import functools, glob, hashlib, multiprocessing, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import batches, pfs, sw1_db, sw1_exe, sw1_font, sw1_gfx, sw1_text
+import batches, pfs, sw1_db, sw1_exe, sw1_font, sw1_gfx, sw1_movie, sw1_text
 from disc import Disc
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = ROOT + '/work/cache'
@@ -52,6 +52,20 @@ def gfx(job):
     return o if o != d else None
 
 
+def movie(job):
+    """English movie, or None when it has nothing to translate; encoded once per change of its subtitles or the tools"""
+    name, d = job; num = int(name[-7:-4])
+    lines = sw1_movie.subs(num)
+    if not lines and num not in sw1_movie.TITLES:
+        return None
+    src = b''.join(open(ROOT + '/tools/' + t, 'rb').read() for t in ('sfd.py', 'sw1_movie.py'))
+    c = '%s/%s.sfd' % (CACHE, hashlib.sha1(src + repr((num, lines)).encode() + d).hexdigest())
+    if not os.path.exists(c):
+        t = '%s.%d' % (c, os.getpid())
+        open(t + '.in', 'wb').write(d); sw1_movie.sfd.patch(t + '.in', t, sw1_movie.Edit(num, t + '.in')); os.remove(t + '.in'); os.replace(t, c)
+    return open(c, 'rb').read()
+
+
 def build(key, pool):
     D = Disc(key, '%s/build/sw1/%s' % (ROOT, key))
     D.replace('1ST_READ.BIN', sw1_exe.patch(D.read('1ST_READ.BIN')))
@@ -81,6 +95,10 @@ def build(key, pool):
             new.setdefault(f, {})[n] = b
     for f, m in new.items():
         D.replace(f, pfs.rebuild(D.read(f), m))
+    mv = [f for f in D.g.files if '/MOVIE1' in f or '/MOVIE0' in f]
+    for f, o in zip(mv, pool.imap(movie, ((f, D.read(f)) for f in mv), 1)):
+        if o:
+            D.replace(f, o)
     print(key, 'moved:', D.moved, '| images:', len(done), '| not on this disc:', sorted({k.replace('SLG:', '') for k in sw1_gfx.T} - done))
     return D
 
