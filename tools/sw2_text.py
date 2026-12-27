@@ -48,7 +48,7 @@ class Pairs:
         a = np.frombuffer(font, np.uint8)[4:].reshape(-1, 512).copy()
         for p, (_, cell) in self.code.items():
             y, x = cell // 32 * 32, cell % 32 * 16
-            v = cell_image(p); a[y:y + 32, x:x + 16] = v[:, 0::2] | v[:, 1::2] << 4
+            v = cell_image(p); a[y:y + 32, x:x + 16] = v[:, 0::2] << 4 | v[:, 1::2]
         return font[:4] + a.tobytes()
 
 
