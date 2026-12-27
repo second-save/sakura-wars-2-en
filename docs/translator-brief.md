@@ -51,4 +51,5 @@ Check until it says OK: `work/venv/bin/python tools/batches.py check <game> <bat
 - Speakers are exact when given. `#36` = an unnamed minor character. Empty speaker: Ogami's answers, narration, or a line whose speaker you must tell from context.
 - Lines of one scene follow in script order, but branches (each heroine's version, right and wrong answers) follow each other without a mark.
 - Read `docs/synopsis-sw3.md` and in `glossary.md` the policy, the cast and all "Sakura Wars 3" sections; use the sections of 1 and 2 when the Imperial Capital's people or places come up.
-- Coquelicot and Iris are children: no suggestive wording about them; if a joke needs one, make it an innocent joke with the same place in the scene and report the id as `CHANGED: id`.
+- Coquelicot and Iris are children, and Erica (16 in the script), Glycine and Hanabi are teenagers: no sexualised wording about any of them (shower-room and changing gags, swimsuits, peeking, remarks on
+  bodies). Keep the story beat (he blunders in, gets scolded, is embarrassed) and make the wording innocent or slapstick; report the ids as `CHANGED: id`. Lobelia and Grand Mère are adults: tease as in the Japanese, never explicit.

@@ -416,3 +416,15 @@ French names keep their accents (the game font has é è ê ë à â ç ô î ï
 | 欧州都市防衛計画 | the European Cities Defense Plan | |
 | ウッサッサ | "Har-har-hare!" | Ciseaux's laugh |
 | 格納庫 / 倉庫 / 市場 | Hangar / Storeroom / the market | |
+| 光は東方より……//巴里の街にサクラサク | "Light comes from the East...\|Cherry trees bloom in Paris." | letter, quoted in episodes 1, 7, 8: always this wording |
+| 免許皆伝 / 免許 | "fully licensed master" / "license" | Erica's joke: a license for topknots, for sleeping on tatami |
+| エリカ、大感激∈ | "Erica is so very moved!!" | |
+| 楽しんでるよ | "I'm having fun!" | |
+| エヴァ / マルク | Eva / Marc | café owner / restaurant chef |
+| エリカ・トレビアン / プランサス・ドゥ・ヌュイ / オオガミ・スペシャル | Erica Très Bien / Princesse de Nuit / Ogami Special | crepes |
+| ローラ | Laura | Bleumer maid |
+| お屋形様 / お嬢さま / 旦那様方 | Her (Your) Ladyship / the young lady / the master and mistress | Tarebou / Laura on Glycine; her parents |
+| タレブーさん / ロランスさん | Miss Tarebou / Lord Laurence | plain Tarebou from Glycine |
+| 飾り皿 | ornamental plate | |
+| おひげのおじさん | the mustache man | Coquelicot's name for Laurence; also in the quiz |
+| 決闘場 / 大広間 | dueling ground / great hall | |
