@@ -4,12 +4,12 @@ IN20001:2	Cie and Lady Glycine.
 IN20002:1	Your opponents in round three are...
 IN20002:2	Myself, Mell, and Hanabi.
 IN20003:1	Your opponents in the final round are...
-IN20003:2	Lobelia and the owner.
+IN20003:2	Lobelia and Madame.
 IN20004:1	Congratulations!! You have beaten all eight of them.
 IN20005:1	Congratulations!! You have beaten all sixteen of them.
 WAR4000:1	Welcome. This is the Prize Exchange.
 WAR4000:2	Here you can trade your chips for items.
-WAR4010:1	Are you leaving? Thank you for your custom.
+WAR4010:1	Are you leaving? Thank you for playing with us.
 WAR4020:1	Okaaay, here you go! Which prize would you like?
 WAR5000:1	Me? Okey-dokey!
 WAR5000:2	How many chips are you going to give me?
@@ -32,7 +32,7 @@ WAR5020:5	Well, I'm going to take a little rest here. Please invite me again!
 WAR5021:1	Well, I have never known defeat in a contest. This is only the natural result!
 WAR5021:3	Forgive me... I have lost. And those were chips you had entrusted to me...
 WAR5021:5	...Forgive me, but I shall take a rest here. Call me if you have need of me.
-WAR5022:1	Hey, look, Ichiro! Look how many chips I've got now! Pretty great, huh!!
+WAR5022:1	Hey, look, Ichiro! Look how many chips I've got now! Pretty great, huh!?
 WAR5022:3	Sorry, Ichiro... I wasted them all...
 WAR5022:5	I'm all tired out, so I'll take a rest here. See you, Ichiro.
 WAR5023:1	Well, for me, winning this much is a snap.
@@ -50,7 +50,7 @@ WAR_BJ2:3	Beat them all... and another reward awaits you!! Good luck!
 WAR_BJ3:2	Here you can choose the opponents you like and play blackjack.
 WAR_BJ3:3	The aim is to win more chips, so it does not matter who wins or loses. Please enjoy yourself!
 WAR_CHRB:1	Please choose two opponents.
-WAR_CHRP:1	Please choose your opponennnt!
+WAR_CHRP:1	Please choose your opponent, okaaay?
 WAR_EX2:1	Thank you very much. We look forward to your next visit.
 WAR_EXIT:1	Ogami, aren't you forgetting the person who came with you?
 WAR_EXIT:2	I'm sure she's waiting in the salon, so please go back for her, okaaay?

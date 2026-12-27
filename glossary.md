@@ -479,3 +479,5 @@ French names keep their accents (the game font has é è ê ë à â ç ô î ï
 | 巴里の恋人 / 本当の女 | "Paris sweetheart" (Erica) / "a true lady" (Glycine) | |
 | 迫水支部長 / 凱旋門支部 / モーリス所長 | Chief Sakomizu / the Arc de Triomphe Branch / Warden Maurice | |
 | 射出カプセル / 蒸気ユニット / 防御シャッター | launch capsule / steam unit / defense shutter | |
+| 支配人 / オーナー (Grand Mère) | Manager (Ogami) / Madame (Mell, Cie) | the Manager when he talks about her |
+| 古人日く / 司会 / サルくん / モギリさん | "As the ancients put it..." / MC / Monkey boy / Mr. Ticket Taker | |

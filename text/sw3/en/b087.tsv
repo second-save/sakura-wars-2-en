@@ -42,7 +42,7 @@ S0502:793	I heard you're in a bad mood...
 S0502:794	May I show her the basement?
 S0502:795	Please be friends with Hanabi.
 S0502:796	...I'm sorry about yesterday.
-S0502:800	(The manager told me you're in a bad mood... What's the matter?)
+S0502:800	(The Manager told me you're in a bad mood... What's the matter?)
 S0502:801	It's nothing... It's just that... the tea and sweets I got ready yesterday went to waste...
 S0502:802	Ah... That's right. After Glycine called me away... I had to go straight to work...
 S0502:803	I'm sorry, Mell. Next time, I'll keep my promise.
@@ -55,7 +55,7 @@ S0502:810	(Please be friends with Hanabi. Somehow I think the two of you would g
 S0502:811	Oh... Yes, certainly. I'll make every effort.
 S0502:812	Ah, yes... Thank you.
 S0502:814	(...I'm sorry about yesterday. I promised to have tea with you, and then...)
-S0502:815	No... I'm the one who's sorry... for the trouble I caused you and the owner...
+S0502:815	No... I'm the one who's sorry... for the trouble I caused you and Madame...
 S0502:816	Would you... have tea with us some other time?
 S0502:817	Yes, of course. Next time, I'll keep my promise, no matter what.
 S0502:818	(Ogami... Is something the matter?)
@@ -65,7 +65,7 @@ S0502:821	Yes... Um, Mell... I may be in your way, but I hope you will bear with
 S0502:822	Some of the rooms are not open to visitors, so please be careful.
 S0502:823	Yes, I'll watch out, too. Well, Mell, good luck with your work.
 S0502:824	Thank you. Please enjoy your visit.
-S0502:825	Um... Wouldn't it be better... to show Miss Hanabi the other rooms...?
+S0502:825	Um... Wouldn't it be better... to show Hanabi the other rooms...?
 S0502:826	Ah... You're right. Well, Hanabi, shall we go somewhere else?
 S0502:831	Oh, it's Ogami... You promised to have tea with us yesterday, and you never came!
 S0502:832	S-Sorry... After I talked with Glycine, I had to go straight to work...
@@ -121,8 +121,8 @@ S0502:907	Oh, my... To be shown into such a room as this... I am honored... *blu
 S0502:908	If you get the chance, come during the revue. I'll bring you here.
 S0502:909	Thank you very much. I shall look forward to it.
 S0502:911	We've already seen the VIP Room. Let's go somewhere else.
-S0502:916	Oh, Ogami... I'm sorry. The owner hasn't come back to her room yet...
-S0502:918	Oh, Ogami... I'm sorry. I don't think the owner will be back before opening time.
+S0502:916	Oh, Ogami... I'm sorry. Madame hasn't come back to her room yet...
+S0502:918	Oh, Ogami... I'm sorry. I don't think Madame will be back before opening time.
 S0502:919	I see... All right. Thank you, Mell.
 S0502:923	Oh, Ogami, only authorized persons may be taken down to the basement...
 S0502:924	Oh, that's right. Sorry, Hanabi. Shall we go somewhere else?
