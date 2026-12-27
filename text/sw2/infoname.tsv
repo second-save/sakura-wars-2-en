@@ -1,0 +1,83 @@
+# (the style name before Ogami's, Sakura's and Sumire's attacks does not fit and is left out)
+# battle: "unit information" window (SAKURA2/INFONAME.BIN): member, machine, pilot, special attack. Other members with the same Japanese get the same text
+0	Koubu Kai	Ogami	One Arrow, Heaven and Earth
+1	Koubu Kai	Sakura	Cherry Blossoms in the Mist
+2	Koubu Kai	Sumire	Waxwing Dance
+3	Koubu Kai	Maria	Pikovaya Dama
+4	Koubu Kai	Kanna	Sanchin Tensho
+5	Koubu Kai	Iris	Iris Petit Jean-Paul
+6	Koubu Kai	Kohran	Mahjong Robo
+7	Eisenkleid	Orihime	Quattro Stagioni
+8	Eisenkleid	Leni	Das Rheingold
+9	Tenbu	Ogami	Three Blades Make a Tiger
+10	Tenbu	Sakura	All Flowers Abloom
+11	Tenbu	Sumire	Flying Dragon Dance
+12	Tenbu	Maria	Troitsa
+13	Tenbu	Kanna	Rohai Godan
+14	Tenbu	Iris	Iris Boite de Secours
+15	Tenbu	Kohran	Ball Lightning Robo
+16	Tenbu	Orihime	Il Flauto Magico
+17	Tenbu	Leni	Die Walkure
+18	Koubu Kai	Ogami	Sirius Transformed
+19	Koubu Kai	Sakura	Cherry Blossoms in Full Glory
+20	Koubu Kai	Sumire	Undying Phoenix Dance
+21	Koubu Kai	Maria	Shchelkunchik
+22	Koubu Kai	Kanna	Thirty-Six Palms
+23	Koubu Kai	Iris	Iris Grand Jean-Paul
+24	Koubu Kai	Kohran	Sacred Beast Robo Kai
+25	Koubu Kai	Orihime	Viaggio Rose
+26	Koubu Kai	Leni	Siegfried
+27	Wakiji Kai	Type A	None
+28	Wakiji Kai	Type A-II	None
+29	Wakiji Kai	Type B	None
+30	Wakiji Kai	Type B-II	None
+31	Wakiji Kai	Type C	None
+32	Wakiji Kai	Type D Spec.	None
+33	Wakiji Kai	Type A Light	None
+34	Wakiji Kai	Type L Spec.	None
+35	Wakiji Kai	Ashes	None
+36	Wakiji Kai	Yellow Boy	None
+37	Goko	Kasha	Twin Crimson Fire Wheels
+38	Houkei	Suiko	Ten Waves of Snow Blossoms
+39	Chiken	Mokujiki	Dance of the Radiant Arrows
+40	Yami Kamui	Satan	None
+41	Dainichi Sword	Kongo	Fierce God's Heaven-Rending Kill
+42	Hachiyou	Tsuchigumo	Nine-Seal Mandala
+43	Yami Kamui	Oni-Oh	Demon Stars
+44	Yami Kamui	Oni-Oh	Cherry Blossom Burst
+45	Shinnou (Head)	Kyogoku	Banish the Foe
+46	Shinnou (Arm)	Kyogoku	None
+48	Shinnou (Tail)	Kyogoku	Unholy Magic Circle
+49	Demon Weapon	Rolling Thunder	None
+50	Demon Weapon	Storm Thunder	None
+51	Demon Weapon	Gale	None
+52	Demon Weapon	Hurricane	None
+53	Demon Weapon	Flash	None
+54	Demon Weapon	Dragonlight	None
+55	Demon Weapon	Downpour	None
+56	Demon Weapon	Thunderclap	None
+57	Demon Weapon	Lightning	None
+58	Weapon	Steam Fire Arrow	None
+59	Weapon	Enku	None
+60	Weapon	The Followers	None
+61	Car	Luxury Car	None
+62	Weapon	Blaze	None
+63	Weapon	Thunder Cannon	None
+64	Weapon	Black Demon Cannon	None
+65	Weapon	Thunder Cannon	None
+66	Weapon	Dimension Cannon	None
+67	Weapon	Vengeful Thread	None
+68	Terrain	Demon Caller	None
+69	Weapon	Karan	None
+70	Weapon	Cross Blaze	None
+73	Terrain	Engine Section	None
+75	Terrain	Shield Wall	None
+76	Terrain	Guide Light	None
+77	Terrain	Boulder Stop	None
+78	Terrain	Reflector	None
+80	Terrain	Idol	None
+81	Terrain	Flak Gun	None
+82	Terrain	Great Pillar	None
+83	Terrain	Steam Tank	None
+84	Terrain	Materials	None
+85	Terrain	Obstacle	None

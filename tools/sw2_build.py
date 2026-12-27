@@ -1,7 +1,7 @@
 """Build the English Sakura 2 discs: sw2_build.py [--draft] [DISC..] (s2d1 s2d2 s2d3) -> build/sw2/DISC/disc.gdi.   --draft: lines without English show their number"""
 import glob, multiprocessing, os, re, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import batches, s8c, sw2_db, sw2_exe, sw2_gfx, sw2_pal, sw2_screens, sw2_text as T
+import batches, s8c, sw2_battle, sw2_db, sw2_exe, sw2_gfx, sw2_pal, sw2_screens, sw2_sizes, sw2_text as T
 from disc import Disc
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DRAFT = '--draft' in sys.argv
@@ -123,6 +123,10 @@ def job(a):
         return sw2_screens.patch(name, raw)
     if kind == 'pic':
         z = s8c.head(raw); d, n = sw2_gfx.patch(s8c.unpack(raw) if z else raw); return raw if not n else s8c.pack(d, raw) if z else d
+    if kind == 'vdp1':
+        d = sw2_battle.vdp1(s8c.unpack(raw)); return s8c.pack(d, raw) if d else raw
+    if kind == 'info':
+        o, t = sw2_screens.archive(raw, sw2_battle.info(raw)); return o, t
     if kind == 'game':
         N = {}
         for o in GAMES[os.path.basename(name)]:
@@ -132,30 +136,43 @@ def job(a):
 
 
 def build(key, pool):
-    D = Disc(key, '%s/build/sw2/%s' % (ROOT, key)); jobs, table = [], {}
+    D = Disc(key, '%s/build/sw2/%s' % (ROOT, key)); jobs, table, size = [], {}, {}
     for f in D.g.files:
         b = os.path.basename(f)
         if re.fullmatch(r'SK\d{4}\w*\.CMP', b) and b[:6] not in sw2_db.SKIP: jobs.append(('adv', f, D.read(f)))
         elif re.fullmatch(r'(SYS\d+|EV\d+)\.MES', b): jobs.append(('mes', f, D.read(f)))
         elif sw2_pal.wanted(f): jobs.append(('pal', f, D.read(f)))
         elif re.fullmatch(r'(PBOOK_|SINRAI|M_NAME|T_MARK|CMD_WIN|LIPS_[NT]|SAKUSENW|MINIGAME|INST_|MGSKDATA|MGKNDATA)\w*\.(CMP|CG|BIN)', b): jobs.append(('pic', f, D.read(f)))
+        elif re.fullmatch(r'M\d\dVDP1\.CMP', b): jobs.append(('vdp1', f, D.read(f)))
+        elif b == 'INFONAME.BIN': jobs.append(('info', f, D.read(f)))
         elif b in GAMES: jobs.append(('game', f, D.read(f)))
         elif re.match(r'LOAD(DK)?\d', b) or b.split('.')[0] in sw2_screens.names(): jobs.append(('screen', f, D.read(f)))
         elif b == 'FNT4B.CMP': jobs.append(('font', f, D.read(f)))
     for (k, f, d), o in zip(jobs, pool.imap(job, jobs, 1)):
-        if k in ('screen', 'game'): o, t = o; table.update(t)
+        if k == 'info': o, info = o
+        elif k in ('screen', 'game'): o, t = o; table.update(t)
         if o != d:
             D.replace(f, o)
+            if not f.endswith('.ALL') and len(o) != len(d): size[os.path.basename(f).split('.')[0]] = len(d), len(o)
     win, digits = DATA[2:]
     D.replace('1_SK2.BIN', sw2_exe.boot(D.read('1_SK2.BIN')))
     S = {f: D.read(f) for f in D.g.files if re.search(r'SAKURA3/0000\w+\.BIN$', f)}; S['SAKURA1/SK2_ADV.BIN'] = sw2_exe.windows(sw2_exe.adv(D.read('SAKURA1/SK2_ADV.BIN')), win, digits)
     for old, new in table.items():      # where the archives' members are now
         L = [f for f in S if old in S[f]]; assert len(L) == 1 and S[L[0]].count(old) == 1, (old.hex(), L); S[L[0]] = S[L[0]].replace(old, new)
+    S['SAKURA2/SLGNTSV.BIN'] = sw2_exe.windows(D.read('SAKURA2/SLGNTSV.BIN'), win, digits)
+    for f in D.g.files:
+        if re.search(r'SAKURA[12]/(TITLE_D|SINMODE|SK2_SLG)\.BIN$', f): S[f] = D.read(f)
+    known = {}
+    for f in S:                         # packed sizes in the code
+        for b, (old, new) in size.items():
+            if old != new: S[f], n = sw2_sizes.fix(S[f], b, old, new); known[b] = known.get(b, 0) + n
+    print('sizes in programs:', {b: n for b, n in known.items() if n or b.startswith('PBOOK')})
     for f, d in S.items(): D.replace(f, d)
-    D.replace('SAKURA2/SLGNTSV.BIN', sw2_exe.windows(D.read('SAKURA2/SLGNTSV.BIN'), win, digits))
     for f in D.g.files:
         if re.search(r'/(M(?!90)\d\dDC|SLGGOVER)\.BIN$', f):
-            D.replace(f, sw2_exe.battle(D.read(f)))
+            b = sw2_exe.battle(D.read(f))
+            for old, new in info.items(): assert b.count(old) == 1, (f, old.hex()); b = b.replace(old, new)
+            D.replace(f, b)
     print(key, len(jobs), 'text and picture files, moved:', len(D.moved))
 
 
