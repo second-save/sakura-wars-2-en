@@ -7,13 +7,11 @@ function run(argv) {
   for (const tok of argv.slice(1)) {
     if (tok[0] == 'w' && !isNaN(tok.slice(1))) { delay(Number(tok.slice(1)) / 1000); continue; }
     const [k, hold] = tok.split(':');
-    const code = k in MAP ? MAP[k] : Number(k.slice(1));   // kNN = raw macOS key code
-    const dn = $.CGEventCreateKeyboardEvent(null, code, true);
-    if (k[0] == 'f' && k.length == 2) $.CGEventSetFlags(dn, 0x800000);   // function keys carry the Fn flag
-    $.CGEventPostToPid(pid, dn);
-    delay((Number(hold) || 120) / 1000);
-    const up = $.CGEventCreateKeyboardEvent(null, code, false);
-    $.CGEventPostToPid(pid, up);
+    const press = down => { for (const n of k.split('+')) {     // left+down = both at once
+      const e = $.CGEventCreateKeyboardEvent(null, n in MAP ? MAP[n] : Number(n.slice(1)), down);   // kNN = raw macOS key code
+      if (down && n[0] == 'f' && n.length == 2) $.CGEventSetFlags(e, 0x800000);   // function keys carry the Fn flag
+      $.CGEventPostToPid(pid, e); } };
+    press(true); delay((Number(hold) || 120) / 1000); press(false);
     delay(0.25);
   }
 }

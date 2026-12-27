@@ -5,7 +5,19 @@
   Text: Shift-JIS as u16le, `FFFE` new line, `FFFF` end. Commands are u16le: `Cxxx` immediate, `7FFE` end of command, `000n` small commands.
 - `SAKURA1/SYNCnn.CMP`: lip sync per episode.
 - `SAKURA2/EV*.MES` (battle events), `SYS*.MES`, `STNSYS*.MES`: u32be count, offsets; text as above; at 0x3800 a second table with lip-sync strings (`o.n.e.`), as in Sakura 1.
-- Font: `FNT4B.CMP` (S8C) = u16be 0x400, 0xda0 (1024x3488), then a linear 4bpp sheet, low nibble first, 32x32 cells, 32 per row, 3488 glyphs; `FNT4B.TPL` = 16-colour ramp.
+- Font: `FNT4B.CMP` (S8C) = u16be 0x400, 0xda0 (1024x3488), then a linear 4bpp sheet, high nibble = left pixel, 32x32 cells, 32 per row, 3488 glyphs; `FNT4B.TPL` = 16-colour ramp.
   Table of punctuation and the file names are in `1_SK2.BIN` near 0x31e00 (the font code lives there).
-- Plan for English: one u16 text unit = two ASCII bytes, drawn as two narrow glyphs; the script then keeps its size.
+- English: letter pairs drawn into 1,475 kanji cells (`sw2_text.py`); box 20 cells x 3 lines; choices one line, 16 cells at most.
 - Exes: `1_SK2.BIN` (boot), `SAKURA1/SK2_ADV.BIN` (adventure), `SAKURA2/SLGNTSV.BIN` (battle), `SAKURA3/0000*.BIN` (minigames), `SAKURA3/CARD_HI.ALL`.
+- Programs hold the exact packed size of many picture files as a constant: `sw2_sizes.py` changes it when a file's size changes.
+- `.ALL` archives: members at 2048-byte marks, listed in one program as (u32 sector, u32 packed length); `sw2_screens.archive` moves a member that grew to the end.
+- Pictures: tables L/S in the programs (`sw2_tab.py`), `.PAL`/`.CL` big-endian 15 bits; full screens = 32x32 twiddled 1555 tiles, 20 to a row (`sw2_bg.py`); battle loading screens 565 PVR.
+- Battle interface: 1024x512 4-bit twiddled atlas inside every `M??VDP1.CMP` (`sw2_battle.py`). Two palettes: background 10 -> 13 = navy to white; background 1: 1 navy, 2 white, 3..13 metal shades, 14 black
+  (`METAL`). Never blend across them. `INFONAME.BIN` = 89 name sheets, listed in every `M??DC.BIN` and `SLGGOVER.BIN`.
+- Game over plates: `GOVERKV1/GOVERTV1.CMP`, 16-bit big-endian strip 352 wide at 627200; extra performances page `PBOOK_FL91A.CMP` = two 512x512 8-bit twiddled squares (`sw2_pages.py`).
+- Staff roll: `SAKURA3/EDSTF.ALL` (disc 3), maps and 32x32 grey cells (`sw2_staff.py`); no set may have more than 697 cells.
+- Movies: `SAKURA0/SK2MV_00..54.SFD`, 00-02 openings, 03-29 story, 30-42 machines, 43-54 previews (288x144); subtitles `text/sw2/movies.tsv`, `sw2_movie.py`.
+- Script commands: code from 0x518, header [0] = first command; `0831` (after eight `Cxxx`) = who takes part, `Cstep Cbattle 0820` = battle, `0830` = end of episode, `0901` = end of preloads.
+  Battles: disc 1 SK0103 b0, 0203 b1, 0207 b2, 0304 b3, 0403 b4, 0504 b5; disc 2 0605 b6, 0705 b8, 0706 b9, 0803 b10, 0805 b11, 0807 b12/13, 1006 b14; disc 3 1101/1106 b15, 1102 b16, 1104 b17, 1201 b18, 1202 b19, 1203 b20.
+- Battle programs in memory: SK2_SLG 0x8cec0000, EV????? 0x8cf3e000, M??DC 0x8cf4e000 (`tools/ram.py` takes the memory out of a Flycast state, `tools/ghidra/DecompAt.java`).
+- **Flycast without a BIOS (reios) hangs at every unit's turn** (files never finish loading), on the Japanese disc too. `tools/fc.sh` uses `work/fc/bios/dc_boot.bin`.

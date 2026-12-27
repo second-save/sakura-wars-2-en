@@ -7,9 +7,9 @@ Warping to 0202 (save unusable) and 0905 (empty box) misbehaves on the Japanese 
 (run with `SAVE=saveo tools/qa.sh o1 ..`).
 Unsure (from sound only): movies 008, 013-016, 021, 104, 113 (short lines), songs in 111, 112 (112 left without subtitles), 114, 115; movie 103 may have one unheard line.
 Unsure (script): 0900:299b "Kinofuda", 0900:28c5 says February in March (as in the Japanese), 0801:c44d speaker.
-## Sakura 2: started
-Formats: `docs/formats-sw2.md`. 38,744 script lines (24,477 unique, 550,000 characters) in 81 `SK*.CMP`, plus battle `*.MES`, exe strings, pictures, movies.
-Next: font code in `1_SK2.BIN` (two ASCII letters per u16 unit, narrow glyphs), then marker build, extraction with speakers, batches, translation.
-Files unpacked with `work/x2.py s2d1 s2d2 s2d3` into `work/s2dN`.
+## Sakura 2: in test
+Everything is translated and built: script, battle messages, exe strings, menus, title cards, minigames, battle interface, staff roll, 55 movies (songs excepted). Build: `tools/sw2_build.py` (4 min, 90 s without movies).
+Seen in game (disc 1): boot, title, menus, save and load, scene SK0403, battle 4 up to the first turn: menus, Info window.
+To see: attacks, end of battle, game over, minigames, discs 2 and 3, staff roll, title cards, movies in the game, name insertion (`docs/notes-sw2.md`). Then the release zip.
 ## Later games
 Formats seen, nothing started: SW3/4 `ADVDATA/*.DAT`, `SKFONT.CG`, `.CBD/.BC/.GDO`; Oogami `.BIN/.PVX/.PVR/.SFD`; Kinematron `LH_MAILER` PVR; Online `.DAT/.PAK/.CNK/.CSD`.
