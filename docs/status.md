@@ -16,7 +16,7 @@ Seen in the emulator: battles 6 to 20 start in English (`work/sc.sh`). To see: s
 ## Oogami (og1, og2): all translated and built, in test
 Build: `tools/og_build.py og1 og2` -> `build/og/KEY`; text `text/og/en/*.tsv`, credits `text/og/credits.tsv`, printed play script `text/og/playscript.txt`, films `text/og/movies.tsv` (`tools/og_movie.py`); pictures `tools/og_art_*.py`. Formats: `docs/formats-og.md`.
 Test: `SAVE=saveog tools/fc.sh $PWD/build/og/og1/disc.gdi` (delete `work/fc/saveog` after a run stopped while saving).
-Seen: warnings, title, main menu, demo, first scenes, films with subtitles, theater map, flyer minigame and its result, saving. To see: choices, other minigames, album and script pages, film menus, options, credits, disc 2.
+Seen: warnings, title, main menu, demo, first scenes, films with subtitles, theater map, flyer minigame and its result, saving. Also seen with `tools/og_extras.py og1 [end|end2]` (test disc `build/warpog`, everything in Extras open, credits on Edit Movies): options, extras, film menus, goods, bromides, album, autographs, script reader, all 6 minigames. To see: choices, credits, disc 2.
 
 ## Kinematron (kn): done, v1.0 packaged in dist/ (not published)
 Build: `tools/kn_build.py` -> `build/kn/kn`. Texts `text/kn/`, pictures `tools/kn_art_*.py`. Leftovers of other mailers (Hello Kitty, Love Hina) stay.

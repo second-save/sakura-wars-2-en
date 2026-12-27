@@ -4,7 +4,7 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
-import og_adc
+import og_adc, og_art_system
 from sw3_gfx import B, C, K, R, S, fill
 from sw3_art_mini import paint
 
@@ -88,11 +88,11 @@ def places(P, g, n): return sorted(((-q[2], -q[3], q[0], q[1], i) for i, q in en
 MOVE = 'Move (up/down)'
 PAGES = {
     'XXGAM0': ('The Blazing Flyer Handout', ['Hand out show flyers', 'to the people of the', 'capital with good', 'timing!'], 'flyers', [MOVE, 'Hand out below', 'Hand out above', UNUSED, 'Hand out above']),
-    'XXGAM1': ('Thank You Again Tonight, Ticket Taker', ['Send the guests to the', 'right floor and take', 'their show tickets.', 'Watch out for fakes!'], 'guests', ['Send to 2nd floor', 'Send to 1st floor', 'Turn away', 'Turn away']),
-    'XXGAM2': ('Showdown in the Bath', ['Hit the soap with your', 'deck brush and shoot it', 'into your opponent’s', 'goal!'], 'pts', [MOVE, 'Shoot', 'Dash', 'Dash', UNUSED]),
-    'XXGAM3': ('Koubu Inspection: All Clear', ['Move the panels to', 'guide the Koubu into', 'the hangar within the', 'time limit.'], 'Koubu', ['Move cursor', 'Select panel', 'Koubu dash', UNUSED, UNUSED]),
-    'XXGAM5': ('Clear and Overhead Danger', ['Pilot the Koubu and', 'shoot down the horde', 'of demons. Watch out', 'for your own shots, too!'], 'pts', ['Move the Koubu', 'Shoot', UNUSED, UNUSED, UNUSED]),
-    'XXGAM6': ('Showdown in the Bath', ['Hit the soap with your', 'deck brush and shoot it', 'into your opponent’s', 'goal! First to score', '3 points wins.'], 'pts', [MOVE, 'Shoot', 'Dash', 'Dash', UNUSED])}
+    'XXGAM1': ('Thank You Again Tonight, Ticket Taker', ['Send guests to the', 'right floor and take', 'their show tickets.', 'Watch out for fakes!'], 'guests', ['Send to 2nd floor', 'Send to 1st floor', 'Turn away', 'Turn away']),
+    'XXGAM2': ('Showdown in the Bath', ['Hit the soap with', 'your deck brush and', 'shoot it into your', 'opponent’s goal!'], 'pts', [MOVE, 'Shoot', 'Dash', 'Dash', UNUSED]),
+    'XXGAM3': ('Koubu Inspection: All Clear', ['Move the panels to', 'guide the Koubu into', 'the hangar within', 'the time limit.'], 'Koubu', ['Move cursor', 'Select panel', 'Koubu dash', UNUSED, UNUSED]),
+    'XXGAM5': ('Clear and Overhead Danger', ['Pilot the Koubu and', 'shoot the demons.', 'Watch out for your', 'own shots, too!'], 'pts', ['Move the Koubu', 'Shoot', UNUSED, UNUSED, UNUSED]),
+    'XXGAM6': ('Showdown in the Bath', ['Hit the soap with', 'your deck brush and', 'shoot it into your', 'opponent’s goal!', 'First to 3 pts wins!'], 'pts', [MOVE, 'Shoot', 'Dash', 'Dash', UNUSED])}
 
 
 def menu(P, g, n, texts, at):
@@ -106,6 +106,7 @@ def page(read, stem):
     P = pair(read, stem + '_%s.BIN'); title, rule, unit, keys = PAGES[stem]; X = -165, 0, 165
     p = let(title, 34, BLACK, font=K, w=372); b = P.box(0, 27); P.text(0, 27, p, -p.width // 2, (b[1] + b[3]) // 2 - p.height // 2, wide=500); room(P, 0, 27, 80, 448, 512, 512)
     im = Image.new('RGBA', (252, 200)); b = P.box(0, 5)
+    assert max(wide_of(t, 22) for t in rule) < 220, rule
     for i, t in enumerate(rule): left(im, 0, 24 + 28 * i, t, 22, BLACK, w=246)
     P.text(0, 5, im, b[0], b[1], wide=500); room(P, 0, 5, 94, 90, 330, 286); room(P, 0, 11, 326, 54, 512, 286)
     menu(P, 0, 6, (START, PRACTICE, QUIT), X); menu(P, 0, 7, (RETRY, QUIT, ERASE), X); menu(P, 0, 30, (RESUME, RETRY, QUIT), X)
@@ -172,7 +173,7 @@ def game1(read):
 
 # --- ticket taking --------------------------------------------------------------------------------------------------------------
 PLATE = (205, 205, 205)
-PLATES = {1: ('Show starts in', 'sec'), 2: ('Tickets taken', ''), 3: ('Today’s date', None), 4: ('Target', 'guests')}     # None: the date, no unit
+PLATES = {1: ('Show starts in', 'sec'), 2: ('Tickets taken', ''), 3: ('Today’s date', None), 4: ('Guests / Target', '')}     # None: the date, no unit
 FAKES = {27: '• Other tickets', 28: '• Wrong date', 29: '• Wrong floor', 30: '• Wrong title', 31: '• Not a ticket', 32: '• None'}
 RANKS = {10: ('Ticket Trainee', (75, 25, 130)), 11: ('Ticket Boss', (0, 165, 235)), 12: ('Ticket Major', (0, 215, 90)), 13: ('Ticket General', (170, 150, 20)), 14: ('Ticket Sage', (225, 0, 0))}
 
@@ -345,7 +346,8 @@ def cover(im, cards):
     lean = xx + (yy - 85) * .35 + 3 * np.sin(yy * 1.3); gap = np.clip((lean - 294) / 9, 0, 1) * np.clip((388 - lean) / 26, 0, 1) * (yy < 120) * (rho > .66); out = out + (base - out) * gap[..., None]          # the brush stroke is open at the top
     edge = np.where((th > -2.5) & (th < -1.35), .80, .87); w = np.clip((rho - edge + .07) / .07, 0, 1)[..., None]; out = base * (1 - w) + out * w; far = mask & (rho >= 1.12) & (xx > 120) & (xx < 520); out[far] = base[far]
     f = src[44:122, 68:158, :3] - base[44:122, 68:158, :3]; f = np.stack([np.asarray(Image.fromarray(f[..., j].astype(np.float32)).resize((270, 234), Image.BICUBIC)) for j in range(3)], 2); s = np.clip((.8 - rho[116:350, 200:470]) / .08, 0, 1)[..., None]; out[116:350, 200:470, :3] += f * s
-    out[132:352, 534:602] = base[132:352, 534:602]; out[259:388, 62:106] = base[259:388, 62:106]; out[..., 3] = 255; im = Image.fromarray(out.clip(0, 255).astype(np.uint8))
+    out[132:352, 534:602] = base[132:352, 534:602]; out[259:388, 62:106] = base[259:388, 62:106]; old = (xx > 420) & (yy > 30) & (yy < 112) & (rho > 1.13); out[old] = base[old]; out[..., 3] = 255; im = Image.fromarray(out.clip(0, 255).astype(np.uint8))
+    im.alpha_composite(og_art_system.flat(og_art_system.soft(og_art_system.series().getchannel('A').filter(ImageFilter.MaxFilter(3)), 1.2, 1.2), (255, 246, 240))); im.alpha_composite(og_art_system.series())
     C2 = Image.fromarray(cards)
     for x, x0, y0 in ((276, 306, 202), (368, 346, 262)): p = C2.crop((x, 232, x + 92, 348)).convert('RGBa').rotate(-15, Image.BICUBIC, expand=True).convert('RGBA'); im.alpha_composite(p, (x0 - p.width // 2, y0 - p.height // 2))
     for t, x, y in (('Card', 300, 176), ('Wars', 345, 300)):
