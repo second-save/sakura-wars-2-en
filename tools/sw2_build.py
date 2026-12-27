@@ -1,7 +1,7 @@
 """Build the English Sakura 2 discs: sw2_build.py [--draft] [DISC..] (s2d1 s2d2 s2d3) -> build/sw2/DISC/disc.gdi.   --draft: lines without English show their number"""
-import glob, multiprocessing, os, re, struct, sys
+import glob, hashlib, multiprocessing, os, re, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import batches, s8c, sw2_battle, sw2_db, sw2_exe, sw2_gfx, sw2_pal, sw2_screens, sw2_sizes, sw2_text as T
+import batches, s8c, sw2_battle, sw2_db, sw2_exe, sw2_gfx, sw2_movie, sw2_pal, sw2_screens, sw2_sizes, sw2_text as T
 from disc import Disc
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DRAFT = '--draft' in sys.argv
@@ -111,6 +111,18 @@ def mes(d):
     return bytes(o) + d[len(o):lip] + d[lip:]
 
 
+def movie(name, d):
+    """English movie; encoded once per change of its subtitles or the tools"""
+    num = int(name[-6:-4]); L = sw2_movie.subs(num)
+    if not L: return d
+    src = b''.join(open('%s/tools/%s.py' % (ROOT, t), 'rb').read() for t in ('sfd', 'sw2_movie')); os.makedirs(ROOT + '/build/cache2', exist_ok=True)
+    c = '%s/build/cache2/%02d-%s.sfd' % (ROOT, num, hashlib.sha1(src + repr((L, sw2_movie.CARDS.get(num))).encode() + d).hexdigest())
+    if not os.path.exists(c):
+        for old in glob.glob('%s/build/cache2/%02d-*' % (ROOT, num)): os.remove(old)
+        t = '%s.%d' % (c, os.getpid()); open(t + '.in', 'wb').write(d); sw2_movie.sfd.patch(t + '.in', t, sw2_movie.Edit(num, t + '.in')); os.remove(t + '.in'); os.replace(t, c)
+    return open(c, 'rb').read()
+
+
 def job(a):
     kind, name, raw = a
     if kind == 'adv':
@@ -125,6 +137,7 @@ def job(a):
         z = s8c.head(raw); d, n = sw2_gfx.patch(s8c.unpack(raw) if z else raw); return raw if not n else s8c.pack(d, raw) if z else d
     if kind == 'vdp1':
         d = sw2_battle.vdp1(s8c.unpack(raw)); return s8c.pack(d, raw) if d else raw
+    if kind == 'movie': return movie(name, raw)
     if kind == 'info':
         o, t = sw2_screens.archive(raw, sw2_battle.info(raw)); return o, t
     if kind == 'game':
@@ -144,6 +157,7 @@ def build(key, pool):
         elif sw2_pal.wanted(f): jobs.append(('pal', f, D.read(f)))
         elif re.fullmatch(r'(PBOOK_|SINRAI|M_NAME|T_MARK|CMD_WIN|LIPS_[NT]|SAKUSENW|MINIGAME|INST_|MGSKDATA|MGKNDATA)\w*\.(CMP|CG|BIN)', b): jobs.append(('pic', f, D.read(f)))
         elif re.fullmatch(r'M\d\dVDP1\.CMP', b): jobs.append(('vdp1', f, D.read(f)))
+        elif re.fullmatch(r'SK2MV_\d\d\.SFD', b): jobs.append(('movie', f, D.read(f)))
         elif b == 'INFONAME.BIN': jobs.append(('info', f, D.read(f)))
         elif b in GAMES: jobs.append(('game', f, D.read(f)))
         elif re.match(r'LOAD(DK)?\d', b) or b.split('.')[0] in sw2_screens.names(): jobs.append(('screen', f, D.read(f)))
@@ -153,7 +167,7 @@ def build(key, pool):
         elif k in ('screen', 'game'): o, t = o; table.update(t)
         if o != d:
             D.replace(f, o)
-            if not f.endswith('.ALL') and len(o) != len(d): size[os.path.basename(f).split('.')[0]] = len(d), len(o)
+            if k not in ('adv', 'mes', 'movie') and not f.endswith('.ALL') and len(o) != len(d): size[os.path.basename(f).split('.')[0]] = len(d), len(o)
     win, digits = DATA[2:]
     D.replace('1_SK2.BIN', sw2_exe.boot(D.read('1_SK2.BIN')))
     S = {f: D.read(f) for f in D.g.files if re.search(r'SAKURA3/0000\w+\.BIN$', f)}; S['SAKURA1/SK2_ADV.BIN'] = sw2_exe.windows(sw2_exe.adv(D.read('SAKURA1/SK2_ADV.BIN')), win, digits)

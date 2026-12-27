@@ -106,7 +106,7 @@ def encode(raw, q, mats, bf=2):
     return r[:-4] if r.endswith(b'\0\0\1\xb7') else r
 
 
-def fit(raw, budget, seq, bf=2):
+def fit(raw, budget, seq, bf=2, may=False):
     # the stream has one sequence header: later GOPs keep whatever matrices the last header loaded, so ours must load the same
     mats = matrices(seq)
     lo, hi, best = 2, 31, None
@@ -117,6 +117,7 @@ def fit(raw, budget, seq, bf=2):
             best, hi = e, q - 1
         else:
             lo = q + 1
+    if best is None and may: return None
     assert best is not None, 'GOP does not fit %d bytes even at q=31' % budget
     best = bytearray(best)
     assert best[:4] == b'\0\0\1\xb3'
@@ -177,7 +178,10 @@ def patch(src, dst, edit):
             changed |= new is not None
             chunk.append(fr if new is None else new)
         if changed and len(chunk) == cnt:
-            es[ga:gb] = fit(b''.join(c.tobytes() for c in chunk), gb - ga, seq, bf)
+            new = fit(b''.join(c.tobytes() for c in chunk), gb - ga, seq, bf, gb - ga < 8000)
+            if new is None:                         # nearly empty group (still or black picture): stays as it was
+                print('  NO ROOM: %s frames %d-%d (%.1f-%.1f s) keep the original picture' % (src, first_disp, first_disp + cnt - 1, first_disp / FPS, (first_disp + cnt) / FPS), flush=True); continue
+            es[ga:gb] = new
             dirty.append((ga, gb, first_disp, bisect.bisect_left(ppos, ga), cnt))
             if len(dirty) % 20 == 0:
                 print('  re-encoded %d GOPs (frame %d)' % (len(dirty), first_disp), flush=True)
