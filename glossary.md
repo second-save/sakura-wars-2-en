@@ -442,3 +442,7 @@ French names keep their accents (the game font has é è ê ë à â ç ô î ï
 | レナード | Leonard | bartender, Lobelia's acquaintance |
 | 巴里防衛会議 | the Paris Defense Council | |
 | 引越しそば / パジャマパーティ | moving-day soba / pajama party | |
+| クレオパトラ / クレオ | Cleopatra / Cleo | Coquelicot's gorilla |
+| 宴会くん５号 | Party Pal No. 5 | |
+| 特別コーチ | special coach | |
+| 太神 | "fat god" for "great god" | Ogami's calligraphy slip (大 great, 神 god) |
