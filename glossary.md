@@ -563,3 +563,23 @@ Prefix 狼虎滅却 = Wolf-Tiger Strike. 大神＆さくら = Ogami & Sakura, �
 | リディニーク / 公相君 / イリス・プロディジュー・ジャンポール / チビロボ弐式 | Lednik / Kushanku / Iris Prodigieux Jean-Paul / Mini-Robos Type 2 |
 | オー・ソレ・ミオ / ブラウアー・フォーゲル / エヴァンジル / ゲール・サント | O Sole Mio / Blauer Vogel / Évangile / Guerre Sainte |
 | マルシュ・シャトン / カルド・プリジオーネ / 雪月風花 (Hanabi) | Marche Chaton / Caldo Prigione / Snow, Moon, Wind and Flowers |
+
+## The Struggles of Ichiro Ogami (大神一郎奮闘記)
+| Japanese | English | Note |
+|---|---|---|
+| 大神一郎奮闘記　～サクラ大戦歌謡ショウ「紅蜥蜴」より～ | The Struggles of Ichiro Ogami ~From the Sakura Wars Revue Show "The Scarlet Lizard"~ | game title |
+| サクラ大戦歌謡ショウ | Sakura Wars Revue Show | the live stage shows |
+| 紅蜥蜴 | "The Scarlet Lizard" / the Scarlet Lizard | the play / its phantom thief heroine (Sumire) |
+| 少年レッド | Kid Red | as in 2; Kohran plays Kid Red here |
+| 親方 | the Boss (of the stage crew) | head stagehand; "Boss" when addressed |
+| 金田先生 | Kaneda / Mr. Kaneda | the playwright |
+| 大道具 / 裏方 | set crew / stage crew | |
+| けいこ / 舞台げいこ | rehearsal / stage rehearsal | |
+| 代役 | understudy | |
+| モギリ | ticket-taking | as in 1 and 2 |
+| 色紙 | autograph board | collectable |
+| 台本 / グッズカタログ | script / goods catalog | items |
+| 手動歩行器 | Manual Walker | Kohran's invention |
+| 超音速マッハもぎり | Supersonic Mach Ticket-Taking | minigame |
+| エピソード | Episode | chapter |
+| 終演後の感想 | After the Show | cast comments |

@@ -60,3 +60,12 @@ Check until it says OK: `work/venv/bin/python tools/batches.py check <game> <bat
 - Many scenes exist once per heroine with nearly the same words from Ogami: word his lines alike, let hers differ.
 - Children (Iris, Coquelicot, Leni) and teenagers (Erica, Glycine, Hanabi): "bride", nights in his room, beds, baths stay innocent or slapstick; report `CHANGED: id`.
 - The speaker given is wrong now and then where a scene branches (Ogami's words under a heroine's name, or the reverse): trust the way of talking.
+
+## The Struggles of Ichiro Ogami (og) extras
+- A light slice-of-life comedy after Sakura Wars 2: the Imperial Theater prepares the play "The Scarlet Lizard" (Sumire as the phantom thief, Kohran as Kid Red). Sumire pretends her foot is hurt, the Boss of the
+  stage crew walks out over the fallen pillar, the script isn't finished; Ogami runs errands and calls on everybody.
+- Forms: `dlg` = 3 lines of about 36 characters: aim for 95 characters or less. `label` = ONE line of at most about 34 characters (most are Ogami's possible answers, followed further down by his full sentence or the reaction:
+  word them so that they match). Letters allowed: ASCII and ♪. Pictographs in the Japanese (🔅💡) are left out.
+- Tags `{c13}` `{c0}` `{c1}`.. (colour on / off) and `{f2}` `{f624}`: keep all, same order, around the same words.
+- Pun: カンナ is a carpenter's plane and Kanna's name (M04:272-279, she comes running because she heard her name): find something that works in English.
+- Iris and Leni are children: nothing suggestive.
