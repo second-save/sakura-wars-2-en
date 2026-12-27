@@ -1,6 +1,7 @@
 """System screens (SYSLIST.AFS): title menu, memory card screen, file list, warnings"""
 import functools
 import numpy as np
+from PIL import ImageChops
 from sw3_gfx import *
 
 A = 's3d1:SYSLIST.AFS@%s#0'
@@ -15,7 +16,7 @@ ITEMS = ['New Game', 'Continue', 'Resume Battle', 'Options', 'An Elegant Day in 
 def menu(left):
     def op(im):
         clear(im, (0, 0) + im.size); L = Image.new('RGBA', (192, 128), (255, 255, 255, 0))
-        for i, t in enumerate(ITEMS): word(L, (2, 1 + i * 24, 162 if i == 4 else 104, 25 + i * 24), t, WHITE, font=C if i == 4 else S, align='l', maxs=18 if i == 4 else 15)
+        for i, t in enumerate(ITEMS): word(L, (2, 1 + i * 24, 162 if i == 4 else 104, 25 + i * 24), t, WHITE, font=C, align='l', maxs=19)
         im.paste(L.crop((0, 0, 128, 128) if left else (128, 0, 192, 128)))
     return op
 
@@ -56,7 +57,16 @@ def _(im):
 def _(im):
     fill(im, (52, 166, 196, 210), lambda a: a.max(-1) < 170, 2); word(im, (50, 167, 200, 187), 'An Elegant Day in Paris', (50, 25, 10), font=S, maxs=15); word(im, (64, 189, 114, 209), 'Chips', (50, 25, 10), font=S, size=15)
     clear(im, (93, 0, 137, 14)); word(im, (93, 0, 137, 14), 'Coins', BLACK, font=R, size=12)
-    clear(im, (344, 114, 424, 134)); word(im, (344, 114, 424, 134), 'Updated', (110, 50, 50), font=S, size=17)
+    clear(im, (344, 114, 424, 134)); word(im, (344, 114, 424, 134), 'Updated', (110, 50, 50), font=S, size=17); small_logos(im)
+
+
+def small_logos(im):
+    """logos of the three games beside the memory card: the new letters, shrunk"""
+    import sw3_art_titles as L
+    a, out, _ = L.logo(); word_ = a.copy(); word_.putalpha(ImageChops.multiply(a.getchannel('A'), out)); word_ = word_.crop(out.getbbox())
+    full = Image.fromarray(english('s3d1:ADVDATA/EYECATCH/EYEC_DTS01.CBD@4a9e0#2')); full = full.crop(full.getchannel('A').getbbox())
+    clear(im, (344, 17, 424, 48)); clear(im, (344, 48, 394, 76)); clear(im, (346, 80, 424, 112))
+    for x0, y0, x1, y1, i in (345, 20, 423, 45, word_), (345, 54, 398, 71, word_), (349, 80, 422, 111, full): im.alpha_composite(i.resize((x1 - x0, y1 - y0), Image.LANCZOS), (x0, y0))
 
 
 # -file list-, -drama list- (cut in two), -back-, -options-

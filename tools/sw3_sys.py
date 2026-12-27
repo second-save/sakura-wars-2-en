@@ -66,7 +66,7 @@ def texts(m, d):
         for k, a in enumerate((0x6556, 0x6565, 0x6574, 0x6583, 0x6592, 0x65a1, 0x65b0, 0x65bf, 0x65ce, 0x65dd, 0x65ec, 0x661c)): T[a] = '!x=375%s!d' % (number(k) if k < 11 else 'Finale')
         for k, a in enumerate((0x6fca, 0x6fb5, 0x6fa0, 0x6f8b, 0x6f76, 0x6f61, 0x6f4c, 0x6f37, 0x6f22, 0x6eec, 0x6ed7)): T[a] = '!x=%d!y=138%s!d' % (490 - width(number(k + 1), 102, 100), number(k + 1))
         for a, t in PLACES.items(): w = width(t, 102, 100); q = min(1, 330 / w); assert q == 1, t; T[a] = '%s!x=%d!y=170%s!d!m=171' % (re.match(r'(!m=\d+)*', J(a))[0], 425 - w / 2, t)
-    out = {}
+    out = {0x2692: (b'\0', [o for o in range(0x23b4, 0x2550, 4) if struct.unpack_from('<I', d, o)[0] == 0x2692])} if m == 100 else {}          # end of another text, used as the empty one
     for a, t in T.items():
         j = J(a); assert re.search('[ぁ-んァ-ヶ一-龠／-ｚ]', j), (hex(a), j)
         b = b'//'.join(sw3_exe.short(x, sw3_font.sjis) for x in t.split('/')) if m == 101 else enc(t if t[0] == '!' else centred(j, t, m))
