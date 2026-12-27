@@ -18,10 +18,11 @@ Build: `tools/og_build.py og1 og2` -> `build/og/KEY`; text `text/og/en/*.tsv`, c
 Test: `SAVE=saveog tools/fc.sh $PWD/build/og/og1/disc.gdi` (delete `work/fc/saveog` after a run stopped while saving).
 Seen: warnings, title, main menu, demo, first scenes, films with subtitles, theater map, flyer minigame and its result, saving. To see: choices, other minigames, album and script pages, film menus, options, credits, disc 2.
 
-## Kinematron (kn): all translated and built, not yet run
+## Kinematron (kn): done, v1.0 packaged in dist/ (not published)
 Build: `tools/kn_build.py` -> `build/kn/kn`. Texts `text/kn/`, pictures `tools/kn_art_*.py`. Leftovers of other mailers (Hello Kitty, Love Hina) stay.
+Seen: start, system file, title, all menus, stamps, paper, album, address book, submenus (L/R triggers = `k3`/`k9` in `run.sh`), letter editor. Not reachable: sending, received mail. Reading back the system file fails in Flycast on the Japanese disc too.
 
-## Online Teito, Online Paris (ont, onp): all translated and built, in test
+## Online Teito, Online Paris (ont, onp): done, v1.0 packaged in dist/ (not published)
 Build: `tools/on_build.py ont|onp` -> `build/on/KEY`. Texts `text/on/en`, pictures `tools/on_art_*.py`, briefs in `docs/`. Window lines are checked against the Japanese width per window type (`tools/on_windows.py`).
 Test: `work/ontour.sh ont GAME SHEETS` (save folder `work/fc/saveont` holds a registered player). Seen (Teito): title, registration, memory card, menus, all offline games (koi-koi, daifugo, poker, mahjong, special mahjong) with bubbles and result boards. Not reachable without the servers: map, notebook, shop, orders, talk show (only checked as pictures and text).
 Left Japanese: Dream Passport browser, kana keyboard, insult list, debug logs.
