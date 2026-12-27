@@ -207,7 +207,7 @@ def pack(d, base, T, spare=0):
     old, free = bytes(d), []
     for a in sorted(T):
         e = old.index(b'\0', a - base) + 1
-        while e % 4 and old[e] == 0: e += 1
+        while e % 4 and e < len(old) and old[e] == 0: e += 1
         e += base
         if free and free[-1][1] >= a: free[-1][1] = e
         else: free.append([a, e])

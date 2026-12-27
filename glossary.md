@@ -491,3 +491,6 @@ French names keep their accents (the game font has é è ê ë à â ç ô î ï
 | 刀光剣影 疾風迅雷 金甌無欠 紫電一閃 古今無双 金城鉄壁 震天動地 | Bladeflash, Whirlwind, Flawless, Lightning, Peerless, Ironclad, Earthshaker |
 | 金枝玉葉 / 落花流水 | Golden Boughs, Jade Leaves / Petals Adrift |
 | 御旗のもとに / 花の巴里 / 未来（ボヤージュ） / 檄！帝国華撃団 | 'Neath the Flag / Paris Abloom / Future (Voyage) / To Arms! Imperial Combat Revue |
+
+### Sakura Wars 3: chapter titles
+1 Europe, City of Flowers (欧州は花の都); 2 The Cute Magician (かわいい手品師); 3 The Fair Pirate Maiden (麗しの海賊娘); 4 The Thief Smells of Roses (泥棒は薔薇の香り); 5 The Bride in Black (黒衣の花嫁); 6 Paris Holiday (巴里の休日); 7 Light from the East (光は東方より); 8 The Angel Who Cannot Fly (飛べない天使); 9 The Fenced-In Isle (柵に囲まれし島); 10 After God Has Gone (神去りし後); Final Episode: The City Lives (都市は生きている)
