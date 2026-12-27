@@ -13,5 +13,5 @@ Seen in game (disc 1): boot, title, menus, save and load, scene SK0403, battle 4
 To see: attacks, end of battle, game over, minigames, discs 2 and 3, staff roll, title cards, movies in the game, name insertion (`docs/notes-sw2.md`). Then the release zip.
 ## Later games
 SW3 fonts: `SKFONT.CG` 26x26, `SKFONT2` 24x24, `SKFONT3`, `4` 22x22; linear 4-bit, 3488 glyphs in the order of Sakura 2.
-SW3 scripts `ADVDATA/SCRIPT/*.SBX` and battle `*.SBN`: header `ASCR`, u32 packed area, u32 unpacked size, u32 PRS size, then PRS data (`tools/prs.py`); unpacked `BA AF 55 CC` script with a table of offsets to NUL-ended Shift-JIS strings, `//` = new line, function names kept.
+SW3 scripts `ADVDATA/SCRIPT/*.SBX` (battle `*.SBN` and minigames: `ASCR`, size, then the script unpacked): header `ASCR`, u32 packed area, u32 unpacked size, u32 PRS size, then PRS data (`tools/prs.py`); unpacked `BA AF 55 CC` script: u32 [1] = string area (u32 offsets from its start, then NUL-ended Shift-JIS strings), [2] = number of strings, [3] = 24, [4] = functions (16 bytes each); `//` = new line, function names kept.
 Formats seen, nothing started: SW3/4 `ADVDATA/*.DAT`, `SKFONT.CG`, `.CBD/.BC/.GDO`; Oogami `.BIN/.PVX/.PVR/.SFD`; Kinematron `LH_MAILER` PVR; Online `.DAT/.PAK/.CNK/.CSD`.
