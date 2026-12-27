@@ -56,7 +56,7 @@ def norm(b):
 
 
 def patch(d, scripts, own={}, blank=False):
-    """scripts = [(original script, new script)]; every voiced text that belongs to a translated message is replaced; own = {voice: text} for the others; blank = one-byte blanks, for room"""
+    """scripts = [(original script, new script)]; every voiced text that belongs to a translated message is replaced; own = {voice: text} for the others and where the script has only the first letter or other words (work: compare the two); blank = one-byte blanks, for room"""
     E = {}
     for old, new in scripts:
         a, b = sw3_db.load(old)[1], sw3_db.load(new)[1]
@@ -66,7 +66,7 @@ def patch(d, scripts, own={}, blank=False):
     size, = struct.unpack_from('<I', d, 4); T = load(d); d, tail = d[8:8 + size], d[8 + size:]
     out, body, left, at = [], bytearray(), [], {}; base = 4 + 12 * len(T); ends = sorted([x for _, a, b in T for x in (a, b)] + [len(d)])
     for v, a, b in T:
-        t = text(d, a); e = E.get((v, norm(t))) or E.get(norm(t)) or E.get(v) or own.get(v)
+        t = text(d, a); e = own.get(v) or E.get((v, norm(t))) or E.get(norm(t)) or E.get(v)
         if e is None: left.append((v, t)); e = t
         else: e = half(e)
         if blank: e = squeeze(e)
