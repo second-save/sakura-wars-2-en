@@ -41,6 +41,8 @@ def adv(tbl, script):
     for id_, o, t, tail in recs:
         s = t.decode('cp932', 'replace')
         ln = s.split('$$')
+        if len(ln) > 2 and ln[0].isdigit() and ln[1].isdigit():
+            form[id_] = 'choice'
         if id_ not in form and id_ < 0xc350 and (len(ln) > 1 and (ln[0].isdigit() or ln[-1].endswith('行く')) or s in LABELS):
             form[id_] = 'choice'
         f = form.get(id_, 'dlg')

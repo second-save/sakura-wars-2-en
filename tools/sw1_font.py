@@ -50,7 +50,8 @@ def glyph(ch):
     return a
 
 
-def patch(d):
+def patch(d, wide=False):
+    """wide: draw the full-width ASCII codes with the same narrow glyphs too (staff roll: its parser reads plain ASCII as layout codes)"""
     n = struct.unpack_from('>I', d, 16)[0]
     idx = 24
     img = d.find(b'FIMG', idx + 4 * n)
@@ -60,8 +61,16 @@ def patch(d):
         assert struct.unpack_from('>H', d, idx + 4 * ord(ch))[0] == 0xffff
         struct.pack_into('>HBB', out, idx + 4 * ord(ch), cells + k, 0, 32)
         out += encode(glyph(ch))
+        if wide and ch != ' ':
+            c = struct.unpack('>H', full(ch))[0] & 0x3fff
+            struct.pack_into('>HBB', out, idx + 4 * c, cells + k, 0, 32)
     struct.pack_into('>II', out, img + 4, size + 512 * len(CHARS), cells + len(CHARS))
     return bytes(out + d[img + 8 + size:])
+
+
+def full(ch):
+    """cp932 bytes of the full-width form of an ASCII character"""
+    return {'"': '\u201d', "'": '\u2019', '-': '\uff0d', '~': '\uff5e', '\\': '\uff3c'}.get(ch, chr(ord(ch) + 0xfee0)).encode('cp932')
 
 
 def widths():

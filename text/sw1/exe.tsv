@@ -1,0 +1,262 @@
+# Executable strings: file offset<TAB>English. \n forced break; long text is wrapped by the build. Staff names romanized.
+104704	Disc 2
+10473c	Press the Open Button, open the disc door and change discs.\nAfter swapping Sakura Wars %s with %s, close the disc door.
+1047d0	Insert Sakura Wars %s, then close the disc door.
+10480c	Checking...
+104820	This is not Sakura Wars %s.\nPress the Open Button, open the disc door and change discs.\nInsert Sakura Wars %s, then close the disc door.
+1048d4	There is no disc.\nPress the Open Button, open the disc door and insert the disc.\nInsert Sakura Wars %s, then close the disc door.
+104b6c	Fast
+104b70	Stereo
+104b7c	Mono
+104b88	ON
+104b90	OFF
+104b98	Change
+104ba0	View
+104bac	Cursor Speed
+104bbc	Sound
+104bc8	Voices
+104bd0	Vibration Pack
+104be0	Text Skip
+104bf0	Controls
+104bfc	EXIT
+104cb0	Confirm
+104cb8	Cancel
+104cc4	Move
+104ccc	Attack
+104cd8	Defend
+104ce0	Charge
+104ce8	Map
+104cf0	Advice
+104cf8	Not set
+104d04	A
+104d08	B
+104d0c	X
+104d10	Y
+104d14	L
+104d18	R
+104d1c	Defaults
+104eb8	Sakura Wars clear data
+104ed4	Sakura Wars system data
+104ef0	SAKURA1 SYSTEM
+104f04	Sakura Wars
+104f28	Sakura Wars system file
+104fec	Ep. 1
+104ff4	Ep. 2
+104ffc	Ep. 3
+105004	Ep. 4
+10500c	Ep. 5
+105014	Ep. 6
+10501c	Ep. 7
+105024	Ep. 8
+10502c	Ep. 9
+105034	Ep. 10
+10503c	\nNo data
+105048	Episode 1\nThe Capital's Flowery Combat Revue
+105060	Episode 2\nThe Enemy Is the Black Nest Society
+105078	Episode 3\nAm I Unfit to Be Captain!?
+105094	Episode 4\nRunaway! Runaway! Great Runaway!
+1050b0	Episode 5\nBloom, with a Maiden's Pride!
+1050d4	Episode 6\nThe Imperial Capital Collapses!?
+1050ec	Episode 7\nThe Decisive Battle: With All Our Lives!
+105104	Episode 8\nPeaceful Days Are for Dating!
+105124	Episode 9\nThe Ultimate Weapon Revealed
+10513c	Episode 10\nThe Last Judgment
+105150	Sakura Wars %s
+105174	\nDamaged file
+105194	SAKURA1 SAVE
+1051b0	Sakura Wars save file
+1051cc	Sakura Wars system data
+105318	Episode 1\nUeno Park
+105328	Episode 2\nShiba Park
+105338	Episode 3\nTsukiji: Day
+105348	Episode 3\nTsukiji: Night
+105358	Episode 3\nTsukiji: Battle with Soukaku
+105374	Episode 4\nAsakusa Kaminarimon
+105384	Episode 5\nFukagawa
+105390	Episode 6\nTheater Basement
+1053a0	Episode 7\nTenkai's Headquarters?
+1053b8	Episode 7\nNihonbashi
+1053c8	Episode 7\nBlack Nest Society Headquarters
+1053e0	Episode 8\nMeiji Shrine: The Demons Appear
+1053fc	Episode 8\nMeiji Shrine: After the Bombing
+105414	Episode 8\nGinza
+105420	Episode 9\nTheater Front: Part 1
+105438	Episode 9\nTheater Front: Part 2
+105450	Episode 9\nGinza: Late at Night
+105464	Episode 10\nSeima Castle Entrance
+105478	Episode 10\nSeima Castle Hall: Battle with Ayame
+10549c	Episode 10\nThe Last Judgment
+1054b0	Episode 4\nAsakusa Kaminarimon: Saving Iris
+1054d0	Episode 7\nTenkai's Chamber
+1054e0	Episode 10\nInside Seima Castle: Part 1
+1054fc	Episode 10\nInside Seima Castle: Part 2
+105518	Episode 10\nInside Seima Castle: Part 3
+105534	Episode 10\nInside Seima Castle: Part 4
+105588	\nDamaged file
+105598	SAKURA1 BATTLE
+1055ac	 Suspended battle
+1055c4	Suspended battle
+1055d8	Sakura Wars system data
+10575c	\nDamaged file
+10576c	\nNo data
+105778	\nDownloaded data
+105798	Downloaded data
+105b44	Start from Disc 1
+105b5c	Load a Save
+105b70	Resume Battle
+105b80	A Long Day at the Theater
+105b90	Extra Scenarios
+105ba0	Internet
+105bb0	Options
+108280	Port A, Expansion Socket 1
+10829c	Port A, Expansion Socket 2
+1082b8	Port B, Expansion Socket 1
+1082d4	Port B, Expansion Socket 2
+1082f0	Port C, Expansion Socket 1
+10830c	Port C, Expansion Socket 2
+108328	Port D, Expansion Socket 1
+108344	Port D, Expansion Socket 2
+108360	Choose a system file
+108378	Choose a file to save
+10838c	Choose a file to load
+1083a0	Copy to which file?
+1083b8	Choose a file to delete
+108504	Unusable
+108510	No data
+10b7d8	Yes
+10b7e0	No
+10ba1c	The save is complete.
+10ba34	The game cannot be saved if the memory card is removed.\nPlease try again.
+10ba88	Load this file?
+10ba9c	Loading is complete.
+10bab4	The game cannot be loaded if the memory card is removed.\nPlease try again.
+10bb08	Copy this file?
+10bb1c	Copying. Do not remove the memory card or turn off the power until copying is complete.
+10bb74	Copying is complete.
+10bb8c	The file cannot be copied if the memory card is removed.\nPlease try again.
+10bbe0	Delete this file?
+10bbf0	Deleting. Do not remove the memory card or turn off the power until deletion is complete.
+10bc44	The file has been deleted.
+10bc5c	The file cannot be deleted if the memory card is removed.\nPlease try again.
+10bcac	Create system data?
+10bccc	Load the system data?
+10bcf0	Checking the memory card.\nDo not remove the memory card or turn off the power.
+10bd50	Saving. Do not remove the memory card or turn off the power.
+10bd98	A file already exists.\nDo you want to overwrite it?
+10bdd4	Loading. Do not remove the memory card or turn off the power.
+10be1c	If you play without creating a system file, clear data and other game information will not be recorded.\nIs that all right?
+10bea4	The system file will not be saved during the game.
+10bedc	Saving the system file.\nDo not remove the memory card or turn off the power. Do not remove the card holding the system file while playing, or the game may go on without recording your progress.
+10bfcc	The memory card chosen for the system file at the start of the game has been removed.\n%s\ncannot be saved.\nInsert the card you first chose, or a card with 4 or more free blocks, into\n%p.
+10c0bc	The memory card in\n%p\nis not the one chosen for the system file at the start of the game, so\n%s\ncannot be saved.\nInsert the card you first chose, or a card with 4 or more free blocks.
+10c19c	The memory card in\n%p\nis not the one chosen for the system file at the start of the game, so\n%s\ncannot be saved.\nCreate a new Sakura Wars system file on this memory card?\n
+10c278	The Sakura Wars system file on the card in\n%p\nis not the one chosen at the start of the game, so\n%s\ncannot be saved.\nOverwrite the Sakura Wars system file on this memory card?
+10c36c	Save the game data without saving the Sakura Wars system file?
+10c3cc	Insert the memory card for the system file into\n%p.
+10c410	The system file will no longer be saved when you save the game. If you go on, clear data and other game information will not be recorded.\nIs that all right?
+10c4c4	Quit without saving the Sakura Wars system file?
+10c504	No memory card is inserted.\nPlease insert a memory card containing\n%d.
+10c558	No memory card is inserted.\nTo create\n%d,\nyou need a memory card with at least %n free blocks.
+10c5dc	The memory card in the controller does not have enough free space.\nTo create\n%d,\nyou need a memory card with at least %n free blocks.
+10c680	The memory card in the controller does not contain\n%d.\nPlease insert a memory card containing it.
+10c6f8	This system file cannot be used.
+10c720	This memory card does not have enough free space.
+10c750	This save data cannot be used.
+10fa3c	Squad Status
+10fa48	Resume Game
+10fc78	Sakura
+10fc80	Sumire
+10fc88	Maria
+10fc90	Kanna
+10fc98	Iris
+10fca4	Kohran
+10fcac	Cheerful
+10fcb8	Cross
+10fcc0	Normal
+10fccc	mood
+10fcd4	Spirit
+10fcdc	 full!
+111574	Opening 1
+111584	Prologue
+111590	Sakura and Sumire's Quarrel
+1115a8	Flower Division, Move Out!
+1115b8	Bullet Train Gouraigou, Launch
+1115d0	The Four Lords of Death
+1115dc	The Stage Collapses
+1115ec	Enter Ayame
+1115f8	Shougeimaru, Launch
+111608	Maria's Past
+111618	Shougeimaru, Fire! (Night)
+111630	Iris's Dream
+111640	Saving Iris
+111650	Shougeimaru, Fire! (Day)
+111668	Miroku's Scheme
+11167c	Sakura's Power Awakens
+111690	Koubu, Move Out!
+1116a0	The Six-Star Demon Seal!
+1116b8	Spiricle Energy Radar
+1116c8	The End of Tenkai
+1116d4	Episode 2 Preview
+1116e0	Episode 3 Preview
+1116ec	Episode 4 Preview
+1116f8	Episode 5 Preview
+111704	Episode 6 Preview
+111710	Episode 7 Preview
+11171c	Episode 8 Preview
+111728	Shougeimaru, Night Launch
+11173c	Opening 2
+11174c	A Date with Sakura
+11175c	Jinbu, Move Out
+111768	Ayame Transformed
+111774	Seima Castle Rises
+111780	Air Battleship Mikasa, Launch!
+111798	Mikasa's Charge
+1117a4	The End of Satan
+1117b4	Grand Finale
+1117bc	Epilogue: Sakura
+1117d0	Epilogue: Sumire
+1117e4	Epilogue: Maria
+1117f8	Epilogue: Kohran
+11180c	Epilogue: Iris
+111824	Epilogue: Kanna
+111838	Episode 9 Preview
+111844	Final Episode Preview
+111850	Attack! Imperial Combat Revue
+111860	Maidens in Bloom
+11186c	Heartbeat
+111878	The Silent Nihilist
+11188c	Move Out! Combat Revue
+1118a0	We, the Black Nest Society
+1118b0	Fallen Angel
+1118b8	Time Fades into Oblivion...
+1118cc	Easy Days at the Theater
+1118e0	Building a Brighter Capital
+1118fc	Strategy Meeting
+111908	Go for It! Combat Revue
+111920	For the Capital...
+111934	The Final Battle
+111940	Battle Theme 1
+111950	Battle Theme 2
+111960	Victory Theme
+111970	Defeat Theme
+111980	Friendship Theme
+111990	Farewell Theme
+1119a0	Comedy Theme
+1119b0	New Year's Theme
+1119c0	Sorrow Theme
+1119d0	Anger Theme
+1119e0	Joy Theme
+1119f0	Three Knights of the Fin de Siecle
+111a00	Dark Conspiracy
+111a10	Bewitching Mambo
+111a20	Tokyo Holiday
+111a2c	Etude
+111a38	Sakura
+111a40	Scorching Boogie
+111a4c	Only Man
+111a60	Love Is a Diamond
+111a6c	Maidens in Bloom (Ending)
+111a88	EXIT
+111bac	Items
+111bb8	Options
+111bc4	EXIT

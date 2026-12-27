@@ -1,0 +1,34 @@
+# Staff roll: file offset<TAB>English with the game's own layout codes in {}. ({1y} row, {2x} column, {1t} tab size, {+}/{-} set/return column)
+10d590	{9y7x7t}Produced and Directed by\n{t}Shoichiro Irimajiri
+10d5b0	{9y7x7t}Executive Producer\n{t}Oji Hiroi
+10d5d4	{9y7x7t}Original Character Design\n{t}Kosuke Fujishima
+10d5f8	{9y7x7t}Music Composed and Directed by\n{t}Kohei Tanaka
+10d618	{9y7x7t}Story and Screenplay\n{t}Satoru Akahori
+10d63c	{1y2x}- Cast -\n\nSakura Shinguji / Chisa Yokoyama\nSumire Kanzaki / Michie Tomizawa\nMaria Tachibana / Urara Takano\nIris / Kumiko Nishihara\nKohran Li / Yuriko Fuchizaki\nKanna Kirishima / Mayumi Tanaka
+10d6e0	{2y2x}Ichiro Ogami / Akio Suyama\n\nIkki Yoneda / Masaru Ikeda\nAyame Fujieda / Ai Orikasa\n\nCount Hanakoji / Koichi Kitamura
+10d73c	{4y2x}Tsubaki Takamura / Kyoko Hikami\nKasumi Fujii / Akemi Okamura\nYuri Sakakibara / Yuki Masuda
+10d784	{2y2x}Tenkai / Katsuhisa Hoki\nSatan Aoi / Hiroshi Yanaka\n\nMiroku the Crimson / Yumi Hikita\nSetsuna the Azure / Akira Ishida\nRasetsu the Silver / Hideaki Ono
+10d7f0	{4y2x}Boar / Shinpachi Tsuji\nDeer / Toru Okawa\nButterfly / (Akira Ishida)
+10d820	{1x}Planning Supervision\n{2x}Red Company Corporation\n{3x1t}Producer / Yasuaki Nagoshi\nAssistant Producer / Yasuo Morito\nDirector / Shunichi Ii\nAnimation Coordinator / Susumu Urakami\nCG Mecha Design / Futoshi Nagata\nSetting / Naoki Morita, Ryoma Kaneko
+10d910	{2y2x1t}Sub-Character Design /\n{t}Misa Yanagisawa, Hideyuki Takenami,\n{t}Momoko Sasaki\nMarketing and Promotion /\n{t}Keisaku Okumura, Toru Kubo\nProduction Cooperation /\n{t}Usagiya Design Office\n{t}Princess Company
+10d9c8	{3y2x1t}Character Design /\n{t}Hidenori Matsubara\n\nScript Cooperation /\n{t}Jukki Hanada, Sumio Uetake,\n{t}Masashi Noro
+10da20	{3y1x}Voice Production\n{2x}Tohokushinsha Film Corporation\n{3x}Voice Director / Toshio Sato\nVoice Producer / Kazuhiro Terasawa
+10da80	{2y1x}Sound Production\n{2x}T's Music\n{3x}Sound Development Producer /\n{9t}{t}Taro Hara\nMusic Data / Tsuyoshi Sato\nSound Effect Data / Yoshiyuki Kadooka\nAssistant / Yumi Asada
+10db34	{4y1x}Sound Supervision\n{2x}Imagine Co., Ltd.\n{3x}Producer / Yuji Saito
+10db7c	{1x}Opening /\n{2x}"Attack! Imperial Combat Revue"\n{6x}Vocals: Chisa Yokoyama\n{1x}Ending /\n{2x}"Maidens in Bloom"\n{4x}Vocals: {+}Chisa Yokoyama,\n{-}Michie Tomizawa, Urara Takano,\n{-}Kumiko Nishihara,\n{-}Yuriko Fuchizaki,\n{-}Mayumi Tanaka, Ai Orikasa
+10dc34	{0x1t}"Sakura"\n{t}Chisa Yokoyama\n"Bewitching Mambo"\n{t}Michie Tomizawa\n"Only Man"\n{t}Urara Takano\n"Etude"\n{t}Kumiko Nishihara\n"Tokyo Holiday"\n{t}Yuriko Fuchizaki{0y10x}"Scorching Boogie"\n{t}Mayumi Tanaka\n"Love Is a Diamond"\n{t}Michie Tomizawa,\n{t}Mayumi Tanaka\n"All for Love"\n{t}Chisa Yokoyama,\n{t}Urara Takano\n"Night Samba"\n{t}Ai Orikasa
+10dd74	{4y2x}All Lyrics / Oji Hiroi\nAll Music / Kohei Tanaka\nArrangement / Takayuki Negishi,\n{3t}{t}Masami Kishimura
+10ddb4	{4y1x}Planning and Production\n{2x}Sega Enterprises, Ltd.
+10dde8	{2y1x}Dreamcast Version\n"Sakura Wars" Development Team\n\n{2x}Team Manager / Naoki Horii\n\nTeam Leader / Toshiyuki Baba
+10de58	{4y2x}Planners / {+}Takehiro Kawachi\n{-}Jiro Ando
+10de80	{4y2x}Designers / {+}Hiroshi Kinoshita\n{-}Akira Nakajima\n{-}Kimimichi Sueyoshi\n{-}Shunsuke Takashima\n{-}Shinzo Yamamoto
+10decc	{4y2x}Programmers / {+}Makoto Harashino\n{-}Tetsuya Abe\n{-}Ken Miura\n{-}Masami Goto\n{-}Minoru Kubota\n{-}Kazuyuki Terauchi
+10df28	{2y2x}Movie Director / Ikuo Ishizaka\n\nTechnical Adviser / Yuji Sawairi\n\nMovie Manipulator / Kazuki Yokota\n\nSound Cooperation / Eiki Abe
+10dfbc	{1y2x5t}Graphic Retouching /\n{t}Hiroshi Nishio\n{t}Yoshinori Yamada\n{t}Masaki Sorimachi\n{t}Atsushi Yanagida\n\nSpecial Game Advisers /\n{t}Yo Nishino, Yuichi Matsuoka\n{t}Toru Yoshida, Koji Goto
+10e050	{4y2x}Sound Director / Hirofumi Murasaki\n\nSound Producer / Yukifumi Makino
+10e09c	{4y2x}Director / Tomoyuki Ito\n\nAssistant Director / Naoko Hirota
+10e0e0	{4y2x}Chief Producer / Noriyoshi Oba\n\nProducer / Ryutaro Nonaka
+10e124	{3y2x}Packaging and\nManual Design / {+}Kaoru Ichigozaki\n{-}Osamu Nakazato\n{-}Naohiko Iida
+10e170	{2x}Marketing and Promotion /\n{4x}Tadashi Takezaki\nSeijiro Sannabe\nYasunobu Masahiro\nJunji Yamazaki\nMichihiro Hisada, Tomohiko Hayashi\nMariko Takeda\nMasatoshi Kawaguchi\nKazuhiro Hanatani, Hiroshi Kawagishi\nMitsuru Takahashi\nTomoaki Ogawa
+10e21c	{2y2x}Special Thanks /\n{7x}Hirotada Hashimoto\n\nAkira Nishikawa\nHideki Yokaichiya\nYoshimitsu Wakai
+10e268	{2y2x}Special Thanks /\n\n{3x}Game Production Cooperation\n{4x}M2 Co., Ltd.\n\nSaturn Version\n"Sakura Wars" Development Team

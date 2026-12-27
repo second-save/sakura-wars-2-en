@@ -1,0 +1,199 @@
+# Minigame text: file offset<TAB>English. \a = value filled in by the game. Pages starting with \r are wrapped by the build (cooking, lost children: 476 px x 3; koi-koi: 236 px x 4).
+11dc50	\rLet us make a delicious meal!
+11dc70	\rWell then, Captain, let us begin.
+11dc94	\rFirst, we prepare the ingredients. To start with, please cut the carrot.
+11dcd4	\rI will show you how it is done first. Please watch closely.
+11dd08	\rIf you do not need to see the demonstration, press the B Button.
+11dd40	\rPress the button to cut the carrot with the knife.
+11dd78	\rPlease cut it neatly, right on the marks.
+11dda8	\rOver to you, Captain. I will be making the piroshki.
+11dde0	\rAll right, let's get this carrot cut!
+11de0c	\rThe carrot seems to be cut. Next comes the seasoning.
+11de44	\rPlease memorize the seasonings and the amounts you need. Here we go.
+11de8c	\rTomato paste, \a tbsp.\nFat, \a tbsp.\nWine vinegar, \a tbsp...
+11ded8	\rKetchup, \a tbsp.\nSalt and pepper, \a shakes.\nThat is all. It is up to you.
+11df20	\rUmm, the tomato paste... How many tablespoons was it?
+11df5c	\rUmm, the fat... How many tablespoons was it?
+11df90	\rUmm, the wine vinegar... How many tablespoons was it?
+11dfcc	\rUmm, the tomato ketchup... How many tablespoons was it?
+11e008	\rUmm, the salt and pepper... How much was it again?
+11e03c	\t\r"1 tablespoon"\n"2 tablespoons"\n"3 tablespoons"
+11e074	\t\r"1 shake"\n"2 shakes"\n"3 shakes"
+11e098	\rAll right. That's the seasoning done.
+11e0bc	\rThe seasoning seems to be finished. Now it is time to simmer it.
+11e0f8	\rI could help you, but since you have come this far, I will leave it to you until the end, Captain.
+11e158	\rLeave it to me! By the way, how am I supposed to simmer it?
+11e198	\rAdjust the heat with the button. Keep it between medium and high, and simmer for 30 minutes.
+11e1dc	\rToo low and it will be undercooked, too high and it will burn, so please be careful.
+11e22c	\rThe borscht is ready. Well done, Captain. Let us taste it right away.
+11e280	\rThe carrot is cut very well. I have no complaints at all.
+11e2bc	\rThe carrot is a little uneven. Well, it will do.
+11e2fc	\rThe carrot pieces are all different sizes. This will be hard to eat.
+11e340	\rThe seasoning is wonderful! The flavors and the ingredients are in exquisite harmony!
+11e390	\rThe seasoning is... so-so. At least you have not spoiled the ingredients.
+11e3d4	\rThe seasoning is... hmm. Each flavor insists on itself, and nothing comes together.
+11e420	\rThe simmering is flawless. The carrot melts in my mouth... It is cooked to perfection!
+11e478	\rAs for the simmering... the heat was a little too high. It is falling apart.
+11e4b8	\rAs for the simmering... Oh dear, it is undercooked. The heat was a little too low.
+11e500	\rNow then... my verdict on the whole dish. Out of 100 points, I would give it...
+11e540	\r%d points.
+11e55c	\rThanks to you, we have a splendid borscht. Thank you very much, Captain!
+11e5a4	\rYou were not quite thorough enough. What a pity!
+11e5cc	\rOh... How could it have come to this...?
+11e6f0	\rOkay, lemme tell ya how to play.
+11e714	\rYou and me in my room, playin' hanafuda... Kinda makes me blush.
+11e754	\rDon't fret about who wins. Let's just have us some fun!
+11e794	\rThanks a heap for playin' Koi-Koi Wars!
+11e7c8	\rFor all you beginners, I, Kohran Li, will tell ya what koi-koi is...
+11e80c	\r...and how it works. Pleased to meet ya!
+11e844	\rLessee... I'll start with what's on the screen.
+11e878	\rFirst, you and me get 8 cards each. That's called your hand.
+11e8bc	\rIn the middle, there's 8 cards lyin' face up.
+11e8f0	\rThat's the field. You and me fight over those cards.
+11e930	\rRight, let's learn by playin' a round!
+11e964	\rLook at your hand. See the card that's glowin' green?
+11e9a0	\rThere's one with the same plant on the field, too.
+11e9d0	\rThe pictures differ a bit, but if the flower's the same, it's fine!
+11ea0c	\rPair a hand card with a matchin' field card and they're yours.
+11ea48	\rGo on, try takin' a card from the field!
+11ea74	\rPick the card ya want with the directional buttons.
+11eaa0	\rThe card ya pick gets bigger. Press the button to take it.
+11eae0	\rAll right! Ya got yourself a matchin' card.
+11eb0c	\rNext, one card gets turned over from the deck, automatically.
+11eb48	\rAnd if that one matches a field card...
+11eb6c	\rLucky you! Ya get to take those, too. Ain't it grand?
+11ebb0	\rCards ya take line up at the bottom right. Keep an eye on 'em.
+11ebf0	\rWhat the...! Ya had a match! Why didn't ya take it?
+11ec2c	\rPick a card with no match, like that, and it's thrown on the field.
+11ec70	\rAnd that's your turn over. Now it's mine.
+11eca8	\rI do the same. I play a card and match it with the field...
+11ecdc	\r...then turn one from the deck, and take that if it matches.
+11ed18	\rThen we just keep takin' turns. Easy, ain't it?
+11ed54	\r...Uh-oh. This time ya ain't got a single match, Ogami!
+11ed94	\rWhen that happens, throw out a card ya don't need.
+11edc4	\rAny one'll do. Pick a card ya don't want.
+11edf8	\rPick a card and press the button.
+11ee24	\rEven when ya throw one out, ya still get to turn one from the deck.
+11ee5c	\rNow let's go on like this for a bit.
+11ee8c	\rOh? Ya made a hand!
+11eeb0	\rYa got 3 cards with blue ribbons on 'em, Ogami...
+11eef0	\r...and that makes "Blue Ribbons". It's worth 6 mon. That's a big one!
+11ef30	\rMake a hand before the other player and ya win. Simple, ain't it?
+11ef6c	\rSo that's a win for you. Ya get the points for your hand.
+11efb0	\rBy the way, points are counted in "mon", which is old-time money.
+11eff4	\rAll the hands are explained in the menu. Take a look later!
+11f034	\rThere's only 12 of 'em! You'll learn 'em in no time, Ogami.
+11f078	\rNow, ya made Blue Ribbons, so this round's settled.
+11f0b4	\rBut if you're feelin' greedy, ya can keep right on goin'.
+11f0f0	\rSee, ya got the Deer and the Butterfly here.
+11f128	\rGet just one more, the Boar, and ya got the set of three...
+11f168	\r...called "Boar-Deer-Fly"! That's worth 6 mon.
+11f1ac	\r6 mon plus 6 mon makes 12! It's your big chance! What'll it be?
+11f1ec	\rIf ya wanna play it safe and take the win, pick "Stop!"...
+11f228	\rIf ya wanna be greedy, pick "Koi-koi!"
+11f260	\rYa picked "Stop!", so this round's over.
+11f29c	\rYou win! Ya take 6 mon from me for Blue Ribbons.
+11f2d8	\rBut hey... it won't always go this smooth.
+11f310	\rSometimes I'll beat ya to a hand, or koi-koi's the better call...
+11f34c	\rSo now and then ya gotta be bold!
+11f374	\rNow it's time for the real thing! No holdin' back this time!
+11f3a8	\rKoi-koi, huh? You're a real gambler. The round goes on!
+11f3e8	\rFor now, forget about those 6 mon.
+11f418	\rOkay, on we go. From here on, ya gotta think for yourself.
+11f458	\rOh! Ya made Boar-Deer-Fly! So... what'll it be now?
+11f498	\r6 mon for Blue Ribbons plus 6 more makes 12! That's amazin'!
+11f4dc	\rMy, ain't you bold, Ogami! Fine by me. The round goes on!
+11f514	\rAll right! I made a hand of my own.
+11f53c	\rNo koi-koi for me, I'm stoppin' here. That's the round.
+11f578	\rToo bad, Ogami, but all the hands ya made are worth zip.
+11f5b0	\rStill, ya gotta koi-koi and aim for a big one sometimes.
+11f5f4	\rWinnin' is all luck. Next time it just might be you!
+11f630	\rNow it's time for the real thing! No holdin' back this time!
+12dda4	\rLet's give it our best, Captain!
+12ddba	\rHey, everybody, can ya tell us big girls your names?
+12ddef	\rLet's give it our best, Captain!
+12de05	\rWhoa! H-Hey, everybody, quit running all over the place!
+12de35	\rAll right, Captain! We nailed it!
+12de56	\rGood for you, everybody!
+12de6c	\rThat was kinda tricky, huh.
+12de8a	\rYikes! I can't take any more!
+12dea6	Akihiko
+12deaf	Masa
+12deb8	Keisuke
+12dec1	Takeshi
+12dec8	Yuichi
+12ded1	Koichi
+12deda	Toru
+12dee1	Chie
+12dee6	Kiyomi
+12deed	Masako
+12def4	Tomoko
+12defb	Toshie
+12df02	Masami
+12df09	Ayumi
+12df10	Mitsuko
+12df17	red
+12df1a	blue
+12df1d	gold
+12df20	green
+12df23	plum
+12df26	white
+12df29	\r\a is lost. Please find my child!
+12df59	\r\a! Come on out!
+12df75	\rI got separated from my little \a. Could you help me look?
+12dfae	\rThe kid I came with is lost. Huh? Get to the name already? It's \a.
+12dffb	\rCould you look for that little fool of mine, \a?
+12e02b	\r\a! \a! Mommy's here!
+12e051	\r\a! Please find my \a!
+12e070	\r\a is lost. Ohh... \a!
+12e09d	\r\a! Where are you! I've come to get you!
+12e0c7	\r\a, dear. Come on out.
+12e0de	\rThe name is Taro. Oh, that is my own name... The child is called \a.
+12e12d	\rThat \a... And after I said again and again not to let go of my hand...
+12e166	\rA relative asked me to bring \a along, but...
+12e194	\r\a came with me, and now I can't find my friend anywhere!
+12e1c4	\r\a! If you don't hurry, I'm leaving without you!
+12e1ee	\rThe clothes are \a.
+12e205	\rMy child is in sweet little \a clothes.
+12e222	\rThe color of the clothes is \a, you see.
+12e239	\rThe color of the clothes? Hmm, \a, I think.
+12e258	\rThe clothes were \a.
+12e271	\rMy child is wearing \a.
+12e290	\rIt's \a! The clothes are \a!
+12e2aa	\rMy child wears very expensive \a clothes.
+12e2c5	\rThe clothes? I think they were \a.
+12e2e0	\rThe little one is dressed in \a, you see.
+12e2fd	\rThe color of the clothes? Hmm... It's \a.
+12e31c	\rThe clothes... were they \a, maybe?
+12e339	\rMy child is dressed in \a...
+12e352	\rThe clothes are \a.
+12e365	\rThe color of the clothes? Umm... \a!
+12e382	\rWith a shaved head like that, my child should be easy to spot...
+12e3b5	\rThere's no hair. It's a shaved head.
+12e3da	\rMy child is wearing a hat.
+12e3f0	\rMy child loves playing with a yo-yo.
+12e410	\rAnything special? Not really, no.
+12e42e	\rMy child is just a baby and can only crawl.
+12e457	\rMy child is wearing a ribbon.
+12e46d	\rMy child should be holding some candy.
+12e487	\rThere's a hat on that little head.
+12e49f	\rMy child has very long hair.
+12e4bd	\rSuch a shy child, who always turns away from people.
+12e4f4	\rMy child is quick to burst into tears.
+12e512	\rHmm... I can't think of anything special.
+12e53b	\rMy child is still a tiny baby.
+12e553	\rThe color of the clothes? There aren't any clothes.
+12e57a	\rMine has a habit of scratching its face with its foot.
+12e59a	\rYou can't miss mine. Just look for the whiskers.
+12e5cb	\rThe color of the clothes? Not clothes, exactly. Umm, the fur is white.
+12e5fc	\rGetting lost in a theater! What a stupid dog! Honestly.
+12e633	\rMine will eat anything, but bones are the favorite.
+12e664	\rThat tail starts wagging the moment I come in sight!
+12e68f	\rAh, \a! Shake, sit, you name it. Such a clever one.
+12e6c8	\rHurry up, or I'll leave you behind! It's a hard life for a stray!
+12e703	\rAs dear to me as a child of my own. And how the rascal loves bones.
+12e745	\rA black nose and whiskers. The tail is about average, I'd say.
+12e782	\rWe weren't holding hands, exactly. The leash came off, you see.
+12e7c4	\rMine pees on every pole in sight... I just hope the pillars here are safe.
+12e812	\rMine digs holes to hide treasures in. A funny little fellow.
+12e856	\rNo good in a fight, but boy, that one can bark.
