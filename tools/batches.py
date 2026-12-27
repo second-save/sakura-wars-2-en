@@ -6,7 +6,7 @@ SIZE = 4000                       # Japanese characters per batch
 LIM = {'sw1': dict(dlg=(478, 3), choice=(436, 99), brk='$$'),
        'sw2': dict(dlg=(424, 3), choice=(424, 99), label=(424, 1), brk='$$'),
        'sw3': dict(dlg=(420, 3), label=(420, 1), brk='//')}      # px per line, lines
-TAG3 = re.compile(r'@c\d+|%xt\d|%[st]\d+')         # Sakura 3: colour, values put in by the game
+TAG3 = re.compile(r'@c\d+|%xt\d|%[st]\d+', re.A)         # Sakura 3: colour, values put in by the game
 TAG = re.compile(r'\{(?:s|w|page)\d*\}')       # Sakura 2: speed, wait, new page
 GAME = 'sw1'
 _W = {}

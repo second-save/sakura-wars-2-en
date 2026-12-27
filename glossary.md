@@ -446,3 +446,13 @@ French names keep their accents (the game font has é è ê ë à â ç ô î ï
 | 宴会くん５号 | Party Pal No. 5 | |
 | 特別コーチ | special coach | |
 | 太神 | "fat god" for "great god" | Ogami's calligraphy slip (大 great, 神 god) |
+| ザンス | mock French: "Ze name of moi is...", "oui oui" | Kayama's disguise |
+| 鉄壁の迫水 / 巴里の悪魔 | "Iron Wall Sakomizu" / the Devil of Paris | the second is Lobelia |
+| ロンシャン競馬場 / オペラ座 | the Longchamp racecourse / the Opera House | |
+| プラチナム | Platinum | cologne |
+| とっておきのゴハン | extra-special home cooking | Coquelicot |
+| ゲーシャ・ジュンヌ | Geisha Jeune | said once by Cie; elsewhere Tatamisée Jeune |
+| 坊主が屏風に上手に…… | "The priest on the screen precisely a priest's picture did paint" | tongue twister |
+| 春風の 音の調べに 誘われて | "Beckoned onward by the melody that rides on the breeze of spring..." | |
+| 光武ナックル / イサオネット / ドリームパスポート | Koubu Knuckle / Isao Net / Dream Passport | |
+| 巴里の優雅な一日 / 戦闘中断ファイル / ＶＭ実行ファイル | An Elegant Day in Paris / suspended battle file / VM program file | system messages |
