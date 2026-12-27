@@ -69,3 +69,23 @@ Check until it says OK: `work/venv/bin/python tools/batches.py check <game> <bat
 - Tags `{c13}` `{c0}` `{c1}`.. (colour on / off) and `{f2}` `{f624}`: keep all, same order, around the same words.
 - Pun: カンナ is a carpenter's plane and Kanna's name (M04:272-279, she comes running because she heard her name): find something that works in English.
 - Iris and Leni are children: nothing suggestive.
+
+## Sakura Wars Online extras (`on`)
+Sakura Taisen Online (Teito and Paris versions, 2001): a chat park with card games, mahjong, a room to decorate and a character editor. No story. Players are members of the Flower Division under their own
+name. Everything above on names, voices, honorifics and the children/teenagers applies; read `glossary.md`. Input `text/on/batch/*.tsv`, output `text/on/en/*.tsv`, check: `work/venv/bin/python tools/batches.py check on v03`.
+Letters: plain ASCII only (no accents: "Grand Mere", "Theatre"), every letter takes ONE cell, there is no proportional font. Never edit files other than your own `text/on/en/` ones.
+### Voice files `vCC.tsv`: `id <TAB> game + situation <TAB> Japanese` (first line `==` names the character who speaks)
+- Shown in a small bubble over the figure's head: **2 lines of 12 letters**, wrapped by the tool at blanks (`|` = forced break). So 24 letters at the very most, usually 15-20, no word over 12 letters.
+  Short, natural exclamations in the character's own way of talking. This is the whole charm of the game: Kanna must not sound like Hanabi. Rephrase freely, keep what happened in the game.
+- The situation number means the same moment for every character: e.g. koikoi 00 call "Koi-koi!", 01 "Stop!"; poker 00 bet, 02 call, 03 fold, 07 check; mahjong 00 ron, 02 pon, 03 kan, 07 tsumo; daifugo 00 out, 02
+  counter-revolution, 03 pass, 07 revolution. The chat part (120+) has greetings, thanks, leaving, coming back, changes of sign / door / leader, remarks on results. Look at your other characters' lines of the same number when a line is unclear.
+- Fixed calls, same for all unless the Japanese itself differs: Koi-koi! / Stop! / Bet! / Call! / Raise! / Fold / Check! / Ron! / Pon! / Chi! / Kan! / Tsumo! / Riichi! / Furiten / Tenpai / Noten / Dora / Pass! / Revolution!
+  / Counter-revolution = "Reversal!" (大貧民・大富豪: Daifugo; 大富豪 Tycoon, 富豪 Rich, 平民 Commoner, 貧民 Poor, 大貧民 Beggar) / われめ = "Wareme" (doubled wall) / 親 dealer / 役 hand / 黒子 = Stagehand (a computer player) / 看板 sign / 名刺 card / 開放 open the door.
+- `……` alone = `...`. ♪ is allowed.
+### Other files `mNN.tsv`: `id <TAB> CxR <TAB> Japanese`
+- C x R = letters per line x lines of the window. One-line texts may be a quarter longer (at least 10 letters); the checker tells. `|` = new line; `/` in the Japanese = padding that breaks the line: write `|` or let it be one line.
+- A number of 14 digits/letters (or 4 digits) at the start of a text is for the program: copy it exactly, then the text directly after it. `%s %d %5.0f` stay, same order. Do not copy padding blanks around centred names.
+- Kinds: menus, help, network messages, items of furniture and clothes, hairstyles, chat phrases, trigger words of the chat (many spellings of the same shout: each needs its OWN different English spelling, small variants like "Yay" / "Yaay" / "Yay!"),
+  adjectives + nouns that are combined into a nickname or a "who / when / where / did what" party sentence (each list must fit grammatically in front of / after any entry of the other lists), prefectures, names of game characters (use `glossary.md`), staff names (Given Family).
+- Texts ending cut off or continuing in the next id: make the pieces join. Same Japanese = same English. Technical names (open dice, PHS, ISP ...) stay. "Guruguru Onsen" = "Guruguru Onsen"; 温泉ネットランド = Onsen Netland; ばりばりタワー = Bari-Bari Tower.
+- Consistent words: Card (名刺), Room (マイルーム My Room), Lobby (大広間 Great Hall), Notebook (手帳), Save File, System File, Memory Card, Register, Log in, Disconnect, Tournament (大会), Tower, Points, Parts, Edit Character.

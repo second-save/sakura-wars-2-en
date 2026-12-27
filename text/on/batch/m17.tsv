@@ -1,0 +1,297 @@
+TETYOU:006500.247	8x1	胡散臭い
+TETYOU:006500.248	8x1	渋い
+TETYOU:006500.249	8x1	女らしい
+TETYOU:006500.250	8x1	正直な
+TETYOU:006500.251	8x1	天邪鬼な
+TETYOU:006500.252	8x1	燃えてる
+TETYOU:006500.253	8x1	悩殺的な
+TETYOU:006500.254	8x1	物々しい
+TETYOU:006500.255	8x1	萌えてる
+TETYOU:007ca0.0	16x1	Ｆキー
+TETYOU:009500.0	18x2	電報送信メッセージ
+TETYOU:00a840.0	5x1	時刻
+TETYOU:00ae40.0	30x4	   なまえを入力してください
+TETYOU:00ae40.1	91x4	                                                             メッセージを入力してください  
+TETYOU:00b400.0	10x1	なまえ
+TETYOU:00b4c0.0	10x1	生まれた年
+TETYOU:00b820.0	20x1	コンソール入力
+TETYOU:00b900.0	140x3	コンソール入力をどうするかは、また別の問題、でもやっぱ、考えるよなぁ、もうそろそろ文章は考えるのが面倒になってきた、このくらいでよかんべさ。
+TETYOU:00d0c0.0	14x1	送信しています
+TETYOU:00d0c0.1	18x1	0003送信しました
+TETYOU:00d0c0.2	20x1	0001送信できません
+TETYOU:00d1e0.3	30x4	友達を検索しています。
+TETYOU:00d1e0.4	30x4	0001検索できませんでした。
+TETYOU:00d1e0.5	58x4	伝言ボックスがいっぱいのため  伝言を送信できませんでした。
+TETYOU:00d1e0.6	58x4	１日の制限数を越えているため  伝言を送信できませんでした。
+TETYOU:00ff80.0	16x2	大会名□□□□□
+TETYOU:010720.0	16x1	規定回数と期間
+TETYOU:010800.0	16x1	期間
+TETYOU:0108c0.0	16x1	規定回数
+TETYOU:010980.0	32x1	xxxx年xx月xx日xx:xx○○
+TETYOU:010a60.0	32x1	XXXXX回 ～ XXXXX回
+TETYOU:010c60.0	16x1	開催にあたって
+TETYOU:011300.0	16x1	ファイルの整理
+TETYOU:0125e0.0	16x1	個人成績
+TETYOU:0126a0.0	24x1	現在の順位
+TETYOU:012760.0	24x1	現在のポイント
+TETYOU:012840.0	24x1	規定までの残ゲーム数
+TETYOU:012920.0	12x1	XXXXXX位
+TETYOU:012aa0.0	12x1	XXXXXX回
+TETYOU:013580.0	20x1	温泉太郎
+TETYOU:0146c0.0	16x1	ランキング
+TETYOU:0158c0.0	32x1	最終更新 XXXX年XX月XX日XX:XX
+TETYOU:0159a0.0	10x1	総合順位
+TETYOU:015a60.0	16x1	   XXXXXX位～   
+TETYOU:015da0.0	10x1	参加人数
+TETYOU:015e60.0	8x1	XXXXXX人
+TETYOU:015f20.0	36x2	ランキングデータを　取得しています　
+TETYOU:016000.0	40x2	 ランキングデータを 取得できませんでした
+TETYOU:01e960.0	16x1	プロフィール
+TETYOU:01f5e0.1	30x4	電報を送信できませんでした。
+TETYOU:01f5e0.2	30x4	検索できませんでした。
+TETYOU:01f5e0.3	30x4	伝言を送信できませんでした。
+TETYOU:01f5e0.6	52x4	同じ部屋の人には              電報を送信できません。
+TETYOU:0221e0.0	24x1	チャンネル
+TETYOU:0222a0.0	30x1	チャンネルのテキスト
+TETYOU:022740.0	30x1	ＧＤアイコンのテキスト
+TETYOU:022a00.0	26x1	メッセージを添付する
+TETYOU:022ae0.0	26x1	メッセージを添付しない
+TETYOU:022da0.0	26x1	プロフィールを添付する
+TETYOU:022e80.0	26x1	プロフィールを添付しない
+TETYOU:023140.0	26x1	成績を添付する
+TETYOU:023220.0	26x1	成績を添付しない
+TETYOU:0234e0.0	26x1	メールアドレスを添付する
+TETYOU:0242a0.0	6x1	友達
+TETYOU:0242a0.1	6x1	教官
+TETYOU:0242a0.2	6x1	あのコ
+TETYOU:0242a0.3	6x1	宿敵
+TETYOU:0242a0.4	6x1	家臣
+TETYOU:0242a0.5	6x1	仲間
+TETYOU:0242a0.6	6x1	友人
+TETYOU:0242a0.7	6x1	客人
+TETYOU:0242a0.8	6x1	従姉弟
+TETYOU:0242a0.9	6x1	同業者
+TETYOU:0242a0.10	6x1	同郷者
+TETYOU:0242a0.11	6x1	婚約者
+TETYOU:0242a0.12	6x1	同居人
+TETYOU:0242a0.13	6x1	隣人
+TETYOU:0242a0.14	6x1	旧友
+TETYOU:0242a0.15	6x1	居候
+TETYOU:0242a0.16	6x1	同門
+TETYOU:0242a0.17	6x1	同族
+TETYOU:0242a0.18	6x1	分身
+TETYOU:0242a0.19	6x1	同型機
+TETYOU:0242a0.20	6x1	チーム
+TETYOU:0242a0.21	6x1	共同体
+TETYOU:0242a0.22	6x1	敵対者
+TETYOU:0242a0.23	6x1	同行者
+TETYOU:0242a0.24	6x1	仇
+TETYOU:0242a0.25	6x1	同種族
+TETYOU:0242a0.26	6x1	同級生
+TETYOU:0242a0.27	6x1	同盟者
+TETYOU:0242a0.28	6x1	共犯者
+TETYOU:0242a0.29	6x1	血縁
+TETYOU:0242a0.30	6x1	味方
+TETYOU:0242a0.31	6x1	部隊員
+TETYOU:0242a0.32	6x1	班員
+TETYOU:0242a0.33	6x1	コーチ
+TETYOU:0242a0.34	6x1	党員
+TETYOU:0242a0.35	6x1	構成員
+TETYOU:0242a0.36	6x1	会員
+TETYOU:0242a0.37	6x1	同世代
+TETYOU:0242a0.38	6x1	悪友
+TETYOU:0242a0.39	6x1	ハニー
+TETYOU:0242a0.40	6x1	親戚
+TETYOU:0242a0.41	6x1	義姉弟
+TETYOU:0242a0.42	6x1	仲人
+TETYOU:0242a0.43	6x1	愛人
+TETYOU:0242a0.44	6x1	隊長
+TETYOU:0242a0.45	6x1	肉親
+TETYOU:0242a0.46	6x1	血族
+TETYOU:0242a0.47	6x1	後輩
+TETYOU:0242a0.48	6x1	先輩
+TETYOU:0242a0.49	6x1	戦友
+TETYOU:0242a0.50	6x1	相棒
+TETYOU:0242a0.51	6x1	戦隊員
+TETYOU:0242a0.52	6x1	部員
+TETYOU:0242a0.53	6x1	師弟
+TETYOU:0242a0.54	6x1	好敵手
+TETYOU:0242a0.55	6x1	親子
+TETYOU:0242a0.56	6x1	姉弟
+TETYOU:0242a0.57	6x1	相方
+TETYOU:0242a0.58	6x1	同朋
+TETYOU:0242a0.59	6x1	盟友
+TETYOU:0242a0.60	6x1	親友
+TETYOU:0242a0.61	6x1	家族
+TETYOU:0242a0.62	6x1	夫婦
+TETYOU:0242a0.63	6x1	心の友
+TETYOU:0242a0.64	6x1	恋人
+TETYOU:0242a0.65	6x1	兄弟
+TETYOU:0242a0.66	6x1	兄妹
+TETYOU:0242a0.67	6x1	姉妹
+TETYOU:0242a0.68	6x1	従兄弟
+TETYOU:0242a0.69	6x1	従兄妹
+TETYOU:0242a0.70	6x1	従姉妹
+TETYOU:0242a0.71	6x1	アイツ
+TETYOU:024c40.0	16x1	ファイル名前/
+TETYOU:026dc0.0	16x1	セーブ
+TETYOU:026ee0.0	14x1	始まりそうな仲
+TETYOU:026ee0.1	12x1	日進月歩な仲
+TETYOU:026ee0.2	12x1	笑顔な仲
+TETYOU:026ee0.3	12x1	８ビットな仲
+TETYOU:026ee0.4	12x1	確率変動な仲
+TETYOU:026ee0.5	12x1	不吉な仲
+TETYOU:026ee0.6	16x1	ＧＯＧＯＧＯな仲
+TETYOU:026ee0.7	12x1	悪魔的な仲
+TETYOU:026ee0.8	18x1	今夜フィーバーな仲
+TETYOU:026ee0.9	12x1	末広がりな仲
+TETYOU:026ee0.10	12x1	最後の仲
+TETYOU:0271e0.0	16x1	ロード
+TETYOU:027420.0	16x1	新調
+TETYOU:028dc0.1	16x1	成績
+TETYOU:028dc0.2	16x1	シングル成績
+TETYOU:028dc0.3	16x1	ネット成績
+TETYOU:028dc0.4	16x1	シングル麻雀
+TETYOU:028dc0.5	16x1	シングルポーカー
+TETYOU:028dc0.6	16x1	シングルＵＮＯ
+TETYOU:028dc0.7	16x1	シングル捜査課
+TETYOU:028dc0.8	16x1	ネット麻雀
+TETYOU:028dc0.9	16x1	ネットポーカー
+TETYOU:028dc0.10	16x1	ネットＵＮＯ
+TETYOU:028dc0.11	16x1	ネット捜査課
+TETYOU:028dc0.12	16x1	名前変更
+TETYOU:028dc0.13	16x1	名刺交換設定
+TETYOU:028dc0.14	16x1	検索
+TETYOU:028dc0.15	16x1	電報
+TETYOU:028dc0.16	16x1	伝言
+TETYOU:028dc0.17	16x1	検索ポスト
+TETYOU:028dc0.18	16x1	電報ポスト
+TETYOU:028dc0.19	16x1	伝言ポスト
+TETYOU:028dc0.26	16x1	名刺で検索
+TETYOU:028dc0.27	16x1	名刺で電報
+TETYOU:028dc0.29	16x1	プレイヤー情報
+TETYOU:028dc0.30	16x1	チャンネル設定
+TETYOU:028dc0.31	16x1	タイトルマーク
+TETYOU:028dc0.32	16x1	麻雀大会成績
+TETYOU:028dc0.33	16x1	ポーカー大会成績
+TETYOU:028dc0.34	16x1	ＵＮＯ大会成績
+TETYOU:028dc0.35	16x1	捜査課大会成績
+TETYOU:02a060.2	28x6	ぬる（役満リスト）
+TETYOU:02ae00.1	44x4	同時に５人以上の友達に        電報できません
+TETYOU:02ae00.2	44x4	同時に５人以上の友達を        検索できません
+TETYOU:02ae00.3	44x4	伝言を送信中に他の伝言は      送信できません
+TETYOU:02ae00.4	30x4	ともだちの名前を入力して下さい
+TETYOU:02ae00.5	44x4	選択された名刺を              削除しますか？
+TETYOU:02ae00.6	26x4	全ての名刺を削除しますか？
+TETYOU:02ae00.7	42x4	選択されたスタンプを          外しますか？
+TETYOU:02ae00.8	42x4	全てのスタンプを              外しますか？
+TETYOU:02ae00.9	28x4	全ての名刺をコピーしますか？
+TETYOU:02ae00.10	26x4	全ての名刺を移動しますか？
+TETYOU:02ae00.11	88x4	名刺をコピーできません        １つの名刺ファイルに          持てる名刺は１００枚までです
+TETYOU:02ae00.12	106x4	コピー先の名刺ファイルに      同じ人の名刺があります        上書きしてしまいますが        コピーしますか？
+TETYOU:02ae00.13	20x4	名刺をコピーしました
+TETYOU:02ae00.14	88x4	名刺を移動できません          １つの名刺ファイルに          持てる名刺は１００枚までです
+TETYOU:02ae00.15	104x4	移動先の名刺ファイルに        同じ人の名刺があります        上書きしてしまいますが        移動しますか？
+TETYOU:02ae00.16	18x4	名刺を移動しました
+TETYOU:02ae00.17	60x4	メッセージがないので          名刺に添付することができません
+TETYOU:02ae00.18	60x4	メールアドレスがないので      名刺に添付することができません
+TETYOU:02ae00.19	30x4	シングルゲームを終了しますか？
+TETYOU:02ae00.20	28x4	ネットワークを切断しますか？
+TETYOU:02ae00.21	30x4	ぐるぐる温泉２を終了しますか？
+TETYOU:02ae00.22	44x4	ランキングデータを            取得しています
+TETYOU:02ae00.23	50x4	ランキングデータを            取得できませんでした
+TETYOU:02cae0.0	16x1	システム
+TETYOU:02cba0.0	10x1	麻雀設定
+TETYOU:02cc60.0	16x1	オートツモなし
+TETYOU:02cc60.1	16x1	オートツモあり
+TETYOU:02cd40.0	10x1	ＵＮＯ設定
+TETYOU:02ce00.0	16x1	オートドローなし
+TETYOU:02ce00.1	16x1	オートドローあり
+TETYOU:02d0c0.0	10x1	電報受信
+TETYOU:02d280.0	10x1	伝言受信
+TETYOU:02d840.0	16x1	ふきだし
+TETYOU:02d9c0.0	16x1	白
+TETYOU:02d9c0.1	16x1	グレー
+TETYOU:02d9c0.3	16x1	紫
+TETYOU:02d9c0.4	16x1	青
+TETYOU:02d9c0.6	16x1	黄
+TETYOU:02d9c0.7	16x1	オレンジ
+TETYOU:02db00.0	10x1	透明度
+TETYOU:02dde0.0	16x1	サウンド
+TETYOU:02dea0.0	10x1	オーディオ
+TETYOU:02df60.0	16x1	ステレオ
+TETYOU:02df60.1	16x1	モノラル
+TETYOU:02e040.0	10x1	受信音
+TETYOU:02e580.0	10x1	切断時間
+TETYOU:02e640.0	16x1	○○分
+TETYOU:02e700.0	10x1	切断予約
+TETYOU:02ea20.0	24x1	現在時刻  XX:XX:XX
+TETYOU:033dc0.2	28x6	ぬる(役満リスト)
+TETYOU:034c00.2	28x6	ぬる(スキルリスト)
+TETYOU:0360e0.0	16x1	名刺を見る
+TETYOU:0360e0.1	16x1	メッセージ
+TETYOU:0360e0.2	16x1	メモ
+TETYOU:0360e0.5	16x1	スタンプ
+TETYOU:0360e0.6	16x1	メールアドレス
+TETYOU:0360e0.10	16x1	名刺設定
+TETYOU:0360e0.11	16x1	台紙
+TETYOU:0360e0.21	16x1	移動
+TETYOU:0360e0.22	16x1	コピー
+TETYOU:036600.0	12x1	しんぺいっつ
+TETYOU:036a20.0	113x4	接続回数             %5.0f回総接続時間      %8.0f：%02.0f大会出場回数         %5.0f回ネット深度             LV%3s
+TETYOU:036b60.0	34x1	0007役満リスト          
+TETYOU:036d20.0	34x1	0007修得スキル          
+TETYOU:038680.0	56x4	%30s%30s%3.0f階、%3.0f号室で              ゲーム中です。
+TETYOU:038680.1	54x4	%30s%30s%3.0f階、%3.0f号室で              観戦中です。
+TETYOU:038680.2	54x4	%30s%30s%3.0f階、%3.0f号室で              離席中です。
+TETYOU:038680.3	60x4	%30s%30s%3.0f階、%3.0f号室で              復帰していません。
+TETYOU:038680.4	68x4	%30s%30s%3.0f階、%3.0f号室で              ゲーム終了後、待機中です。
+TETYOU:038680.5	68x4	%30s%30s%3.0f階、%3.0f号室で              ゲーム開始前、準備中です。
+TETYOU:038680.6	66x4	%30s%30s%3.0f階、部屋の中で             ゲーム開始前、準備中です。
+TETYOU:038680.7	52x4	%30s%30s%3.0f階、部屋の中で             離席中です。
+TETYOU:038680.8	58x4	%30s%30s%3.0f階、%3.0f号室で              チャット中です。
+TETYOU:038680.9	36x4	%30s%30s%3.0f階、%20sで 待機中です。
+TETYOU:038680.10	36x4	%30s%30s%3.0f階、%20sで 離席中です。
+TETYOU:038680.11	76x4	                              %30sで                            待機中です。
+TETYOU:038680.12	76x4	                              %30sで                            離席中です。
+TETYOU:038680.13	52x4	                              検索できませんでした。
+TETYOU:038b40.0	12x1	ともだち
+TETYOU:038b40.2	18x1	ワンランク上の友達
+TETYOU:038b40.3	12x1	睦まじい友達
+TETYOU:038b40.4	18x1	水と魚みたいな友達
+TETYOU:038b40.6	12x1	あうんの友
+TETYOU:038b40.7	14x1	ゴールデンな友
+TETYOU:038b40.8	12x1	運命の友
+TETYOU:038b40.9	12x1	宿命の友
+TETYOU:038b40.10	12x1	サイコーの仲
+TETYOU:038b40.11	12x1	分かち難い仲
+TETYOU:038b40.12	18x1	切っても切れない仲
+TETYOU:038b40.13	12x1	特別な仲
+TETYOU:038b40.14	16x1	言い尽くせない仲
+TETYOU:038b40.15	12x1	大親友
+TETYOU:038b40.16	12x1	超親友
+TETYOU:038b40.17	14x1	ワンダホー親友
+TETYOU:038b40.18	12x1	Very親友
+TETYOU:038b40.19	12x1	チョベリ親友
+TETYOU:038b40.20	12x1	スーパー親友
+TETYOU:038b40.21	12x1	ウルトラ親友
+TETYOU:038b40.22	12x1	グレート親友
+TETYOU:038b40.23	12x1	グランド親友
+TETYOU:038b40.24	12x1	ロイヤル親友
+TETYOU:038b40.25	16x1	エクセレント親友
+TETYOU:038b40.26	16x1	ブリリアント親友
+TETYOU:038b40.27	12x1	親友の殿堂
+TETYOU:038ee0.0	24x2	メッセージですメッセージ
+TETYOU:039020.0	12x2	めもです
+TETYOU:039140.0	51x1	メールアドレス表示です
+VM_SELECT:001540.0	30x1	メモリーカードを選んでください
+VM_SELECT:0025c0.0	30x1	セーブする場所を選んでください
+VM_SELECT:0025c0.1	30x1	ファイルを選んでください
+MYROOM:p04d750	6x1	責n啓
+MYROOM:p0a241c	6x1	\ t訓
+MYROOM:p0a94f8	6x1	8奏群
+MYROOM:p0b46bc	6x1	魲u憩
+1ST_READ:p2563f0	6x1	P^&勲
+1ST_READ:p2657dc	6x1	<R'桑
+1ST_READ:p27c134	6x1	判(沓
+1ST_READ:p286300	6x1	`])群

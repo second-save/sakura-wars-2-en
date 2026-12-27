@@ -127,8 +127,35 @@ def mod(u, i, t):
     return err + ['%s: line %d has %d px, room for %d' % (i, k + 1, W(x), px) for k, x in enumerate(t.split('|')) if W(x) > px]
 
 
+TAGN = re.compile(r'%-?\d*[a-z]', re.A)
+
+
+def online(u, i, t):
+    """Online games: every letter takes one cell; "|" = new line. u['cols'] x u['rows'] = window (or the size of the Japanese text)"""
+    err, pre = [], re.match(r'(?:\d[0-9A-F]{13}|\d{4}(?=[^\x00-\x7f]))?', u['jp'])[0] if u['form'] == 'hob' else ''
+    if not t.startswith(pre): return ['%s: must start with the number %s' % (i, pre)]
+    t = t[len(pre):]; bad = set(re.findall(r'[^\x20-\x7e♪]', t))
+    if bad or not t.strip(): return ['%s: characters %s' % (i, bad or 'empty')]
+    if TAGN.findall(u['jp']) != TAGN.findall(t): err.append('%s: codes %s, Japanese has %s' % (i, TAGN.findall(t), TAGN.findall(u['jp'])))
+    if '....' in t or '\\n' in t or re.search(r'\b\w+-(san|kun|chan|sama|dono|han)\b', t): err.append('%s: "....", "\\n" or honorific' % i)
+    c, r = u['cols'], u['rows']; L = t.split('|')
+    if u['form'] == 'voice': L = [x for p in L for x in fold(p, c)]
+    elif r == 1: c = max(10, c + c // 4)          # the build widens the window
+    return err + ['%s: %d lines, room for %d (%s)' % (i, len(L), r, ' / '.join(L))] * (len(L) > r) + ['%s: "%s" has %d letters, room for %d' % (i, x, len(x), c) for x in L if len(x.rstrip()) > c]
+
+
+def fold(p, c):
+    """breaks at blanks so that no line has more than c letters"""
+    out = ['']
+    for w in p.split(' '):
+        if out[-1] and len(out[-1]) + 1 + len(w) > c: out.append(w)
+        else: out[-1] = (out[-1] + ' ' + w).strip()
+    return out
+
+
 def judge(g, u, i, t):
     """Problems of one English line"""
+    if g == 'on': return online(u, i, t)
     if g[3:] == 'm': return mod(u, i, t)
     err = []
     if g == 'sw2':
