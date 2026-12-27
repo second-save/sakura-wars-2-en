@@ -388,6 +388,20 @@ def lcdstr(s):
         im = s.get(i); hi = max(im.get_flattened_data()); blank(im, (0, y - 1, 11, y + 7), hi); put(im, t, 0, y, 5); s.put(i, im)
 
 
+def curtain(im):
+    """Last picture of the general ending: the same art without the end mark is ge_02"""
+    import ex, pfs
+    from gdi import Gdi
+    a = sw1_spr.Spr(pfs.members(Gdi(ex.disc('s1d2')).read('EDCG.PFS'))['ge_02.spr']).get(0)
+    im.paste(a.crop((490, 310, 640, 445)), (490, 310))
+    text(im, (478, 330, 632, 440), 'The End', (60, 60, 60), (225, 225, 225), 3, font=K, maxs=48, hard=False)
+
+
+END = dict(fill=(16, 8, 8), stroke=(239, 222, 206), sw=7, font=K, bg='corner', pad=0)
+for n in ('AI', 'KA', 'MA', 'SA', 'SU'):
+    add(n + '_11', 0, label('The\nEnd', maxs=58, lead=1.0, **END))
+add('KO_11', 0, label('The End', maxs=58, **END))
+add('GE_03', 0, curtain)
 T.setdefault('LCDSTR', {})
 SLG = {'CONTINUE', 'START', 'YES_NO'}
 
