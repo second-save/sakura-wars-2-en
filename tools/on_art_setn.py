@@ -137,10 +137,10 @@ def put(im, box, t, ink, z=16, font=B, **k):
 
 
 def clear(im, box): im.paste((0, 0, 0, 0), box)
-def evenly(im, box, limit=26):
+def evenly(im, box, limit=26, light=0):
     """grounds that are the same all along a row: dots far from the usual colour of their row, and those beside them"""
     x, y, X, Y = box; a = np.array(im)
-    for q in a[y:Y, x:X]: v, n = np.unique(q, axis=0, return_counts=True); m = v[n.argmax()]; h = np.abs(q.astype(int) - m)[:, :3].max(1) > limit; h[1:] |= h[:-1].copy(); h[:-1] |= h[1:].copy(); q[h] = m
+    for q in a[y:Y, x:X]: v, n = np.unique(q[p] if light and (p := q[:, 1] > light).any() else q, axis=0, return_counts=True); m = v[n.argmax()]; h = np.abs(q.astype(int) - m)[:, :3].max(1) > limit; h[1:] |= h[:-1].copy(); h[:-1] |= h[1:].copy(); q[h] = m
     im.paste(Image.fromarray(a))
 
 
@@ -321,7 +321,7 @@ def places(cells):
     """plates on the map: place, game under it"""
     def op(im):
         for x, y, w, L, red in cells:
-            evenly(im, (x + 12, y + 20, x + w - 14, y + 62)); ink = (102, 0, 0); halo = [((255, 240, 205), 1.2)]
+            evenly(im, (x + 12, y + 20, x + w - 14, y + 62), 12, 185); ink = (102, 0, 0); halo = [((255, 240, 205), 1.2)]
             for (dy, h, z), t, c in zip([(23, 38, 21)] if len(L) == 1 else [(22, 20, 19), (42, 18, 16)], L, (ink, (255, 0, 0) if red else (85, 10, 10))): put(im, (x + 11, y + dy, x + w - 13, y + dy + h), t, c, z if '\n' not in t else 17, rings=halo, least=.68, lead=1)
     return op
 

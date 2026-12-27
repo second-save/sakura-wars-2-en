@@ -17,7 +17,7 @@ def sha(p):
 
 
 game, ver = sys.argv[1:3]; name, discs = GAMES[game]
-out = ROOT + '/dist'; os.makedirs(out, exist_ok=True); files, table = [], ['| disc | track | Japanese SHA-1 | patched SHA-1 |', '|---|---|---|---|']
+out = ROOT + '/dist'; os.makedirs(out, exist_ok=True); z = '%s/%s-en-v%s.zip' % (out, name, ver); f = zipfile.ZipFile(z, 'w', zipfile.ZIP_STORED); table = ['| disc | track | Japanese SHA-1 | patched SHA-1 |', '|---|---|---|---|']
 for n, k in enumerate(discs, 1):
     a, b = tracks(ex.disc(k)), tracks('%s/build/%s/%s/disc.gdi' % (ROOT, game, k))
     assert a.keys() == b.keys()
@@ -30,11 +30,7 @@ for n, k in enumerate(discs, 1):
         q = subprocess.Popen(['xdelta3', '-d', '-c', '-s', a[t], x], stdout=subprocess.PIPE); h = hashlib.sha1()             # not written: the disk is small
         while c := q.stdout.read(1 << 22): h.update(c)
         assert q.wait() == 0 and h.hexdigest() == hb, x
-        files.append(x); table.append('| %d | %s | `%s` | `%s` |' % (n, os.path.basename(a[t]), ha, hb)); print(x, os.path.getsize(x) >> 20, 'MB')
+        f.write(x, os.path.basename(x)); os.remove(x); table.append('| %d | %s | `%s` | `%s` |' % (n, os.path.basename(a[t]), ha, hb)); print(k, t, 'patched')
 open('%s/%s-sha1.md' % (out, game), 'w').write('\n'.join(table) + '\n')
-z = '%s/%s-en-v%s.zip' % (out, name, ver)
-with zipfile.ZipFile(z, 'w', zipfile.ZIP_STORED) as f:
-    for x in files:
-        f.write(x, os.path.basename(x))
-    f.write('%s/docs/release/%s.txt' % (ROOT, game), 'README.txt')
+f.write('%s/docs/release/%s.txt' % (ROOT, game), 'README.txt'); f.close()
 print(z, os.path.getsize(z) >> 20, 'MB')
