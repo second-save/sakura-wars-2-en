@@ -1,7 +1,7 @@
 """Build the English Sakura 2 discs: sw2_build.py [--draft] [DISC..] (s2d1 s2d2 s2d3) -> build/sw2/DISC/disc.gdi.   --draft: lines without English show their number"""
 import glob, hashlib, multiprocessing, os, re, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import batches, s8c, sw2_battle, sw2_db, sw2_exe, sw2_gfx, sw2_movie, sw2_pages, sw2_pal, sw2_screens, sw2_sizes, sw2_staff, sw2_text as T
+import batches, s8c, sw2_battle, sw2_db, sw2_exe, sw2_gfx, sw2_lcd, sw2_movie, sw2_pages, sw2_pal, sw2_screens, sw2_sizes, sw2_staff, sw2_text as T
 from disc import Disc
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DRAFT = '--draft' in sys.argv
@@ -141,6 +141,7 @@ def job(a):
     if kind == 'movie': return movie(name, raw)
     if kind == 'info':
         o, t = sw2_screens.archive(raw, sw2_battle.info(raw)); return o, t
+    if kind == 'lcd': return sw2_lcd.patch(raw)
     if kind == 'staff': return sw2_screens.archive(*sw2_staff.roll(raw))
     if kind == 'game':
         N = {}
@@ -162,6 +163,7 @@ def build(key, pool):
         elif re.fullmatch(r'M\d\dVDP1\.CMP', b): jobs.append(('vdp1', f, D.read(f)))
         elif re.fullmatch(r'SK2MV_\d\d\.SFD', b): jobs.append(('movie', f, D.read(f)))
         elif b == 'INFONAME.BIN': jobs.append(('info', f, D.read(f)))
+        elif b == 'LCD.ALL': jobs.append(('lcd', f, D.read(f)))
         elif b == 'EDSTF.ALL': jobs.append(('staff', f, D.read(f)))
         elif b in GAMES: jobs.append(('game', f, D.read(f)))
         elif re.match(r'LOAD(DK)?\d', b) or b.split('.')[0] in sw2_screens.names(): jobs.append(('screen', f, D.read(f)))

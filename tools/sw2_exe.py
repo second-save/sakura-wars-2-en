@@ -34,6 +34,10 @@ def boot(d):
                         (0xef0, 0xea14, 0xea80), (0x11ac, 0x7814, 0x7880),        # texture ids 20.. -> -128.., used by nothing else
                         (0xf44, 0xe60e, 0xe600 | COLS), (0x11f0, 0x880e, 0x8800 | COLS), (0x11f6, 0x881c, 0x8800 | 2 * COLS)):
         put(d, o, old, new)
+    for o, old, new in ((0x3340c, 'サクラ大戦２', 'Sakura Wars 2'), (0x3341c, 'サクラ大戦２  %2s話%2s  %2s:%02s', 'Sakura Wars 2  Ep.%2s%2s  %2s:%02s'), (0x33440, 'サクラ大戦２ 追加シナリオ', 'Sakura Wars 2 Extra Story')):       # memory card comments
+        j = old.encode('cp932'); n = len(j) + 1
+        while d[o + n] == 0: n += 1
+        assert d[o:o + len(j)] == j and len(new) < n; d[o:o + n] = new.encode().ljust(n, b'\0')
     return bytes(d)
 
 
