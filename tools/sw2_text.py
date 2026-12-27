@@ -66,8 +66,8 @@ def cell_image(p):
     return SHADE[a]
 
 
-# pixel value for a coverage of 0..15 (FNT4B.TPL): 0 blank, 15 black, 1..14 dark to light
-SHADE = np.array([0] + list(range(14, 0, -1)) + [15], np.uint8)
+# pixel value for a coverage of 0..15 (FNT4B.TPL): 0 blank, 15 black, 1..13 dark to light; 14 shows as mid grey in the dialogue box
+SHADE = np.array([0, 13] + list(range(13, 0, -1)) + [15], np.uint8)
 
 
 def advance(p, _c={}):

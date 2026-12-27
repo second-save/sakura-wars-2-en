@@ -1,7 +1,7 @@
 """Build the English Sakura 2 discs: sw2_build.py [--draft] [DISC..] (s2d1 s2d2 s2d3) -> build/sw2/DISC/disc.gdi.   --draft: lines without English show their number"""
 import glob, multiprocessing, os, re, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import batches, s8c, sw2_db, sw2_exe, sw2_gfx, sw2_screens, sw2_text as T
+import batches, s8c, sw2_db, sw2_exe, sw2_gfx, sw2_pal, sw2_screens, sw2_text as T
 from disc import Disc
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DRAFT = '--draft' in sys.argv
@@ -115,6 +115,8 @@ def job(a):
         return script(raw)
     if kind == 'mes':
         return mes(raw)
+    if kind == 'pal':
+        return s8c.pack(sw2_pal.patch(name, s8c.unpack(raw)), raw) if s8c.head(raw) else sw2_pal.patch(name, raw)
     if kind == 'screen':
         return sw2_screens.patch(name, raw)
     if kind == 'pic':
@@ -128,6 +130,7 @@ def build(key, pool):
         b = os.path.basename(f)
         if re.fullmatch(r'SK\d{4}\w*\.CMP', b) and b[:6] not in sw2_db.SKIP: jobs.append(('adv', f, D.read(f)))
         elif re.fullmatch(r'(SYS\d+|EV\d+)\.MES', b): jobs.append(('mes', f, D.read(f)))
+        elif sw2_pal.wanted(f): jobs.append(('pal', f, D.read(f)))
         elif re.fullmatch(r'(PBOOK_|SINRAI|M_NAME|T_MARK|CMD_WIN)\w*\.CMP', b): jobs.append(('pic', f, D.read(f)))
         elif re.match(r'LOAD(DK)?\d', b) or b.split('.')[0] in sw2_screens.names(): jobs.append(('screen', f, D.read(f)))
         elif b == 'FNT4B.CMP': jobs.append(('font', f, D.read(f)))
