@@ -32,11 +32,16 @@ def subs(num):
     return out
 
 
+def wide(w, h):
+    """Screen width of the picture at its own height: the game shows 384x288 films in a 576x288 box, the 256x240 ones full screen"""
+    return 576 if w == 384 else h * 4 // 3
+
+
 def layer(lines, f, y, step, stroke, w, h):
-    """4x drawn lines, centred -> (ink, ink+outline) maps 0..1"""
-    m, o = Image.new('L', (w * 4, h * 4)), Image.new('L', (w * 4, h * 4))
+    """4x drawn lines, centred, in screen proportions -> (ink, ink+outline) maps 0..1 of the film's size"""
+    W = wide(w, h); m, o = Image.new('L', (W * 4, h * 4)), Image.new('L', (W * 4, h * 4))
     for k, l in enumerate(lines):
-        x = (w * 4 - f.getlength(l)) / 2
+        x = (W * 4 - f.getlength(l)) / 2
         assert x > 20, l
         ImageDraw.Draw(m).text((x, (y + k * step) * 4), l, 255, font=f, anchor='ls')
         ImageDraw.Draw(o).text((x, (y + k * step) * 4), l, 255, font=f, anchor='ls', stroke_width=round(stroke * 4))
@@ -65,9 +70,9 @@ def card(fr, num):
     ep, *t = TITLES[num]
     a, b, edge = INK[num]
     ink = np.linspace(a, b, w)[None]
-    big = next(ImageFont.truetype(SERIF, z) for z in range(44 * 4, 40, -2) if max(ImageFont.truetype(SERIF, z).getlength(x) for x in t) < (w - 24) * 4)
-    out = draw(im, layer([ep], ImageFont.truetype(SERIF, 30 * 4), 88, 0, 2, w, h), ink, edge)
-    return draw(out, layer(t, big, 140 if len(t) > 1 else 160, 48, 2.2, w, h), ink, edge)
+    big = next(ImageFont.truetype(SERIF, z) for z in range(54 * 4, 40, -2) if max(ImageFont.truetype(SERIF, z).getlength(x) for x in t) < (wide(w, h) - 28) * 4)
+    out = draw(im, layer([ep], ImageFont.truetype(SERIF, 34 * 4), 82, 0, 2, w, h), ink, edge)
+    return draw(out, layer(t, big, 136 if len(t) > 1 else 158, 54, 2.4, w, h), ink, edge)
 
 
 def fill(a, hole):
@@ -90,9 +95,9 @@ class Edit:
     def __init__(s, num, src):
         s.num, s.t0 = num, 0
         s.w, s.h, s.fps = sfd.info(open(src, 'rb').read())
-        z = 17 if s.w > 300 else 14; SUB = ImageFont.truetype(F + 'MPLUSRounded1c-Medium.ttf', z * 4)
+        z = 23 if s.w > 300 else 15; SUB = ImageFont.truetype(F + 'MPLUSRounded1c-Medium.ttf', z * 4)
         s.white = 146 if num == 120 else 250        # 120 is 130 prepared for blending: white is mid grey there
-        s.subs = [(round(a * s.fps), round(b * s.fps), layer(t.split('|'), SUB, s.h - 14 - (z + 4) * t.count('|'), z + 4, 1.6, s.w, s.h)) for a, b, t in subs(num)]
+        s.subs = [(round(a * s.fps), round(b * s.fps), layer(t.split('|'), SUB, s.h - 11 - (z + 3) * t.count('|'), z + 3, 2, s.w, s.h)) for a, b, t in subs(num)]
         s.card = s.head = None
         if num in TITLES:
             n0 = round(17.2 * s.fps)
@@ -138,11 +143,11 @@ class Edit:
                 new = f + s.card[1] * np.asarray(Image.fromarray((col * 255).astype('uint8')[None]).filter(ImageFilter.MaxFilter(3)))[0][None, :, None] / 255
             elif n < 18 * s.fps and a > .06:
                 new = f + s.card[1] * min(a, 1)
-        elif s.num == 10 and n < 2.6 * s.fps:
+        elif s.num == 10 and n < 4 * s.fps:
             y = slice(s.h * 195 // 288, s.h * 266 // 288); g = fr[y]
-            if (g.min(-1) > 200).mean() > .08:                       # caption on falling snow: snow from higher up covers it
+            if (g.min(-1) > 200).mean() > .08 and np.median(fr) < 30:                       # caption on falling snow: snow from higher up covers it
                 new = fr.astype(np.float32); new[y] = new[y.start - 100:y.stop - 100]
-                new = draw(new, layer(['1917, Russia'], ImageFont.truetype(SERIF, 46 * 4), 243, 0, 0, s.w, s.h), (240, 240, 240), (0, 0, 0))
+                new = draw(new, layer(['1917, Russia'], ImageFont.truetype(SERIF, 60 * 4), 248, 0, 0, s.w, s.h), (240, 240, 240), (0, 0, 0))
         elif s.num == 113 and 3 * s.fps < n < 7 * s.fps:
             new = s.sign(fr)
         for a, b, L in s.subs:
@@ -159,7 +164,7 @@ class Edit:
             d = np.asarray(Image.fromarray(((c[..., 0] < wood[0] - 45) * 255).astype('uint8')).filter(ImageFilter.MaxFilter(5))) > 0
             new[y0:y1, x0:x1] = fill(c, d)
         if getattr(s, 'sl', None) is None:
-            a = layer(["Kohran's Plane"], ImageFont.truetype(SERIF, 29 * 4), 98, 0, 0, s.w, s.h); b = layer(['Tokyo \u2013 Beijing'], ImageFont.truetype(SERIF, 34 * 4), 146, 0, 0, s.w, s.h)
+            a = layer(["Kohran's Plane"], ImageFont.truetype(SERIF, 38 * 4), 97, 0, 0, s.w, s.h); b = layer(['Tokyo \u2013 Beijing'], ImageFont.truetype(SERIF, 46 * 4), 156, 0, 0, s.w, s.h)
             s.sl = [np.maximum(p, q) for p, q in zip(a, b)]
         return draw(new, s.sl, (95, 45, 15), (95, 45, 15))
 

@@ -1,6 +1,7 @@
 """Test disc that starts somewhere else (clone of build/sw1/DISC in build/warp; only for QA):
 sw1_warp.py DISC SCENE     the first scene (0100) is SCENE's script; works with a state taken at the Program menu
-sw1_warp.py DISC SCENE end the first scene jumps to SCENE, which only starts its battle; same state"""
+sw1_warp.py DISC SCENE end the first scene jumps to SCENE, which only starts its battle; same state
+sw1_warp.py DISC mN[,mN..] the first scene only plays these movies"""
 import glob, os, shutil, struct, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pfs
@@ -15,7 +16,11 @@ g = Gdi(out + '/disc.gdi')
 lba = g.files['SAKURA1/ADVMACRO.PFS'][0]
 ent = pfs.read(g.read('SAKURA1/ADVMACRO.PFS'))
 at = {n: i for i, (n, _, _) in enumerate(ent)}
-if len(sys.argv) > 3:
+if scene[0] == 'm':
+    c = [w for m in scene.split(',') for w in (0x19, 0x8000, int(m[1:]))] + [6]
+    t = lba + ent[at['0100.bin']][1]; b = struct.pack('>%dH' % len(c), *c)
+    g.write_at(t, b + g.sectors(t, 1)[len(b):])
+elif len(sys.argv) > 3:
     # script commands: 05 = go to scene (decimal id), 1f = battle of this scene (09 = save screen, next scene), 06 = end
     for n, c in (('0100.bin', (5, 0x8000, int(scene), 6)), (scene + '.bin', (0x1f, 0x8000, 1, 6))):
         t = lba + ent[at[n]][1]

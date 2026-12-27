@@ -167,7 +167,6 @@ for f in ('SAVE_ADV', 'SAVE_SLG'):
 add('SAVE_ADV', 12, label('File', fill=PINK, align='r', maxs=32, pad=6))
 for i, t in enumerate(('Save', 'Load', 'Copy', 'Delete', 'Back'), 1):
     add('SAVE_COM', i, label(t, (22, 3, 72, 21), maxs=16))
-add('LOAD', 0, label('Now Loading', (274, 26, 366, 420), fill=WHITE, bg=(0, 0, 0, 255), font=K, rot=-90, maxs=70))
 add('MINISAKU', 0, label('Sakura Wars', (120, 200, 520, 290), fill=(255, 107, 214), font=S, maxs=60))
 add('TL_BG0', 0, label('Sakura Wars', (404, 196, 630, 250), fill=(214, 60, 130), stroke=WHITE, sw=2, bg=None, font=S, maxs=44, hard=False))
 serif = lambda t, r, z, a: label(t, r, bg=None, font=S, align=a, maxs=z, hard=False)
@@ -181,12 +180,12 @@ for i in range(6):
     dark = lambda a: a.sum(-1) < 330
     add('SHINRIAD', i, many(lambda im: inpaint(im, (3, 8, 44, 74), lambda a: a.sum(-1) < 420, 1), lambda im: inpaint(im, (10, 76, 36, 112), lambda a: a.sum(-1) < 330, 1),
         label(str(i + 1), (6, 12, 42, 70), bg=None, font=S, maxs=52, hard=False)))
-KARA = ('Darkness howls, torn asunder', 'The capital trembles', 'Our song of love rings out', 'Warriors leap to the fray', 'Hearts tempered into steel',
-        'Maidens clad in armor', 'Scattering evil before us', 'We show the world what is right', 'Run, swift as light, Combat Revue!', 'Roar with thunder!',
-        'Imperial Combat Revue!', 'The city lights fade and die', 'The capital cowers in fear', 'We paint it in rainbow hues', 'Passion in the dawn',
-        'Maidens who light the way', 'Until all evil falls')
+KARA = ('Darkness howls, torn asunder', 'The capital trembles', 'Our love song rings out', 'Warriors leap to the fray', 'Hearts forged in steel',
+        'Maidens clad in armor', 'Scattering evil before us', 'We show the world justice', 'Run, swift as light, Combat Revue!', 'Roar with thunder!',
+        'Imperial Combat Revue!', 'The city lights fade and die', 'The capital cowers', 'We paint it in rainbow hues', 'Passion in the dawn',
+        'Maidens light the way', 'Until all evil falls')
 for i, t in enumerate(KARA):
-    add('KARAOKE', i, label(t, fill=WHITE, stroke=(8, 8, 24), sw=2, bg=(0, 0, 0, 0), font=B, maxs=25))
+    add('KARAOKE', i, label(t, fill=WHITE, stroke=(8, 8, 24), sw=2, bg=(0, 0, 0, 0), font=B, maxs=19))
 
 # chapter cards
 W3 = (255, 255, 255)
