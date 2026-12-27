@@ -159,7 +159,7 @@ for i, t in enumerate(('Save', 'Load', 'Copy', 'Delete', 'Back'), 1):
     add('SAVE_COM', i, label(t, (22, 3, 72, 21), maxs=16))
 add('LOAD', 0, label('Now Loading', (274, 26, 366, 420), fill=WHITE, bg=(0, 0, 0, 255), font=K, rot=-90, maxs=70))
 add('MINISAKU', 0, label('Sakura Wars', (120, 200, 520, 290), fill=(255, 107, 214), font=S, maxs=60))
-add('TL_BG0', 0, label('Sakura Wars', (150, 366, 490, 412), fill=(214, 60, 130), stroke=WHITE, sw=2, bg=None, font=S, maxs=44, hard=False))
+add('TL_BG0', 0, label('Sakura Wars', (404, 196, 630, 250), fill=(214, 60, 130), stroke=WHITE, sw=2, bg=None, font=S, maxs=44, hard=False))
 serif = lambda t, r, z, a: label(t, r, bg=None, font=S, align=a, maxs=z, hard=False)
 add('MSTAFF', 0, many(lambda im: blank(im, (0, 0, 640, 480), (255, 255, 255, 255)),
     serif('Executive Producer', (48, 40, 400, 66), 24, 'l'), serif('Shoichiro Irimajiri', (48, 68, 400, 112), 40, 'l'),

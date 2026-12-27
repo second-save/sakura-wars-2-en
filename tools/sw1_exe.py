@@ -97,7 +97,7 @@ def patch(d):
             n = (len(b) + 4) & ~3
             h = min((h for h in holes if h[1] >= n), key=lambda h: h[1])
             pos = new[b] = h[0]
-            x[pos:pos + len(b)] = b
+            x[pos:pos + n] = b.ljust(n, b'\0')
             h[0] += n; h[1] -= n
         for o in refs[BASE + a]:
             struct.pack_into('<I', x, o, BASE + pos)
@@ -142,6 +142,20 @@ def patch(d):
         struct.pack_into('<H', x, pc, op)
     struct.pack_into('<3I', x, pool, *lit)
     assert pool + 12 <= 0x8eb28
+    # typewriter: two characters per tick. Its timer callback goes to a thunk in the space freed above
+    t = pool + 12
+    op = [0x2f86, 0x4f22, 0x6843,       # save r8, pr; mov r4,r8
+          0xd304, 0x430b, 0x0009,       # mov.l TYPE,r3; jsr @r3; nop
+          0xd302, 0x430b, 0x6483,       # again, mov r8,r4
+          0x4f26, 0x000b, 0x68f6]       # lds.l @r15+,pr; rts; mov.l @r15+,r8
+    lit = (t + 2 * len(op) + 3) & ~3
+    for i, w in enumerate(op):
+        pc = t + 2 * i
+        struct.pack_into('<H', x, pc, w if w >> 8 != 0xd3 else 0xd300 | (lit - ((pc & ~3) + 4)) // 4)
+    struct.pack_into('<I', x, lit, 0x8c0a0d98)
+    assert lit + 4 <= 0x8eb28
+    for o in refs[0x8c0a0e86]:
+        struct.pack_into('<I', x, o, BASE + t)
     for o in range(0x8ea00, 0x8ea46, 2):
         if struct.unpack_from('<H', x, o)[0] & 0xf0ff == 0x700e:
             struct.pack_into('<H', x, o, struct.unpack_from('<H', x, o)[0] & 0xff00 | 8); break

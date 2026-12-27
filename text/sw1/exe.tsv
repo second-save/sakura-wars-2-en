@@ -5,6 +5,7 @@
 10480c	Checking...
 104820	This is not Sakura Wars %s.\nPress the Open Button, open the disc door and change discs.\nInsert Sakura Wars %s, then close the disc door.
 1048d4	There is no disc.\nPress the Open Button, open the disc door and insert the disc.\nInsert Sakura Wars %s, then close the disc door.
+104b64	Slow
 104b6c	Fast
 104b70	Stereo
 104b7c	Mono
@@ -155,10 +156,10 @@
 10c3cc	Insert the memory card for the system file into\n%p.
 10c410	The system file will no longer be saved when you save the game. If you go on, clear data and other game information will not be recorded.\nIs that all right?
 10c4c4	Quit without saving the Sakura Wars system file?
-10c504	No memory card is inserted.\nPlease insert a memory card containing\n%d.
-10c558	No memory card is inserted.\nTo create\n%d,\nyou need a memory card with at least %n free blocks.
-10c5dc	The memory card in the controller does not have enough free space.\nTo create\n%d,\nyou need a memory card with at least %n free blocks.
-10c680	The memory card in the controller does not contain\n%d.\nPlease insert a memory card containing it.
+10c504	No memory card is inserted.\nPlease insert the memory card holding the\n%d.
+10c558	No memory card is inserted.\nTo create the\n%d,\nyou need a memory card with at least %n free blocks.
+10c5dc	The memory card in the controller does not have enough free space.\nTo create the\n%d,\nyou need a memory card with at least %n free blocks.
+10c680	There is no\n%d\non the memory card in the controller.\nPlease insert the memory card that holds it.
 10c6f8	This system file cannot be used.
 10c720	This memory card does not have enough free space.
 10c750	This save data cannot be used.
@@ -260,3 +261,10 @@
 111bac	Items
 111bb8	Options
 111bc4	EXIT
+104e9c	Minigame clear data
+10ba08	Save the game?
+10fa30	Save
+10fce8	ATK
+10fcec	DEF
+10fcf0	MOV
+111ba4	Load
