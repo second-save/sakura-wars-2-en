@@ -49,12 +49,11 @@ mov r6,r0
 mov.b r0=@(4,r7)
 mov r5,r0
 shlr2 r0
-mov r0,r1               ; code / 4
 shlr2 r0
 shlr2 r0
 mov.b r0=@(5,r7)
-mov r1,r0
-shll2 r0
+mov r5,r0
+shll2 r0                ; row (code / 8) * 32
 and #0xe0,r0
 mov.b r0=@(7,r7)
 mov r5,r0
@@ -74,7 +73,6 @@ add r1,r2
 add #-1,r2              ; the caller adds 1: line length in dots instead of letters
 rts
 mov.w.to r2,@r4
-.word 9
 table:
 .long %d
 """
@@ -131,5 +129,27 @@ def script(raw, E):
 if __name__ == '__main__':              # self-check: letters, program and a message
     import ex; from gdi import Gdi
     g = Gdi(ex.disc('og1')); b = bytearray(g.read('1ST_READ.BIN')); program(b); print('routine', len(asm(PUT % TABLE)), 'of 120')
+    M, R, a = {}, {4: 0x1000, 5: 77, 6: 3, 15: 0}, 0x8c0184f8 - BASE         # run the routine for 'm' (row 1, column 5 of page 1): only what it stores matters
+    M.update({0x1010: 2, 0x100e: 9, 0x1034: 100, 0x1036: 50, 0x1040: 7}); sx = lambda v, n: v - (1 << n) if v >> n - 1 & 1 else v; T_ = False; end = None
+    while end != 0:
+        w, = struct.unpack_from('<H', b, a); n, m, h, k = w >> 8 & 15, w >> 4 & 15, w >> 12, w & 15; i = w & 255; here = a; a += 2; end = None if end is None else end - 1
+        if h == 14: R[n] = sx(i, 8)
+        elif h == 7: R[n] += sx(i, 8)
+        elif h == 9: R[n] = sx(struct.unpack_from('<h', b, here + 4 + 2 * i)[0], 16)
+        elif h == 13: R[n], = struct.unpack_from('<I', b, (here & ~3) + 4 + 4 * i)
+        elif h == 8 and n in (0, 1, 4, 5): at = R[m] + k * (1 + n % 4); (M.__setitem__(at, R[0]) if n < 4 else R.__setitem__(0, M[at]))
+        elif h == 8 and n == 9: a += 2 + 2 * sx(i, 8) if T_ else 0
+        elif h == 8 and n == 11: a += 0 if T_ else 2 + 2 * sx(i, 8)
+        elif h == 12 and n == 9: R[0] &= i
+        elif h == 3 and k in (12, 8, 7): (R.__setitem__(n, R[n] + R[m] * (1 if k == 12 else -1)) if k != 7 else None); T_ = R[n] > R[m] if k == 7 else T_
+        elif h == 6 and k == 3: R[n] = R[m]
+        elif h == 0 and k in (13, 12): R[n] = M[R[0] + R[m]] if k == 13 else b[R[0] + R[m] - BASE]
+        elif h == 0 and k == 5: M[R[0] + R[n]] = R[m]
+        elif h == 2 and k == 1: M[R[n]] = R[m]
+        elif h == 4: R[n] = {0: R[n] << 1, 8: R[n] << 2, 9: R[n] >> 2}[i]
+        elif w == 0xb: end = 1
+        else: raise ValueError('%x: %04x' % (here + BASE, w))
+    cell = 0x1054 + 16; assert [M[cell + i] & 255 for i in (0, 2, 4, 5, 6, 7)] == [100, 50, 3, 1, 5 * 32, 1 * 32], M
+    assert (M[0x1010], M[0x1034], M[0x1040]) == (3, 100 - widths()[77], 6 + widths()[77]), M
     raw = g.read('M02.MTB'); G = CHARS; new = script(raw, {1: 'Everyone,|{c1}last night{c0} was rough.', 111: '...'}); S = T.split(new)
     assert T.read(S[1], G) == '{Ogami 3f}Everyone,|{c1}last night{c0} was rough.', T.read(S[1], G); assert S[2:111] == T.split(raw)[2:111]; print(S[1].hex(' '), '|', T.split(raw)[1].hex(' '))

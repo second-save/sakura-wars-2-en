@@ -22,7 +22,7 @@ def packed(read, f, im):
 
 # --- messages -----------------------------------------------------------------------------------------------------------------
 OPEN, CHANGE, SHUT = 'Press the Open button, open the disc door,', 'and change the disc.', 'close the disc door.'
-CARD, USED = ['Records will be saved to Port', 'Socket'], 'using the memory card inserted there.'
+CARD, USED = ['Records will be saved to Port', 'in Socket', ','], 'on the memory card inserted there.'
 ALL = ['To save everything in the game, please', 'insert a memory card with at least', '36 free blocks.']
 BACK = 'To save, put the memory card you used back in'
 MSG = {      # file: {group: {frame: text}}; '' = nothing (the line above says it all); a list = parts whose places are in PARTS
@@ -31,13 +31,13 @@ MSG = {      # file: {group: {frame: text}}; '' = nothing (the line above says i
     'ERR2': {0: {3: 'The memory card is not ready.', 4: 'If you start the game now, your file', 5: 'cannot be saved.', 6: ALL[0], 7: ALL[1], 8: ALL[2], 9: CARD, 10: USED, 11: 'Do not insert or remove memory cards', 12: 'during the game.',
                  13: CARD, 14: USED, 15: 'If you start the game now, some records', 16: 'cannot be saved.', 17: ALL[0], 18: ALL[1], 19: ALL[2], 20: CARD, 21: USED, 22: 'If you start the game now, your records', 23: 'cannot be saved.',
                  24: ALL[0], 25: ALL[1], 26: ALL[2]},
-             1: {3: 'No memory card was found.', 4: 'To save, put the memory card back in', 5: ['Port', 'Socket', '.'], 6: 'No save file was found.', 7: BACK, 8: '', 9: ['Port', 'Socket', '.'], 10: 'This is a different save file.', 11: BACK, 12: '', 13: ['Port', 'Socket', '.'],
+             1: {3: 'No memory card was found.', 4: 'To save, put the memory card back in', 5: ['Port', 'in Socket', '.'], 6: 'No save file was found.', 7: BACK, 8: '', 9: ['Port', 'in Socket', '.'], 10: 'This is a different save file.', 11: BACK, 12: '', 13: ['Port', 'in Socket', '.'],
                  14: 'Cancel saving?', 15: 'The file could not be saved.', 16: 'Cancel saving?', 17: 'The file could not be loaded.', 18: 'Cancel loading?', 25: ['Yes', '/', 'No'], 26: ['Yes', '/', 'No']}},
     'ERR3': {0: {0: 'The disc cannot be read.', 1: 'Please check it for scratches', 2: 'or dirt.', 3: 'The controller is unplugged, or', 4: 'the memory card is being', 5: 'checked.',
                  6: 'This is not Disc 1.', 7: OPEN, 8: CHANGE, 9: 'After inserting Disc 1,', 10: SHUT, 11: 'This is not Disc 2.', 12: OPEN, 13: CHANGE, 14: 'After inserting Disc 2,', 15: SHUT,
                  16: 'This is not Disc 1 of', 17: '“%s.”' % NAME, 18: OPEN, 19: CHANGE, 20: 'After inserting Disc 1,', 21: SHUT, 22: 'This is not Disc 2 of', 23: '“%s.”' % NAME, 24: OPEN, 25: CHANGE, 26: 'After inserting Disc 2,', 27: SHUT,
                  28: 'Saving...', 29: 'Do not turn off the power.', 30: 'The file could not be saved.'}},
-    'ERR4': {0: {0: 'No memory card was found.', 1: 'To save, a memory card', 2: ['must be put back in Port', 'Socket', '.'], 3: '', 4: 'No save file was found.', 5: 'To save, the memory card you used', 6: ['must be put back in Port', 'Socket', '.'], 7: '',
+    'ERR4': {0: {0: 'No memory card was found.', 1: 'To save, a memory card', 2: ['must be put back in Port', 'in Socket', '.'], 3: '', 4: 'No save file was found.', 5: 'To save, the memory card you used', 6: ['must be put back in Port', 'in Socket', '.'], 7: '',
                  8: 'Cancel saving?', 9: ['Yes', '/', 'No'], 10: 'The file could not be saved.', 11: 'Cancel saving?', 12: ['Yes', '/', 'No'], 13: 'The disc must be changed.', 14: 'Change discs now?', 15: ['Yes', '/', 'No']}}}
 CENTRED = {'ERR4': [(8,), (10, 11), (13, 14)], 'ERR3': [(0, 1, 2), (3, 4, 5), (28, 29), (30,)]}         # paragraphs whose Japanese stood in the middle
 
@@ -69,7 +69,8 @@ def message(read, stem):
 
 # --- title screen ---------------------------------------------------------------------------------------------------------------
 PLACE = {1: (517, 66), 2: (568, 239), 3: (423, 127), 4: (422, 225), 5: (383, 274), 6: (388, 331), 7: (305, 119), 8: (220, 211), 9: (272, 307)}       # where the program puts the origin of a flying piece
-WORDS = {3: ('The', 56, 214, 124), 4: ('Struggles', 92, 318, 190), 5: ('of', 56, 214, 262), 6: ('Ichiro', 84, 352, 280), 7: ('Ogami', 90, 334, 362)}        # frame: word, size, middle, baseline
+WORDS = {3: ('The', 52, 204, 106), 4: ('Struggles', 78, 312, 161), 5: ('of', 62, 238, 258), 6: ('Ichiro', 60, 421, 258), 7: ('Ogami', 78, 336, 332)}        # frame: word, size, middle, baseline
+FIGURE, LOW = (298, 202, 347, 280), 372        # Ogami walks here in front of the logo; PRESS START BUTTON is below
 CREAM = (250, 232, 220)
 
 
@@ -136,6 +137,7 @@ def logo(im, M=None):
     m = functools.reduce(ImageChops.lighter, [brush(*w) for w in WORDS.values()])
     im.alpha_composite(flat(soft(ImageChops.offset(down(grow(m, 3)), 6, 6), 3, .55), (60, 30, 30))); im.alpha_composite(flat(soft(down(grow(m, 6)), 2.2, 1.0), (255, 214, 210))); im.alpha_composite(flat(soft(down(grow(m, 3.2)), .8, 1.2), (238, 44, 44)))
     for w in WORDS: im.alpha_composite(piece(w))
+    a = np.asarray(down(grow(m, 3.2))) > 20; assert not a[FIGURE[1]:FIGURE[3], FIGURE[0]:FIGURE[2]].any() and not a[LOW:].any(), 'logo: figure or button covered'
 
 
 def title(read, e, back):
