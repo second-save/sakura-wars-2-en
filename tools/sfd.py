@@ -125,7 +125,16 @@ def fit(raw, budget, seq, bf=2, may=False):
     best[11] = seq[11] & 0xfc | best[11] & 3
     got = matrices(best)
     assert all(g == m for g, m in zip(got, mats) if m) and all(m or not g or len(set(g)) == 1 for g, m in zip(got, mats)), 'matrices differ'
-    return bytes(best) + bytes(budget - len(best))
+    return bytes(best)
+
+
+def spread(e, at, budget):
+    """fills a re-encoded GOP up to its size: zeros go in front of the pictures, so that each starts where the original's did (at) or as near as fits.
+    All zeros at the end (until December 28) starved the player: a film of Oogami stopped for good at a run of 220 KB"""
+    cut = [m.start() for m in re.finditer(rb'\x00\x00\x01\x00', e)] + [len(e)]; assert len(cut) == len(at) + 1, (len(cut), len(at)); o = bytearray(e[:cut[0]])
+    for k, want in enumerate(at):
+        o += bytes(max(0, min(want, budget - (len(e) - cut[k])) - len(o))) if k else b''; o += e[cut[k]:cut[k + 1]]
+    return bytes(o) + bytes(budget - len(o))
 
 
 def stamp(v, tag):
@@ -181,7 +190,7 @@ def patch(src, dst, edit):
             new = fit(b''.join(c.tobytes() for c in chunk), gb - ga, seq, bf, gb - ga < 8000)
             if new is None:                         # nearly empty group (still or black picture): stays as it was
                 print('  NO ROOM: %s frames %d-%d (%.1f-%.1f s) keep the original picture' % (src, first_disp, first_disp + cnt - 1, first_disp / FPS, (first_disp + cnt) / FPS), flush=True); continue
-            es[ga:gb] = new
+            c0 = bisect.bisect_left(ppos, ga); es[ga:gb] = spread(new, [p - ga for p in ppos[c0:c0 + cnt]], gb - ga)
             dirty.append((ga, gb, first_disp, bisect.bisect_left(ppos, ga), cnt))
             if len(dirty) % 20 == 0:
                 print('  re-encoded %d GOPs (frame %d)' % (len(dirty), first_disp), flush=True)
