@@ -428,3 +428,7 @@ French names keep their accents (the game font has é è ê ë à â ç ô î ï
 | 飾り皿 | ornamental plate | |
 | おひげのおじさん | the mustache man | Coquelicot's name for Laurence; also in the quiz |
 | 決闘場 / 大広間 | dueling ground / great hall | |
+| 人型蒸気 | steam machine | humanoid steam machine where it matters |
+| 超冷気発生機「ボナパルト」 | super chill generator "Bonaparte" | |
+| 完全無欠の花婿 | "flawless bridegroom" | |
+| 解除装置 | release device | |
