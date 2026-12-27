@@ -143,3 +143,32 @@
 | チビロボ | Mini-Robos | Kohran; 聖獣ロボ = Sacred Beast Robo |
 
 ## Decisions from finished batches
+| JP | EN | Notes |
+|---|---|---|
+| 帝都タワー | the Capital Tower | |
+| 神崎重工 / 神崎財閥 | Kanzaki Heavy Industries / the Kanzaki conglomerate | |
+| 士官学校 | the Naval Academy | "the Academy" after that |
+| 妖鬼夫人 | the Demon Lady | Sumire's role in "Journey to the West" |
+| お宮 / 貫一 | Omiya / Kan'ichi | roles in "Love Is a Diamond" |
+| 『金色夜叉』 / 『第七天国』 | "The Golden Demon" / "Seventh Heaven" | |
+| けいこ / 打ち上げ / セリフ合わせ | rehearsal / wrap party / read-through | |
+| 休演日 / 千秋楽 / 夏公演 | day off / closing night / the summer show | |
+| 弁士 / 活動写真館 | narrator / movie theater | |
+| 地脈ポイント | ley line point | |
+| 医療ポッド | medical pod | |
+| 霊子力 | spiricle energy | |
+| 自爆装置 | self-destruct device | |
+| 琉球空手 / 組み手 | Ryukyu karate / kumite | |
+| 蒼角 / 銀角 / 孔雀 / 天照 / 神威 / 闇神威 | Soukaku / Ginkaku / Kujaku / Tenshou / Kamui / Yami Kamui | enemy machines |
+| Dr.ケッシー / ネルソンソース / ドライパウダー | "Dr. Kessie" / "Nelson Sauce" / "Dry Powder" | bottles |
+| こいこいクン | Mr. Koi-Koi | Kohran's card table |
+| 蒸気バイク / 蒸気鉄道 | steam motorcycle / steam railway | |
+| ロシア革命の闘士 | Fighter of the Russian Revolution | |
+| ロケット (Maria's) | locket | |
+| 親父 (Kanna's father) | "my pop" / "Pop" | |
+| 雷門 / 三社祭り | Kaminarimon Gate / Sanja Festival | |
+| 貴族院 / 査問委員会 | House of Peers / board of inquiry | |
+| 伝票整理 / 受付 | sorting sales slips / front desk | |
+| 魔術 | sorcery | |
+| 隊長失格 | unfit to be captain | |
+| すみれ → 隊長 | "Ensign" | even where the Japanese has 隊長 in a stray line |

@@ -59,6 +59,8 @@ def split(g):
             open('%s/b%03d.tsv' % (d, k), 'w').write('\n'.join(cur) + '\n'); k += 1
         cur, size, scene = [], 0, None
     for u in units(g):
+        if 'same' in u:
+            continue
         n = len(u['jp'])
         if size + n > SIZE:
             flush()

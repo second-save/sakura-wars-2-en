@@ -56,7 +56,7 @@ def translatable(s):
 
 
 def collect(disc='s1d1'):
-    units, seen = [], {}
+    units, seen, ids = [], {}, {}
     a = pfs.members(open(os.path.join(ROOT, 'work', disc, 'SAKURA1/ADVMACRO.PFS'), 'rb').read())
     b = pfs.members(open(os.path.join(ROOT, 'work', disc, 'SAKURA2/SLGMAP.PFS'), 'rb').read())
     files = [(n[:-7], adv(a[n], a[n.replace('tbl', '')])) for n in a if n.endswith('tbl.bin')]
@@ -68,8 +68,23 @@ def collect(disc='s1d1'):
         for id_, o, s, tail, spk, form in sorted(recs, key=lambda r: (order.get(r[0], -1), r[0])):
             if translatable(s) and (s, spk) not in seen:
                 seen[s, spk] = 1
-                units.append(dict(id='%s:%04x' % (f, id_), spk=spk, form=form, jp=s))
+                k = '%s:%04x' % (f, id_); ids[k] = ids.get(k, 0) + 1
+                units.append(dict(id=k + ('.%d' % ids[k] if ids[k] > 1 else ''), spk=spk, form=form, jp=s))
+    # a line of unknown speaker that exists word for word with a known one takes that line's English
+    known = {}
+    for u in units:
+        if u['spk'] != '?':
+            known.setdefault(norm(u['jp']), u['id'])
+    first = {}
+    for u in units:
+        k = norm(u['jp'])
+        if u['spk'] == '?' and first.setdefault(k, known.get(k, u['id'])) != u['id']:
+            u['same'] = first[k]
     return units
+
+
+def norm(s):
+    return re.sub(r'[\s\u3000]|\$\$', '', s)
 
 
 if __name__ == '__main__':
