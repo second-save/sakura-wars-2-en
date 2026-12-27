@@ -3,8 +3,19 @@ import glob, json, os, re, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sw3_db
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-WHO = {1: 'Ogami', 2: 'Erica', 3: 'Glycine', 4: 'Coquelicot', 5: 'Lobelia', 6: 'Hanabi', 7: 'Grand Mere', 8: 'Mell', 9: 'Cie', 10: 'Sakomizu', 11: 'Jean', 21: 'Evian', 24: 'Tarebou', 31: 'Catherine', 32: 'Paul', 57: 'Lucrezia'}
+WHO = {1: 'Ogami', 2: 'Erica', 3: 'Glycine', 4: 'Coquelicot', 5: 'Lobelia', 6: 'Hanabi', 7: 'Grand Mere', 8: 'Mell', 9: 'Cie', 10: 'Sakomizu', 11: 'Jean', 12: 'Calmare', 13: 'Ciseaux', 14: 'Cartella',
+       15: 'Python', 16: 'Riche', 17: 'Leon', 18: 'Corbeau', 19: 'Nadel', 20: 'Salut', 21: 'Evian', 22: 'Ringmaster', 23: 'Laurence', 24: 'Tarebou', 25: 'Philippe', 26: 'Renault', 27: 'Napoleon', 28: 'Daniel',
+       31: 'Catherine', 32: 'Paul', 34: 'Dominique', 42: 'mechanic', 57: 'Lucrezia', 64: 'Sakura', 65: 'Sumire', 66: 'Maria', 67: 'Kanna', 68: 'Iris', 69: 'Kohran', 70: 'Orihime', 71: 'Leni'}
 JP = re.compile('[ぁ-んァ-ヶ一-龠０-９！？…]')
+
+
+STAFF = 0x2603, 0x2502                          # commands of the staff roll: translated in text/sw3/staff.tsv
+
+
+def form(op, t):
+    """dlg = 3 lines; label = one line (answers, commands), short ones get little more room than the Japanese"""
+    n = len(re.sub(r'@c\d+', '', t))
+    return {'form': 'dlg'} if op == 0x1200 or '//' in t else {'form': 'label', 'px': 420 if n > 7 or op == 0x17 else max(150, n * 38)}
 
 
 def files():
@@ -41,9 +52,10 @@ if __name__ == '__main__':
     first, U = {}, []
     for f, p in files().items():
         for k, who, op, t in strings(open(p, 'rb').read()):
-            u = {'id': '%s:%d' % (f.replace('.SBX', '').replace('.SBN', ''), k), 'spk': who, 'op': op, 'jp': t}
-            if (who, t) in first: u['same'] = first[who, t]
-            else: first[who, t] = u['id']
+            u = {'id': '%s:%d' % (f.replace('.SBX', '').replace('.SBN', ''), k), 'spk': who, 'op': op, 'jp': t, **form(op, t)}
+            if op in STAFF: u['staff'] = 1
+            if (who, t) in first and first[who, t][1] == u['form']: u['same'] = first[who, t][0]
+            else: first[who, t] = u['id'], u['form']
             U.append(u)
     assert len({u['id'] for u in U}) == len(U)
     os.makedirs(ROOT + '/text/sw3', exist_ok=True); json.dump(U, open(ROOT + '/text/sw3/units.json', 'w'), ensure_ascii=False, indent=0)

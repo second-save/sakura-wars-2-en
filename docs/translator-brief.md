@@ -41,3 +41,14 @@ Check until it says OK: `work/venv/bin/python tools/batches.py check <game> <bat
   Keep every tag exactly as it is, same order of pages, at the matching place in the sentence; a page tag usually ends the line.
 - Speaker `?` or a name can be wrong when a scene branches: trust the way of talking (少尉さん/でーす = Orihime, ボク/flat = Leni, わ/少尉 = Sumire, あたい = Kanna).
 - Quiz (SK1303): the answers must match the glossary and the wording in the questions.
+
+## Sakura Wars 3 extras
+- Forms: `dlg` = 3 lines of about 36 characters: aim for 95 characters or less. `label` = ONE short line (an answer, a place, a command, a quiz answer): up to 34 characters, less when the
+  Japanese is very short (the checker tells). Item notes and tutorials are `dlg` too: use `|` where the Japanese makes a list.
+- Letters allowed besides ASCII: é è ê ë à â ç ô î ï û ù É À Ç Î, for French names and words as spelled in the glossary (Grand Mère). Parisians may drop in a French word (Bonjour,
+  Monsieur, Mademoiselle, Merci) where the Japanese does; don't add more.
+- `@c9`, `@c10` = colour changes: keep all, in the same order, around the same words. `%xt2`, `%t1`, `%s032` = a name or number put in by the game: keep them exactly.
+- Speakers are exact when given. `#36` = an unnamed minor character. Empty speaker: Ogami's answers, narration, or a line whose speaker you must tell from context.
+- Lines of one scene follow in script order, but branches (each heroine's version, right and wrong answers) follow each other without a mark.
+- Read `docs/synopsis-sw3.md` and in `glossary.md` the policy, the cast and all "Sakura Wars 3" sections; use the sections of 1 and 2 when the Imperial Capital's people or places come up.
+- Coquelicot and Iris are children: no suggestive wording about them; if a joke needs one, make it an innocent joke with the same place in the scene and report the id as `CHANGED: id`.

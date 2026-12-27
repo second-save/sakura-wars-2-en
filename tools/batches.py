@@ -4,14 +4,22 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SIZE = 4000                       # Japanese characters per batch
 LIM = {'sw1': dict(dlg=(478, 3), choice=(436, 99), brk='$$'),
-       'sw2': dict(dlg=(424, 3), choice=(424, 99), label=(424, 1), brk='$$')}      # px per line, lines
+       'sw2': dict(dlg=(424, 3), choice=(424, 99), label=(424, 1), brk='$$'),
+       'sw3': dict(dlg=(420, 3), label=(420, 1), brk='//')}      # px per line, lines
+TAG3 = re.compile(r'@c\d+|%xt\d|%[st]\d+')         # Sakura 3: colour, values put in by the game
 TAG = re.compile(r'\{(?:s|w|page)\d*\}')       # Sakura 2: speed, wait, new page
 GAME = 'sw1'
 _W = {}
 GAIJI = str.maketrans({'〓': '！？', '∈': '！！', '∩': '翔', '∝': '璧', '∃': '爛', '⌒': '冑'})       # own characters in the games' fonts
 
 
+GAIJI3 = str.maketrans(dict(zip('∋⊆⊇∀⌒∝‰ΞΨεζηθικλμνξοπρστχψωЁ', '薔薇日毆冑璧檄戮洒﨑眞獏澤斎齋當咩邊邉糀廣渕Ⅱ峙啼彷徨屏')) | {'〓': '！？', '∈': '！！'})
+
+
 def width(s):
+    if GAME == 'sw3':
+        import sw3_font
+        return sw3_font.width(TAG3.sub(lambda m: '' if m[0][0] == '@' else 'Coquelicot' if m[0][1] == 's' else 'M', s))
     if GAME == 'sw2':
         import sw2_text
         s = TAG.sub('', s); u = sw2_text.split(s)
@@ -50,6 +58,11 @@ def wrap(s, px, lines):
     return out if len(out) <= lines else None
 
 
+def lines(g, u, t):
+    """the lines of one English text as they go into the game"""
+    px, ln = LIM[g][u['form']]; r = wrap(t.strip(), u.get('px', px), ln); assert r, u['id']; return r
+
+
 def pages(s):
     """text of each page and the page tag that ends it"""
     p = re.split(r'(\{page\d*\})', s)
@@ -73,7 +86,7 @@ def split(g):
             open('%s/b%03d.tsv' % (d, k), 'w').write('\n'.join(cur) + '\n'); k += 1
         cur, size, scene = [], 0, None
     for u in units(g):
-        if 'same' in u:
+        if 'same' in u or 'staff' in u:
             continue
         n = len(u['jp'])
         if size + n > SIZE:
@@ -81,7 +94,7 @@ def split(g):
         s = u['id'].split(':')[0]
         if s != scene:
             cur.append('== ' + s); scene = s
-        cur.append('\t'.join([u['id'], u['spk'], u['form'], u['jp'].replace(brk, '/').translate(GAIJI)])); size += n
+        cur.append('\t'.join([u['id'], u['spk'], u['form'], u['jp'].replace(brk, '/').translate(GAIJI3 if g == 'sw3' else GAIJI)])); size += n
     flush()
     print(k - 1, 'batches')
 
@@ -99,7 +112,10 @@ def judge(g, u, i, t):
             err.append('%s: tags %s, Japanese has %s' % (i, b, a))
         if re.search(r'[{}<>\\^`]', TAG.sub('', t)):
             err.append('%s: stray bracket' % i)
-    bad = set(re.findall(r'[^\x20-\x7e♪]', t))
+    if g == 'sw3':
+        if sorted(TAG3.findall(u['jp'])) != sorted(TAG3.findall(t)): err.append('%s: codes %s, Japanese has %s' % (i, TAG3.findall(t), TAG3.findall(u['jp'])))
+        if re.search(r'[@\\`{}<>^_]|//', TAG3.sub('', t)): err.append('%s: stray sign' % i)
+    bad = set(re.findall(r'[^\x20-\x7e♪éèêëàâçôîïûùÉÀÇÎ]' if g == 'sw3' else r'[^\x20-\x7e♪]', t))
     if bad or not t.strip():
         return ['%s: characters %s' % (i, bad or 'empty')]
     if '$' in t or '....' in t or '  ' in t:

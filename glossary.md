@@ -327,7 +327,7 @@
 | Minigames of Sakura 2 | Capital Holiday, Climber vs. Climber, The Birds!, The Piano Lesson?, Lady Jaws!, Runnin' in the Rain, My Dancing Girl, Slash Toward Tomorrow! | |
 
 ## Sakura Wars 3: people
-French names keep their accents (the game font has é è ê ë à â ç ô î ï û ù É À Ç).
+French names keep their accents (the game font has é è ê ë à â ç ô î ï û ù É À Ç Î).
 | JP | EN | Notes |
 |---|---|---|
 | エリカ・フォンティーヌ | Erica Fontaine | she; novice nun, dancer Blue Eye; sunny, clumsy, non sequiturs, very polite, "Mr. Ogami" never: plain "Ogami" |
@@ -351,11 +351,11 @@ French names keep their accents (the game font has é è ê ë à â ç ô î ï
 | ロラン・ロランス / ロランス卿 | Laurent Laurence / Lord Laurence | jeweler |
 | レイモン卿 | Lord Raymond | |
 | コレット | Colette | girl of the flower shop |
-| カルチェラ | Cartella | head of the Cirque de Euro (団長 = Ringmaster) |
+| カルチェラ | Cartella | she; motherly circus woman Coquelicot loves; Python in disguise (keep her innocent until S0202 reveals it) |
+| 団長 | the Ringmaster | he; Cirque de Euro, greedy, violent |
 | カトリーヌ・ド・エーディン | Catherine de Hedin | radio fortune-teller |
 | ポール / ルクレツィア | Paul / Lucrezia | radio hosts: "Paris Wide", "Paris News" |
 | ハーラル | Harald | brave Norman king; ハーラルの記念日 = Harald's Day |
-| アグリコル・カルメット他 | | keep one spelling, report it |
 
 ## Sakura Wars 3: enemies
 | JP | EN | Notes |
@@ -395,7 +395,7 @@ French names keep their accents (the game font has é è ê ë à â ç ô î ï
 | シルク・ド・ユーロ | Cirque de Euro | |
 | 凱旋門 / 凱旋門支部 | the Arc de Triomphe / Arc de Triomphe Branch | |
 | オランジュリー / ルーブル | the Orangerie / the Louvre | |
-| ノートルダム, テルトル広場, シテ島, バスティーユ, カルチェラタン, コンコルド広場 | Notre-Dame, Place du Tertre, Île -> Ile de la Cité, Bastille, Latin Quarter, Place de la Concorde | |
+| ノートルダム, テルトル広場, シテ島, バスティーユ, カルチェラタン, コンコルド広場 | Notre-Dame, Place du Tertre, Île de la Cité, Bastille, Latin Quarter, Place de la Concorde | |
 | サンテ刑務所 / 特別牢獄 | Santé Prison / special cell block | |
 | 巴里市警 | the Paris police | |
 | 虚無僧 | komuso monk (straw hood, flute) | |

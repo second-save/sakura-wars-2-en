@@ -3,7 +3,7 @@ import os, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sw2_exe import sh4
 BASE = 0x8c010000
-FIRST, COUNT = 0x8140, 0x15b            # codes with a width: 8140 (space, signs) to 829a (letters); 0 = keep the advance of the text
+FIRST, COUNT = 0x8140, 0x313            # codes with a width: 8140 (space, signs) .. 829a (letters) .. 8452 (accents, see sw3_font); 0 = keep the advance of the text
 CELL = 26                               # widths are for letters of this size; other sizes are scaled
 
 # 8c0f2f44: put one character into the grid (r4 object, r5 code). The original, written shorter, + the width table
@@ -137,9 +137,10 @@ def put(d, a, new, end, old):
     o = a - BASE; assert len(new) <= end - a, 'too long: %d of %d' % (len(new), end - a); assert d[o:o + len(old)] == old, hex(a); d[o:o + len(new)] = new
 
 
-def text(d, widths, table):
-    """d = bytearray of the program; widths = {code: advance at size 26}; table = free address for COUNT bytes"""
-    t = bytes(widths.get(FIRST + i, 0) for i in range(COUNT)); o = table - BASE; assert not any(d[o:o + COUNT]); d[o:o + COUNT] = t
+def text(d, widths):
+    """d = bytearray of the program; widths = {code: advance at size 26}. The table replaces the texts of the developers' battle map selector"""
+    o = d.index('No.01 : シャンゼリゼ(昼)'.encode('cp932')); end = d.index(b'Map Selector', o); assert end - o >= COUNT
+    table = BASE + o; d[o:end] = bytes(int(widths.get(FIRST + i, 0)) for i in range(COUNT)).ljust(end - o, b'\0')
     src = PUT + 'nop\n' * (words(PUT) % 2)      # literals on a multiple of 4
     put(d, 0x8c0f2f44, sh4(src + LIT % table), 0x8c0f300c, bytes.fromhex('e62fd62f224f436d536e'))
     put(d, 0x8c0f2556, sh4(GRID, {'none': 0x8c0f2592 - 0x8c0f2556}), 0x8c0f2574, bytes.fromhex('15451b8b154d198b20e0'))
