@@ -1,0 +1,297 @@
+TETYOU:006500.247	Shady
+TETYOU:006500.248	Suave
+TETYOU:006500.249	Womanly
+TETYOU:006500.250	Honest
+TETYOU:006500.251	Contrary
+TETYOU:006500.252	Burning
+TETYOU:006500.253	Seductive
+TETYOU:006500.254	Imposing
+TETYOU:006500.255	Smitten
+TETYOU:007ca0.0	F Keys
+TETYOU:009500.0	Telegram to Send
+TETYOU:00a840.0	Time
+TETYOU:00ae40.0	Please enter a name.
+TETYOU:00ae40.1	||Please enter a message.
+TETYOU:00b400.0	Name
+TETYOU:00b4c0.0	Birth Year
+TETYOU:00b820.0	Console Input
+TETYOU:00b900.0	What to do about console input is another question, but you do have to think about it.|Coming up with text is getting to be a bother, so this much should do.
+TETYOU:00d0c0.0	Sending
+TETYOU:00d0c0.1	0003Sent
+TETYOU:00d0c0.2	0001Can't be sent
+TETYOU:00d1e0.3	Searching for your friend.
+TETYOU:00d1e0.4	0001The search failed.
+TETYOU:00d1e0.5	The Note Box is full, so|the note could not be sent.
+TETYOU:00d1e0.6	You are over the daily limit,|so the note was not sent.
+TETYOU:00ff80.0	Tournament Name
+TETYOU:010720.0	Games and Period
+TETYOU:010800.0	Period
+TETYOU:0108c0.0	Required Games
+TETYOU:010980.0	xxxx/xx/xx xx:xx
+TETYOU:010a60.0	XXXXX to XXXXX games
+TETYOU:010c60.0	About This Event
+TETYOU:011300.0	Organize Files
+TETYOU:0125e0.0	Personal Record
+TETYOU:0126a0.0	Current Rank
+TETYOU:012760.0	Current Points
+TETYOU:012840.0	Required Games Left
+TETYOU:012920.0	No. XXXXXX
+TETYOU:012aa0.0	XXXXXX games
+TETYOU:013580.0	Taro Onsen
+TETYOU:0146c0.0	Ranking
+TETYOU:0158c0.0	Last Update XXXX/XX/XX XX:XX
+TETYOU:0159a0.0	Total Rank
+TETYOU:015a60.0	From No. XXXXXX
+TETYOU:015da0.0	Entrants
+TETYOU:015e60.0	XXXXXX
+TETYOU:015f20.0	Getting the ranking data
+TETYOU:016000.0	Could not get the ranking data
+TETYOU:01e960.0	Profile
+TETYOU:01f5e0.1	The telegram was not sent.
+TETYOU:01f5e0.2	The search failed.
+TETYOU:01f5e0.3	The note could not be sent.
+TETYOU:01f5e0.6	You can't send telegrams to|people in the same room.
+TETYOU:0221e0.0	Channel
+TETYOU:0222a0.0	Channel Text
+TETYOU:022740.0	GD Icon Text
+TETYOU:022a00.0	Attach a Message
+TETYOU:022ae0.0	Don't Attach a Message
+TETYOU:022da0.0	Attach Your Profile
+TETYOU:022e80.0	Don't Attach Your Profile
+TETYOU:023140.0	Attach Your Record
+TETYOU:023220.0	Don't Attach Your Record
+TETYOU:0234e0.0	Attach Your E-mail Address
+TETYOU:0242a0.0	Friend
+TETYOU:0242a0.1	Instructor
+TETYOU:0242a0.2	That One
+TETYOU:0242a0.3	Nemesis
+TETYOU:0242a0.4	Retainer
+TETYOU:0242a0.5	Comrade
+TETYOU:0242a0.6	Buddy
+TETYOU:0242a0.7	Guest
+TETYOU:0242a0.8	Cousin
+TETYOU:0242a0.9	Colleague
+TETYOU:0242a0.10	Compatriot
+TETYOU:0242a0.11	Betrothed
+TETYOU:0242a0.12	Roommate
+TETYOU:0242a0.13	Neighbor
+TETYOU:0242a0.14	Old Friend
+TETYOU:0242a0.15	Freeloader
+TETYOU:0242a0.16	Dojo Mate
+TETYOU:0242a0.17	Clansman
+TETYOU:0242a0.18	Alter Ego
+TETYOU:0242a0.19	Same Model
+TETYOU:0242a0.20	Teammate
+TETYOU:0242a0.21	Collective
+TETYOU:0242a0.22	Adversary
+TETYOU:0242a0.23	Companion
+TETYOU:0242a0.24	Sworn Foe
+TETYOU:0242a0.25	Same Breed
+TETYOU:0242a0.26	Classmate
+TETYOU:0242a0.27	Ally
+TETYOU:0242a0.28	Accomplice
+TETYOU:0242a0.29	Blood Kin
+TETYOU:0242a0.30	Supporter
+TETYOU:0242a0.31	Trooper
+TETYOU:0242a0.32	Crewmate
+TETYOU:0242a0.33	Coach
+TETYOU:0242a0.34	Partisan
+TETYOU:0242a0.35	Operative
+TETYOU:0242a0.36	Member
+TETYOU:0242a0.37	Peer
+TETYOU:0242a0.38	Bad Friend
+TETYOU:0242a0.39	Honey
+TETYOU:0242a0.40	Relative
+TETYOU:0242a0.41	In-Law
+TETYOU:0242a0.42	Matchmaker
+TETYOU:0242a0.43	Paramour
+TETYOU:0242a0.44	Captain
+TETYOU:0242a0.45	Close Kin
+TETYOU:0242a0.46	Kinsman
+TETYOU:0242a0.47	Junior
+TETYOU:0242a0.48	Senior
+TETYOU:0242a0.49	War Buddy
+TETYOU:0242a0.50	Partner
+TETYOU:0242a0.51	Ranger
+TETYOU:0242a0.52	Clubmate
+TETYOU:0242a0.53	Disciple
+TETYOU:0242a0.54	Rival
+TETYOU:0242a0.55	Parent-Kid
+TETYOU:0242a0.56	Sis & Bro
+TETYOU:0242a0.57	Sidekick
+TETYOU:0242a0.58	Brethren
+TETYOU:0242a0.59	Sworn Ally
+TETYOU:0242a0.60	Best Pal
+TETYOU:0242a0.61	Family
+TETYOU:0242a0.62	Spouse
+TETYOU:0242a0.63	Soul Mate
+TETYOU:0242a0.64	Sweetheart
+TETYOU:0242a0.65	Brother
+TETYOU:0242a0.66	Bro & Sis
+TETYOU:0242a0.67	Sister
+TETYOU:0242a0.68	Cousin Bro
+TETYOU:0242a0.69	Cousin Duo
+TETYOU:0242a0.70	Cousin Sis
+TETYOU:0242a0.71	That Guy
+TETYOU:024c40.0	File Name
+TETYOU:026dc0.0	Save
+TETYOU:026ee0.0	About to Begin
+TETYOU:026ee0.1	Ever Advancing
+TETYOU:026ee0.2	All Smiles
+TETYOU:026ee0.3	8-Bit Bond
+TETYOU:026ee0.4	Jackpot Odds
+TETYOU:026ee0.5	Ominous Bond
+TETYOU:026ee0.6	Go-Go-Go Bond
+TETYOU:026ee0.7	Devilish Bond
+TETYOU:026ee0.8	Tonight's Fever Bond
+TETYOU:026ee0.9	Ever Widening
+TETYOU:026ee0.10	The Last Bond
+TETYOU:0271e0.0	Load
+TETYOU:027420.0	Make New
+TETYOU:028dc0.1	Record
+TETYOU:028dc0.2	Solo Record
+TETYOU:028dc0.3	Net Record
+TETYOU:028dc0.4	Solo Mahjong
+TETYOU:028dc0.5	Solo Poker
+TETYOU:028dc0.6	Solo UNO
+TETYOU:028dc0.7	Solo Detectives
+TETYOU:028dc0.8	Net Mahjong
+TETYOU:028dc0.9	Net Poker
+TETYOU:028dc0.10	Net UNO
+TETYOU:028dc0.11	Net Detectives
+TETYOU:028dc0.12	Change Name
+TETYOU:028dc0.13	Card Swap Settings
+TETYOU:028dc0.14	Search
+TETYOU:028dc0.15	Telegram
+TETYOU:028dc0.16	Note
+TETYOU:028dc0.17	Search Box
+TETYOU:028dc0.18	Telegram Box
+TETYOU:028dc0.19	Note Box
+TETYOU:028dc0.26	Search by Card
+TETYOU:028dc0.27	Telegram by Card
+TETYOU:028dc0.29	Player Info
+TETYOU:028dc0.30	Channel Settings
+TETYOU:028dc0.31	Title Mark
+TETYOU:028dc0.32	Mahjong Tourneys
+TETYOU:028dc0.33	Poker Tourneys
+TETYOU:028dc0.34	UNO Tourneys
+TETYOU:028dc0.35	Detective Tourneys
+TETYOU:02a060.2	Null (Yakuman List)
+TETYOU:02ae00.1	You can't telegram 5 or more|friends at the same time.
+TETYOU:02ae00.2	You can't search for 5 or|more friends at a time.
+TETYOU:02ae00.3	You can't send another note|while one is being sent.
+TETYOU:02ae00.4	Please enter a friend's name.
+TETYOU:02ae00.5	Delete the selected Card?
+TETYOU:02ae00.6	Delete all Cards?
+TETYOU:02ae00.7	Remove the selected stamp?
+TETYOU:02ae00.8	Remove all stamps?
+TETYOU:02ae00.9	Copy all Cards?
+TETYOU:02ae00.10	Move all Cards?
+TETYOU:02ae00.11	The Card can't be copied.|One Card File can hold|no more than 100 Cards.
+TETYOU:02ae00.12	The target Card File already|has a Card of this person.|Copying will overwrite it.|Copy anyway?
+TETYOU:02ae00.13	Card copied.
+TETYOU:02ae00.14	The Card can't be moved.|One Card File can hold|no more than 100 Cards.
+TETYOU:02ae00.15	The target Card File already|has a Card of this person.|Moving will overwrite it.|Move anyway?
+TETYOU:02ae00.16	Card moved.
+TETYOU:02ae00.17	You have no message,|so none can be attached to|the Card.
+TETYOU:02ae00.18	You have no e-mail address,|so none can be attached to|the Card.
+TETYOU:02ae00.19	End the solo game?
+TETYOU:02ae00.20	Disconnect?
+TETYOU:02ae00.21	Quit Guruguru Onsen 2?
+TETYOU:02ae00.22	Getting the ranking data
+TETYOU:02ae00.23	Could not get the ranking data
+TETYOU:02cae0.0	System
+TETYOU:02cba0.0	Mahjong
+TETYOU:02cc60.0	Auto Tsumo Off
+TETYOU:02cc60.1	Auto Tsumo On
+TETYOU:02cd40.0	UNO
+TETYOU:02ce00.0	Auto Draw Off
+TETYOU:02ce00.1	Auto Draw On
+TETYOU:02d0c0.0	Telegrams
+TETYOU:02d280.0	Notes
+TETYOU:02d840.0	Speech Bubble
+TETYOU:02d9c0.0	White
+TETYOU:02d9c0.1	Gray
+TETYOU:02d9c0.3	Purple
+TETYOU:02d9c0.4	Blue
+TETYOU:02d9c0.6	Yellow
+TETYOU:02d9c0.7	Orange
+TETYOU:02db00.0	Clearness
+TETYOU:02dde0.0	Sound
+TETYOU:02dea0.0	Audio
+TETYOU:02df60.0	Stereo
+TETYOU:02df60.1	Mono
+TETYOU:02e040.0	Alert Sound
+TETYOU:02e580.0	Cutoff Time
+TETYOU:02e640.0	-- min.
+TETYOU:02e700.0	Auto Cutoff
+TETYOU:02ea20.0	Time Now  XX:XX:XX
+TETYOU:033dc0.2	Null (Yakuman List)
+TETYOU:034c00.2	Null (Skill List)
+TETYOU:0360e0.0	View Card
+TETYOU:0360e0.1	Message
+TETYOU:0360e0.2	Memo
+TETYOU:0360e0.5	Stamp
+TETYOU:0360e0.6	E-mail Address
+TETYOU:0360e0.10	Card Settings
+TETYOU:0360e0.11	Card Design
+TETYOU:0360e0.21	Move
+TETYOU:0360e0.22	Copy
+TETYOU:036600.0	Shinpeittsu
+TETYOU:036a20.0	Connections            %5.0f|Time Online      %8.0f:%02.0f|Tournaments            %5.0f|Net Depth              LV%3s
+TETYOU:036b60.0	0007Yakuman List
+TETYOU:036d20.0	0007Skills Learned
+TETYOU:038680.0	%30s%30sFloor%3.0f, Room%3.0f|In a game.
+TETYOU:038680.1	%30s%30sFloor%3.0f, Room%3.0f|Watching a game.
+TETYOU:038680.2	%30s%30sFloor%3.0f, Room%3.0f|Away.
+TETYOU:038680.3	%30s%30sFloor%3.0f, Room%3.0f|Has not come back.
+TETYOU:038680.4	%30s%30sFloor%3.0f, Room%3.0f|Waiting after a game.
+TETYOU:038680.5	%30s%30sFloor%3.0f, Room%3.0f|Getting ready for a game.
+TETYOU:038680.6	%30s%30sFloor%3.0f, in a room|Getting ready for a game.
+TETYOU:038680.7	%30s%30sFloor%3.0f, in a room|Away.
+TETYOU:038680.8	%30s%30sFloor%3.0f, Room%3.0f|Chatting.
+TETYOU:038680.9	%30s%30sFloor%3.0f, %20s|Waiting.
+TETYOU:038680.10	%30s%30sFloor%3.0f, %20s|Away.
+TETYOU:038680.11	|%30s|Waiting.
+TETYOU:038680.12	|%30s|Away.
+TETYOU:038680.13	|The search failed.
+TETYOU:038b40.0	Friends
+TETYOU:038b40.2	Next-Level Friends
+TETYOU:038b40.3	Close Friends
+TETYOU:038b40.4	Like Fish and Water
+TETYOU:038b40.6	Kindred Pals
+TETYOU:038b40.7	Golden Friends
+TETYOU:038b40.8	Fated Friends
+TETYOU:038b40.9	Destined Pals
+TETYOU:038b40.10	Awesome Bond
+TETYOU:038b40.11	Hard to Part
+TETYOU:038b40.12	Inseparable Bond
+TETYOU:038b40.13	Special Bond
+TETYOU:038b40.14	Beyond All Words
+TETYOU:038b40.15	Big Best Pals
+TETYOU:038b40.16	Hyper Best Pals
+TETYOU:038b40.17	Wonder Best Pals
+TETYOU:038b40.18	Very Best Pals
+TETYOU:038b40.19	Mega Best Pals
+TETYOU:038b40.20	Super Best Pals
+TETYOU:038b40.21	Ultra Best Pals
+TETYOU:038b40.22	Great Best Pals
+TETYOU:038b40.23	Grand Best Pals
+TETYOU:038b40.24	Royal Best Pals
+TETYOU:038b40.25	Excellent Best Pals
+TETYOU:038b40.26	Brilliant Best Pals
+TETYOU:038b40.27	Best Pals' Hall
+TETYOU:038ee0.0	Message, message
+TETYOU:039020.0	A memo
+TETYOU:039140.0	E-mail address goes here
+VM_SELECT:001540.0	Please select a Memory Card.
+VM_SELECT:0025c0.0	Please select where to save.
+VM_SELECT:0025c0.1	Please select a file.
+MYROOM:p04d750	NOT TEXT
+MYROOM:p0a241c	NOT TEXT
+MYROOM:p0a94f8	NOT TEXT
+MYROOM:p0b46bc	NOT TEXT
+1ST_READ:p2563f0	NOT TEXT
+1ST_READ:p2657dc	NOT TEXT
+1ST_READ:p27c134	NOT TEXT
+1ST_READ:p286300	NOT TEXT

@@ -1,0 +1,723 @@
+PE_WINDOW:008720.42	High Twin Buns
+PE_WINDOW:008720.43	Ponytail
+PE_WINDOW:008720.44	Curled Tail
+PE_WINDOW:008720.46	Shaggy Tail
+PE_WINDOW:008720.47	Braid
+PE_WINDOW:008720.48	Bun
+PE_WINDOW:008720.49	High Ponytail
+PE_WINDOW:008720.50	High Curled Tail
+PE_WINDOW:008720.51	High Wavy Tail
+PE_WINDOW:008720.52	High Shaggy Tail
+PE_WINDOW:008720.53	High Bun
+PE_WINDOW:008720.54	Tied to the Side
+PE_WINDOW:008720.55	Antenna
+PE_WINDOW:008720.56	Three Hairs
+PE_WINDOW:008720.57	One Hair
+PE_WINDOW:008720.58	Sides Only
+PE_WINDOW:008720.59	Clown
+PE_WINDOW:008720.75	Edo Townsman
+PE_WINDOW:008720.76	Edo Townswoman
+PE_WINDOW:008720.84	Skewered Dumplings
+PE_WINDOW:008720.85	Pineapple
+PE_WINDOW:008720.86	Queue
+PE_WINDOW:008720.247	Office (Squadron Face)
+PE_WINDOW:009c20.1	Regular
+PE_WINDOW:009c20.2	Regular, Wide-Eyed
+PE_WINDOW:009c20.3	Big Round Eyes
+PE_WINDOW:009c20.4	Cool 1
+PE_WINDOW:009c20.5	Cool 2
+PE_WINDOW:009c20.6	Sleepy Eyes
+PE_WINDOW:009c20.7	Swirl Eyes
+PE_WINDOW:009c20.8	Boyish 1
+PE_WINDOW:009c20.9	Boyish 2
+PE_WINDOW:009c20.10	Girlish
+PE_WINDOW:009c20.11	Close-Set, Sparkly
+PE_WINDOW:009c20.12	Eye Shadow, Light
+PE_WINDOW:009c20.13	Eye Shadow, Dark
+PE_WINDOW:009c20.14	Anime
+PE_WINDOW:009c20.15	Anime, Large
+PE_WINDOW:009c20.16	Anime, Slanted
+PE_WINDOW:009c20.17	Anime, Droopy
+PE_WINDOW:009c20.18	Dome Eyes
+PE_WINDOW:009c20.19	Dome Eyes, Sparkly
+PE_WINDOW:009c20.20	Round Eyes
+PE_WINDOW:009c20.21	Round Eyes, Slanted
+PE_WINDOW:009c20.22	Acorn Eyes
+PE_WINDOW:009c20.23	Acorn Eyes, Slanted
+PE_WINDOW:009c20.24	Acorn Eyes, Droopy
+PE_WINDOW:009c20.25	Almond Eyes
+PE_WINDOW:009c20.26	Almond Eyes, Slanted
+PE_WINDOW:009c20.27	Almond Eyes, Droopy
+PE_WINDOW:009c20.28	Almond Eyes, Large
+PE_WINDOW:009c20.29	Almond Dot Eyes 1
+PE_WINDOW:009c20.30	Almond Dot Eyes 2
+PE_WINDOW:009c20.31	Almond Dot Eyes, Large
+PE_WINDOW:009c20.32	Boyish Dot Eyes
+PE_WINDOW:009c20.33	Realistic
+PE_WINDOW:009c20.34	Realistic, Sparkly
+PE_WINDOW:009c20.35	Realistic, Slanted
+PE_WINDOW:009c20.36	Comic Close-Set
+PE_WINDOW:009c20.37	Comic Close-Set Round
+PE_WINDOW:009c20.38	Comic Round
+PE_WINDOW:009c20.39	Comic Round, Slanted
+PE_WINDOW:009c20.40	Comic Round, Sparkly
+PE_WINDOW:009c20.41	Comic Square
+PE_WINDOW:009c20.42	Comic Acorn
+PE_WINDOW:009c20.43	Crescent
+PE_WINDOW:009c20.44	Crescent, Slanted
+PE_WINDOW:009c20.45	Crescent, Droopy
+PE_WINDOW:009c20.46	Comic Almond
+PE_WINDOW:009c20.47	Comic Almond, Slanted
+PE_WINDOW:009c20.48	Comic Almond, Droopy
+PE_WINDOW:009c20.49	Comic Dot Eyes
+PE_WINDOW:009c20.50	Crescent Dot Eyes
+PE_WINDOW:009c20.51	Crescent Dots, Slanted
+PE_WINDOW:009c20.52	Crescent Dots, Droopy
+PE_WINDOW:009c20.53	Comic Almond Dots
+PE_WINDOW:009c20.54	Comic Almond Dots, Slant
+PE_WINDOW:009c20.55	Comic Almond Dots, Droop
+PE_WINDOW:009c20.56	Comic Round Dots
+PE_WINDOW:009c20.57	Comic Round Dots, Slanted
+PE_WINDOW:009c20.58	Comic Close-Set Dots
+PE_WINDOW:009c20.59	Comic Dome Dots
+PE_WINDOW:009c20.60	Triangle Eyes
+PE_WINDOW:009c20.61	Square Dot Eyes
+PE_WINDOW:009c20.62	Odd Square Eyes
+PE_WINDOW:009c20.63	Hexagon Eyes
+PE_WINDOW:009c20.64	Comic Acorn Dots
+PE_WINDOW:009c20.65	Comic Black Dot, Hollow
+PE_WINDOW:009c20.66	Comic Black Dot
+PE_WINDOW:009c20.67	Comic Black Dot, Sparkly
+PE_WINDOW:009c20.68	Dark Eyes, Small
+PE_WINDOW:009c20.69	Dark Eyes
+PE_WINDOW:009c20.70	Dark Eyes, Sparkly
+PE_WINDOW:009c20.71	Tall Dark Eyes, Small
+PE_WINDOW:009c20.72	Tall Dark, Small, Sparkly
+PE_WINDOW:009c20.73	Tall Dark Eyes
+PE_WINDOW:009c20.74	Tall Dark Eyes, Sparkly 1
+PE_WINDOW:009c20.75	Tall Dark Eyes, Sparkly 2
+PE_WINDOW:009c20.76	Tall Dark Eyes, Odd
+PE_WINDOW:009c20.77	Doe Eyes
+PE_WINDOW:009c20.78	Doe Eyes, Sparkly
+PE_WINDOW:009c20.79	Doe Eyes, Cool
+PE_WINDOW:009c20.80	Doe Eyes, Realistic
+PE_WINDOW:009c20.81	Doe Eyes, Acorn
+PE_WINDOW:009c20.82	Doe Eyes, Round
+PE_WINDOW:009c20.83	Big Round Dots
+PE_WINDOW:009c20.84	Big Round Dots, Slanted
+PE_WINDOW:009c20.85	Big Round Dots, Droopy
+PE_WINDOW:009c20.86	Big Round Dots, Tall
+PE_WINDOW:009c20.87	Dome Dot Eyes
+PE_WINDOW:009c20.88	Dome Dot Eyes, Slanted
+PE_WINDOW:009c20.89	Dome Dot Eyes, Droopy
+PE_WINDOW:009c20.90	Swirl Dot Eyes
+PE_WINDOW:009c20.91	Sleepy Dot Eyes 1
+PE_WINDOW:009c20.92	Sleepy Dot Eyes 2
+PE_WINDOW:009c20.93	Smiling Eyes
+PE_WINDOW:009c20.94	Smiling Eyes, Slanted
+PE_WINDOW:009c20.95	Smiling Eyes, Droopy
+PE_WINDOW:009c20.96	Beaming Eyes
+PE_WINDOW:009c20.97	Line Eyes
+PE_WINDOW:009c20.98	Line Eyes, Slanted
+PE_WINDOW:009c20.99	Line Eyes, Droopy
+PE_WINDOW:009c20.100	Square Eyes 1
+PE_WINDOW:009c20.101	Square Eyes 2
+PE_WINDOW:009c20.102	Glittery Eyes
+PE_WINDOW:009c20.103	Glittery Eyes, Tall
+PE_WINDOW:009c20.104	Glittery Eyes, Almond
+PE_WINDOW:009c20.105	Glittery Eyes, Square
+PE_WINDOW:009c20.106	Glam Rocker 1
+PE_WINDOW:009c20.107	Glam Rocker 2
+PE_WINDOW:009c20.108	Glam Rocker 3
+PE_WINDOW:009c20.109	Glam Rocker 4
+PE_WINDOW:009c20.110	Sleepy Eyes 1
+PE_WINDOW:009c20.111	Sleepy Eyes 2
+PE_WINDOW:009c20.112	Sleepy Eyes 3
+PE_WINDOW:009c20.113	Sleepless Eyes
+PE_WINDOW:009c20.114	Swollen Eyelids 1
+PE_WINDOW:009c20.115	Swollen Eyelids 2
+PE_WINDOW:009c20.116	Startled Eyes 1
+PE_WINDOW:009c20.117	Startled Eyes 2
+PE_WINDOW:009c20.118	Startled Eyes 3
+PE_WINDOW:009c20.119	Startled Eyes 4
+PE_WINDOW:009c20.120	Dog
+PE_WINDOW:009c20.121	Cat by Day
+PE_WINDOW:009c20.122	Cat by Night
+PE_WINDOW:009c20.123	Mouse
+PE_WINDOW:009c20.125	Raccoon Dog
+PE_WINDOW:009c20.126	Deer
+PE_WINDOW:009c20.127	Frog
+PE_WINDOW:009c20.128	Insect
+PE_WINDOW:009c20.129	Snail
+PE_WINDOW:009c20.130	Hero Style
+PE_WINDOW:009c20.131	Beam
+PE_WINDOW:009c20.132	American Comic Hero
+PE_WINDOW:009c20.133	Villain Style
+PE_WINDOW:009c20.134	Robot
+PE_WINDOW:009c20.138	Crayon
+PE_WINDOW:009c20.139	Button
+PE_WINDOW:009c20.140	Goblin 1
+PE_WINDOW:009c20.141	Goblin 2
+PE_WINDOW:009c20.142	Goblin 3
+PE_WINDOW:009c20.143	Merman
+PE_WINDOW:009c20.144	Two-Tailed Cat Spirit
+PE_WINDOW:009c20.145	Alien
+PE_WINDOW:009c20.146	Eyeball
+PE_WINDOW:009c20.147	One-Eyed
+PE_WINDOW:009c20.148	Four-Eyed
+PE_WINDOW:009c20.149	Ghost 1
+PE_WINDOW:009c20.150	Ghost 2
+PE_WINDOW:009c20.151	Ghost 3
+PE_WINDOW:009c20.152	Girls' Manga Style
+PE_WINDOW:009c20.153	Lecherous Eyes
+PE_WINDOW:009c20.476	Sakura (Kimono Guest)
+PE_WINDOW:009c20.477	Sumire (Kimono Guest)
+PE_WINDOW:009c20.478	Maria (Kimono Guest)
+PE_WINDOW:009c20.479	Kanna (Kimono Guest)
+PE_WINDOW:009c20.480	Iris (Kimono Guest)
+PE_WINDOW:009c20.481	Kohran (Kimono Guest)
+PE_WINDOW:009c20.482	Orihime (Kimono Guest)
+PE_WINDOW:009c20.483	Leni (Kimono Guest)
+PE_WINDOW:009c20.484	Erica (Kimono Guest)
+PE_WINDOW:009c20.485	Glycine (Kimono Guest)
+PE_WINDOW:009c20.486	Coquelicot (Kimono Guest)
+PE_WINDOW:009c20.487	Lobelia (Kimono Guest)
+PE_WINDOW:009c20.488	Hanabi (Kimono Guest)
+PE_WINDOW:009c20.489	Ogami (Kimono Guest)
+PE_WINDOW:009c20.490	Kayama (Kimono Guest)
+PE_WINDOW:009c20.491	Tsubaki (Kimono Guest)
+PE_WINDOW:009c20.492	Yuri (Kimono Guest)
+PE_WINDOW:009c20.493	Kasumi (Kimono Guest)
+PE_WINDOW:009c20.494	Mell (Kimono Guest)
+PE_WINDOW:009c20.495	Cie (Kimono Guest)
+PE_WINDOW:009c20.496	Gilder
+PE_WINDOW:009c20.498	Drachma
+PE_WINDOW:009c20.501	Vyse
+PE_WINDOW:009c20.502	For Pets Only
+PE_WINDOW:009c20.503	For the Landlady Only
+PE_WINDOW:00c440.2	Regular 1, Slanted
+PE_WINDOW:00c440.3	Regular 1, Droopy
+PE_WINDOW:00c440.5	Regular 2, Slanted
+PE_WINDOW:00c440.6	Regular 2, Droopy
+PE_WINDOW:00c440.7	Regular 3
+PE_WINDOW:00c440.8	Regular 3, Slanted
+PE_WINDOW:00c440.9	Regular 3, Droopy
+PE_WINDOW:00c440.10	Regular 4
+PE_WINDOW:00c440.11	Regular 4, Slanted
+PE_WINDOW:00c440.12	Regular 4, Droopy
+PE_WINDOW:00c440.13	Thin Brows 1
+PE_WINDOW:00c440.14	Thin Brows 1, Slanted
+PE_WINDOW:00c440.15	Thin Brows 1, Droopy
+PE_WINDOW:00c440.16	Thin Brows 2
+PE_WINDOW:00c440.17	Thin Brows 2, Slanted
+PE_WINDOW:00c440.18	Thin Brows 2, Droopy
+PE_WINDOW:00c440.19	Thin Brows 3
+PE_WINDOW:00c440.20	Thin Brows 3, Slanted
+PE_WINDOW:00c440.21	Thin Brows 3, Droopy
+PE_WINDOW:00c440.22	Thin Brows 4
+PE_WINDOW:00c440.23	Thin Brows 4, Slanted
+PE_WINDOW:00c440.24	Thin Brows 4, Droopy
+PE_WINDOW:00c440.25	Thick Brows 1
+PE_WINDOW:00c440.26	Thick Brows 1, Slanted
+PE_WINDOW:00c440.27	Thick Brows 1, Droopy
+PE_WINDOW:00c440.28	Thick Brows 2
+PE_WINDOW:00c440.29	Thick Brows 2, Slanted
+PE_WINDOW:00c440.30	Thick Brows 2, Droopy
+PE_WINDOW:00c440.31	Thick Brows 3
+PE_WINDOW:00c440.32	Thick Brows 3, Slanted
+PE_WINDOW:00c440.33	Thick Brows 3, Droopy
+PE_WINDOW:00c440.34	Thick Brows 4
+PE_WINDOW:00c440.35	Thick Brows 4, Slanted
+PE_WINDOW:00c440.36	Thick Brows 4, Droopy
+PE_WINDOW:00c440.37	Shaggy Brows
+PE_WINDOW:00c440.38	Shaggy Brows, Slanted
+PE_WINDOW:00c440.39	Shaggy Brows, Droopy
+PE_WINDOW:00c440.40	Big Shaggy Brows
+PE_WINDOW:00c440.41	Big Shaggy Brows, Slanted
+PE_WINDOW:00c440.42	Big Shaggy Brows, Droopy
+PE_WINDOW:00c440.43	Seaweed Brows 1
+PE_WINDOW:00c440.44	Seaweed Brows 1, Slanted
+PE_WINDOW:00c440.45	Seaweed Brows 1, Droopy
+PE_WINDOW:00c440.46	Seaweed Brows 2
+PE_WINDOW:00c440.47	Seaweed Brows 2, Slanted
+PE_WINDOW:00c440.48	Seaweed Brows 2, Droopy
+PE_WINDOW:00c440.49	Seaweed Brows 3
+PE_WINDOW:00c440.50	Seaweed Brows 3, Slanted
+PE_WINDOW:00c440.51	Seaweed Brows 3, Droopy
+PE_WINDOW:00c440.52	Seaweed Brows 4
+PE_WINDOW:00c440.53	Seaweed Brows 4, Slanted
+PE_WINDOW:00c440.54	Seaweed Brows 4, Droopy
+PE_WINDOW:00c440.55	Court Brows
+PE_WINDOW:00c440.56	Court Brows, Slanted
+PE_WINDOW:00c440.57	Court Brows, Droopy
+PE_WINDOW:00c440.58	Big Court Brows
+PE_WINDOW:00c440.59	Big Court Brows, Slanted
+PE_WINDOW:00c440.60	Big Court Brows, Droopy
+PE_WINDOW:00c440.61	Sports Manga Brows
+PE_WINDOW:00c440.62	Telephone Line
+PE_WINDOW:00c440.63	Unibrow
+PE_WINDOW:00c440.64	Unibrow, Slanted
+PE_WINDOW:00c440.65	Unibrow, Droopy
+PE_WINDOW:00c440.66	Double Unibrow
+PE_WINDOW:00c440.67	Thick Unibrow
+PE_WINDOW:00c440.68	Thick Unibrow, Slanted
+PE_WINDOW:00c440.69	Thick Unibrow, Droopy
+PE_WINDOW:00c440.70	Seagull
+PE_WINDOW:00c440.71	Seagull, Thick
+PE_WINDOW:00d820.1	Smile 1
+PE_WINDOW:00d820.2	Smile 1, Large
+PE_WINDOW:00d820.3	Smile 2
+PE_WINDOW:00d820.4	Smile 3
+PE_WINDOW:00d820.5	Smile 3, Large
+PE_WINDOW:00d820.6	Smile 4
+PE_WINDOW:00d820.7	Smile, Smug
+PE_WINDOW:00d820.8	Smile, Smug, Large
+PE_WINDOW:00d820.9	Smile, Plump
+PE_WINDOW:00d820.10	Smile, Plump, Large
+PE_WINDOW:00d820.11	Smile, Haughty
+PE_WINDOW:00d820.12	Smile, Open Mouth
+PE_WINDOW:00d820.13	Smile, Manga Style
+PE_WINDOW:00d820.14	Smile, Tongue Out
+PE_WINDOW:00d820.16	Cynical
+PE_WINDOW:00d820.17	Sulky 1
+PE_WINDOW:00d820.18	Sulky 1, Large
+PE_WINDOW:00d820.19	Sulky 2
+PE_WINDOW:00d820.20	Sulky 2, Large
+PE_WINDOW:00d820.21	Sulky 3
+PE_WINDOW:00d820.22	Sulky 4
+PE_WINDOW:00d820.23	Sulky 5
+PE_WINDOW:00d820.24	Sulky, Smug
+PE_WINDOW:00d820.25	Sulky, Smug, Large
+PE_WINDOW:00d820.26	Sulky, Frown
+PE_WINDOW:00d820.27	Sulky, Frown, Large
+PE_WINDOW:00d820.28	Dog Mouth
+PE_WINDOW:00d820.29	Dog Mouth, Large
+PE_WINDOW:00d820.30	Cat Mouth
+PE_WINDOW:00d820.31	Cat Mouth, Large
+PE_WINDOW:00d820.33	Fighting Spirit, Large
+PE_WINDOW:00d820.34	Jagged Mouth
+PE_WINDOW:00d820.35	Jagged Mouth, Large
+PE_WINDOW:00d820.36	Lipstick
+PE_WINDOW:00d820.37	Lipstick, Large
+PE_WINDOW:00d820.38	Fat Lips 1, Small
+PE_WINDOW:00d820.39	Fat Lips 1
+PE_WINDOW:00d820.40	Fat Lips 1, Smile
+PE_WINDOW:00d820.41	Fat Lips 1, Sulky
+PE_WINDOW:00d820.42	Fat Lips 2
+PE_WINDOW:00d820.43	Fat Lips 3
+PE_WINDOW:00d820.44	Fat Lips 3, Smile
+PE_WINDOW:00d820.45	Fat Lips 3, Sulky
+PE_WINDOW:00d820.46	Fat Lips, Large
+PE_WINDOW:00d820.47	3D Fat Lips
+PE_WINDOW:00d820.48	3D Fat Lips, Pierced
+PE_WINDOW:00d820.49	Fangs, Down 1
+PE_WINDOW:00d820.50	Fangs, Down 2
+PE_WINDOW:00d820.51	Fangs, Up 1
+PE_WINDOW:00d820.52	Fangs, Up 2
+PE_WINDOW:00d820.53	Fangs, Up 3
+PE_WINDOW:00d820.54	Buck Teeth, Down 1
+PE_WINDOW:00d820.55	Buck Teeth, Down 2
+PE_WINDOW:00d820.56	Buck Teeth, Down 3
+PE_WINDOW:00d820.57	Buck Teeth, Up 1
+PE_WINDOW:00d820.58	Buck Teeth, Up 2
+PE_WINDOW:00d820.59	Buck Teeth, Up 3
+PE_WINDOW:00d820.60	Buck Teeth, Up 4
+PE_WINDOW:00d820.64	Monkey
+PE_WINDOW:00d820.65	Gorilla
+PE_WINDOW:00d820.66	Hippo
+PE_WINDOW:00d820.67	Crocodile
+PE_WINDOW:00d820.68	Horse
+PE_WINDOW:00d820.69	Octopus
+PE_WINDOW:00d820.70	Bird
+PE_WINDOW:00d820.71	Kingfisher
+PE_WINDOW:00d820.72	Chick 1
+PE_WINDOW:00d820.73	Chick 2
+PE_WINDOW:00d820.74	Snake
+PE_WINDOW:00d820.75	Butterfly
+PE_WINDOW:00d820.76	Monster
+PE_WINDOW:00d820.77	Ogre 1
+PE_WINDOW:00d820.78	Ogre 2
+PE_WINDOW:00d820.79	Skull
+PE_WINDOW:00d820.81	Nutcracker
+PE_WINDOW:00d820.82	Booing
+PE_WINDOW:00d820.83	X Mark
+PE_WINDOW:00d820.84	Bite
+PE_WINDOW:00d820.89	Robot 5
+PE_WINDOW:00d820.91	Mask
+PE_WINDOW:00d820.92	X Mask
+PE_WINDOW:00d820.93	Cowboy Mask
+PE_WINDOW:00d820.94	Hero Mask
+PE_WINDOW:00d820.95	Iron Mask
+PE_WINDOW:00d820.96	Anime Mouth, Small
+PE_WINDOW:00d820.97	Anime Mouth, Large
+PE_WINDOW:00d820.98	Sexy Madonna
+PE_WINDOW:00d820.246	Pet
+PE_WINDOW:00d820.247	Landlady
+PE_WINDOW:00ecc0.3	Regular 2, Large
+PE_WINDOW:00ecc0.5	Regular 3, Large
+PE_WINDOW:00ecc0.6	Triangle Nose 1
+PE_WINDOW:00ecc0.7	Triangle Nose 1, Large
+PE_WINDOW:00ecc0.8	Triangle Nose 2
+PE_WINDOW:00ecc0.9	Triangle Nose 2, Large
+PE_WINDOW:00ecc0.10	Triangle Nose 3
+PE_WINDOW:00ecc0.11	Triangle Nose 3, Large
+PE_WINDOW:00ecc0.12	Triangle Nose 4
+PE_WINDOW:00ecc0.13	Round Nose 1
+PE_WINDOW:00ecc0.14	Round Nose 1, Large
+PE_WINDOW:00ecc0.15	Round Nose 2
+PE_WINDOW:00ecc0.16	Round Nose 2, Large
+PE_WINDOW:00ecc0.17	Round Nose 3
+PE_WINDOW:00ecc0.18	Round Nose 4
+PE_WINDOW:00ecc0.19	Round Nose 5
+PE_WINDOW:00ecc0.20	Round Nose 6
+PE_WINDOW:00ecc0.21	Round Nose 7
+PE_WINDOW:00ecc0.22	Square Nose 1
+PE_WINDOW:00ecc0.23	Square Nose 1, Large
+PE_WINDOW:00ecc0.24	Square Nose 2
+PE_WINDOW:00ecc0.25	Square Nose 3
+PE_WINDOW:00ecc0.26	Square Nose 4
+PE_WINDOW:00ecc0.27	Upturned Nose 1
+PE_WINDOW:00ecc0.28	Upturned Nose 2
+PE_WINDOW:00ecc0.29	Upturned Nose 3
+PE_WINDOW:00ecc0.30	Upturned Nose 4
+PE_WINDOW:00ecc0.31	Round Nostrils
+PE_WINDOW:00ecc0.32	Tall Nostrils
+PE_WINDOW:00ecc0.33	Wide Nostrils
+PE_WINDOW:00ecc0.34	Bulbous Nose
+PE_WINDOW:00ecc0.35	Flat Nose
+PE_WINDOW:00ecc0.36	Pig Nose
+PE_WINDOW:00ecc0.37	Hooked Nose
+PE_WINDOW:00ecc0.38	3D Regular 1, Small
+PE_WINDOW:00ecc0.39	3D Regular 1
+PE_WINDOW:00ecc0.40	3D Regular 1, Large
+PE_WINDOW:00ecc0.41	3D Regular 2, Small
+PE_WINDOW:00ecc0.42	3D Regular 2
+PE_WINDOW:00ecc0.43	3D Regular 2, Large
+PE_WINDOW:00ecc0.44	3D Regular 3, Small
+PE_WINDOW:00ecc0.45	3D Regular 3
+PE_WINDOW:00ecc0.46	3D Regular 3, Large
+PE_WINDOW:00ecc0.47	3D Regular 4, Small
+PE_WINDOW:00ecc0.48	3D Regular 4
+PE_WINDOW:00ecc0.49	3D Regular 4, Large
+PE_WINDOW:00ecc0.50	3D Triangle 1, Small
+PE_WINDOW:00ecc0.51	3D Triangle 1
+PE_WINDOW:00ecc0.52	3D Triangle 1, Large
+PE_WINDOW:00ecc0.53	3D Triangle 2, Small
+PE_WINDOW:00ecc0.54	3D Triangle 2
+PE_WINDOW:00ecc0.55	3D Triangle 2, Large
+PE_WINDOW:00ecc0.56	3D Square 1, Small
+PE_WINDOW:00ecc0.57	3D Square 1
+PE_WINDOW:00ecc0.58	3D Square 1, Large
+PE_WINDOW:00ecc0.59	3D Square 2, Small
+PE_WINDOW:00ecc0.60	3D Square 2
+PE_WINDOW:00ecc0.61	3D Square 2, Large
+PE_WINDOW:00ecc0.62	3D Round 1
+PE_WINDOW:00ecc0.63	3D Round 1, Large
+PE_WINDOW:00ecc0.64	3D Round 2
+PE_WINDOW:00ecc0.65	3D Round 2, Large
+PE_WINDOW:00ecc0.66	3D Round 3
+PE_WINDOW:00ecc0.67	3D Round 3, Large
+PE_WINDOW:00ecc0.68	3D Upturned 1
+PE_WINDOW:00ecc0.69	3D Upturned 1, Large
+PE_WINDOW:00ecc0.70	3D Upturned 2
+PE_WINDOW:00ecc0.71	3D Upturned 3
+PE_WINDOW:00ecc0.72	3D Flat
+PE_WINDOW:00ecc0.73	3D Bent Back
+PE_WINDOW:00ecc0.74	Apprentice Wizard
+PE_WINDOW:00ecc0.75	Master Wizard
+PE_WINDOW:00ecc0.77	Pig
+PE_WINDOW:00ecc0.78	Elephant
+PE_WINDOW:00ecc0.79	Cow
+PE_WINDOW:00ecc0.81	Gun Battery
+PE_WINDOW:00ecc0.82	Satellite Dish
+PE_WINDOW:00ecc0.83	Bolt
+PE_WINDOW:00ecc0.84	Tengu
+PE_WINDOW:00ecc0.85	Tengu, Large
+PE_WINDOW:00ecc0.86	Runny Nose
+PE_WINDOW:00ecc0.88	Kettle
+PE_WINDOW:00ecc0.89	Pencil
+PE_WINDOW:00ecc0.91	Anime Nose
+PE_WINDOW:00ecc0.92	Anime Nose, Runny
+PE_WINDOW:010140.1	Regular 1, Small
+PE_WINDOW:010140.3	Regular 1, Large
+PE_WINDOW:010140.4	Regular 2, Small
+PE_WINDOW:010140.7	Lucky Lobes, Small
+PE_WINDOW:010140.8	Lucky Lobes
+PE_WINDOW:010140.9	Lucky Lobes, Large
+PE_WINDOW:010140.10	Pinched Ears, Small
+PE_WINDOW:010140.11	Pinched Ears
+PE_WINDOW:010140.12	Pinched Ears, Large
+PE_WINDOW:010140.13	Devil 1, Small
+PE_WINDOW:010140.14	Devil 1
+PE_WINDOW:010140.15	Devil 1, Large
+PE_WINDOW:010140.16	Devil 2
+PE_WINDOW:010140.17	Boss Devil
+PE_WINDOW:010140.18	Elf, Small
+PE_WINDOW:010140.19	Elf
+PE_WINDOW:010140.20	Elf, Large
+PE_WINDOW:010140.26	Fox
+PE_WINDOW:010140.33	Pointed Ears
+PE_WINDOW:010140.35	Bolt 1
+PE_WINDOW:010140.36	Bolt 2
+PE_WINDOW:010140.39	Spade Earrings
+PE_WINDOW:010140.40	Heart Earrings
+PE_WINDOW:010140.41	Diamond Earrings
+PE_WINDOW:010140.42	Moon Earrings
+PE_WINDOW:010140.43	Rings
+PE_WINDOW:010140.44	Piercing 1
+PE_WINDOW:010140.45	Piercing 2
+PE_WINDOW:011380.1	Mustache 1
+PE_WINDOW:011380.2	Mustache 2
+PE_WINDOW:011380.3	Mustache 3
+PE_WINDOW:011380.4	Beard 1
+PE_WINDOW:011380.5	Beard 2
+PE_WINDOW:011380.6	Beard 3
+PE_WINDOW:011380.7	Small Mustache 1
+PE_WINDOW:011380.8	Small Mustache 2
+PE_WINDOW:011380.9	Small Mustache 3
+PE_WINDOW:011380.10	Small Mustache 4
+PE_WINDOW:011380.11	Small Chin Beard 1
+PE_WINDOW:011380.12	Small Chin Beard 2
+PE_WINDOW:011380.13	Small Chin Beard 3
+PE_WINDOW:011380.14	Toothbrush Mustache
+PE_WINDOW:011380.15	Kaiser Mustache 1
+PE_WINDOW:011380.16	Kaiser Mustache 2
+PE_WINDOW:011380.17	Kaiser Mustache 3
+PE_WINDOW:011380.18	Kaiser Beard 1
+PE_WINDOW:011380.19	Kaiser Beard 2
+PE_WINDOW:011380.20	Drooping Whiskers 1
+PE_WINDOW:011380.21	Drooping Whiskers 2
+PE_WINDOW:011380.22	Drooping Whiskers 3
+PE_WINDOW:011380.23	Drooping Whiskers 4
+PE_WINDOW:011380.24	Curly Mustache 1
+PE_WINDOW:011380.25	Curly Mustache 2
+PE_WINDOW:011380.26	Curly Beard
+PE_WINDOW:011380.27	Stubbly Mustache
+PE_WINDOW:011380.28	Stubbly Chin
+PE_WINDOW:011380.29	Stubbly Chin, Large
+PE_WINDOW:011380.30	Stubble
+PE_WINDOW:011380.31	Bushy Mustache
+PE_WINDOW:011380.32	Bushy Chin Beard
+PE_WINDOW:011380.33	Bushy Chin Beard, Large
+PE_WINDOW:011380.34	Bushy Beard
+PE_WINDOW:011380.35	Shaggy Beard
+PE_WINDOW:011380.36	Catfish Whiskers
+PE_WINDOW:011380.37	Catfish, Round
+PE_WINDOW:011380.38	Catfish, Flipped
+PE_WINDOW:011380.39	Santa Beard
+PE_WINDOW:011380.40	Santa Beard, Large
+PE_WINDOW:011380.41	Crescent Beard
+PE_WINDOW:011380.42	Square Beard
+PE_WINDOW:011380.43	Cigarette
+PE_WINDOW:011380.44	Cigarette + Toothbrush
+PE_WINDOW:011380.45	Cigarette + Kaiser
+PE_WINDOW:011380.46	Cigarette + Bushy Beard
+PE_WINDOW:011380.47	Cigar
+PE_WINDOW:011380.48	Cigar + Toothbrush
+PE_WINDOW:011380.49	Pipe
+PE_WINDOW:011380.50	Pipe + Kaiser
+PE_WINDOW:011380.51	Leaf
+PE_WINDOW:011380.52	Leaf + Bushy Beard
+PE_WINDOW:011380.248	Not Obtained
+PE_WINDOW:0126c0.1	Cheeks 1
+PE_WINDOW:0126c0.2	Cheeks 2
+PE_WINDOW:0126c0.3	Cheeks, Faint
+PE_WINDOW:0126c0.4	Cheeks, Oval
+PE_WINDOW:0126c0.5	Cheeks, Round 1
+PE_WINDOW:0126c0.6	Cheeks, Round 2
+PE_WINDOW:0126c0.8	Freckles, Few
+PE_WINDOW:0126c0.9	Freckles, Many
+PE_WINDOW:0126c0.10	Wrinkles
+PE_WINDOW:0126c0.11	Haggard
+PE_WINDOW:0126c0.12	Blusher
+PE_WINDOW:0126c0.13	Scar 1
+PE_WINDOW:0126c0.14	Scar 2
+PE_WINDOW:0126c0.15	X Scar
+PE_WINDOW:0126c0.16	Adhesive Bandage
+PE_WINDOW:0126c0.17	Mole
+PE_WINDOW:0126c0.18	Tadpole
+PE_WINDOW:0126c0.19	Spade
+PE_WINDOW:0126c0.21	Diamond
+PE_WINDOW:0126c0.22	Club
+PE_WINDOW:0126c0.26	Tattoo 1
+PE_WINDOW:0126c0.27	Tattoo 2
+PE_WINDOW:0126c0.28	Tattoo 3
+PE_WINDOW:0126c0.29	Tattoo 4
+PE_WINDOW:0126c0.30	Moon-Faced Maid 1
+PE_WINDOW:0126c0.31	Moon-Faced Maid 2
+PE_WINDOW:0126c0.32	Cheek Hair
+PE_WINDOW:0126c0.33	Cheek Hair, Long
+PE_WINDOW:0126c0.35	Cat, Long
+PE_WINDOW:0126c0.36	Fox 1
+PE_WINDOW:0126c0.37	Fox 2
+PE_WINDOW:0126c0.39	Catfish
+PE_WINDOW:0126c0.48	Sideburns 1
+PE_WINDOW:0126c0.49	Sideburns 2
+PE_WINDOW:0126c0.50	Loose Strands 1
+PE_WINDOW:0126c0.51	Loose Strands 2
+PE_WINDOW:0126c0.52	Loose Strands 3
+PE_WINDOW:0126c0.53	Loose Strands 4
+PE_WINDOW:0126c0.54	Slap Mark
+PE_WINDOW:0126c0.55	Scratch Marks
+PE_WINDOW:013900.1	Oval
+PE_WINDOW:013900.2	Oval, Tinted
+PE_WINDOW:013900.3	Oval, Half-Rim
+PE_WINDOW:013900.4	Oval, Rimless
+PE_WINDOW:013900.5	Oval, Rimless, Slanted
+PE_WINDOW:013900.6	Oval, Rimless, Droopy
+PE_WINDOW:013900.7	Oval, Rimless, Small
+PE_WINDOW:013900.8	Boston
+PE_WINDOW:013900.9	Boston, Half-Rim
+PE_WINDOW:013900.10	Boston, Rimless
+PE_WINDOW:013900.11	Boston, Rimless, Slanted
+PE_WINDOW:013900.12	Boston, Rimless, Droopy
+PE_WINDOW:013900.13	Teardrop
+PE_WINDOW:013900.14	Teardrop, Half-Rim
+PE_WINDOW:013900.15	Teardrop, Rimless
+PE_WINDOW:013900.16	Lloyd
+PE_WINDOW:013900.17	Lloyd, Half-Rim
+PE_WINDOW:013900.18	Lloyd, Rimless
+PE_WINDOW:013900.19	Lloyd, Rimless, Small
+PE_WINDOW:013900.20	Rectangle
+PE_WINDOW:013900.21	Rectangle, Half-Rim
+PE_WINDOW:013900.22	Rectangle, Rimless
+PE_WINDOW:013900.23	Rectangle, Rimless, Small
+PE_WINDOW:013900.24	Square
+PE_WINDOW:013900.25	Square, Rimless
+PE_WINDOW:013900.26	Square, Rimless, Small
+PE_WINDOW:013900.27	Triangle
+PE_WINDOW:013900.28	Triangle, Half-Rim
+PE_WINDOW:013900.29	Triangle, Rimless
+PE_WINDOW:013900.30	Triangle, Rimless, Slant
+PE_WINDOW:013900.31	Swim Goggles
+PE_WINDOW:013900.32	Scuba Mask 1
+PE_WINDOW:013900.33	Scuba Mask 2
+PE_WINDOW:013900.34	Ski Goggles
+PE_WINDOW:013900.35	3D Glasses
+PE_WINDOW:013900.36	CD Glasses
+PE_WINDOW:013900.37	Heart Glasses
+PE_WINDOW:013900.38	Psychedelic Glasses
+PE_WINDOW:013900.39	Masquerade Mask
+PE_WINDOW:013900.40	Cloth Mask
+PE_WINDOW:013900.42	Doctor's Glasses
+PE_WINDOW:013900.43	Eye Patch
+PE_WINDOW:013900.44	Right Eye Goggle
+PE_WINDOW:013900.45	Left Eye Goggle
+PE_WINDOW:013900.46	Cyber Goggles
+PE_WINDOW:013900.47	Mecha Goggles
+PE_WINDOW:013900.48	Hero Goggles
+PE_WINDOW:013900.54	Broken Glasses
+PE_WINDOW:013900.55	Mystery Person
+PE_WINDOW:013900.56	Black Eye
+PE_WINDOW:013900.57	Steam Eyes (Koubu)
+PE_WINDOW:013900.58	Steam Eyes (Jinbu)
+PE_WINDOW:013900.59	Steam Eyes (Tenbu)
+PE_WINDOW:013900.60	Steam Eyes (Star Type)
+PE_WINDOW:013900.61	Steam Eyes (F Type)
+PE_WINDOW:013900.244	Mr. Hiroi (Staff 1)
+PE_WINDOW:013900.245	Mr. Oba (Staff 2)
+PE_WINDOW:014cc0.1	Tangerine Leaf
+PE_WINDOW:014cc0.2	Propeller
+PE_WINDOW:014cc0.3	Antennae
+PE_WINDOW:014cc0.4	Rhinoceros Beetle
+PE_WINDOW:014cc0.5	Stag Beetle
+PE_WINDOW:014cc0.6	Onsen Towel
+PE_WINDOW:014cc0.7	Nurse
+PE_WINDOW:014cc0.8	Ribbon 1
+PE_WINDOW:014cc0.9	Ribbon 2
+PE_WINDOW:014cc0.11	Topknot
+PE_WINDOW:014cc0.12	Flag
+PE_WINDOW:014cc0.13	Angel's Halo
+PE_WINDOW:014cc0.14	Horns 1
+PE_WINDOW:014cc0.15	Horns 2
+PE_WINDOW:014cc0.16	Giant Horns
+PE_WINDOW:014cc0.17	Unicorn
+PE_WINDOW:014cc0.18	Ram's Horns
+PE_WINDOW:014cc0.20	Waitress
+PE_WINDOW:014cc0.21	Headband
+PE_WINDOW:014cc0.22	Ghost
+PE_WINDOW:014cc0.23	Tiara
+PE_WINDOW:014cc0.24	Hachimaki
+PE_WINDOW:014cc0.25	Bandanna
+PE_WINDOW:014cc0.26	Necktie
+PE_WINDOW:014cc0.27	Visor
+PE_WINDOW:014cc0.28	Kappa
+PE_WINDOW:014cc0.29	Doctor
+PE_WINDOW:014cc0.32	Bat Wings
+PE_WINDOW:014cc0.33	Angel Wings
+PE_WINDOW:014cc0.34	Siren
+PE_WINDOW:014cc0.35	Sunflower
+PE_WINDOW:014cc0.36	Alarm Clock Bells
+PE_WINDOW:014cc0.37	Bunny
+PE_WINDOW:014cc0.38	Goggles
+PE_WINDOW:014cc0.39	Headphones
+PE_WINDOW:014cc0.40	Earmuffs
+PE_WINDOW:014cc0.41	Football Helmet
+PE_WINDOW:014cc0.42	Headgear
+PE_WINDOW:014cc0.43	Headlamp
+PE_WINDOW:014cc0.44	Crown
+PE_WINDOW:014cc0.45	Beret
+PE_WINDOW:014cc0.46	Mountain Monk
+PE_WINDOW:014cc0.47	Flat Cap
+PE_WINDOW:014cc0.48	Cowboy Hat
+PE_WINDOW:014cc0.49	Heian Court Hat
+PE_WINDOW:014cc0.50	Bird's Nest
+PE_WINDOW:014cc0.51	Turban
+PE_WINDOW:014cc0.52	Pirate Turban
+PE_WINDOW:014cc0.53	Bandages
+PE_WINDOW:014cc0.54	Sherlock Holmes Hat
+PE_WINDOW:014cc0.55	School Cap
+PE_WINDOW:014cc0.56	Police Cap
+PE_WINDOW:014cc0.57	Baseball Cap 1
+PE_WINDOW:014cc0.58	Baseball Cap 2
+PE_WINDOW:014cc0.59	Batting Helmet
+PE_WINDOW:014cc0.60	Mao Cap
+PE_WINDOW:014cc0.61	Napoleon Hat
+PE_WINDOW:014cc0.62	Captain's Cap
+PE_WINDOW:014cc0.63	Wizard
+PE_WINDOW:014cc0.64	Cossack Hat
+PE_WINDOW:014cc0.65	Swimming Cap
+PE_WINDOW:014cc0.66	Chef
+PE_WINDOW:014cc0.67	Chinese Cap
+PE_WINDOW:014cc0.68	Explorer's Hat
+PE_WINDOW:014cc0.70	Mortarboard
+PE_WINDOW:014cc0.71	Emperor
+PE_WINDOW:014cc0.72	Santa
+PE_WINDOW:014cc0.74	Traffic Cone
+PE_WINDOW:014cc0.75	Soldier's Cap
+PE_WINDOW:014cc0.76	Straw Hat
+PE_WINDOW:014cc0.77	Lady's Hat
+PE_WINDOW:014cc0.78	Circus
+PE_WINDOW:014cc0.80	Paper Umbrella
+PE_WINDOW:014cc0.81	Helmet
+PE_WINDOW:014cc0.82	Knit Cap
+PE_WINDOW:014cc0.83	Umbrella
+PE_WINDOW:014cc0.84	Bucket
+PE_WINDOW:014cc0.85	Priest
+PE_WINDOW:014cc0.87	Knight
+PE_WINDOW:014cc0.88	Samurai Helmet
+PE_WINDOW:014cc0.89	Ninja
+PE_WINDOW:014cc0.90	Mushroom
+PE_WINDOW:014cc0.91	Space Helmet
+PE_WINDOW:014cc0.92	Ancient Man
+PE_WINDOW:014cc0.93	Hero
+PE_WINDOW:014cc0.94	Forehead: Circle
+PE_WINDOW:014cc0.95	Forehead: Star
+PE_WINDOW:014cc0.96	Forehead: Moon
+PE_WINDOW:014cc0.97	Forehead: Spiral
+PE_WINDOW:014cc0.98	Forehead: Temple
+PE_WINDOW:014cc0.99	Forehead: Yen
+PE_WINDOW:014cc0.100	Forehead: Eye
+PE_WINDOW:014cc0.101	Forehead: Crest
+PE_WINDOW:014cc0.102	Forehead: Diamond
+PE_WINDOW:014cc0.103	Combat Revue Mask
+PE_WINDOW:014cc0.104	Chat Noir Mask
+PE_WINDOW:014cc0.105	Cherry Blossom Mask
+PE_WINDOW:014cc0.106	Bear Mask
+PE_WINDOW:014cc0.107	Meow-Meow Mask
+PE_WINDOW:014cc0.108	Yamato Nadeshiko's Ribbon
+PE_WINDOW:014cc0.109	The Star's Hairband
+PE_WINDOW:014cc0.110	French Lady's Ribbon
+PE_WINDOW:014cc0.111	Magical Hairpin
+PE_WINDOW:014cc0.112	Expedition Helmet
+PE_WINDOW:014cc0.113	Arrow of Rage

@@ -1,0 +1,126 @@
+D_WINDOW:005100.372	37201000000270Initializing the swap data|of "VM Card Pal".
+D_WINDOW:005100.373	37301110000270The swap data of "VM Card Pal"|has been initialized.
+D_WINDOW:005100.374	37401320000270Update and save the profile data|of "VM Card Pal"?
+D_WINDOW:005100.375	37501110000270The profile update of "VM Card Pal"|was canceled.
+D_WINDOW:005100.376	37605110000270The profile data of "VM Card Pal"|could not be updated.
+D_WINDOW:005100.377	37701000000270Updating the profile data|of "VM Card Pal".
+D_WINDOW:005100.378	37806100000270No Card File was found.|To save the Cards you receive,|create a Card File from the|diary in My Room.
+D_WINDOW:005100.379	37901111000270The Card File has been updated.
+D_WINDOW:005100.380	38006111000270You can't use "VM Card Pal"|unless you are registered|with open dice.
+D_WINDOW:005100.381	38106111000270Some features of "VM Card Pal",|like searches and telegrams,|can't be used unless you are|registered with open dice.
+D_WINDOW:005100.382	38206222000270The Card File already|contains a Card with|the same name.|Overwrite it?
+D_WINDOW:005100.383	38307111000270No Memory Card was found.||To save a System File, you need|34 free blocks.||To save a Card File, you need|another 94 free blocks.||To create "VM Card Pal", you need|another 68 free blocks.
+D_WINDOW:005100.384	38403110000200"VM Card Pal" can't be saved.|The Memory Card doesn't have enough|free space, or it already holds|another application.||To create "VM Card Pal",|you need 68 free blocks.
+D_WINDOW:005100.401	40100111010270Please swap Cards|before you start|trading bromides.
+D_WINDOW:005100.402	40200000000270Checking your|bromide data.
+D_WINDOW:005100.403	40300000000270Waiting for the other|player's answer.
+D_WINDOW:005100.404	40407422000270Part of your bromide data|may be damaged.|With this data you can neither trade bromides|nor buy them at the Shop.|To trade and buy bromides, you have to|initialize the bromide data.||For details on initializing bromide data,|please see the open dice website.||Initialize the bromide data?|(All your bromides will be lost.)
+D_WINDOW:005100.405	40504111010270The other player ended|the bromide trade.
+D_WINDOW:005100.406	40600000000270Initializing your|bromide data.
+D_WINDOW:005100.407	40700111010270Your bromide data|has been initialized.
+D_WINDOW:005100.408	40801312010270The bromide data could|not be initialized.|Try again?
+D_WINDOW:005100.409	40902111010270No Memory Card is|inserted.|To trade bromides, you|need a Memory Card with|a System File.
+D_WINDOW:005100.410	41000312010270Show the other player|the bromide you want|to trade.
+D_WINDOW:005100.411	41100000000070Waiting for the other|player's trade offer.
+D_WINDOW:005100.412	41200000000270Waiting for the other|player's answer.
+D_WINDOW:005100.413	41300111010270The other player did|not respond.|Going back for now.
+D_WINDOW:005100.414	41400111010270The other player's bromide|has been withdrawn.
+D_WINDOW:005100.415	41502000000270The bromide trade is settled.|Updating the bromide data and|saving it to the Memory Card|and the server.|(Please do not remove|the Memory Card.)
+D_WINDOW:005100.416	41600111010270Saved successfully.
+D_WINDOW:005100.417	41702311010270Could not save to the|Memory Card.||Your data may be damaged.|Please end the game from|the bed in My Room and|make an emergency save.
+D_WINDOW:005100.418	41804311010270Could not save to the|database server.|Try again?
+D_WINDOW:005100.419	41904111010270The other player's|Memory Card was removed.|The bromide trade|is canceled.
+D_WINDOW:005100.420	42004111010270The other player|was disconnected.|The bromide trade|is canceled.
+D_WINDOW:005100.421	42104111010270The Memory Card|was removed.|The bromide trade|is canceled.
+D_WINDOW:005100.422	42204111010270The network connection|was lost.|The bromide trade|is canceled.
+D_WINDOW:005100.423	42304111010270The bromide trade|failed.|The bromide trade|is canceled.
+D_WINDOW:005100.424	42401111010270The other player canceled.
+D_WINDOW:005100.425	42506111010270An error was found in the|other player's bromide data.|The bromide trade is canceled.
+D_WINDOW:005100.426	42606111010270An error was found|in your bromide data.|The trade is canceled.
+D_WINDOW:005100.450	45002111010270The hall is full right now,|so you can't enter. Sorry!|Please look forward to|the next Talk Show.
+D_WINDOW:005100.451	45101311010271You are leaving|the Talk Show hall.
+D_WINDOW:005100.452	45202111010270The Talk Show is over.|Thank you very much.|Look forward to the next one!||It is closing time,|so the hall will now close.
+D_WINDOW:005100.453	45300111000241In the Talk Show hall,|you currently can't send|messages less than|%s seconds apart.
+D_WINDOW:005100.459	45906422010270Could not get the|server information.|Keep trying?
+D_WINDOW:005100.460	46004000010270Disconnecting and going|back to My Room.
+D_WINDOW:005100.461	46110111010370"Sakura Wars Online" can't be|played properly if the clock|of your Dreamcast differs from|the time online.||Please make sure that the|Dreamcast clock is right|before you play.
+D_WINDOW:005100.462	46200111010370Your character has|been registered.|Disconnecting now.
+D_WINDOW:005100.463	45904111010271|Could not get the|server information.
+D_WINDOW:005100.480	48002111000170To edit Card Files, you need|a Card File other than the|one in use, or a Memory Card|with 94 free blocks.
+D_WINDOW:005100.481	48101111000170No Card File was found. Please select|a Memory Card to create a new one on.
+D_WINDOW:005100.482	48201111000170From now on, you will autosave to the|Card File on Memory Card %s.
+D_WINDOW:005100.483	48301111000170Select the Memory Card to edit to.
+D_WINDOW:005100.484	48407111000170You will edit and sort the Card File on|Memory Card %s and the Card File on|Memory Card %s.|Never insert or remove a Memory Card until|you have finished editing the Card Files.
+D_WINDOW:005100.485	48502311000170Save the edited Card Files|and finish editing?
+D_WINDOW:005100.486	48601000000171Updating source Memory Card %s
+D_WINDOW:005100.487	48701000000171Updating target Memory Card %s
+D_WINDOW:005100.488	48800111000170The Card Files|have been updated.
+D_WINDOW:005100.489	48901111000170Select the Memory Card that the Card File|will be autosaved to.
+D_WINDOW:005100.490	49004322000170Finish without saving|your Card File edits?
+D_WINDOW:005100.491	49106322000170That person's Card already exists. Overwrite?
+D_WINDOW:005100.492	49205322000170From the Card File on Memory Card|%s, delete the Card of %s?
+D_WINDOW:005100.493	49301111000170From the Card File on Memory Card|%s, the Card of %s was deleted.
+D_WINDOW:005100.494	49404322000170The selected ADV data|will be overwritten.|Is that all right?
+D_WINDOW:005100.495	49505111010170The Memory Card was removed.|Card File editing is canceled.
+EDITCHARA:000c40.0	Default
+EDITCHARA:000d00.0	Male
+EDITCHARA:000d00.1	Female
+EDITCHARA:001940.0	Secret
+EDITCHARA:001940.1	Up to 10
+EDITCHARA:001940.2	10 and up
+EDITCHARA:001940.3	15 and up
+EDITCHARA:001940.4	20 and up
+EDITCHARA:001940.5	25 and up
+EDITCHARA:001940.6	30 and up
+EDITCHARA:001940.7	40 and up
+EDITCHARA:001940.8	Real Age
+EDITCHARA:001aa0.1	Real Sex
+EDITCHARA:001b80.1	Real Birthday
+EDITCHARA:001c60.1	Type A
+EDITCHARA:001c60.2	Type B
+EDITCHARA:001c60.3	Type O
+EDITCHARA:001c60.4	Type AB
+EDITCHARA:001d80.2	Aomori
+EDITCHARA:001d80.3	Iwate
+EDITCHARA:001d80.4	Akita
+EDITCHARA:001d80.5	Miyagi
+EDITCHARA:001d80.6	Yamagata
+EDITCHARA:001d80.7	Fukushima
+EDITCHARA:001d80.8	Tokyo
+EDITCHARA:001d80.9	Kanagawa
+EDITCHARA:001d80.10	Saitama
+EDITCHARA:001d80.11	Chiba
+EDITCHARA:001d80.12	Ibaraki
+EDITCHARA:001d80.13	Tochigi
+EDITCHARA:001d80.14	Gunma
+EDITCHARA:001d80.15	Niigata
+EDITCHARA:001d80.16	Toyama
+EDITCHARA:001d80.17	Ishikawa
+EDITCHARA:001d80.18	Fukui
+EDITCHARA:001d80.19	Yamanashi
+EDITCHARA:001d80.20	Nagano
+EDITCHARA:001d80.21	Gifu
+EDITCHARA:001d80.22	Shizuoka
+EDITCHARA:001d80.23	Aichi
+EDITCHARA:001d80.24	Mie
+EDITCHARA:001d80.25	Shiga
+EDITCHARA:001d80.26	Kyoto
+EDITCHARA:001d80.27	Osaka
+EDITCHARA:001d80.28	Hyogo
+EDITCHARA:001d80.29	Nara
+EDITCHARA:001d80.30	Wakayama
+EDITCHARA:001d80.31	Tottori
+EDITCHARA:001d80.32	Shimane
+EDITCHARA:001d80.33	Okayama
+EDITCHARA:001d80.34	Hiroshima
+EDITCHARA:001d80.35	Yamaguchi
+EDITCHARA:001d80.36	Tokushima
+EDITCHARA:001d80.37	Kagawa
+EDITCHARA:001d80.38	Ehime
+EDITCHARA:001d80.39	Kochi
+EDITCHARA:001d80.40	Fukuoka
+EDITCHARA:001d80.41	Saga
+EDITCHARA:001d80.42	Nagasaki
+EDITCHARA:001d80.43	Kumamoto
+EDITCHARA:001d80.44	Oita
+EDITCHARA:001d80.45	Miyazaki

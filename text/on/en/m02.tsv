@@ -1,0 +1,659 @@
+EVENTCHAT:035540	Mell Raison
+EVENTCHAT:035550	Jacques Donicourt
+EVENTCHAT:035568	Jim Evian
+EVENTCHAT:035578	Glycine Bleumer
+EVENTCHAT:035594	Maurice
+EVENTCHAT:0355a0	Philippe
+EVENTCHAT:0355ac	Claude Garros
+EVENTCHAT:0355c0	Paul Moreau
+EVENTCHAT:0355d0	Cie Caprice
+EVENTCHAT:0355e0	Leon
+EVENTCHAT:0355e8	Miss Tarebou
+EVENTCHAT:0355f8	Laura
+EVENTCHAT:035600	Georges
+EVENTCHAT:03560c	Dominique
+EVENTCHAT:035618	Eva
+EVENTCHAT:035620	Grand Mere
+EVENTCHAT:03562c	Python
+EVENTCHAT:035634	Rene Renault
+EVENTCHAT:035640	Lobelia Carlini
+EVENTCHAT:035658	Marc
+EVENTCHAT:035660	Leonard
+EVENTCHAT:03566c	Colette
+EVENTCHAT:035678	Robert
+EVENTCHAT:035684	Sakomizu
+EVENTCHAT:035690	Nadel
+EVENTCHAT:03569c	Laurent Laurence
+EVENTCHAT:0356b0	H. Kitaoji
+EVENTCHAT:0356bc	Henri
+EVENTCHAT:0356c4	Jules
+EVENTCHAT:0356ec	Lucrezia
+EVENTCHAT:0356fc	Jean Leo
+EVENTCHAT:03570c	Masque de Corbeau
+EVENTCHAT:035724	Daniel
+EVENTCHAT:035730	I. Ogami
+EVENTCHAT:03573c	Tenkai
+EVENTCHAT:035744	Calmare
+EVENTCHAT:035750	Salut
+EVENTCHAT:035758	A. Fujieda
+EVENTCHAT:035764	Wakiji
+EVENTCHAT:03576c	Demon Arms
+EVENTCHAT:035778	Hokkaido
+EVENTCHAT:035780	Aomori
+EVENTCHAT:035788	Iwate
+EVENTCHAT:035790	Akita
+EVENTCHAT:035798	Miyagi
+EVENTCHAT:0357a0	Yamagata
+EVENTCHAT:0357a8	Fukushima
+EVENTCHAT:0357b0	Tokyo
+EVENTCHAT:0357b8	Kanagawa
+EVENTCHAT:0357c4	Saitama
+EVENTCHAT:0357cc	Chiba
+EVENTCHAT:0357d4	Ibaraki
+EVENTCHAT:0357dc	Tochigi
+EVENTCHAT:0357e4	Gunma
+EVENTCHAT:0357ec	Niigata
+EVENTCHAT:0357f4	Toyama
+EVENTCHAT:0357fc	Ishikawa
+EVENTCHAT:035804	Fukui
+EVENTCHAT:03580c	Yamanashi
+EVENTCHAT:035814	Nagano
+EVENTCHAT:03581c	Gifu
+EVENTCHAT:035824	Shizuoka
+EVENTCHAT:03582c	Aichi
+EVENTCHAT:035834	Mie
+EVENTCHAT:03583c	Shiga
+EVENTCHAT:035844	Kyoto
+EVENTCHAT:03584c	Osaka
+EVENTCHAT:035854	Hyogo
+EVENTCHAT:03585c	Nara
+EVENTCHAT:035864	Wakayama
+EVENTCHAT:035870	Tottori
+EVENTCHAT:035878	Shimane
+EVENTCHAT:035880	Okayama
+EVENTCHAT:035888	Hiroshima
+EVENTCHAT:035890	Yamaguchi
+EVENTCHAT:035898	Tokushima
+EVENTCHAT:0358a0	Kagawa
+EVENTCHAT:0358a8	Ehime
+EVENTCHAT:0358b0	Kochi
+EVENTCHAT:0358b8	Fukuoka
+EVENTCHAT:0358c0	Saga
+EVENTCHAT:0358c8	Nagasaki
+EVENTCHAT:0358d0	Kumamoto
+EVENTCHAT:0358d8	Oita
+EVENTCHAT:0358e0	Miyazaki
+EVENTCHAT:0358e8	Kagoshima
+EVENTCHAT:0358f4	Okinawa
+EVENTCHAT:0358fc	Quiz Test 1
+EVENTCHAT:03590c	Quiz Test 2
+EVENTCHAT:03591c	Quiz Test 3
+EVENTCHAT:03592c	Time Test 1
+EVENTCHAT:03593c	Time Test 2
+EVENTCHAT:03594c	Time Test 3
+EVENTCHAT:03595c	At sunrise
+EVENTCHAT:035968	Late night
+EVENTCHAT:035974	In broad day
+EVENTCHAT:035980	At ghost hour
+EVENTCHAT:035990	Right at daybreak
+EVENTCHAT:0359a0	As the sun set
+EVENTCHAT:0359b0	On dawn's eve
+EVENTCHAT:0359c0	At high noon
+EVENTCHAT:0359cc	When nearly late
+EVENTCHAT:0359e0	Around 7 AM
+EVENTCHAT:0359f0	Around 8 AM
+EVENTCHAT:035a00	Around 9 AM
+EVENTCHAT:035a10	Around 10 AM
+EVENTCHAT:035a24	Around 11 AM
+EVENTCHAT:035a38	Around 12 noon
+EVENTCHAT:035a50	Around 1 PM
+EVENTCHAT:035a64	Around 2 PM
+EVENTCHAT:035a78	Around 3 PM
+EVENTCHAT:035a8c	Around 4 PM
+EVENTCHAT:035a9c	Around 5 PM
+EVENTCHAT:035aac	Around 6 PM
+EVENTCHAT:035abc	Around 7 PM
+EVENTCHAT:035acc	Around 8 PM
+EVENTCHAT:035adc	Around 9 PM
+EVENTCHAT:035aec	Around 10 PM
+EVENTCHAT:035afc	Around 11 PM
+EVENTCHAT:035b0c	Around midnight
+EVENTCHAT:035b1c	Around 1 AM
+EVENTCHAT:035b2c	Around 2 AM
+EVENTCHAT:035b3c	Around 3 AM
+EVENTCHAT:035b4c	Around 4 AM
+EVENTCHAT:035b5c	Around 5 AM
+EVENTCHAT:035b6c	Around 6 AM
+EVENTCHAT:035b7c	While dancing
+EVENTCHAT:035b90	While eating
+EVENTCHAT:035b9c	While taking a shower
+EVENTCHAT:035bb8	While taking a bath
+EVENTCHAT:035bd0	Mid-change
+EVENTCHAT:035bdc	Studying
+EVENTCHAT:035be8	In battle
+EVENTCHAT:035bf4	During a team attack
+EVENTCHAT:035c0c	While hospitalized
+EVENTCHAT:035c20	At lunchtime
+EVENTCHAT:035c2c	During the show
+EVENTCHAT:035c3c	While suiting up
+EVENTCHAT:035c50	During briefing
+EVENTCHAT:035c60	At a hanami
+EVENTCHAT:035c70	At the crux
+EVENTCHAT:035c7c	In class
+EVENTCHAT:035c88	When a bit bored
+EVENTCHAT:035c98	At drill
+EVENTCHAT:035ca4	Doing sums
+EVENTCHAT:035cb0	As the season turned
+EVENTCHAT:035cc4	On wardrobe day
+EVENTCHAT:035cd4	New Year's Eve
+EVENTCHAT:035ce4	On a B-day
+EVENTCHAT:035cf0	Around Christmas
+EVENTCHAT:035d04	Near Valentine's Day
+EVENTCHAT:035d18	In midsummer
+EVENTCHAT:035d28	In spring winds
+EVENTCHAT:035d38	On a blazing day
+EVENTCHAT:035d48	In a typhoon
+EVENTCHAT:035d58	In cherry blossom time
+EVENTCHAT:035d6c	Yesterday
+EVENTCHAT:035d74	Just now
+EVENTCHAT:035d80	3 days ago
+EVENTCHAT:035d8c	About 3 weeks ago
+EVENTCHAT:035da0	A month ago
+EVENTCHAT:035db0	Some 10 years ago
+EVENTCHAT:035dc0	A year ago
+EVENTCHAT:035dcc	Ages ago
+EVENTCHAT:035dd8	Come to think of it, once
+EVENTCHAT:035df0	Mid-match
+EVENTCHAT:035dfc	Swapping cards
+EVENTCHAT:035e0c	While chatting
+EVENTCHAT:035e1c	On the way out
+EVENTCHAT:035e2c	On tournament victory
+EVENTCHAT:035e40	by a grave
+EVENTCHAT:035e48	at florist
+EVENTCHAT:035e50	on Pl. du Tertre
+EVENTCHAT:035e60	at Bleumer Manor
+EVENTCHAT:035e74	in church
+EVENTCHAT:035e7c	at the bar
+EVENTCHAT:035e84	at the Chat Noir
+EVENTCHAT:035e94	at market
+EVENTCHAT:035e9c	at the embassy
+EVENTCHAT:035eac	at a restaurant
+EVENTCHAT:035ebc	in a park
+EVENTCHAT:035ec4	in custody
+EVENTCHAT:035ed0	in library
+EVENTCHAT:035edc	at a cafe
+EVENTCHAT:035ee8	on a bridge
+EVENTCHAT:035ef4	at a circus
+EVENTCHAT:035f00	in the attic
+EVENTCHAT:035f10	in makeup
+EVENTCHAT:035f18	in the VIP
+EVENTCHAT:035f24	in Prop Room
+EVENTCHAT:035f30	in the showers
+EVENTCHAT:035f40	in storage
+EVENTCHAT:035f48	in Command Room
+EVENTCHAT:035f58	in hangar
+EVENTCHAT:035f64	in kitchen
+EVENTCHAT:035f6c	backstage
+EVENTCHAT:035f78	at Manager's
+EVENTCHAT:035f84	on the stage
+EVENTCHAT:035f90	in 1F seats
+EVENTCHAT:035f9c	at Mell's
+EVENTCHAT:035fa8	in 2F seats
+EVENTCHAT:035fb4	in a shop
+EVENTCHAT:035fbc	in a lobby
+EVENTCHAT:035fc8	on a porch
+EVENTCHAT:035fd4	in the loo
+EVENTCHAT:035fe0	in Erica's room
+EVENTCHAT:035ff0	in Glycine's room
+EVENTCHAT:036004	in Coquelicot's room
+EVENTCHAT:036018	at Hanabi's
+EVENTCHAT:036028	in Ogami's apartment
+EVENTCHAT:03603c	in Sakura's room
+EVENTCHAT:03604c	in Sumire's room
+EVENTCHAT:03605c	in Maria's room
+EVENTCHAT:03606c	in Iris's room
+EVENTCHAT:036080	at Kohran's
+EVENTCHAT:036090	in Kanna's room
+EVENTCHAT:0360a0	at Orihime's
+EVENTCHAT:0360b0	at Ogami's
+EVENTCHAT:0360bc	in Leni's room
+EVENTCHAT:0360cc	in Kaede's room
+EVENTCHAT:0360dc	in Ayame's room
+EVENTCHAT:0360ec	in archive
+EVENTCHAT:0360f4	in game rm
+EVENTCHAT:036100	in a salon
+EVENTCHAT:03610c	in a hall
+EVENTCHAT:036118	on terrace
+EVENTCHAT:036124	in doorway
+EVENTCHAT:03612c	in canteen
+EVENTCHAT:036134	at VIP door
+EVENTCHAT:036140	in office
+EVENTCHAT:03614c	in a yard
+EVENTCHAT:036154	by a piano
+EVENTCHAT:036160	in wardrobe
+EVENTCHAT:03616c	in wings
+EVENTCHAT:036178	on stage
+EVENTCHAT:036180	in the Set Room
+EVENTCHAT:036190	by the computer
+EVENTCHAT:0361a0	in sickbay
+EVENTCHAT:0361ac	in a pool
+EVENTCHAT:0361b8	in a bath
+EVENTCHAT:0361c0	by lockers
+EVENTCHAT:0361cc	in the gym
+EVENTCHAT:0361d8	in Rose Div. room
+EVENTCHAT:0361e8	in the Louvre
+EVENTCHAT:0361fc	in Sante Prison
+EVENTCHAT:03620c	in the Bastille
+EVENTCHAT:036220	on la Cite
+EVENTCHAT:03622c	at World Flower Expo
+EVENTCHAT:036240	confessing
+EVENTCHAT:03624c	in Place de Concorde
+EVENTCHAT:036260	at the Arc
+EVENTCHAT:03626c	on Eiffel Tower
+EVENTCHAT:03627c	in the Orangerie Museum
+EVENTCHAT:036294	at Euro Expo
+EVENTCHAT:0362a4	in Notre-Dame
+EVENTCHAT:0362b8	in arena
+EVENTCHAT:0362c4	great hall
+EVENTCHAT:0362d0	in Ueno Park
+EVENTCHAT:0362dc	in Asakusa
+EVENTCHAT:0362e4	in Fukagawa
+EVENTCHAT:0362f0	Meiji Shrine
+EVENTCHAT:0362fc	Nihonbashi
+EVENTCHAT:036308	in Hibiya Park
+EVENTCHAT:036318	in Tsukiji
+EVENTCHAT:036320	Capital Tower
+EVENTCHAT:036330	Rengatei
+EVENTCHAT:03633c	Hanayashiki
+EVENTCHAT:036348	Uguisudani
+EVENTCHAT:036350	in Shibuya
+EVENTCHAT:036358	at Kanzaki
+EVENTCHAT:036364	in Atami
+EVENTCHAT:03636c	Ikebukuro
+EVENTCHAT:036374	on a houseboat
+EVENTCHAT:036384	under a cherry tree
+EVENTCHAT:036398	atop a tower
+EVENTCHAT:0363a8	at a crossroads
+EVENTCHAT:0363b8	in a crowd of people
+EVENTCHAT:0363cc	all alone
+EVENTCHAT:0363dc	in a dream
+EVENTCHAT:0363e8	in bed
+EVENTCHAT:0363f8	up on stage
+EVENTCHAT:036404	hiding offstage
+EVENTCHAT:036414	in own room
+EVENTCHAT:036424	in the garbage chute
+EVENTCHAT:03643c	in the road
+EVENTCHAT:03644c	outside a jail
+EVENTCHAT:03645c	in front of everybody
+EVENTCHAT:036474	Sakura
+EVENTCHAT:036480	Kazuma Shinguji
+EVENTCHAT:036490	Wakana Shinguji
+EVENTCHAT:0364a0	T. Matsumoto
+EVENTCHAT:0364b0	Tsubaki
+EVENTCHAT:0364b8	Sumire
+EVENTCHAT:0364c4	Tadayoshi
+EVENTCHAT:0364d0	Shigeki
+EVENTCHAT:0364dc	Hinako
+EVENTCHAT:0364e8	Kasumi
+EVENTCHAT:0364f4	Evil Ayame
+EVENTCHAT:0364fc	Maria
+EVENTCHAT:036508	Oni-Oh
+EVENTCHAT:036510	Count Hanakoji
+EVENTCHAT:036520	K. Yamaguchi
+EVENTCHAT:03652c	Robert
+EVENTCHAT:036538	Yuri
+EVENTCHAT:036540	Crimson Miroku
+EVENTCHAT:036550	Kanna
+EVENTCHAT:03655c	S. Yamazaki
+EVENTCHAT:03656c	Kotone Seiryuin
+EVENTCHAT:03657c	Onohiko Ota
+EVENTCHAT:036588	Kikunojo Oka
+EVENTCHAT:036594	Setsuna
+EVENTCHAT:0365a0	Silver Rasetsu
+EVENTCHAT:0365b0	Marguerite
+EVENTCHAT:0365c0	Iris
+EVENTCHAT:0365cc	Percy Howard
+EVENTCHAT:0365e4	Boar
+EVENTCHAT:0365ec	Deer
+EVENTCHAT:0365f4	Butterfly
+EVENTCHAT:0365fc	Ikki Yoneda
+EVENTCHAT:036608	Kohran
+EVENTCHAT:036610	Miyata
+EVENTCHAT:03661c	Takuma
+EVENTCHAT:036628	Satan Aoi
+EVENTCHAT:036634	Kaede
+EVENTCHAT:036640	Orihime
+EVENTCHAT:036648	Seiya Ogata
+EVENTCHAT:036654	Carino Soletta
+EVENTCHAT:03666c	S. Amagasa
+EVENTCHAT:036678	the Army Minister
+EVENTCHAT:036688	Tsubomi Nonomura
+EVENTCHAT:036698	Saki
+EVENTCHAT:0366a4	Leni
+EVENTCHAT:0366ac	Makibishis
+EVENTCHAT:0366b8	Pompadour Chikamatsu
+EVENTCHAT:0366d0	the Theater's idol
+EVENTCHAT:0366e4	Chibasuke
+EVENTCHAT:0366f0	every boy's hero
+EVENTCHAT:036704	Kayama
+EVENTCHAT:036710	Kongo
+EVENTCHAT:036718	Suiko
+EVENTCHAT:036720	Kasha
+EVENTCHAT:036728	Mokujiki
+EVENTCHAT:036730	Tsuchigumo
+EVENTCHAT:03673c	Erica
+EVENTCHAT:036748	Ciseaux
+EVENTCHAT:036754	Cartella
+EVENTCHAT:03676c	Count Riche
+EVENTCHAT:03677c	Mell
+EVENTCHAT:036784	Jacques
+EVENTCHAT:036790	Inspector Evian
+EVENTCHAT:0367a0	Glycine
+EVENTCHAT:0367b0	Maurice
+EVENTCHAT:0367bc	Philippe
+EVENTCHAT:0367cc	Claude Garros
+EVENTCHAT:0367e4	Paul Moreau
+EVENTCHAT:0367f8	Cie
+EVENTCHAT:036800	Leon
+EVENTCHAT:03680c	Miss Tarebou
+EVENTCHAT:03681c	Coquelicot
+EVENTCHAT:036828	Laura
+EVENTCHAT:036834	Georges
+EVENTCHAT:036844	Dominique
+EVENTCHAT:036850	Eva
+EVENTCHAT:03685c	Grand Mere
+EVENTCHAT:03686c	Python
+EVENTCHAT:036878	Fr. Renault
+EVENTCHAT:036884	Lobelia Carlini
+EVENTCHAT:03689c	Marc
+EVENTCHAT:0368a8	Leonard
+EVENTCHAT:0368b4	Colette
+EVENTCHAT:0368c0	Robert
+EVENTCHAT:0368cc	Sakomizu
+EVENTCHAT:0368d8	Nadel
+EVENTCHAT:0368e4	Laurent Laurence
+EVENTCHAT:0368f8	Hanabi Kitaoji
+EVENTCHAT:036908	Henri
+EVENTCHAT:036914	Jules
+EVENTCHAT:036920	Catherine
+EVENTCHAT:036930	Lucrezia
+EVENTCHAT:036940	Jean Leo
+EVENTCHAT:036950	Masque de Corbeau
+EVENTCHAT:036968	Daniel
+EVENTCHAT:036974	Ichiro Ogami
+EVENTCHAT:036980	Tenkai
+EVENTCHAT:036988	Calmare
+EVENTCHAT:036998	Salut
+EVENTCHAT:0369a4	Ayame Fujieda
+EVENTCHAT:0369b4	the player
+EVENTCHAT:0369c4	teamed up!
+EVENTCHAT:0369d0	won an eating contest.
+EVENTCHAT:0369e8	was drunk.
+EVENTCHAT:0369fc	got hold of a bromide.
+EVENTCHAT:036a18	did the Good Morning Dance.
+EVENTCHAT:036a34	blew sky-high.
+EVENTCHAT:036a44	fixed the stage set.
+EVENTCHAT:036a58	went sleepwalking.
+EVENTCHAT:036a6c	rebuilt a human.
+EVENTCHAT:036a7c	rehearsed the play.
+EVENTCHAT:036a90	sang a song.
+EVENTCHAT:036aa0	danced in a chorus line.
+EVENTCHAT:036ab8	gnawed on a baguette.
+EVENTCHAT:036ad4	played the guitar.
+EVENTCHAT:036ae8	drank some tea.
+EVENTCHAT:036af8	was snake-bitten.
+EVENTCHAT:036b08	nearly drowned.
+EVENTCHAT:036b18	fell in love.
+EVENTCHAT:036b28	found some money.
+EVENTCHAT:036b38	got slapped in the face.
+EVENTCHAT:036b50	became an angel.
+EVENTCHAT:036b64	received a telegram.
+EVENTCHAT:036b78	was scolded by Maria.
+EVENTCHAT:036b8c	did the Hustle-and-Bustle.
+EVENTCHAT:036ba4	put on a swimsuit.
+EVENTCHAT:036bb8	did the Run-Ragged Dance.
+EVENTCHAT:036bd0	used One Arrow!
+EVENTCHAT:036be8	used Blossoms in Mist!
+EVENTCHAT:036c00	used the Waxwing Dance!
+EVENTCHAT:036c18	used Pikovaya Dama!
+EVENTCHAT:036c30	used Iris Adulte!
+EVENTCHAT:036c48	used a robo!
+EVENTCHAT:036c54	did Sanchin!
+EVENTCHAT:036c60	used Quattro Stagioni!
+EVENTCHAT:036c7c	used Das Rheingold!
+EVENTCHAT:036c94	fell flat.
+EVENTCHAT:036ca4	was lost in memories.
+EVENTCHAT:036cbc	was collecting goods.
+EVENTCHAT:036cd4	was playing koi-koi.
+EVENTCHAT:036cec	was snooping.
+EVENTCHAT:036d00	made a shrine visit.
+EVENTCHAT:036d14	toyed with a girl's heart.
+EVENTCHAT:036d2c	mastered ticketry.
+EVENTCHAT:036d40	was gossiping.
+EVENTCHAT:036d54	drove off some crows.
+EVENTCHAT:036d68	looked for a kid.
+EVENTCHAT:036d78	played the piano.
+EVENTCHAT:036d8c	played a minigame.
+EVENTCHAT:036da4	played mahjong.
+EVENTCHAT:036db4	did a Ciseaux impression.
+EVENTCHAT:036dcc	lost at billiards.
+EVENTCHAT:036de4	fought a duel.
+EVENTCHAT:036df4	won a duel.
+EVENTCHAT:036e04	lost a duel.
+EVENTCHAT:036e14	heard a nasty rumor.
+EVENTCHAT:036e28	set the VCR timer.
+EVENTCHAT:036e3c	had a pillow war.
+EVENTCHAT:036e4c	danced a dance.
+EVENTCHAT:036e60	was spotted by Kayama.
+EVENTCHAT:036e74	cut it in 2!
+EVENTCHAT:036e80	found a puppy.
+EVENTCHAT:036e90	lost at gambling.
+EVENTCHAT:036ea8	made some sweets.
+EVENTCHAT:036ebc	played hide-and-seek.
+EVENTCHAT:036ed0	broke a plate.
+EVENTCHAT:036ee0	took the plunge.
+EVENTCHAT:036ef0	deflected the attack.
+EVENTCHAT:036f04	bumped into a sign.
+EVENTCHAT:036f18	tripped over a ball.
+EVENTCHAT:036f2c	slid in headfirst!
+EVENTCHAT:036f44	got mastery!
+EVENTCHAT:036f50	got arrested.
+EVENTCHAT:036f64	became the Tycoon.
+EVENTCHAT:036f78	became the Beggar.
+EVENTCHAT:036f8c	got five of a kind.
+EVENTCHAT:036fa0	won with 3 yakuman hands.
+EVENTCHAT:036fb8	won it with Five Brights.
+EVENTCHAT:036fd0	fought a fiend.
+EVENTCHAT:036fe0	got lost in memories.
+EVENTCHAT:036ff4	saw a dream die.
+EVENTCHAT:037004	missed the train.
+EVENTCHAT:037018	split a watermelon.
+EVENTCHAT:03702c	fired a machine gun wildly.
+EVENTCHAT:037044	used Sacre des Lumieres!
+EVENTCHAT:037060	used Grosse Vague!
+EVENTCHAT:037078	used Magique Bonbon!
+EVENTCHAT:037090	used Fiamma Unghia!
+EVENTCHAT:0370a8	used Golden Boughs!
+EVENTCHAT:0370bc	used Bladeflash!
+EVENTCHAT:0370e8	used Coquelicot Smash!
+EVENTCHAT:037100	Koubu-knuckled!
+EVENTCHAT:037110	suffered a nightmare.
+EVENTCHAT:037124	swapped the discs.
+EVENTCHAT:03713c	got disconnected.
+EVENTCHAT:03714c	had to write an apology.
+EVENTCHAT:037164	drew a portrait.
+EVENTCHAT:040c34	KEEP
+HANAFUDA:03f650	KEEP
+MAHJONG:02a15e	KEEP
+MAHJONG:0866f8	KEEP
+MYROOM:02a8dc	White Wall
+MYROOM:02a8e4	Aqua Wall
+MYROOM:02a8f0	Pink Wall
+MYROOM:02a8fc	Violet Wall
+MYROOM:02a90c	Cream Wall
+MYROOM:02a91c	Green Wall
+MYROOM:02a924	Blue Wall
+MYROOM:02a92c	Pink Striped Wall
+MYROOM:02a944	Red Floral Wall
+MYROOM:02a954	Lime Striped Wall
+MYROOM:02a968	Italian Wall
+MYROOM:02a978	Rose Wall
+MYROOM:02a988	Cherry Wall
+MYROOM:02a994	Feather Wall
+MYROOM:02a9a4	Revue Wall
+MYROOM:02a9b4	Chat Noir Wall
+MYROOM:02a9cc	Concrete Wall
+MYROOM:02a9e0	Steam Wall
+MYROOM:02a9ec	Tropic Wall
+MYROOM:02a9f8	Jean-Paul Wall
+MYROOM:02aa0c	Meow-Meow Wall
+MYROOM:02aa20	Checked Wall
+MYROOM:02aa30	Zen Wall
+MYROOM:02aa3c	Chic Wall
+MYROOM:02aa48	Ethnic Wall
+MYROOM:02aa5c	Green Floral
+MYROOM:02aa6c	Cypress Ceiling
+MYROOM:02aa7c	Zen Ceiling
+MYROOM:02aa88	West Ceiling
+MYROOM:02aa94	White Roof
+MYROOM:02aaa0	Aqua Ceiling
+MYROOM:02aaac	Pink Ceiling
+MYROOM:02aabc	Violet Ceiling
+MYROOM:02aacc	Spiky Ceiling
+MYROOM:02aadc	Beamed Ceiling
+MYROOM:02aaec	Manor Ceiling
+MYROOM:02aafc	Circle Ceiling
+MYROOM:02ab0c	Gorgeous Ceiling
+MYROOM:02ab20	Chinese Ceiling
+MYROOM:02ab30	Cute Ceiling
+MYROOM:02ab44	Concrete Ceiling
+MYROOM:02ab58	Steam Roof
+MYROOM:02ab64	Wood Flooring
+MYROOM:02ab74	Tatami
+MYROOM:02ab78	Italian Rug
+MYROOM:02ab90	White Rug
+MYROOM:02aba0	Pink Rug
+MYROOM:02abb4	Fresh Green Carpet
+MYROOM:02abc8	Cherry Carpet
+MYROOM:02abdc	Violet Carpet
+MYROOM:02abf4	Concrete Floor
+MYROOM:02ac08	Jean-Paul Mat
+MYROOM:02ac1c	Green Carpet
+MYROOM:02ac2c	Pink Carpet
+MYROOM:02ac40	Purple Carpet
+MYROOM:02ac50	Navy Carpet
+MYROOM:02ac64	Red Carpet
+MYROOM:02ac74	Noble Carpet
+MYROOM:02ac88	Meow-Meow Mat
+MYROOM:02ac9c	Iron Floor
+MYROOM:02aca8	Zen Mat
+MYROOM:02acb4	White Carpet
+MYROOM:02acc4	Wood Door
+MYROOM:02accc	Fusuma
+MYROOM:02acd4	Modern Door
+MYROOM:02ace4	Noble Door
+MYROOM:02acf4	Office Door
+MYROOM:02ad04	Stained Glass Door
+MYROOM:02ad18	Prison Door
+MYROOM:02ad28	Cute Door
+MYROOM:02ad3c	Vault Door
+MYROOM:02ad44	Shabby Loo Door
+MYROOM:02ad54	Steam Door
+MYROOM:02ad60	High-Tech Door
+MYROOM:02ad70	Sleek Window
+MYROOM:02ad7c	Bay Window
+MYROOM:02ad84	Shoji
+MYROOM:02ad8c	Iron Bars
+MYROOM:02ad94	Modern Lamp
+MYROOM:02ada4	Zen Lamp
+MYROOM:02adb0	Bare Bulb
+MYROOM:02adb8	Chandelier
+MYROOM:02adc8	Castle Chandelier
+MYROOM:02addc	Disc Light
+MYROOM:02ade8	Torch
+MYROOM:02adf0	Panel Light
+MYROOM:02adfc	Round Lamp
+MYROOM:02ae08	Lantern
+MYROOM:02ae14	Chinese Lantern
+MYROOM:02ae28	Japanese Lantern
+MYROOM:02ae38	White Curtain
+MYROOM:02ae48	Silk Curtain
+MYROOM:02ae5c	Gorgeous Curtain
+MYROOM:02ae74	Cute Curtain
+MYROOM:02ae8c	Yellow Curtain
+MYROOM:02ae9c	Chic Curtain
+MYROOM:02aeb0	Jean-Paul Curtain
+MYROOM:02aec8	Meow-Meow Curtain
+MYROOM:02aee0	Revue Curtain
+MYROOM:02aef0	Chat Noir Curtain
+MYROOM:02af08	Cherry Curtain
+MYROOM:02af1c	Feather Curtain
+MYROOM:02af30	Red Curtain
+MYROOM:02af40	Violet Curtain
+MYROOM:02af54	Cream Curtain
+MYROOM:02af6c	Green Curtain
+MYROOM:02af7c	Blue Curtain
+MYROOM:02af8c	Ethnic Curtain
+MYROOM:02afa4	Blinds
+MYROOM:02afb0	Teito Time
+MYROOM:02afbc	Paris Time
+MYROOM:02afc8	Steam Clock
+MYROOM:02afd4	Rail Clock
+MYROOM:02afe0	Pendulum
+MYROOM:02afec	2-Dial Clock
+MYROOM:02aff8	Square Clock
+MYROOM:02b004	Big Clock
+MYROOM:02b010	Zen Clock
+MYROOM:02b01c	Glass Clock
+MYROOM:02b02c	Compass Clock
+MYROOM:02b03c	Jean-Paul Clock
+MYROOM:02b050	Meow-Meow Clock
+MYROOM:02b064	Hourglass
+MYROOM:02b06c	Digital Clock
+MYROOM:02b07c	Modern Chest
+MYROOM:02b08c	Chinese Chest
+MYROOM:02b09c	Cute Chest
+MYROOM:02b0b0	Kiri Chest
+MYROOM:02b0bc	White Chest
+MYROOM:02b0c8	Good Old Chest
+MYROOM:02b0d8	Cherry Chest
+MYROOM:02b0e8	Radio Chest
+MYROOM:02b0fc	Green Chest
+MYROOM:02b108	Aqua Chest
+MYROOM:02b118	Western Chest
+MYROOM:02b128	Vinyl Wardrobe
+MYROOM:02b138	Locker
+MYROOM:02b144	Iron Maid
+MYROOM:02b14c	Modern Bed
+MYROOM:02b15c	Noble Bed
+MYROOM:02b16c	Mystery Bed
+MYROOM:02b17c	Chinese Bed
+MYROOM:02b18c	Lovey-Dovey Bed
+MYROOM:02b1a0	Japanese Bed
+MYROOM:02b1b0	Sakura Bed
+MYROOM:02b1c0	Sumire Bed
+MYROOM:02b1d0	Maria Bed
+MYROOM:02b1e0	Kanna Bed
+MYROOM:02b1f0	Iris Bed
+MYROOM:02b200	Kohran Bed
+MYROOM:02b20c	Orihime Bed
+MYROOM:02b218	Leni Bed
+MYROOM:02b224	Erica Bed
+MYROOM:02b234	Glycine Bed
+MYROOM:02b248	Coquelicot Bed
+MYROOM:02b258	Lobelia Bed
+MYROOM:02b268	Hanabi Bed
+MYROOM:02b274	Revue Bed
+MYROOM:02b280	Chat Noir Bed
+MYROOM:02b294	Cherry Bed
+MYROOM:02b2a4	Feather Bed
+MYROOM:02b2b8	Ogami Bed
+MYROOM:02b2c4	Cabinet Bed
+MYROOM:02b2d4	Zen Desk
+MYROOM:02b2e0	Gothic Table
+MYROOM:02b2f4	Cute Table
+MYROOM:02b30c	Work Desk
+MYROOM:02b314	Tea Table
+MYROOM:02b320	Cypress Desk
+MYROOM:02b32c	Shiny Dark Desk
+MYROOM:02b33c	Green Cloth Table

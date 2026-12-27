@@ -1,0 +1,50 @@
+D_WINDOW:005100.68	06800111000060This room has a|point limit.|You can't join with|your current points.
+D_WINDOW:005100.69	06900111000060Someone has already joined.|You can't close the room.
+D_WINDOW:005100.70	07000111000061You can't close the room|in random matching.
+D_WINDOW:005100.71	07100111000060This room is for staff only.|You can't enter.
+D_WINDOW:005100.72	07200111000061This room can't be closed.|You can't close it|and join.
+D_WINDOW:005100.73	07300111000241In a room, you currently|can't send messages in a row|within %s seconds.
+D_WINDOW:005100.74	07400111000241In a lobby, you currently|can't send messages in a row|within %s seconds.
+D_WINDOW:005100.75	07500511000060You will leave the room.|Is that OK?
+D_WINDOW:005100.76	07600000000061 | |Moving...
+D_WINDOW:005100.77	07702111000061To enter this floor, you|must sign up for the|Tournament. Go back to the|Information Desk and choose|"Join Tournament".
+D_WINDOW:005100.78	07802111000061To enter this floor, you|must register for the Tower.|From Onsen Netland, choose|Bari-Bari Tower and|register there.
+D_WINDOW:005100.79	07900111000061Couldn't move to|another floor.
+D_WINDOW:005100.80	08000111000061It is full now.
+D_WINDOW:005100.81	08100111000061You can't enter|this floor.
+D_WINDOW:005100.82	08200111000061You can't enter|this room.
+D_WINDOW:005100.83	08300111000061You have reached the set|number of games.|You can't play any more.
+D_WINDOW:005100.84	08400111000061You can't enter|this floor|with this product.
+D_WINDOW:005100.85	08500111000061You can't enter|this floor|with this product.
+D_WINDOW:005100.86	08600111000061This lobby has a|point limit.|You need %s to %s|points to enter.
+D_WINDOW:005100.87	08700111000060This lobby has a|point limit.|You need %s points|or less to enter.
+D_WINDOW:005100.88	08800111000241You can't send|messages right now.
+D_WINDOW:005100.89	08900000000271 | |Processing...
+D_WINDOW:005100.91	091061110003F0Couldn't dial.|Check the modem connection|and settings with the latest|Dream Passport.
+D_WINDOW:005100.92	092064120003F0Couldn't dial.|The phone line may be busy, or|the phone number or the modem|settings may be wrong.|Please check the settings with|the latest Dream Passport.| |Reconnect?
+D_WINDOW:005100.93	093064110003F0Can't dial.|Please check that the|modular cable is plugged|into the modem and that the|modem settings are correct.| |Reconnect?
+D_WINDOW:005100.94	094064120003F0Failed to reach the provider.|The password may be wrong, or|the provider may be busy|or down.|If you use ISAO Net, please|check your billing details.| |Reconnect?
+D_WINDOW:005100.95	095064120003F0Failed to reach the provider.|The password may be wrong, or|the provider may be busy|or down.|If you use ISAO Net, please|check your billing details.| |Reconnect?
+D_WINDOW:005100.96	096064120003F0Failed to reach the provider.|The password may be wrong, or|the provider may be busy|or down.|If you use ISAO Net, please|check your billing details.| |Reconnect?
+D_WINDOW:005100.97	097064120003F0Failed to reach the provider.|The password may be wrong, or|the provider may be busy|or down.|If you use ISAO Net, please|check your billing details.| |Reconnect?
+D_WINDOW:005100.98	098064120003F0Failed to reach the provider.|The password may be wrong, or|the provider may be busy|or down.|If you use ISAO Net, please|check your billing details.| |Reconnect?
+D_WINDOW:005100.99	099064120003F0Failed to reach the provider.|The password may be wrong, or|the provider may be busy|or down.|If you use ISAO Net, please|check your billing details.| |Reconnect?
+D_WINDOW:005100.100	100061110003F0Couldn't connect.|Turn the console off and on|again, or check the Broadband|Adapter connection.
+D_WINDOW:005100.101	10106100000370Couldn't connect.
+D_WINDOW:005100.103	103064120003F0Can't connect to the|ISAO billing server.| |Reconnect?
+D_WINDOW:005100.104	10406111000370Can't connect.|The console's clock may be off,|or your access pass has expired.
+D_WINDOW:005100.105	105071110003F0Failed to resolve the address by DNS.| |Please check with the latest Dream|Passport that the network settings are|correct, and check the Ethernet cable|and the power of other devices|(hub, etc.).
+D_WINDOW:005100.106	106074120003F0Can't reach the open dice server.|(The network line is connected)| |The server is down or under|maintenance.|(For maintenance times, please see|the open dice homepage)| |Please wait a while,|then connect again.| |Resume communication?
+D_WINDOW:005100.108	10807111030370Caution!|We have received complaints about|you. If you don't mind your manners,|we may have to restrict your use of|the service from now on.|Please contact the|Network Support Center.
+D_WINDOW:005100.109	10907111030370Warning!|We have received complaints about you.|If you still don't mind your manners, we will|refuse you access to the server.|Please also note that access passes and|other fees will not be refunded.|Please contact the|Network Support Center.
+D_WINDOW:005100.110	11007111000370Your access is currently|suspended.|Please contact the|Network Support Center.
+D_WINDOW:005100.111	111064120003F0Your ISAO Net password|is wrong.|When you enter the password,|check it carefully and|type it exactly.|Reconnect?
+D_WINDOW:005100.112	112061110003F0You are not registered|as a user.|Please register with the|latest Dream Passport,|then connect again.
+D_WINDOW:005100.113	113061110003F0Your ISAO Net password|is wrong.|The password was mistyped|several times in a row, so|the connection is refused.|Please wait a while,|then connect again.
+D_WINDOW:005100.114	114061110003F0Your temporary password|has expired.|To go on using the service,|please register fully.|If anything is unclear,|please contact the|Network Support Center.
+D_WINDOW:005100.115	115061110003F0Your access is currently|suspended.| |Please contact the|Network Support Center.
+D_WINDOW:005100.116	116061110003F0Your access is currently|suspended.| |Please contact the|Network Support Center.
+D_WINDOW:005100.117	117071110003F0Your access pass has expired.|Please buy a new one.|For details, see the open dice homepage.| |To visit the homepage, choose "Homepage"|on the title screen.
+D_WINDOW:005100.118	118071110003F0You have not bought an access pass.|For details, see the open dice homepage.| |To visit the homepage, choose "Homepage"|on the title screen.
+D_WINDOW:005100.119	119061110003F0The ISAO billing server is|under maintenance.|For details, please see|the notices from the|Network Office.
+D_WINDOW:005100.120	120061110003F0Your access is currently|suspended.|Please contact the|Network Support Center.

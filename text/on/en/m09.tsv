@@ -1,0 +1,38 @@
+D_WINDOW:005100.121	121061110003F0A communication error|occurred. The line was cut.|Please wait a while,|then connect again.
+D_WINDOW:005100.122	122061110003F0The network is very busy|at the moment.|Please wait a while,|then connect again.
+D_WINDOW:005100.123	123061110003F0A communication error|occurred. The line was cut.|Please wait a while,|then connect again.
+D_WINDOW:005100.124	12406111000370A communication error|occurred. The line was cut.|Please wait a while,|then connect again.
+D_WINDOW:005100.125	12506412000370A communication error|occurred. The line was cut.| |Reconnect?
+D_WINDOW:005100.126	12606111000370The console's clock may be off,|or your access pass has expired.|If you still can't connect after|correcting this, please contact|the Network Support Center.
+D_WINDOW:005100.127	127071110003F0Can't reach the open dice server.|(The network line is connected)| |The server couldn't verify your|character. The line will be cut and|you will return to My Room.
+D_WINDOW:005100.128	128074110003F0Can't reach the open dice server.|(The network line is connected)| |You may be logged in twice.| |Please wait a while,|then connect again.| |Resume communication?
+D_WINDOW:005100.129	129074110003F0The open dice server is very busy|at the moment and can't be reached.|(The network line is connected)| |Please wait a while,|then connect again.| |Resume communication?
+D_WINDOW:005100.130	130074110003F0Can't reach the open dice server.|(The network line is connected)| |There was a server settings error.| |Resume communication?
+D_WINDOW:005100.131	131074110003F0Maintenance is in progress.|Can't reach the open dice server.|(The network line is connected)| |For maintenance times, please see|the open dice homepage.| |Resume communication?
+D_WINDOW:005100.132	132061110003F0This player character|can't be used.| |Please use File Recovery.
+D_WINDOW:005100.133	133074110003F0An error occurred in the connection|to the open dice server.|Can't reach the open dice server.|(The network line is connected)| |The server may be down or|under maintenance.| |For details on maintenance, please see|the open dice homepage.| |Resume communication?
+D_WINDOW:005100.134	134074110003F0Can't reach the open dice server.|(The network line is connected)| |The open dice server's data|couldn't be received correctly.| |Resume communication?
+D_WINDOW:005100.135	135061110003F0This player character|couldn't be registered.|Please contact the|open dice Office.
+D_WINDOW:005100.136	136074110003F0Can't reach the open dice server.|(The network line is connected)| |Can't get data from the database.| |Please wait a while,|then connect again.| |Resume communication?
+D_WINDOW:005100.137	137074110003F0Can't reach the open dice server.|(The network line is connected)| |The server may be down.| |Please wait a while,|then connect again.| |Resume communication?
+D_WINDOW:005100.138	138061110002F0This name has already been|registered by someone else.|Please enter another name.
+D_WINDOW:005100.139	139071110003F0The connection was refused.|This character's data has already|been converted and registered on the|open dice server.| |Please use the registered data.
+D_WINDOW:005100.140	140061110003F0An error occurred in the|connection to the server.|Can't reach the|open dice server.
+D_WINDOW:005100.141	14106111000370Your name was changed.
+D_WINDOW:005100.142	14206111000370(Normal state) (No MES display)
+D_WINDOW:005100.143	14307111030370A great many guests visit|the open dice server.|Even things that seem harmless to you|may be unpleasant for other guests.| |Please keep this in mind and continue|to enjoy the open dice service.| |For details, please read the mail from|the open dice Office.| |                              open dice Office
+D_WINDOW:005100.144	14407111030370A great many guests visit|the open dice server.|Just as in daily life, you can't always tell|what may hurt or offend another person.| |We work day and night so that as many guests as|possible can enjoy themselves, but the truth is|that we can't do it without your cooperation.|Please be careful how you behave|on the open dice server.|Thank you for your understanding and your help.|For details, please read the mail from|the open dice Office.|                              open dice Office
+D_WINDOW:005100.145	145071110003F0Your access to the open dice server|is currently suspended.| |For details, please read the mail from|the open dice Office.| |                            open dice Office
+D_WINDOW:005100.146	14606111000370You have reached the limit|on name changes.|You can't change it again.
+D_WINDOW:005100.147	14706111000370It is too soon since your|last change to do it again.
+D_WINDOW:005100.148	148061110002F0This name can't be used.|Please enter another name.
+D_WINDOW:005100.149	14906111000370Your Tournament registration|can't be found. Please contact|the Onsen Office.
+D_WINDOW:005100.150	150061110003F0Your character's data has|been deleted from the|open dice server.| |This character can't be|used. Please make a|new one.
+D_WINDOW:005100.151	15107111000270Registering on the open dice server.|Please wait.| |If you turn off the console or break the|connection before this is finished, you|may not be registered correctly.| |If the System File isn't auto-saved|after registration, that character can|no longer connect. In that case, please|choose "File Recovery"|at the Entrance.
+D_WINDOW:005100.152	152061110002F0None of your usage fees|could be authorized. Please|check your billing details.
+D_WINDOW:005100.153	153061110002F0Several user numbers may be|duplicated. Please connect|with another character.
+D_WINDOW:005100.154	15406111000270Wrong open dice password.|Please enter it again.
+D_WINDOW:005100.155	15506111000270Wrong open dice password.| |The file couldn't be recovered.
+D_WINDOW:005100.156	156074110003F0The line was cut.| |Please check the Ethernet cable, and|the power and connections of other|devices (hub, router, etc.).| |Reconnect?
+D_WINDOW:005100.157	157071110003F0Couldn't connect.|Failed to set the IP address.| |Please check that the Broadband|Adapter is connected correctly.| |Always turn off the console before|you remove the Broadband Adapter|or other devices.
+D_WINDOW:005100.158	158074110003F0Failed to get an IP address from DHCP.| |Please check the Ethernet cable and the power|of other devices (hub, etc.).|There may also be no DHCP server,|or it may be down.| |Reconnect?

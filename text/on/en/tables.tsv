@@ -1,0 +1,32 @@
+1ST_READ:164b34	00000001000e0000Good        morning!
+1ST_READ:164bcc	00000001000f0000Long time nosee!
+1ST_READ:164bf4	00000001000e0000Let's have agood game!
+1ST_READ:164c6c	0000000100170000You pick therules.
+1ST_READ:164c9c	0000000100200000May I changethe rules?
+1ST_READ:164ccc	00000001001d0000Congratulations!
+1ST_READ:164cfc	0000000100050000Thank you   very much!
+1ST_READ:164d2c	00000001001a0000You're      welcome!
+1ST_READ:164d54	0000000100200000How about   another?
+1ST_READ:164d84	0000000100040000Let's play  again!
+1ST_READ:164dd4	0000000100180000Good night!
+1ST_READ:164e68	00000001000e0000Thanks, goodgames!
+1ST_READ:164e90	0000000100200000Trade cards with me?
+1ST_READ:164f20	0001000100220001Mine now!
+1ST_READ:16503c	0001000100040001Victory     pose!
+TETYOU:02a060.0	0000Games so far         0001%5.0f0003x 0000Points so far       0001%*s%*d.%02d0003pt                            0007Rank                    00001st  0001%3.0f0003%     00002nd  0001%3.0f0003% 00003rd  0001%3.0f0003%     00004th  0001%3.0f0003% 
+TETYOU:02a060.1	0007Details                 0000Tsum   0001%3.0f0003%     0000Ron    0001%3.0f0003% 0000Dealt  0001%3.0f0003%                                             0000Best score          0001%6.0f0003p 0000Average score      0001%7d0003p 
+TETYOU:02a380.1	0007Details                 0000Won    0001%3.0f0003%     0000Lost   0001%3.0f0003% 0000Folded                 0001%3.0f0003%                             0000Most chips in game 0001%5d0003chip0000Average chips      0001%5d0003chip
+TETYOU:02a380.2	0007High hands          0000Five of a kind         0001%3.0f0003x 0000Royal straight flush   0001%3.0f0003x 0000Straight flush         0001%3.0f0003x 0000Four of a kind         0001%3.0f0003x 
+TETYOU:02a780.0	0000Games so far         0001%5.0f0003x 0000Points so far       0001%*s%*d.%02d0003pt                            0007Rank                    00001st  0001%3.0f0003%     00002nd  0001%3.0f0003% 00003rd  0001%3.0f0003%     00004th  0001%3.0f0003% 00005th  0001%3.0f0003%     00006th  0001%3.0f0003% 
+TETYOU:02a780.1	0007Details                 0000Won                    0001%3.0f0003%                             0000Best score in a game 0001%5d0003p 0000Worst score in a game0001%5d0003p 0000Average score a game 0001%5d0003p                             0000Challenges won         0001%3.0f0003% 
+TETYOU:02ab00.1	0007Details                 0000Culprits caught        0001%3.0f0003% 0000Right guesses          0001%3.0f0003%                             0000Fastest arrest         0001%2.0f0003trn0000Average arrest       0001%4.1f0003trn
+TETYOU:0330e0.0	0000Single games         0001%5.0f0003x 0000Single points       0001%*s%*d.%02d0003pt                            0007Rank                    00001st  0001%3.0f0003%     00002nd  0001%3.0f0003% 00003rd  0001%3.0f0003%     00004th  0001%3.0f0003% 
+TETYOU:033800.0	0000Single games         0001%5.0f0003x 0000Single points       0001%*s%*d.%02d0003pt                            0007Rank                    00001st  0001%3.0f0003%     00002nd  0001%3.0f0003% 00003rd  0001%3.0f0003%     00004th  0001%3.0f0003% 00005th  0001%3.0f0003%     00006th  0001%3.0f0003% 
+TETYOU:033b80.0	0000Single games         0001%5.0f0003x 0000Single points       0001%*s%*d.%02d0003pt
+TETYOU:033dc0.0	0007Total games             0000All online           0001%5.0f0003x 0000Park                 0001%5.0f0003x 0000Tower                0001%5.0f0003x 0000Stadium              0001%5.0f0003x                             0007Rank                    00001st  0001%3.0f0003%     00002nd  0001%3.0f0003% 00003rd  0001%3.0f0003%     00004th  0001%3.0f0003% 
+TETYOU:033dc0.3	0007Current tower           0000Tower games          0001%5.0f0003x 0000Tower points        0001%*s%*d.%02d0003pt0000Tower ends        0005%4.0f/%2.0f/%2.0f
+TETYOU:034220.2	0007High hands          0000Five of a kind         0001%3.0f0003x 0000Royal straight flush   0001%3.0f0003x 0000Straight flush         0001%3.0f0003x 0000Four of a kind         0001%3.0f0003x 
+TETYOU:034740.0	0007Total games             0000All online           0001%5.0f0003x 0000Park                 0001%5.0f0003x 0000Tower                0001%5.0f0003x 0000Stadium              0001%5.0f0003x                             0007Rank                    00001st  0001%3.0f0003%     00002nd  0001%3.0f0003% 00003rd  0001%3.0f0003%     00004th  0001%3.0f0003% 00005th  0001%3.0f0003%     00006th  0001%3.0f0003% 
+TETYOU:034c00.3	0007Culprit             0000Games as culprit     0001%5.0f0003x 0000Escapes                0001%3.0f0003%                             0000Average arrest       0001%4.1f0003trn
+TETYOU:036c40.0	Yakuman              0001%3.0f0003x 
+TETYOU:036e00.0	Skill               0001%5.0f0003exp

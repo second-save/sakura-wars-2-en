@@ -136,7 +136,8 @@ def online(u, i, t):
     if not t.startswith(pre): return ['%s: must start with the number %s' % (i, pre)]
     t = t[len(pre):]; bad = set(re.findall(r'[^\x20-\x7e♪]', t))
     if bad or not t.strip(): return ['%s: characters %s' % (i, bad or 'empty')]
-    if TAGN.findall(u['jp']) != TAGN.findall(t): err.append('%s: codes %s, Japanese has %s' % (i, TAGN.findall(t), TAGN.findall(u['jp'])))
+    a, b = TAGN.findall(u['jp'].replace('%%%%', '|')), TAGN.findall(t)
+    if a != b: err.append('%s: codes %s, Japanese has %s' % (i, b, a))
     if '....' in t or '\\n' in t or re.search(r'\b\w+-(san|kun|chan|sama|dono|han)\b', t): err.append('%s: "....", "\\n" or honorific' % i)
     c, r = u['cols'], u['rows']; L = t.split('|')
     if u['form'] == 'voice': L = [x for p in L for x in fold(p, c)]

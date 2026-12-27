@@ -1,0 +1,67 @@
+D_WINDOW:005100.159	159074110003F0The DHCP lease ran out|and the IP address was released.| |Please check the Ethernet cable and the|power of other devices (hub, etc.).|The DHCP server may also|have gone down.| |Reconnect?
+D_WINDOW:005100.160	160061110002F0The open dice password you|entered is wrong.|Please enter the|correct password.
+D_WINDOW:005100.161	16104111000370Please enter the name to|correct and your|open dice password.
+D_WINDOW:005100.162	16204111000270No name has|been entered.
+D_WINDOW:005100.163	16304111000260No open dice password|has been entered.
+D_WINDOW:005100.164	16406111000260The open dice password typed|for confirmation is wrong.|Please enter the|correct password.
+D_WINDOW:005100.165	16506111000270Wrong open dice password.|The file couldn't be recovered.
+D_WINDOW:005100.166	16602111000270The System File was recovered.| |The network line was cut.
+D_WINDOW:005100.167	167064110003F0Can't connect to the|open dice server.| |Reconnect?
+D_WINDOW:005100.168	16806311000260Cancel the connection.|Is that OK?
+D_WINDOW:005100.169	16906111000370The Broadband Adapter|hasn't been set up.| |Please choose "Homepage" on|the title screen and enter|the network settings|with Dream Passport.
+D_WINDOW:005100.171	171062110203D0There has been no input for|some time. The line will|soon be cut and you will|return to My Room.
+D_WINDOW:005100.172	172063110103F0There was no input for some|time, so the line will be|cut automatically.|Is that OK?
+D_WINDOW:005100.173	173062110203D0The time you set is near.|The line will soon be cut|and you will return|to My Room.
+D_WINDOW:005100.174	174063110103F0The time you set has come.|The line will now be cut.|Is that OK?
+D_WINDOW:005100.175	175060000003A0The line was cut.
+D_WINDOW:005100.176	176042110001A1 |The network line|was cut.
+D_WINDOW:005100.177	177064120003F0The network line|was cut.| |Reconnect?
+D_WINDOW:005100.178	178074120003F0Communication with the open dice server|was interrupted.| |The server may have gone into|maintenance or gone down.|(The network line is connected)| |For maintenance times, please|see the open dice homepage.| |Resume communication?
+D_WINDOW:005100.179	179064120003F0Failed to change floors.|Communication with the open|dice server was interrupted.|(The network line is on)| |Resume communication?
+D_WINDOW:005100.180	18001211005391%s opened the disc door|and cut the network line.
+D_WINDOW:005100.181	18101211005391%s|did a soft reset.
+D_WINDOW:005100.182	18201211005391%s was|cut off automatically.
+D_WINDOW:005100.183	18301211005391%s was|cut off at the set time.
+D_WINDOW:005100.184	18401211005391%s|cut the network line.
+D_WINDOW:005100.185	18501211005391%s|quit the game.
+D_WINDOW:005100.186	18601211005391%s left the|room automatically.
+D_WINDOW:005100.187	18701011000071 |The server is working.|Please wait.
+D_WINDOW:005100.188	18801011000271 |The server is working.|Please wait.
+D_WINDOW:005100.189	189041110003F0You can't return|with this product.
+D_WINDOW:005100.190	190111000003F0(From another GD or the manager app)
+D_WINDOW:005100.201	201102110153F0For maintenance,|communication with the open|dice server will stop|in 10 minutes. From now on|you can't connect, change|lobbies or enter rooms.
+D_WINDOW:005100.202	202102110153F0For maintenance,|communication with the open|dice server will stop|in 5 minutes.
+D_WINDOW:005100.203	203102110153F0For maintenance,|communication with the open|dice server will stop|in 1 minute.
+D_WINDOW:005100.204	204102110153F0For maintenance,|communication with the open|dice server will stop|very soon.
+D_WINDOW:005100.205	205102110003F0For maintenance,|communication with the|open dice server|will now stop.|(The network line won't be cut)
+D_WINDOW:005100.206	207102110153F0Maintenance will|begin soon.|You can't enter.
+D_WINDOW:005100.207	208102110153F0Maintenance will|begin soon.|You can't start.
+D_WINDOW:005100.208	209102110153F0For maintenance,|communication with the open|dice server will stop in 20|minutes. From 10 minutes|before maintenance you can't|connect, change lobbies|or enter rooms.
+D_WINDOW:005100.211	21104111000270Failed to auto-save|the System File.
+D_WINDOW:005100.212	21206411000270%s has|no Memory Card, or there is no|valid System File on it.|Please insert the|Memory Card again.| |Try to auto-save again?
+D_WINDOW:005100.213	21304422000270The System File will|not be saved.|Is that OK?
+D_WINDOW:005100.214	21400322000270The game will be|auto-saved here.|Is that OK?
+D_WINDOW:005100.215	21504322000270A file already exists.|Is it OK to overwrite it?
+D_WINDOW:005100.216	21606111000270There isn't enough free space|on the Memory Card.|You need 34 free blocks to|create a System File.
+D_WINDOW:005100.217	21700412000270Create a Card File to save|the Cards you exchange?
+D_WINDOW:005100.218	21800111000270During the game, you can|create a Card File from the|Diary in My Room.
+D_WINDOW:005100.219	21906111000270There isn't enough free|space on the Memory Card.|You need 94 free blocks to|create a Card File.
+D_WINDOW:005100.220	22004322000270A file already exists.|Is it OK to overwrite it?
+D_WINDOW:005100.221	22100311000270The System File will|be loaded.|Is that OK?
+D_WINDOW:005100.222	22200111000270The System File was loaded.|The game will be|auto-saved here.
+D_WINDOW:005100.223	22304111000270Failed to load|the System File.
+D_WINDOW:005100.224	22400000000270Loading the|Card File...
+D_WINDOW:005100.225	22500111000270From the Card File|%s,|"%s"|was loaded.
+D_WINDOW:005100.226	22604111000270Failed to load|the Card File.
+D_WINDOW:005100.227	22706111000270No Card File was found.|To save the Cards you|exchange, please create one|from the Diary in My Room.
+D_WINDOW:005100.228	22802211000270Please choose a|"Sakura Wars Online"|save file.
+D_WINDOW:005100.229	22900322000270The conversion will start.|Is that OK?
+D_WINDOW:005100.230	23004111000270Failed to read|the save file.
+D_WINDOW:005100.231	23102111000270The System File and Card File|for Sakura Wars Online|will be created.|You need 128 blocks in all.
+D_WINDOW:005100.232	23202322000270The System File and Card File|will be created. They will be|overwritten during the game.|Is that OK?
+D_WINDOW:005100.233	23302000000270Saving...|Please don't remove the Memory|Card or turn off the power.
+D_WINDOW:005100.234	23400111000270Saved.
+D_WINDOW:005100.235	23504111000270Failed to save.
+D_WINDOW:005100.236	23606322000270There isn't enough free space|on the Memory Card.|To create the System File|and the Card File, you need|128 free blocks in all.| |Return to the Entrance Menu?
+D_WINDOW:005100.237	23704322000270The conversion will|be canceled.|Is that OK?
+D_WINDOW:005100.238	23804322000270Any Cards you haven't saved|will be lost.|Is that OK?

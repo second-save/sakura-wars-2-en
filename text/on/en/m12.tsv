@@ -1,0 +1,50 @@
+D_WINDOW:005100.313	31303211000000To enjoy Sakura Wars Online,|you must register a character.| |Even if you play offline, please|register a character and create|a System File.| |To register a character, you need|a Memory Card with|34 free blocks.
+D_WINDOW:005100.314	31400100000000Your character was registered.|The network will be cut.
+D_WINDOW:005100.321	32103312000070The "Atsumare! Guruguru Onsen" save file|will be converted to a System File and Card|File for "Guruguru Onsen 2".|For details, please see the manual.| |(People whose Cards you have may have|changed their names on the open dice server,|but you can find their new names|by searching from the Card)| |You need 128 free blocks|to convert.|Convert?
+D_WINDOW:005100.322	32200312000070In "Trial" you can't|connect to Onsen Netland.|Is that OK?
+D_WINDOW:005100.323	32303312000070The System File will be recovered by connecting|to the open dice server.|You can't do this if the usage fee isn't paid.| |Only the System File, with your name and|password, can be recovered.|Game records, face data, Parts you have won,|ADV files and so on can't be recovered.|For details, please see the manual.| |You need 34 free blocks|for File Recovery.|Recover the file?
+D_WINDOW:005100.324	32403111000070Chat messages sent on the network, your profile|and any other information you enter are all|stored on the open dice server.| |Please note that this information may be handed|over to public authorities at their request,|without notice to the sender.| |However, it will never be given to other|companies for commercial purposes.
+D_WINDOW:005100.325	32504111000070In "Trial" you can't|connect to the network.
+D_WINDOW:005100.326	32601322000070Quit Sakura Wars Online and|start Dream Passport?
+D_WINDOW:005100.327	32703111000270This character isn't registered on the open dice|server yet. If another character already uses|this name, you will have to change it.| |Your open dice password will be registered too.|You need it for File Recovery and when you|contact the Office, so be sure to write it down.|Keep it safe, and don't let anyone else know it.| |For the use of the open dice server,|please see the manual and|the open dice homepage.
+D_WINDOW:005100.328	32803322000270You will connect to the network by phone line.| |While connected, you pay communication charges|(phone charges + provider fees) on top of the|open dice usage fee.| |For details, please see the manual|or ask your provider.| |Is it OK to connect to the network?
+D_WINDOW:005100.329	32903322000270You will connect to the network|with the Broadband Adapter.| |While connected, you pay communication charges|(line charges + provider fees) on top of the|open dice usage fee.| |For details, please see the manual|or ask your provider.| |Is it OK to connect to the network?
+D_WINDOW:005100.330	33003111000070No network device was found.|Please check your network device.| |Always turn off the Dreamcast console|before you connect a|network device to it.
+D_WINDOW:005100.331	33103312000070You will connect to Dial Q2 (a pay service)!|You pay the charges listed below.|This program uses the Dial Q2 service of|NTT East and NTT West.|Program: ISAO Internet Metered Access Service|Program number 1: %s|Program number 2: %s|Program number 3: %s|Provided by: ISAO Corporation|Contact phone number: 0570-057-100|Information charge: 10 yen per 3 minutes|Phone charge: cost of the call to the number|Connects to: differs for each program number.|See the enclosed list of Q2 phone numbers.
+D_WINDOW:005100.332	33206111000070You can't connect because you|aren't registered with ISAO|Net. Please register with the|latest Dream Passport.
+D_WINDOW:005100.333	33306111000070There is a problem with the|settings for connecting to|the network. Please set up|the network with the|latest Dream Passport.
+D_WINDOW:005100.334	33400111000070The Grand Bath|is being prepared|at the moment.
+D_WINDOW:005100.335	33500111000070Wai-Wai Park|is being prepared|at the moment.
+D_WINDOW:005100.336	33600111000070Guruguru Stadium|is being prepared|at the moment.
+D_WINDOW:005100.337	33700111000070Bari-Bari Tower|is being prepared|at the moment.
+D_WINDOW:005100.338	33800322000070Quit|Sakura Wars Online|and start|Dream Passport?
+D_WINDOW:005100.339	33900111000171 | |Registered.
+D_WINDOW:005100.340	34006111000170All places are taken.|You couldn't be registered.
+D_WINDOW:005100.341	34105111000171 | |You can't register any more.
+D_WINDOW:005100.342	34206111000170Couldn't register.|Please wait a while,|then try again.
+D_WINDOW:005100.343	34300521000070Cut the network line|and return to My Room?
+D_WINDOW:005100.344	34406111000070You can't choose this. You are|not registered with ISAO Net.|Please register with the|latest Dream Passport.
+D_WINDOW:005100.345	34506111000270Please note that the network|won't be cut automatically, even|if there is no input for long.
+D_WINDOW:005100.346	346071000003F0Failed to read the disc.| |Please check that the disc has no scratches|or dirt on it, and that the lens inside the|disc door is clean.| |Returning to the console's main menu.
+D_WINDOW:005100.347	34704111003270This function can't be|chosen at the moment.
+D_WINDOW:005100.351	35101110000270The Memory Card you chose has|another VM application on it.
+D_WINDOW:005100.352	35204110000270This Memory Card can't be used.
+D_WINDOW:005100.353	35301110000270The Memory Card you chose already|has "VM Card Swapper" on it.
+D_WINDOW:005100.354	35402110000270There isn't enough free|space on the Memory Card.|You need 68 free blocks|to create|"VM Card Swapper".
+D_WINDOW:005100.355	35501310000270"Card Swapper" will be saved to the Memory Card.|Is that OK?
+D_WINDOW:005100.356	35601110000270"VM Card Swapper" has|different profile data.
+D_WINDOW:005100.357	35701110000270There is no "VM Card Swapper"|on the Memory Card.
+D_WINDOW:005100.358	35800310000270The exchange data will|be read.|Is that OK?
+D_WINDOW:005100.359	35900000000270Reading the|exchange data...
+D_WINDOW:005100.360	36005110000271Failed to read|the exchange data.
+D_WINDOW:005100.361	36100110000270The Card File has no room|for %s more people.|Reading was stopped.
+D_WINDOW:005100.362	36201110000270There is no exchange data.
+D_WINDOW:005100.363	36300110000270The exchange data was read.|It will be converted|to the Card File.
+D_WINDOW:005100.364	36400000000270Converting to|the Card File...
+D_WINDOW:005100.365	36501110000270Failed to convert|to the Card File.
+D_WINDOW:005100.366	36601310000270The Card File conversion is finished.|Save the Card File?
+D_WINDOW:005100.367	36700110000270Saved.
+D_WINDOW:005100.368	36800110000270Failed to save.
+D_WINDOW:005100.369	36901320000270The "VM Card Swapper" exchange|data will be reset and saved.|Is that OK?
+D_WINDOW:005100.370	37001110000270Reset of the "VM Card Swapper"|exchange data was canceled.
+D_WINDOW:005100.371	37105110000270Failed to reset the|"VM Card Swapper" exchange data.
