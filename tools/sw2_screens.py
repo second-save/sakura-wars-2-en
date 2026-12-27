@@ -190,7 +190,7 @@ def archive(d, new):
         n = s8c.unpack(d[o:], True)[1]; p = s8c.pack(u, d[o:o + 64]); at = o
         if len(p) > -(-n // 2048) * 2048: out += b'\0' * (-len(out) % 2048); at = len(out); out += p
         else: out[o:o + max(n, len(p))] = p.ljust(n, b'\0')
-        assert s8c.unpack(out[at:]) == u; T[struct.pack('<2I', o >> 11, n)] = struct.pack('<2I', at >> 11, len(p))
+        assert s8c.unpack(bytes(out[at:])) == u; T[struct.pack('<2I', o >> 11, n)] = struct.pack('<2I', at >> 11, len(p))
     return bytes(out), T
 
 
