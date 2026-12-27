@@ -51,6 +51,8 @@ def strings(d):
         if '\r' in t:
             koi = 0x11e6f0 <= a < 0x11fdc8
             t = wrap(t, 236 if koi else 476, 4 if koi else 3)
+            if not koi:                         # the text starts right at the portrait: one blank of air
+                t = re.sub(r'(?m)^(\r?)(?=.)', r'\1 ', t)
             assert len(t) < 124, t              # the drawer has 128 sprites
         out[a] = t.encode('cp932')
     for a, t in rows('staff'):
