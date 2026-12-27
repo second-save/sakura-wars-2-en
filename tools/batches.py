@@ -63,6 +63,7 @@ def wrap(s, px, lines):
 
 def lines(g, u, t):
     """the lines of one English text as they go into the game"""
+    if g == 'sw4' and re.fullmatch(r'S0410:(25[3-9]\d|2[6-9]\d\d|30[01]\d)', u['id']): return [t]           # staff roll and chronology of Sakura 4: blanks at the start count
     px, ln = LIM[g][u['form']]; r = wrap(t.strip(), u.get('px', px), ln); assert r, u['id']; return r
 
 

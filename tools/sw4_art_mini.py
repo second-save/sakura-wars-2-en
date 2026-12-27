@@ -3,7 +3,7 @@ import functools, struct
 import numpy as np
 from PIL import ImageChops, ImageFilter
 from sw3_gfx import *
-from sw3_art_mini import WHITE, header, inside, paint
+from sw3_art_mini import BLACK, WHITE, inside, paint
 from sw3_art_titles import Z, area, down, fitted, flat, grow, mapped, shape, soft, wide, put as big
 import sw4_art_system as sw4
 
@@ -143,22 +143,24 @@ def _(im):
 def head(im, t, r, c, hit, glow, size=31): inside(im, r, hit, 2); paint(im, (180, 46, 460, 100), t, c, glow=(glow, 3, 2.5, .9), font=S, size=size)
 
 
-@put(MENU % 0)
-def _(im): head(im, 'Game Menu', (236, 57, 404, 90), (85, 35, 0), dark(150), (255, 195, 0))
-@put(MENU % 4)
-def _(im): head(im, 'Choose Opponent', (200, 57, 440, 90), (115, 15, 200), lambda a: a[..., 2] > a[..., 1] + 10, (255, 240, 60), 30)
+def keys(im):
+    """the three buttons below Edit Tiles"""
+    for x, t in (124, 'Reset'), (300, 'Hand List'), (476, 'Back'): inside(im, (x, 420, x + 70, 438), dark(200), 2); paint(im, (x - 1, 417, x + 73, 441), t, BROWN, font=R, size=17, sq=.88 if len(t) > 6 else 1)
+
+
+def tiles(im): head(im, 'Edit Tiles', (244, 57, 404, 90), (210, 55, 15), lambda a: a[..., 0] > a[..., 1] + 5, (150, 225, 90), 35); keys(im)
+def games(im): head(im, 'Game Menu', (236, 57, 404, 90), (85, 35, 0), dark(150), (255, 195, 0))
+def rivals(im): head(im, 'Choose Opponent', (200, 57, 440, 90), (115, 15, 200), lambda a: a[..., 2] > a[..., 1] + 10, (255, 240, 60), 30)
 
 
 @functools.cache
 def edit():
-    a, b = old(MENU % 10).copy(), old(MENU % 9).copy(); head(a, 'Edit Tiles', (244, 57, 404, 90), (210, 55, 15), lambda a: a[..., 0] > a[..., 1] + 5, (150, 225, 90), 35)
-    @header(((432, 412, 512, 442), (128, 156, 184, 186)))
-    def back(c): inside(c, (46, 8, 108, 26), dark(200), 2); paint(c, (46, 5, 110, 29), 'Back', BROWN, font=R, size=17)
-    back(a, b)
-    for x, t in (124, 'Reset'), (300, 'Hand List'): inside(a, (x, 420, x + 70, 438), dark(200), 2); paint(a, (x - 1, 417, x + 73, 441), t, BROWN, font=R, size=17, sq=.88 if len(t) > 6 else 1)
-    return a, b
+    a, b = old(MENU % 10).copy(), old(MENU % 9).copy(); c = Image.new('RGBA', (640, 480)); c.paste(a); c.paste(b.crop((128, 0, 256, 224)), (512, 256)); c.paste(b.crop((0, 0, 128, 256)), (512, 0)); tiles(c)          # as on the screen
+    a.paste(c.crop((0, 0, 512, 480))); b.paste(c.crop((512, 256, 640, 480)), (128, 0)); return a, b
 
 
+T[MENU % 0] = games
+T[MENU % 4] = rivals
 T[MENU % 10] = lambda im: edit()[0]
 T[MENU % 9] = lambda im: edit()[1]
 
@@ -187,7 +189,7 @@ def _(im):
     im.paste(bare, (0, 0), Image.fromarray(k))
     names = mapped(sw4.letters(), low, im.size); new = Image.new('RGBA', im.size); new.paste(Image.fromarray(english(sw4.TITLE)).crop((0, 0, 640, 470)), (0, 10))
     im.paste(new, (0, 0), ImageChops.lighter(area(LEFT), names.getchannel('A').point(lambda v: 255 if v else 0)))
-    r = 410, 185, 480, 256; tip = np.asarray(area([(466, 192), (412, 230), (412, 246), (466, 246)])) > 0; k = tip | (np.asarray(names)[..., 3] > 0); fill(im, r, lambda _: k[r[1]:r[3], r[0]:r[2]], 0)          # no 4: its left end goes, the letters come back
+    r = 405, 195, 480, 270; tip = np.asarray(area([(466, 206), (432, 206), (412, 230), (412, 262), (466, 262)])) > 0; k = tip | wide(np.asarray(names)[..., 3] > 0, 5); fill(im, r, lambda _: k[r[1]:r[3], r[0]:r[2]], 0)          # no 4: its left end goes, the letters come back
     k[:r[1]] = k[r[3]:] = False; k[:, :r[0]] = k[:, r[2]:] = False; back = im.copy(); back.alpha_composite(names); im.paste(back, (0, 0), Image.fromarray(k))
     im.paste(sw4.CREAM + (255,), tuple(v + 10 * (i % 2) for i, v in enumerate(sw4.RIBBON)))
     m, base = shape('~ Call Ron, Maiden ~', S, 27); im.alpha_composite(flat(down(big(m, 317 - m.width / Z / 2, 320 - base / Z)), sw4.ROSE))
@@ -195,3 +197,62 @@ def _(im):
     for r, c, d in (6, (50, 50, 50), 0), (5.2, (250, 250, 250), 0), (3, (0, 0, 0), 0), (3, (0, 0, 0), 2): lay(down(ImageChops.offset(grow(j, r), d * Z, d * Z)), c)
     y, x = np.mgrid[:480, :640]; t = ((y - 140) / 110).clip(0, 1)[..., None]; c = np.array((150, 205, 255)) * (1 - t) + np.array((0, 105, 255)) * t; c += 28 * np.clip(np.sin(x / 23 + y / 7 + 1.6 * np.sin(x / 31)) * 3 - 2, 0, 1)[..., None]
     sea = Image.fromarray(c.clip(0, 255).astype('uint8')).convert('RGBA'); sea.putalpha(down(j)); im.alpha_composite(sea)
+
+
+# --- pictures of the tutorial: the same windows as in the game, most of them pixel by pixel -------------------------------------------
+CG = 's4:ADVDATA/CG_ALL1.DAT@%s#0'
+
+
+def carry(im, name, dx, dy, box):
+    """takes what is new inside box of a sheet to the same spot of a picture"""
+    a, b = original(name), english(name); x0, y0, x1, y1 = box; k = (a != b).any(-1)[y0:y1, x0:x1]; im.paste(Image.fromarray(b).crop(box), (x0 + dx, y0 + dy), Image.fromarray(k))
+
+
+def table(lit):
+    def op(im):
+        for dx, dy, b in (270, 294, (152, 0, 192, 48)), (362, 62, (145, 160, 219, 190)), (78, 246, (0, 180, 70, 200)), (214, 222, (0, 204, 70, 224)): carry(im, GAME % 0, dx, dy, b)
+        if lit: inside(im, (358, 428, 416, 446), dark(190), 2); paint(im, (352, 424, 420, 449), 'Riichi', (125, 38, 22), font=R, size=17)
+        else: carry(im, GAME % 0, 334, 278, (20, 146, 86, 172))
+        inside(im, (483, 360, 530, 385), lambda a: a[..., 2] > a[..., 0] + 5, 2); paint(im, (485, 361, 560, 385), 'Ogami', (0, 95, 190), font=R, size=19, align='l')
+        flat_ = G.mode(im, (474, 426, 500, 446)); im.paste(flat_, (505, 425, 585, 447)); paint(im, (474, 424, 616, 448), 'Round 1', (240, 240, 245), font=R, size=20)
+    return op
+
+
+T[CG % '7c64008'], T[CG % '7d9e008'] = table(False), table(True)
+
+
+def hands(page, *L):
+    def op(im):
+        carry(im, WIN % 1, 170, 2, (50, 3, 170, 40)); im.paste(im.crop((410, 41, 532, 63)), (410, 17)); paint(im, (400, 16, 526, 40), 'Page %d / 22' % page, (135, 50, 65), font=R, size=19, align='r')
+        for i, t in enumerate(L): y = round(54 + 88.1 * i); im.paste(im.crop((280, y - 14, 480, y + 13)), (48, y - 14)); paint(im, (49, y - 13, 300, y + 13), t, BLACK, font=R, size=21, align='l')
+    return op
+
+
+T[CG % '7c6c808'] = hands(1, 'Same Color x2', 'All One Color', 'Same Kind x2', 'Flush')
+T[CG % '7cab808'] = hands(2, 'Minigame', 'Team Attack', 'Heroine Attack')
+T[CG % '7d38008'] = hands(3, 'Play: All for Love', 'Play: Go West', 'Play: Wings', 'Play: Blue Bird')
+T[CG % '7c9b008'] = lambda im: carry(im, WIN % 0, 82, -134, (64, 140, 256, 176))
+T[CG % '7d26008'] = lambda im: carry(im, GAME % 0, -152, -72, (152, 72, 256, 104))
+T[CG % '7deb008'] = rivals
+
+
+def message(t):
+    def op(im): tiles(im); inside(im, (45, 258, 602, 286), light(105), 2); paint(im, (40, 258, 600, 285), t, WHITE, font=R, size=20)
+    return op
+
+
+T[CG % '7ccd008'], T[CG % '7d59008'] = message('Choose which of the match tiles now in use to replace.'), message('Choose the tile to swap in.')
+
+
+@put(CG % '7da6808')
+def _(im):
+    games(im); plate = old(MENU % 2).crop((0, 56, 245, 109))
+    for i, t in enumerate(('Tournament', 'Free Match', 'How to Play', 'Hand List', 'Edit Tiles', 'Quit')): x, y = 64 + i % 2 * 268, (135, 214, 294)[i // 2]; im.alpha_composite(plate, (x, y)); paint(im, (x, y, x + 244, y + 52), t, BLACK, font=R, size=27)
+
+
+def choose(t):
+    def op(im): im.paste((0, 0, 0, 255), (70, 30, 600, 67)); paint(im, (60, 28, 580, 70), t, WHITE, font=R, size=34)
+    return op
+
+
+T[CG % '7e39808'], T[CG % '7e78008'] = choose('Choose your Capital Heroine.'), choose('Choose your Grand Heroine.')

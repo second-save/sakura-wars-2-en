@@ -15,7 +15,7 @@ def line(cuts, t, top=20, low=14, **k):
     def op(im):
         h = k.get('h', 24); w = sum(c[2] for c in cuts); bg = G.mode(im, (cuts[0][0], cuts[0][1], cuts[0][0] + cuts[0][2], cuts[0][1] + h)); s = Image.new('RGBA', (w, h), bg); x = 0
         z = next((z for z in range(top, low, -1) if G.lines(t, K, z, 0, 1)[2] <= w - 10), low); a = k.get('align', 'c'); L = Image.new('RGBA', (w, h), WHITE + (0,))
-        letter(L, (4 if a == 'l' else 3, -1, w - 4, h - 1), t, [(238,) * 3], z, font=K, align='l' if a == 'l' else 'c')
+        letter(L, (4 if a == 'l' else 3, -1, w - 4, h - 1), t + ' ', [(238,) * 3], z, font=K, align='l' if a == 'l' else 'c')
         if a == 'r': b = L.getbbox(); L = ImageChops.offset(L, w - 1 - b[2], 0)
         m = L.getchannel('A'); sh = ImageChops.offset(m, 2, 2).filter(ImageFilter.GaussianBlur(.6)).point(lambda v: v * 6 // 10); s.alpha_composite(Image.composite(Image.new('RGBA', s.size, BLACK + (255,)), Image.new('RGBA', s.size), sh)); s.alpha_composite(L)
         for cx, cy, cw in cuts: im.paste(s.crop((x, 0, x + cw, h)), (cx, cy)); x += cw
@@ -41,7 +41,7 @@ for g, at, short, name, move in (
 STRIKE = 'Wolf-Tiger Strike: '
 for f, short, move in (('COQUELICOT', 'Coquelicot', 'Amour Sorcière'), ('ERICA', 'Erica', 'Bénédiction'), ('GLYCINE', 'Glycine', 'Éternel Amour'), ('HANABI', 'Hanabi', 'Blossom, Bird, Wind, Moon'), ('IRIS', 'Iris', 'Fantastique Baiser'),
                        ('KANNA', 'Kanna', 'White Wolf Fist'), ('KOURAN', 'Kohran', 'Heaven and Earth Storm'), ('LOBELIA', 'Lobelia', 'Amore Senza Fine'), ('MARIA', 'Maria', 'Budushcheye'), ('ORIHIME', 'Orihime', 'Duetto'), ('RENI', 'Leni', 'Glücklichkeit'),
-                       ('SAKURA', 'Sakura', 'Cherry Blossoms in Glory'), ('SUMIRE', 'Sumire', 'Dance of One Breath')):
+                       ('SAKURA', 'Sakura', 'Cherry Blossoms Resplendent'), ('SUMIRE', 'Sumire', 'Dance of One Breath')):
     n = f != 'SUMIRE'; card('UNITS/%s_S.GRCT@%s' % (f, '1498' if f == 'IRIS' else '1534'), (n, [(88, 24, 40), (96, 72, 32)], 'Soubu'), (n, [(0, 0, 128), (0, 24, 80)], 'Ogami & ' + short), (n, [(0, 48, 128), (0, 72, 96)], STRIKE + move, LONG))
 
 MASK = [(80, 48, 48), (96, 96, 24)], [(0, 0, 128)], [(0, 24, 128), (0, 48, 80)], [(0, 72, 128), (0, 96, 96)]
@@ -51,10 +51,10 @@ CAR = THING[0], THING[2], THING[1], THING[3]
 SHIP = [(0, 96, 72)], [(0, 0, 128), (0, 48, 80)], [(0, 24, 128), (0, 72, 80)], [(72, 96, 48)]
 NAGA = [(80, 24, 48), (96, 96, 24)], [(0, 0, 128), (0, 24, 80)], [(0, 48, 128)], [(0, 72, 128), (0, 96, 96)]
 OLD = 'Eternally Unchanging: '
-for g, at, form, *texts in ((2, '65854', MASK, 'Shikami', '? ? ?', 'Demon Automaton Shikami', OLD + 'Wrath of the Earth God'), (3, 'a07a4', MASK, 'Hakushiki', '? ? ?', 'Demon Automaton Hakushiki', OLD + 'Warning of the Heaven God'),
+for g, at, form, *texts in ((2, '65854', MASK, 'Shikami', '? ? ?', 'Demon Automaton Shikami', OLD + "Earth God's Wrath"), (3, 'a07a4', MASK, 'Hakushiki', '? ? ?', 'Demon Automaton Hakushiki', OLD + "Heaven God's Rebuke"),
         (2, '7190c', ONI, 'Green Oni', 'Oni Shikigami "Green"', 'Demon Automaton Steam Oni'), (2, '79954', ONI, 'Red Oni', 'Oni Shikigami "Red"', 'Demon Automaton Steam Oni'), (2, '8199c', ONI, 'Blue Oni', 'Oni Shikigami "Blue"', 'Demon Automaton Steam Oni'),
         (2, '899e4', THING, 'Crimson Lotus', 'Bell Shikigami "Crimson Lotus"', 'Weapon'), (2, '91a2c', THING, 'Iron Fence', 'Hanayashiki Central Fence', 'Terrain'), (3, '80684', THING, 'Gold Barrier', 'Gold Barrier', 'Terrain'), (3, '886cc', THING, 'Cursed Bow', 'Drum Shikigami "Cursed Bow"', 'Weapon'),
-        (5, 'd088', THING, 'Feather Robe', 'Feather Robe', 'Weapon'), (5, '150d0', THING, 'Robe', 'Feather Robe', 'Weapon'), (3, '90714', CAR, 'Car', 'Passenger Car', 'Kanzaki Motors'), (3, '9875c', CAR, 'Bus', 'City Bus', 'Grand Imperial Transit'),
+        (5, 'd088', THING, 'Feather Robe', 'Feather Robe', 'Weapon'), (5, '150d0', THING, 'Feather Robe', 'Feather Robe', 'Weapon'), (3, '90714', CAR, 'Car', 'Passenger Car', 'Kanzaki Motors'), (3, '9875c', CAR, 'Bus', 'City Bus', 'Grand Imperial Transit'),
         (4, '1e8c', SHIP, 'Pipe', 'Air Battleship Mikasa', 'Power Pipe'), (4, 'bf0c', SHIP, 'Panel', 'Air Battleship Mikasa', 'Secondary Gun Control Panel'), (4, '15f8c', NAGA, 'Nagayasu', 'Nagayasu Okubo', 'Shintai', OLD + 'Spirit of the Five Elements'), (5, 'fd0', NAGA, 'Nagayasu', 'Nagayasu Okubo', 'Shintai')):
     card('G%02d/CMAP%02d.GRCT@%s' % (g, g, at), *[(0, c, t) for c, t in zip(form, texts)], (0, form[3], (texts + ['None'])[3], LONG))
 
@@ -130,17 +130,17 @@ def column(box, t, ink, size):
     return op
 
 
-T[P + 'G01/E/EV01001EFF00.BT1@984#0'] = column((92, 8, 164, 248), 'Sakura Wars 4', WHITE, 40)
-T[P + 'G01/E/EV01001EFF00.BT1@20aec#0'] = column((92, 4, 164, 252), '~ Fall in Love, Maiden ~', WHITE, 28)
+T[P + 'G01/E/EV01001EFF00.BT1@984#0'] = column((92, 8, 164, 248), 'Sakura Wars 4 ', WHITE, 36)
+T[P + 'G01/E/EV01001EFF00.BT1@20aec#0'] = column((92, 4, 164, 252), '~ Fall in Love, Maiden ~ ', WHITE, 25)
 
 # --- cards of CG_ALL1.DAT ---------------------------------------------------------------------------------------------------------
 import sw3_art_titles as P3, sw4_art_system as P4       # logos of the title screens
 CG = 's4:ADVDATA/CG_ALL1.DAT@%s#0'
-T[CG % '4904008'] = column((280, 100, 360, 330), 'Fall in Love, Maiden', BLACK, 30)
+T[CG % '4904008'] = column((280, 100, 360, 330), 'Fall in Love, Maiden ', BLACK, 27)
 
 
 def end(y):
-    def op(im): im.paste(WHITE + (255,), (480, y, 636, y + 100)); word(im, (470, y, 626, y + 96), 'The End', BLACK, font=K, size=44, align='r')
+    def op(im): im.paste(WHITE + (255,), (480, y, 636, y + 100)); word(im, (450, y, 638, y + 96), 'The End ', BLACK, font=K, size=44, align='r', hard=True)
     return op
 
 
@@ -150,25 +150,72 @@ T[CG % '1f90808'], T[CG % '4754008'] = end(300), end(332)
 @functools.partial(T.__setitem__, CG % '4710808')
 def _(im):
     r = 520, 364, 616, 446; a = np.asarray(im.crop(r).convert('RGB')).astype(int); pink = (a[..., 0] > 205) & (a[..., 0] - a[..., 1] > 55) & (a[..., 2] - a[..., 1] > 8) & (a[..., 2] > 110)
-    k = P3.wide(pink, 7); fill(im, r, lambda _: k, 1); word(im, (500, 372, 636, 440), 'The End', [(255, 150, 185), (255, 96, 148)], (72, 48, 58), 2.2, font=K, size=40)
+    k = P3.wide(pink, 5); fill(im, r, lambda _: k, 1); word(im, (500, 374, 636, 442), 'The End ', [(255, 150, 185), (255, 96, 148)], (72, 48, 58), 2.2, font=K, size=38)
 
 
-T[CG % '46cb808'] = P4.logo((.3265, 428.2, .302, 344.82))
+T[CG % '46cb808'] = P4.logo((.3265, 428.2, .302, 344.82), sat=255)
 
 
 # --- sepia cards of the four games in the staff roll ---------------------------------------------------------------------------
 def sepia(L):
-    a = np.asarray(L).astype(float); c = a[..., :3]; g = c @ (.3, .59, .11); return Image.fromarray(np.dstack([(c * .35 + g[..., None] * .62 + (30, 24, 24)).clip(0, 255), a[..., 3]]).astype('u1'))
+    a = np.asarray(L).astype(float); c = a[..., :3]; g = c @ (.3, .59, .11); o = (c * .2 + g[..., None] * .75 + (50, 28, 22)).clip(0, 255); o[c[..., 1] > c[..., 0] + 25] = 122, 110, 104      # last = blue and green of the numbers
+    return Image.fromarray(np.dstack([o, a[..., 3]]).astype('u1'))
 
 
-def old_logo(M, layer, mask, grow=1):
-    """Japanese letters (mask) of a logo filled up, English layer over it; both as on the title screen, moved by M"""
+def old_logo(M, layer, mask, ribbon=None, behind=None, orange=None, wide=None, exact=False):
+    """Japanese letters (mask) of a logo filled up, English layer over it; all as on the title screen, moved by M (wide = other M for the layer; exact = the mask is only an area, find the letters in it). ribbon: its inside, one colour per row; orange = place of the small "Sakura Wars\""""
     def op(im):
-        m = np.asarray(P3.mapped(P3.flat(mask(), WHITE), M, im.size))[..., 3] > 60; fill(im, (0, 0) + im.size, lambda _: m, grow); im.alpha_composite(sepia(P3.mapped(layer(), M, im.size)))
+        ax, bx, ay, by = M; m = P3.mapped(P3.flat(mask(), WHITE), M, im.size).getchannel('A').point(lambda v: 255 if v > 60 else 0)
+        if orange: m.paste(255, orange)
+        k = np.asarray(m) > 0; k &= not exact or P3.wide(P3.busy(im, 7, 30), 7); fill(im, (0, 0) + im.size, lambda _: k, 1)
+        if behind: b = sepia(P3.mapped(behind(), M, im.size)); b.putalpha(ImageChops.multiply(b.getchannel('A'), m)); im.alpha_composite(b)
+        if ribbon: x0, y0, x1, y1 = (round(v) for v in (ribbon[0] * ax + bx, ribbon[1] * ay + by, ribbon[2] * ax + bx, ribbon[3] * ay + by)); a = np.array(im); a[y0:y1, x0:x1] = a[y0:y1, x0 - 1:x0]; im.paste(Image.fromarray(a))
+        im.alpha_composite(sepia(P3.mapped(layer(), wide or M, im.size)))
     return op
 
 
 def no_subtitle(): L = P4.letters().copy(); clear(L, (0, 284, 640, 480)); return L
 
 
-T[CG % '7074808'] = old_logo((.437, 333.15, .434, 222.45), no_subtitle, P4.japanese)
+T[CG % '7074808'] = old_logo((.437, 333.15, .434, 222.45), no_subtitle, P4.japanese, orange=(372, 330, 504, 346), wide=(.455, 328.5, .45, 219.5))
+T[CG % '71c1808'] = old_logo((.44, 334, .444, 220), P4.letters, P4.japanese, P4.RIBBON, P4.behind)
+T[CG % '711b008'] = old_logo((.4475, 19.6, .4425, 216.6), lambda: P3.logo()[0], lambda: P3.area(P3.OLD), (152, 289, 482, 319), exact=True)
+
+
+@functools.partial(T.__setitem__, CG % '6fd2008')
+def _(im):
+    """the letters stood across a plate with an emblem: the plate is drawn anew from its clean parts, the English goes across its middle"""
+    old = im.convert('RGB')
+    for (x0, y0, x1, y1), dx in ((174, 243, 224, 272), 50), ((102, 360, 166, 388), 118), ((103, 296, 117, 366), -14), ((208, 264, 222, 340), 14):       # paper of the same height beside the letters
+        m = Image.new('L', im.size); m.paste(255, (x0, y0, x1, y1)); im.paste(ImageChops.offset(old, -dx, 0).convert('RGBA'), (0, 0), m.filter(ImageFilter.BoxBlur(1.5)))
+    p = Image.new('RGB', (95, 96), G.mode(old.convert('RGBA'), (124, 280, 134, 292))[:3]); side = old.crop((116, 276, 124, 292)); top = old.crop((132, 268, 172, 273)); foot = old.crop((160, 356, 186, 364)); foot.paste(p.getpixel((40, 40)), (0, 0, 26, 3))
+    for y in range(0, 96, 16): p.paste(side, (0, y)); p.paste(side.transpose(Image.FLIP_LEFT_RIGHT), (87, y))
+    for x in range(8, 87, 26): p.paste(foot.crop((0, 0, min(26, 87 - x), 8)), (x, 88))
+    for x in range(3, 92, 40): p.paste(top.crop((0, 0, min(40, 92 - x), 5)), (x, 0))
+    ImageDraw.Draw(p).rectangle((0, 0, 94, 95), None, (118, 86, 72))
+    c = Image.new('RGB', (95 * 4, 96 * 4)); d = ImageDraw.Draw(c); m = Image.new('L', c.size); ImageDraw.Draw(m).ellipse((46, 54, 334, 326), 255); c.paste((92, 62, 50), (0, 0) + c.size); d.ellipse((54, 62, 326, 318), (72, 32, 28)); p.paste(c.resize(p.size, Image.LANCZOS), (0, 0), m.resize(p.size, Image.LANCZOS))
+    seal = old.crop((126, 273, 184, 283)); p.paste(seal, (10, 5)); p.paste(seal.crop((0, 0, 10, 10)), (74, 5)); im.paste(p, (116, 268))
+    for t, box, c, lo in (('Sakura', (104, 288, 222, 330), (226, 164, 166), (196, 128, 134)), ('Wars', (118, 322, 212, 362), (170, 146, 146), (128, 104, 104))):
+        m = P3.fitted(t, box); im.alpha_composite(P3.flat(P3.down(P3.grow(m, 2)), (48, 28, 24))); g = np.zeros((480, 640, 4), 'u1'); g[..., :3] = np.linspace(c, lo, box[3] - box[1])[(np.arange(480) - box[1]).clip(0, box[3] - box[1] - 1)][:, None]; g[..., 3] = np.asarray(P3.down(m)); im.alpha_composite(Image.fromarray(g))
+
+
+# --- plan of the Soubu, status boards of the machines ----------------------------------------------------------------------------
+@functools.partial(T.__setitem__, CG % '51ba008')
+def _(im):
+    for r, t, z in ((196, 56, 446, 84), 'Snake-Type Spiricle Armor', 19), ((250, 84, 390, 109), 'Name: Soubu', 18), ((172, 406, 232, 419), 'Front View', 11), ((385, 279, 435, 290), 'Left View', 10), ((508, 279, 560, 290), 'Rear View', 10), ((385, 405, 437, 417), 'Top View', 10), ((486, 405, 582, 417), 'Left Arm and Sword', 9):
+        fill(im, r, lambda a: a[..., 1] > 98, 2); L = Image.new('RGBA', im.size, (95, 225, 175, 0)); word(L, r, t, (95, 225, 175), size=z, font=B if z > 15 else R); im.alpha_composite(P3.flat(P3.soft(L.getchannel('A'), 2, .7), (60, 180, 130))); im.alpha_composite(L)
+
+
+NAMES = ['Ogami', 'Sakura', 'Sumire', 'Maria', 'Kanna', 'Erica', 'Glycine', 'Coquelicot', 'Lobelia', 'Hanabi']
+def board(y, xs, types, w, ink, steps=1):
+    """xs = places of the names, on a grid of 8 pixels; types = places of the names of the machines, read downwards; steps = coarser greys for the picture without room"""
+    def op(im):
+        old = im.copy()
+        for x, t in xs: im.paste(im.crop((x - 1, y - 9, x + w, y - 2)), (x - 1, y - 1)); letter(im, (x, y - 2, x + 31, y + 7), t, [(ink,) * 3], 7, font=B, align='l')
+        for r, t in types: im.paste(G.mode(im, r), r); word(im, r, t, WHITE, font=S, rot=270, size=11 if '\n' in t else 12, align='l', lead=.95)
+        a = np.array(im); k = np.asarray(old) != a; k[..., 3] = False; a[k] = a[k] // steps * steps; return Image.fromarray(a)
+    return op
+
+
+T[CG % '5f39008'] = board(58, list(zip((98, 147, 193, 242, 291, 355, 401, 449, 498, 546), NAMES)), [((49, 98, 71, 159), 'Koubu\nType 2'), ((307, 98, 323, 159), 'Koubu-F2')], 33, 238, 48)
+for n, xs, r in (0, zip((178, 227), NAMES), ((129, 146, 151, 196), 'Koubu\nType 2')), (1, zip((17, 66, 115, 179, 225), NAMES[2:]), ((132, 146, 147, 196), 'Koubu-F2')), (2, zip((17, 66, 114), NAMES[7:]), None): T[P + 'G03/E/FXI3C00_05.BT1@54#%d' % n] = board(106, list(xs), [r] if r else [], 29, 190)

@@ -22,5 +22,9 @@ SW3 script code (u16): `8xxx` = number or string index, a line ends with `0001`;
 ## Sakura 3: script translated and reviewed (32,404 lines, staff roll and letters included), first run fine
 Done and built on all 3 discs (`tools/sw3_build.py`): script, voiced lines (`text/sw3/lip.tsv`), program and overlay texts, options and file lists, all pictures, movies (songs excepted). Formats: `docs/formats-sw3.md`.
 Test: `tools/sw3_warp.py s3d1 S0203|MGTEST|EBG_VIEWER|G05` (New Game starts that scene or battle), then `SAVE=save3 tools/fc.sh $PWD/build/warp3/disc.gdi`.
-Seen in game: title, memory card, main menu, options, minigame menu and "Pathfinder" start screen, opening scene, battle 1 opening with plates. To see: other minigames, battles, viewer, title cards, saving, disc 2 and 3, staff roll.
+Seen in game: title, memory card, main menu, options, all minigames, opening scene, battle 1 with voiced lines and an attack film. To see: other battles, viewer, title cards, saving, disc 2 and 3, staff roll.
 Left as is: Dream Passport.
+
+## Sakura 4: script translated and reviewed (18,800 lines), first run fine
+Same engine and tools as 3: `tools/sw3_build.py s4` -> `build/sw4/s4`; texts `text/sw4` (script, exe, staff, movies), `text/sw4m` (tile game, viewer, map); pictures `tools/sw4_art_*.py`; films named `S4_NAME`; its .LIP files hold no text. A module short of room gets blanks of one byte (`) (`tools/sw3_mod.py`).
+Test: `tools/sw3_warp.py s4 S0210|G02`, `SAVE=save4 tools/fc.sh $PWD/build/warp3/disc.gdi`. Seen: start, memory card screens, new game up to the opening credits.

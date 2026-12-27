@@ -60,6 +60,10 @@ def build(key, marker):
         f = next(f for f in D.g.files if f.endswith('.LIP')); new, left = sw3_lip.patch(D.read(f), pairs, voiced()); D.replace(f, new); assert not left, left[:9]
     D.replace('SYSLIST.AFS', sw3_sys.patch(D.read('SYSLIST.AFS'), *(() if g == 'sw3' else (sw3_sys.COMMENT4, 16))))
     if not marker: print(key, 'pictures', sw3_gfx.patch(D, key))
+    if not marker and g == 'sw4':                                           # remembered lines before the staff roll
+        import sw4_art_memory as A
+        for f, d in zip((A.DAT, A.IDX), A.captions(D.read(A.DAT), D.read(A.IDX))): D.replace(f, d)
+    if not marker and g == 'sw4': import sw4_art_mini; D.replace('MINIGAME/GAME0.CSD', sw4_art_mini.layout(D.read('MINIGAME/GAME0.CSD')))          # round and match plates
     if not marker:
         films = {f: ('S4_' if g == 'sw4' else '') + os.path.basename(f)[:-4] for f in D.g.files if f.endswith('.SFD')}; films = {f: n for f, n in films.items() if n in sw3_movie.HEAD or sw3_movie.subs(n)}
         with concurrent.futures.ProcessPoolExecutor(4) as X:
