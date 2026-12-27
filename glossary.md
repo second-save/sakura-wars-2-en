@@ -320,3 +320,8 @@
 | 天笠 | Amagasa | |
 | 行動 / 移動 / 攻撃 / 必殺 / 防御 / 回復 / ため / もどる | Action / Move / Attack / Special / Defend / Heal / Charge / Undo | battle commands |
 | 通信 | Call | Kinematron button |
+| 再戦 / タイトルへ戻る | Retry / Back to Title | game over |
+| 光武・改 / 天武 / アイゼンクライト / 脇侍・改 | Koubu Kai / Tenbu / Eisenkleid / Wakiji Kai | machines; every special attack's name: `text/sw2/infoname.tsv` |
+| 太正桜に浪漫の嵐！ | Taisho's cherry blossoms, a storm of romance! | end of every episode preview |
+| 追加公演予定表 / 圏外秘 | Additional Performances / CONFIDENTIAL | program book page |
+| Minigames of Sakura 2 | Capital Holiday, Climber vs. Climber, The Birds!, The Piano Lesson?, Lady Jaws!, Runnin' in the Rain, My Dancing Girl, Slash Toward Tomorrow! | |
