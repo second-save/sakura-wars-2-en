@@ -1,0 +1,145 @@
+"""Build the English Sakura 2 discs: sw2_build.py [--draft] [DISC..] (s2d1 s2d2 s2d3) -> build/sw2/DISC/disc.gdi.   --draft: lines without English show their number"""
+import glob, multiprocessing, os, re, struct, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import batches, s8c, sw2_db, sw2_exe, sw2_text as T
+from disc import Disc
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DRAFT = '--draft' in sys.argv
+batches.GAME = 'sw2'
+CTL = {'s': 0xfffc, 'w': 0xfffb, 'page': 0xfffa}
+WIN_PX, WIN_CODE = 504, {'{n}': 2, '{p}': 3, '{s}': 4}      # system windows: text width; codes of sw2_exe.MSG
+
+
+DATA = None         # what english() returned, the same in every process
+
+
+def start(d):
+    global DATA
+    DATA = d
+
+
+def english():
+    """{(Japanese, speaker): list of units}, {id: ..} of the missing ones, letter pairs"""
+    P = T.Pairs(); E = {r[0]: r[1] for p in sorted(glob.glob(ROOT + '/text/sw2/en/*.tsv')) for r in batches.rows(p) if len(r) == 2}
+    out, miss = {}, []
+    for u in batches.units('sw2'):
+        i = u.get('same', u['id'])
+        if i not in E:
+            miss.append(i)
+        out[u['jp'], u['spk']] = lay(P, u['form'], E.get(i, '[%s]' % i))
+    win = windows(P); digits = [P.units(c)[0] for c in '0123456789ABCD']
+    assert DRAFT or not miss, '%d lines have no English: %s' % (len(miss), miss[:5])
+    print(len(P.code), 'letter pairs,', len(miss), 'lines without English')
+    return out, P, win, digits
+
+
+def lay(P, form, t):
+    out = []
+    parts = batches.pages(t)
+    for body, tag in parts:
+        w = body.strip() if len(parts) > 1 else body         # a blank at the edge joins the text to a name the game adds
+        L = w.split('|') if form == 'choice' else batches.wrap(w, *batches.LIM['sw2']['dlg']) or w.split('|')
+        for n, l in enumerate(L):
+            out += [T.NL] * (n > 0)
+            for a in re.split(r'(\{\w+\})', l):
+                m = re.fullmatch(r'\{([a-z]+)(\d+)\}', a)
+                out += [CTL[m[1]], int(m[2])] if m else P.units(a)
+        if tag:
+            n = re.sub(r'\D', '', tag); out += [0xfffa, int(n)] if n else [0xfffd]
+    return out
+
+
+def windows(P):
+    """system messages: (columns, rows, codes), text wrapped to the window, the window fitted to the text"""
+    R = {int(a): b for a, b in batches.rows(ROOT + '/text/sw2/windows.tsv')}; out = []
+    nat = lambda s: sum(advance(p) for p in T.split(s))
+    fill = lambda s: s.replace('{n}', '000').replace('{p}', 'D').replace('{s}', '0')
+    for i in range(116):
+        t = R[i] if R[i][0] != '=' else R[int(R[i][1:])]; L = []
+        for part in t.split('\\n'):
+            cur = ''
+            for w in part.split(' '):
+                if cur and nat(fill(cur + ' ' + w)) > WIN_PX:
+                    L.append(cur); cur = w
+                else:
+                    cur = cur + ' ' + w if cur else w
+            L.append(cur)
+        u = []
+        for n, l in enumerate(L):
+            u += [1] * (n > 0)
+            for a in re.split(r'(\{\w\})', l):
+                u += [WIN_CODE[a]] if a in WIN_CODE else P.units(a)
+        assert len(L) <= 10, i
+        out.append((max(8, -(-(max(nat(fill(l)) for l in L) + 8) // 32)), len(L), u))
+    return out
+
+
+def advance(p):
+    """letters in the system windows keep their full width"""
+    return min(32, sum(T.W[c] for c in p))
+
+
+def font(raw, P):
+    d = bytearray(P.paint(s8c.unpack(raw))); o = sw2_exe.ADV_W - sw2_exe.FONT
+    for p, (code, _) in P.code.items():
+        d[o + code - 0x8140] = advance(p)
+    return s8c.pack(bytes(d), raw)
+
+
+def script(raw):
+    if not s8c.head(raw):
+        return raw
+    E, d = DATA[0], s8c.unpack(raw)
+    H, L = T.parse(d); R = {i: E.get((s, spk)) for i, s, spk, form in sw2_db.adv(d) if sw2_db.translatable(s)}
+    return T.build(d, [R.get(i) or u for i, u in enumerate(L, 1)], raw)
+
+
+def mes(d):
+    r = sw2_db.mes(d)
+    if not r:
+        return d
+    E = DATA[0]; o = bytearray(4 + 4 * len(r)); struct.pack_into('>I', o, 0, len(r)); at = {}
+    for i, off, h, u in r:
+        s = sw2_db.text(u); u = E[s, sw2_db.SPK.get(h[0] >> 2, 'other%d' % (h[0] >> 2))] if sw2_db.translatable(s) else u
+        while len(o) % 4:
+            o += b'\0'
+        struct.pack_into('>I', o, 4 + 4 * i, len(o)); o += h + struct.pack('<%dH' % (len(u) + 1), *u, 0xffff)
+    lip = 0x3800 if len(d) > 0x3800 else len(d)
+    assert len(o) <= lip, 'battle messages too long'
+    return bytes(o) + d[len(o):lip] + d[lip:]
+
+
+def job(a):
+    kind, name, raw = a
+    if kind == 'adv':
+        return script(raw)
+    if kind == 'mes':
+        return mes(raw)
+    return font(raw, DATA[1])
+
+
+def build(key, pool):
+    D = Disc(key, '%s/build/sw2/%s' % (ROOT, key)); jobs = []
+    for f in D.g.files:
+        b = os.path.basename(f)
+        if re.fullmatch(r'SK\d{4}\w*\.CMP', b) and b[:6] not in sw2_db.SKIP: jobs.append(('adv', f, D.read(f)))
+        elif re.fullmatch(r'(SYS\d+|EV\d+)\.MES', b): jobs.append(('mes', f, D.read(f)))
+        elif b == 'FNT4B.CMP': jobs.append(('font', f, D.read(f)))
+    for (k, f, d), o in zip(jobs, pool.imap(job, jobs, 1)):
+        if o != d:
+            D.replace(f, o)
+    win, digits = DATA[2:]
+    D.replace('1_SK2.BIN', sw2_exe.boot(D.read('1_SK2.BIN')))
+    D.replace('SAKURA1/SK2_ADV.BIN', sw2_exe.windows(sw2_exe.adv(D.read('SAKURA1/SK2_ADV.BIN')), win, digits))
+    D.replace('SAKURA2/SLGNTSV.BIN', sw2_exe.windows(D.read('SAKURA2/SLGNTSV.BIN'), win, digits))
+    for f in D.g.files:
+        if re.search(r'/(M(?!90)\d\dDC|SLGGOVER)\.BIN$', f):
+            D.replace(f, sw2_exe.battle(D.read(f)))
+    print(key, len(jobs), 'text files, moved:', len(D.moved))
+
+
+if __name__ == '__main__':
+    start(english())
+    with multiprocessing.Pool(6, start, (DATA,)) as pool:
+        for key in [a for a in sys.argv[1:] if a[0] != '-'] or ['s2d1', 's2d2', 's2d3']:
+            build(key, pool)

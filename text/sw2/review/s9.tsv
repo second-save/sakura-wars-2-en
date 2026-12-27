@@ -1,0 +1,1971 @@
+== SK0902
+SK0902:522	Ogami	dlg	５時に、事務局か……/どうしようかな？	The Business Office at five... What should I do?
+SK0902:524	Ogami	dlg	どなたですか？	Who is it?
+SK0902:525	Yuri	dlg	由里です。/大神さん、お願いしたいことが/あるんですけど……	It's Yuri. I've got a favor to ask you, Ogami...
+SK0902:526	Ogami	dlg	由里くんか……/ちょっと、待って。	Oh, Yuri... Just a second.
+SK0902:527	Ogami	dlg	由里くん……/お願いしたいことって、/何だい？	So, Yuri... What's this favor you wanted to ask?
+SK0902:528	Yuri	dlg	実は、５時から来賓用玄関で/ポスターのはりかえの/お仕事をやるんです。	Well, at five o'clock I'll be putting up new posters at the guest entrance.
+SK0902:529	Yuri	dlg	時間があったらで/全然かまいませんから、/おヒマなら来てくださいね！	Only if you've got the time, of course! But if you're free, please come!
+SK0902:530	Ogami	dlg	（５時か……あれ？/　かすみくんに頼まれたのも/　確か、５時だったっけ？）	(Five... Wait. Wasn't Kasumi's favor at five o'clock too?)
+SK0902:531	Yuri	dlg	それじゃ、お願いしまーす。/ホントに、時間があったらで/かまいませんからね！	Thanks a bunch! And really, only if you've got the time, okay?
+SK0902:532	Ogami	dlg	あっ、由里くん！	Ah, Yuri!
+SK0902:533	Ogami	dlg	……うーん、弱ったな。/よりによって、両方とも/５時からか……	...Hmm, this is awkward. Of all the times, they both picked five o'clock...
+SK0902:536	Tsubaki	dlg	あの、椿です。/大神さん、/ちょっといいですか？	Um, it's Tsubaki. Do you have a minute, Ogami?
+SK0902:537	Ogami	dlg	……今度は、椿ちゃんか。	...And now it's Tsubaki.
+SK0902:538	Ogami	dlg	やあ、椿ちゃん。/もしかして、/仕事のお願いかい？	Hi, Tsubaki. Let me guess: you need help with some work?
+SK0902:539	Tsubaki	dlg	えーっ！？/大神さん、どうして/わかったんですかー？	Whaaat!? Ogami, how did you know?
+SK0902:540	Tsubaki	dlg	クリスマス公演に備えて、/売店の商品の整理を/５時からする予定なんです。	I'm going to sort the stock in the shop at five, to get ready for the Christmas show.
+SK0902:541	Tsubaki	dlg	大神さんがよろしければ/お手伝いをお願いしようと/思ったんですけど……	And I was wondering if you'd lend me a hand, if you didn't mind...
+SK0902:542	Ogami	dlg	（よりによって/　椿ちゃんも、５時か……）	(Of all the times, Tsubaki wants me at five too...)
+SK0902:543	Tsubaki	dlg	大神さんもお忙しそうですし/時間があったらで/かまいませんから！	I know you must be busy, so only if you have the time!
+SK0902:544	Tsubaki	dlg	それじゃ、あたしは/売店に戻りますから/これで失礼しますね！	Well, I've got to get back to the shop. See you later!
+SK0902:545	Ogami	dlg	ああっ、椿ちゃん！	Ah, Tsubaki!
+SK0902:546	Ogami	dlg	……参ったなあ。/結局、三人に/頼まれてしまったぞ。	...Oh, boy. That makes three of them who want my help.
+SK0902:547	Ogami	dlg	かえでさんとの/約束の時間もあるし……/このへんにしておくか。	And I've still got my appointment with Kaede... I'd better leave it at that.
+SK0902:554	Ogami	dlg	……もう少ししてから/来ることにしよう。	...I'll come back in a little while.
+SK0902:555	Ogami	dlg	あっ、約束の時間だ。/早くかえでさんの部屋に/行かなくては……	Ah, it's time for my appointment. I'd better hurry to Kaede's room...
+SK0902:556	Ogami	dlg	……と思ったら、/かえでさんの部屋の前/じゃないか。	...Oh. I'm already standing right in front of it.
+SK0902:557	Ogami	dlg	それにしても/かえでさん、/いったい何の話だろう。	I wonder what Kaede wants to talk to me about.
+SK0902:558	Ogami	dlg	あの……/大神ですけど。	Um... It's Ogami.
+SK0902:559	Kaede	dlg	あら、大神くん？/ずいぶん早いのね。	Oh, Ogami? You're awfully early.
+SK0902:560	Kaede	dlg	まだ、あたしの方の仕事が/終わってないの。もう少し後で/来てもらえる？	I haven't finished my work yet. Could you come back a bit later?
+SK0902:562	Ogami	dlg	約束の時間には/少し早かったみたいだな。	Looks like I was a little too early.
+SK0902:563	Ogami	dlg	もう少し、どこかで/時間をつぶしてくるとするか。	I guess I'll go kill some more time somewhere.
+SK0902:565	Ogami	dlg	……ここにいても/しょうがないし、/そろそろ行こう。	...There's no point hanging around here. Time to get going.
+SK0902:566	Ogami	dlg	書庫には、誰もいないか……	Nobody in the Archive...
+SK0902:567	Ogami	dlg	みんな、舞台のほうに/行ってるはずだからな……/ここにはいないか。	Everyone must be over at the Stage... No one's here.
+SK0902:569	Ogami	dlg	いないか……/たぶん、舞台のほうに/行ってるんだな。	Not here... Probably over at the Stage.
+SK0902:576	Ogami	dlg	カンナ……/部屋にいるかな？	Kanna... Is she in her room?
+SK0902:577	Ogami	dlg	カンナのネームプレート……/というより、/表札って感じだな、これは。	Kanna's nameplate... Though it looks more like something you'd hang on a front gate.
+SK0902:584	Ogami	dlg	マリア……/部屋にいるかな？	Maria... Is she in her room?
+SK0902:585	Ogami	dlg	マリアの/ネームプレートだ。/シンプルなデザインだな。	Maria's nameplate. A nice, simple design.
+SK0902:596	Ogami	dlg	すみれくん……/部屋にいるかな？	Sumire... Is she in her room?
+SK0902:603	Ogami	dlg	黒鬼会が消滅して、/花組が出動することも/しばらくはないだろうな。	With the Black Demon Society gone, the Flower Division won't be sortieing for a while.
+SK0902:604	Ogami	dlg	今年も、何とか/平穏無事に年を越せそうで/よかった、よかった。	Looks like we'll see this year out in peace after all. Thank goodness for that.
+SK0902:605	Ogami	dlg	魔神器の場所をつきとめる時に/ここの霊子力レーダーが/威力を発揮したっけ。	The spiricle radar in here really proved its worth when we tracked down the Sacred Artifacts.
+SK0902:606	Ogami	dlg	さすがは日本に数台しかない/蒸気演算機。困ったときは/頼りになるな。	One of only a few steam computers in all Japan. It's a real help in a pinch.
+SK0902:611	Ogami	dlg	更衣室には誰もいないな……/風呂場にも、/誰もいないみたいだ。	Nobody in the changing room... And no one in the bath either, it seems.
+SK0902:612	Ogami	dlg	まあ、今はみんな/舞台に行ってるはずだからな。	Well, they should all be at the Stage about now.
+SK0902:613	Ogami	dlg	帝劇のプールは/冬でも温水だから/年中泳げるんだよな。	The Theater's pool is heated, so you can swim all year round, even in winter.
+SK0902:614	Ogami	dlg	確か、地下のボイラー熱を/利用しているって/言ってたっけ……	I think someone said it uses heat from the boilers in the basement...
+SK0902:615	Ogami	dlg	鍛練室には/誰もいないようだな……	Nobody in the Training Room, it seems...
+SK0902:617	Ogami	dlg	クーデター軍が爆破した壁も/すでに修復されている。	The wall the coup troops blew up has already been repaired.
+SK0902:618	Ogami	dlg	しかし、薔薇組の人たちが/魔神器を守っていたとは……/驚きだったな。	Still, who'd have thought the Rose Division was guarding the Sacred Artifacts...
+SK0902:619	Onohiko	dlg	あっ、一郎ちゃんよ！/きゃーっ、いらっしゃーい！	Ooh, it's Ichiro! Eeek! Come in, come iiin!
+SK0902:620	Kotosuke	dlg	魔神器が失われ……/私たちが守るべきものは/なくなってしまったけど……	The Sacred Artifacts are lost... There is nothing left for us to guard, and yet...
+SK0902:621	Onohiko	dlg	あたしたち、もう少し/ここに残って、みんなの応援を/させてもらうことにしたの！	We've decided to stay on a little longer and cheer you all on!
+SK0902:622	Kikunojo	dlg	大神さんと……/まだ……一緒にいられて……/うれしいです。	I'm so happy... that I can still... be here with you, Ogami...
+SK0902:624	Kotosuke	dlg	ところで、大神少尉……/ひとつ、/お聞きしたいことがあるの。	By the way, Ensign Ogami... There is one thing I should like to ask you.
+SK0902:625	Kotosuke	dlg	あなた……魔神器を/壊したことを、ひょっとして/後悔してない？	Destroying the Sacred Artifacts... Do you, perchance, regret it?
+SK0902:626	choice	choice	後悔していません。	I don't regret it.
+SK0902:627	choice	choice	少し……後悔してます。	I regret it... a little.
+SK0902:628	Ogami	dlg	いえ、後悔していません。	No, I don't regret it.
+SK0902:629	Ogami	dlg	魔神器の力に頼ることなく/自分たちの力で、帝都の平和を/守ってみせる……	We'll protect the peace of the capital with our own strength, not the Artifacts' power...
+SK0902:630	Ogami	dlg	その気持ちは、/今も変わりません。	That's how I felt then, and I haven't changed my mind.
+SK0902:631	Onohiko	dlg	きゃーっ！/一郎ちゃん、カッコい～い！	Eeek! Ichiro, you're so dreeeamy!
+SK0902:632	Kikunojo	dlg	大神さん……/ステキです。	Ogami... You're wonderful.
+SK0902:633	Kotosuke	dlg	大神少尉……/その言葉を聞いて、/我々も安心しました。	Ensign Ogami... Hearing those words puts our hearts at ease.
+SK0902:634	Ogami	dlg	実は……/少し、後悔しています。	To tell the truth... I do regret it a little.
+SK0902:635	Ogami	dlg	勢いにまかせて、大変なことを/してしまったんじゃ/ないかと……	I can't help thinking I got carried away and did something terrible...
+SK0902:636	Kotosuke	dlg	……いいえ。/それは、違うわ。	...No. There you are mistaken.
+SK0902:637	Onohiko	dlg	あたしたちが言うのも/何だけど……魔神器なんて/存在しないほうがいいのよ。	Maybe it's not our place to say, but... the world's better off without those Artifacts.
+SK0902:638	Kikunojo	dlg	大神さんの決断は……/その……間違ってないと/思います。	The choice you made, Ogami... Um... I don't think it was wrong.
+SK0902:639	Ogami	dlg	うーん……/よくわかりません。	Hmm... I'm not really sure.
+SK0902:640	Kotosuke	dlg	……大神少尉。/自分の行動に、自信を持って。	...Ensign Ogami. Have faith in what you have done.
+SK0902:643	Kotosuke	dlg	自分たちの平和は、/自分たちの手で守る……	We protect our own peace with our own hands...
+SK0902:644	Kotosuke	dlg	私たちは、目の前の魔神器に/心を奪われて、当たり前の事を/忘れていたようです。	The Artifacts before our eyes stole our hearts, and we forgot so simple a truth.
+SK0902:645	Ogami	dlg	琴音さん……	Kotone...
+SK0902:646	Onohiko	dlg	というわけで、あたしたちも/一郎ちゃんたちと一緒に/平和のためにがんばるわ！	So we're going to do our very best for peace too, right alongside you, Ichiro!
+SK0902:647	Kikunojo	dlg	あたしたち……この部屋に/いつでもいますから……/また、遊びに来てください。	We'll always... be here in this room... so please come and visit us again.
+SK0902:648	Kotosuke	dlg	愛と美の秘密部隊・薔薇組を/これからもよろしく！	The Rose Division, secret unit of love and beauty, remains at your service!
+SK0902:649	Ogami	dlg	は、はあ……/わかりました。	Er, right... Understood.
+SK0902:650	Ogami	dlg	やれやれ……/薔薇組のみんな、まだ帝劇に/居残るみたいだな。	Oh, brother... Looks like the Rose Division is staying on at the Theater.
+SK0902:651	Ogami	dlg	……でもまあ、/にぎやかなほうが楽しいし、/それもいいか。	...Oh well. The livelier the better. Maybe it's not so bad.
+SK0902:652	Onohiko	dlg	あらあ、一郎ちゃん！/また来てくれたのね！	Oooh, Ichiro! You came back to see us!
+SK0902:653	Ogami	dlg	え、ええ……/何となく、足が向いて……	Uh, yes... My feet just sort of brought me here...
+SK0902:654	Kotosuke	dlg	正直な話、私たちも/今、陸軍に戻るわけには/いかないのよ。	To be frank, we can hardly return to the army at present.
+SK0902:655	Onohiko	dlg	京極を失った陸軍は、/今、すっごく/混乱してるじゃない？	The army's in such a tizzy right now, what with losing Kyogoku and all, you know?
+SK0902:656	Kikunojo	dlg	あたしたちが帰ったら……/いっそう……混乱しちゃうと/思いますから……	If we went back... I think it would only... make the confusion worse...
+SK0902:657	Ogami	dlg	な、なるほど。/それもそうですね。	I-I see. You may have a point there.
+SK0902:658	Kotosuke	dlg	ということで、大神少尉。/改めて、/よろしくお願いします。	And so, Ensign Ogami, we place ourselves in your care once more.
+SK0902:659	Onohiko	dlg	一郎ちゃんさえよければ、/ずーっと帝劇にいてあげても/かまわないのよ！	Just say the word, Ichiro, and we'll stay at the Theater for ever and ever!
+SK0902:660	Kikunojo	dlg	斧彦さん……/それ……ステキです！	Oh, Onohiko... That would be... wonderful!
+SK0902:661	Ogami	dlg	は、はあ……/とりあえず、俺/そろそろ行きます。	R-Right... Well, I'd better be going.
+SK0902:662	Onohiko	dlg	あら、残念だわー。/もっとゆっくり/していけばいいのにー。	Aww, what a shame! You could stay and make yourself at home!
+SK0902:663	Kotosuke	dlg	遠慮せずに、/いつでもこの部屋に/お立ち寄りになってね。	Do not be shy. Our door is open to you at any hour.
+SK0902:664	Ogami	dlg	ふう……/あの人たちも/相変わらずだなあ。	Whew... Those three never change.
+SK0902:665	Ogami	dlg	……確かに、あの人たちが/陸軍に戻ったら、たいへんな/騒ぎだろうな。	...It's true, though. If they went back to the army, there'd be an uproar.
+SK0902:666	Ogami	dlg	天武……/花組の、新しい霊子甲冑か。	The Tenbu... The Flower Division's new spiricle armor.
+SK0902:667	Ogami	dlg	花組の戦力も/これでますます増強されて、/心強い限りだ。	With these, the Flower Division is stronger than ever. That's really reassuring.
+SK0902:671	Kasumi	dlg	あの……/大神さん。	Um... Ogami?
+SK0902:679	Yuri	dlg	大神さーん。/ちょっと待ってくださーい！	Ogami! Wait up a second!
+SK0902:680	Ogami	dlg	由里くん……/どうしたんだい？	Yuri... What's the matter?
+SK0902:681	Yuri	dlg	大神さん。/お仕事をお願いしても/いいですか？	Ogami, could I ask you to help me with some work?
+SK0902:682	Ogami	dlg	お仕事？	Some work?
+SK0902:683	Yuri	dlg	ええ。５時から来賓用玄関で/ポスターのはりかえの/お仕事をやるんです。	Yep. At five o'clock I'll be putting up new posters at the guest entrance.
+SK0902:689	Tsubaki	dlg	あ、そうだ！/大神さん、/ちょっと待ってください。	Oh, that's right! Ogami, wait a moment, please.
+SK0902:690	Ogami	dlg	椿ちゃん……/もしかして、/仕事のお願いかい？	Tsubaki... Let me guess: you need help with some work?
+SK0902:691	Tsubaki	dlg	大神さーん。	Ogamiii!
+== SK0903
+SK0903:2	?	dlg	どうぞ。/開いてるわよ。	Come in. It's open.
+SK0903:3	?	dlg	かえでさん……/お話というのは/何でしょうか？	Kaede... What was it you wanted to talk about?
+SK0903:4	?	dlg	花組のクリスマス公演……/『奇跡の鐘』のことは/知ってるわよね？	You know about the Flower Division's Christmas show, "The Bells of Miracle", don't you?
+SK0903:5	?	dlg	ええ。/何でも、クリスマスの夜だけの/特別公演だそうですね。	Yes. I hear it's a special show, for Christmas night only.
+SK0903:6	?	dlg	実は……/花組のみんなから/お願いがあったの。	The thing is... the Flower Division has a request.
+SK0903:7	?	dlg	大神くんに、今度の舞台の/主役を選んでほしい……と。	They want you to choose the lead for this show, Ogami.
+SK0903:8	?	dlg	ええっ！？/お、俺が……/主役を選ぶんですか！？	What!? M-Me... choose the lead!?
+SK0903:9	?	dlg	主役候補は……/今のところ、４人いるの。	At the moment... there are four candidates.
+SK0903:18	?	dlg	……以上の４人よ。	...Those are the four.
+SK0903:19	?	dlg	……やってくれるわね、/大神くん？	...You'll do it, won't you, Ogami?
+SK0903:20	choice	choice	……はい、わかりました。	...Yes, all right.
+SK0903:21	choice	choice	俺には……ムリですよ。	Me...? I couldn't possibly.
+SK0903:22	Ogami	dlg	……はい、わかりました。/俺なりに……/がんばってみます。	...Yes, all right. I'll do the best I can... in my own way.
+SK0903:23	?	dlg	よろしい。/いい返事ね、大神くん。	Good. That's what I like to hear, Ogami.
+SK0903:24	Ogami	dlg	俺には……ムリですよ。/シロウトですし……	Me...? I couldn't possibly. I'm just an amateur...
+SK0903:25	?	dlg	それで、いいのよ。	And that's exactly why it should be you.
+SK0903:26	?	dlg	大神くんに素直な気持ちで/主役を選んでもらいたいって/みんなも、言ってたわ。	They all said they want you to choose the lead by following your heart.
+SK0903:29	?	dlg	たしかに、簡単なことでは/ないと思うけど……/大神くん、お願いするわ。	I know it isn't an easy thing to ask... but please, Ogami.
+SK0903:30	?	dlg	花組のみんなは……/あなたを深く/信頼しているわ。	The Flower Division... They all trust you deeply.
+SK0903:31	?	dlg	どんな形でもいい……/その信頼に、大神くんなりに/こたえてあげてほしいの。	It doesn't matter how... I just want you to answer that trust in your own way.
+SK0903:32	?	dlg	返事は明日聞かせてもらうわ。/今日一日、誰を選ぶか/ゆっくり考えてね。	Give me your answer tomorrow. Take the rest of today to think it over.
+SK0903:34	?	dlg	大神くん、がんばって。/私も期待しているわ。	Good luck, Ogami. I'm looking forward to it too.
+SK0903:35	Ogami	dlg	主役選びか……/うーん……改めて考えると/責任重大だなあ。	Choosing the lead... Hmm... When I think about it, that's a heavy responsibility.
+SK0903:36	Ogami	dlg	この時計……/５時になったのか。	This clock... It's five already?
+SK0903:37	Ogami	dlg	……そういえば！/５時に、手伝いを/頼まれていたっけ……	...That reminds me! They wanted my help at five...
+SK0903:38	Ogami	dlg	かすみくんの伝票整理、/由里くんのポスターはり、/椿ちゃんの売店の手伝い……	Kasumi's sales slips, Yuri's posters, Tsubaki's work in the shop...
+SK0903:39	Ogami	dlg	うーん……/誰を手伝いに行こう。	Hmm... Who should I go and help?
+SK0903:40	choice	choice	かすみを手伝いに行く。	Go and help Kasumi.
+SK0903:41	choice	choice	由里を手伝いに行く。	Go and help Yuri.
+SK0903:42	choice	choice	椿を手伝いに行く。	Go and help Tsubaki.
+SK0903:43	Ogami	dlg	……よし。/かすみくんを手伝いに/事務局に行こう。	...All right. I'll go to the Business Office and help Kasumi.
+SK0903:44	Ogami	dlg	……よし。/由里くんを手伝いに/来賓用玄関に行こう。	...All right. I'll go to the guest entrance and help Yuri.
+SK0903:45	Ogami	dlg	……よし。/椿ちゃんを手伝いに/売店に行こう。	...All right. I'll go to the Shop and help Tsubaki.
+SK0903:46	Ogami	dlg	やあ、かすみくん。/手伝いに来たよ。	Hi, Kasumi. I've come to help.
+SK0903:48	?	dlg	それじゃ、さっそくですけど/伝票整理をお願いしますね。	Then, if you don't mind starting right away, could you sort these sales slips?
+SK0903:49	Ogami	dlg	ああ、いいとも。	Sure, no problem.
+SK0903:50	?	dlg	大神さん、お疲れさまでした。/おかげで、助かりました。	Thank you for all your work, Ogami. You were a great help.
+SK0903:53	Ogami	dlg	……あ、ごめんごめん。/ちょっと、考えごとを/していたから……	...Oh, sorry about that. I was just thinking about something...
+SK0903:54	Kasumi	dlg	…………	...
+SK0903:55	?	dlg	……大神さん。/今から、お時間ありますか？	...Ogami? Do you have some time now?
+SK0903:56	Ogami	dlg	……ああ、大丈夫だけど。	...Yeah, I'm free.
+SK0903:57	?	dlg	じゃ、お食事に行きましょう。/煉瓦亭っていう、おいしい/お店があるんです。	Then let's go and have dinner. There's a lovely restaurant called the Rengatei.
+SK0903:58	?	dlg	手伝っていただいたお礼です。/それに、大神さんの悩みごとも/気になりますし。	It's my thanks for your help. And I'm a little worried about what's troubling you.
+SK0903:59	Ogami	dlg	えっ？/で、でも……	Huh? B-But...
+SK0903:60	?	dlg	私、着がえてきますから。/少し、お待ちに/なってください。	I'll go and get changed. Please wait here a moment.
+SK0903:61	Ogami	dlg	お……おい、/かすみくん！	H-Hey, Kasumi!
+SK0903:62	?	dlg	……そうだったんですか。/主役を選ぶのは、たしかに/責任重大ですね。	...So that's what it was. Choosing the lead certainly is a heavy responsibility.
+SK0903:63	Ogami	dlg	……ごめん。/せっかく誘ってもらったのに/こんな話になっちゃって……	...I'm sorry. You were kind enough to invite me, and here I am talking about this...
+SK0903:64	?	dlg	いえ、いいんですよ。/いつも、大神さんには/手伝っていただいてますし。	Oh, not at all. You're always helping me out, after all.
+SK0903:65	?	dlg	たまには、私も/大神さんのお力に/なりたいんです。	Once in a while, I'd like to be of some help to you too, Ogami.
+== SK0903
+SK0903:66	?	dlg	……ところで、大神さんが/一番気になっていることは/何なんですか？	...Tell me, Ogami, what is it that's weighing on you the most?
+SK0903:68	choice	choice	誰がいいか、わからないんだ。	I don't know who'd be best.
+SK0903:69	choice	choice	残った人のことを考えると……	I think of those I don't pick...
+SK0903:70	Ogami	dlg	誰を選べばいいのか……/誰が一番適役なのか……/わからないんだ。	Who should I choose? Who's best suited to the role...? I just don't know.
+SK0903:71	?	dlg	……大神さんは、/まじめですからね。/無理もありません。	...You take things so seriously, Ogami. It's only natural.
+SK0903:72	Ogami	dlg	選ばれずに、残った人の/気持ちを考えると……/どうしても選べないんだ。	When I think how the ones I don't choose will feel... I just can't do it.
+SK0903:73	?	dlg	……そうだと思いました。/大神さんは、/やさしいですからね。	...I thought that might be it. You have such a kind heart, Ogami.
+SK0903:74	Ogami	dlg	どうしてだか……/自分でもわからないんだ。	What is it, I wonder... I don't even know myself.
+SK0903:75	?	dlg	突然、言われたのでは/無理もありませんね。	It was sprung on you so suddenly. It's only natural.
+SK0903:76	?	dlg	私は……大神さんが/一番、好きな方を選べば……/いいと思います。	I think... you should choose the one you like the most, Ogami.
+SK0903:77	?	dlg	大神さんの思いは/きっと伝わると思います。/それが舞台を熱くします。	I'm sure your feelings will reach her. And that's what will bring the stage to life.
+SK0903:78	Ogami	dlg	かすみくん……	Kasumi...
+SK0903:79	?	dlg	誰を主役に選んでも/モメるときは/モメると思います。	Whoever you choose for the lead, if there's going to be a fuss, there'll be a fuss.
+SK0903:80	?	dlg	だから大神さんなんじゃない。/みんな、大神さんを/信頼しているんです。	That's just why it has to be you, Ogami. Everyone trusts you.
+SK0903:81	Ogami	dlg	そうだね……/とにかく主役を決めないと/幕が開かないしね。	You're right... The curtain can't go up until I choose a lead, after all.
+SK0903:82	Ogami	dlg	ありがとう、かすみくん。/相談に乗ってくれて……	Thank you, Kasumi. For listening to my troubles...
+SK0903:83	?	dlg	いえ、そんな……/お力になれて、よかったです。	Oh, it was nothing... I'm glad I could help.
+SK0903:84	?	dlg	それじゃあ、大神さん。/ここから先は、私に/つきあってくださいね。	Now then, Ogami. From here on, I'd like you to keep me company.
+SK0903:85	?	dlg	煉瓦亭のおいしいお料理を/ゆっくり楽しみましょう。	Let's take our time and enjoy the Rengatei's delicious cooking.
+SK0903:86	Ogami	dlg	やあ、由里くん。/手伝いに来たよ。	Hi, Yuri. I've come to help.
+SK0903:87	?	dlg	あっ、大神さん！/ホントに来てくれたんですね？/ありがとうございます。	Oh, Ogami! You really came? Thank you so much!
+SK0903:88	?	dlg	それじゃ、さっそくですけど/ポスターのはりかえを/お願いしまーす！	Well then, no time to lose! Let's get these posters changed!
+SK0903:90	?	dlg	大神さん、/ありがとうございました！/ホント、助かりました。	Thanks a million, Ogami! You were a lifesaver.
+SK0903:94	?	dlg	……あやしいなあ。/大神さん、何かあたしに/隠してますね？	...Now that's suspicious. You're hiding something from me, aren't you, Ogami?
+SK0903:95	Ogami	dlg	い、いや……/別に、そんな……	N-No... It's nothing, really...
+SK0903:96	?	dlg	そうだ！　/大神さん、これからちょっと/つきあってもらえますか？	I know! Ogami, will you come along with me for a bit?
+SK0903:97	Ogami	dlg	え？/つきあうって、何に？	Huh? Come along where?
+SK0903:98	?	dlg	あたしたちがよく行く/煉瓦亭っていう洋食屋さんが/あるんです。	There's this place we girls go to a lot, a Western restaurant called the Rengatei.
+SK0903:99	?	dlg	手伝ってくれたお礼もしたいし/大神さんが隠している/お話も知りたいし……	I want to thank you for helping, and I want to hear all about this secret of yours...
+SK0903:100	?	dlg	大神さん。/一緒に行きましょうよ！	Come on, Ogami. Let's go together!
+SK0903:101	Ogami	dlg	えっ！？/ちょ、ちょっと待ってよ、/由里くん。	What!? H-Hang on a second, Yuri!
+SK0903:102	?	dlg	いいから、いいから。/私、着がえてきますから/待っててくださいねー！	Don't you worry about a thing! I'll go get changed, so wait right there!
+SK0903:103	Ogami	dlg	お……おい、/由里くん！	H-Hey, Yuri!
+SK0903:104	?	dlg	ふんふん、なるほど。/大神さんが主役を選ばなくては/ならないわけですね。	Uh-huh, uh-huh, I see. So it's up to you to choose the lead.
+SK0903:105	Ogami	dlg	……実は、そうなんだ。/今、いろいろと/考えているんだけど……	...That's about it, yeah. I've been turning it over in my head...
+SK0903:106	?	dlg	たしかに、/主役を選べって言われたら/責任重大ですねー。	Wow, being told to choose the lead... That IS a heavy responsibility.
+SK0903:107	?	dlg	大神さんが/気になっているのは/どこなんですか？	So which part of it is bothering you, Ogami?
+SK0903:112	?	dlg	大神さん、あいかわらず/優柔不断ですねー。	Same old Ogami. You never can make up your mind!
+SK0903:114	?	dlg	大神さんて/やさしすぎるのよね。	Your trouble is you're too nice, Ogami.
+SK0903:116	?	dlg	大神さん、あいかわらず/のん気ですねー。	Same old Ogami. Not a care in the world!
+SK0903:117	?	dlg	大神さん。/思い切って、一番好きな人を/選びなさいよ。	Ogami, just go for it. Choose the girl you like the best!
+SK0903:118	?	dlg	大神さんの想いが伝われば……/きっとその人もがんばって/最高の舞台になりますって！	If your feelings get through to her, she'll give it her all, and it'll be the best show ever!
+SK0903:120	?	dlg	選ばれなかった人は、たしかに/かわいそうですけど……	Sure, you've got to feel sorry for the ones who don't get chosen...
+SK0903:121	?	dlg	でも、そんなこと気にしてたら/舞台なんてできないですよ。/幕は開けなくちゃ！	But you can't put on a show worrying about that. The curtain has to go up!
+SK0903:122	Ogami	dlg	……たしかに、/ずっと悩んでいても/しょうがないな。	...You're right. It's no use agonizing over it forever.
+SK0903:123	Ogami	dlg	ありがとう、由里くん。/相談に乗ってくれて……	Thanks, Yuri. For listening to my troubles...
+SK0903:124	?	dlg	いえいえ。新しい情報を/仕入れられて、あたしこそ/ありがとうございました。	Not at all! I got a hot new scoop out of it, so I should be thanking you.
+SK0903:125	?	dlg	それじゃ、大神さん。/せっかくですから、お料理を/楽しんでいきましょうよ。	Well, Ogami, now that we're here, let's enjoy the food!
+SK0903:126	?	dlg	あたしも大神さんと/一回くらいデートしたって/バチはあたりませんよね？	Nobody's going to strike me down for having just one date with you, right?
+SK0903:127	Ogami	dlg	やあ、椿ちゃん。/手伝いに来たよ。	Hi, Tsubaki. I've come to help.
+SK0903:128	?	dlg	あっ、大神さん！/ホントに来てくれたんですね？/ありがとうございます！	Oh, Ogami! You really came? Thank you so much!
+SK0903:129	?	dlg	それじゃ、さっそくですけど/売店の荷物の整理を/手伝っていただけますか？	Then can you help me sort out the shop's boxes right away?
+SK0903:131	?	dlg	大神さん、手伝っていただいて/ありがとうございました。/おかげで、助かりました。	Thank you for helping me, Ogami. You really saved the day.
+SK0903:133	?	dlg	……大神さん？/どうかしましたか？	...Ogami? Is something wrong?
+SK0903:136	?	dlg	そうだ、大神さん！/これから、あたしに/つきあってくれますか？	I know, Ogami! Will you come somewhere with me now?
+SK0903:138	?	dlg	煉瓦亭です！/ずっと行きたかったんですよ。/大神さんと……	To the Rengatei! I've been wanting to go forever. With you, Ogami...
+SK0903:139	?	dlg	ねっ、いいでしょ。/煉瓦亭のオムレツ/とってもおいしいんですよ！	Please say yes! The Rengatei's omelets are really yummy!
+SK0903:141	?	dlg	大神さん……/何か……悩んでますよね？/お話を聞かせてください。	Ogami... Something's... bothering you, isn't it? Please, tell me about it.
+SK0903:142	?	dlg	それじゃ、あたし/着がえてきますね。/ちょっと待っててください！	Well, I'll go and get changed. Wait for me, okay?
+SK0903:143	Ogami	dlg	お……おい、/椿ちゃん！	H-Hey, Tsubaki!
+SK0903:144	?	dlg	そうだったんですか……/大神さんが、クリスマス公演の/主役を選ぶんですね……	So that's it... You're choosing the lead for the Christmas show...
+SK0903:145	Ogami	dlg	……実は、そうなんだ。	...That's right, I am.
+SK0903:146	?	dlg	わー！　大神さんが/舞台にかかわるなんて/ステキじゃないですか。	Wow! You, working on a show! That's wonderful, Ogami!
+SK0903:147	?	dlg	で、/何を悩んでるんです？	So what is it that's bothering you?
+SK0903:152	?	dlg	そうですね……/とっても難しいですよね。	Yes, I see... It's really hard, isn't it?
+SK0903:154	?	dlg	そうですね……/選ばれなかったら、/少しさみしいかも……	Yes, I see... It might be a little sad, not getting chosen...
+SK0903:156	?	dlg	何だか、その気持ち……/わかるような気がします。	Somehow... I think I know just how you feel.
+SK0903:158	?	dlg	あの、大神さん……/こんなこと言うと、生意気かも/しれませんけど……	Um, Ogami... Maybe it's not my place to say this, but...
+SK0903:159	?	dlg	あたしは……/大神さんが、一番好きな人を/選べばいいと思います。	I think... you should choose the one you like the most, Ogami.
+SK0903:160	?	dlg	花組のみなさんも、きっと/あたしと同じ気持ちだと/思いますよ……	And I'm sure everyone in the Flower Division feels the same way I do...
+SK0903:162	?	dlg	大神さんは、ずっとみんなの/ことを見ていたんですもの。/自分の目を信じて下さい。	You've been watching over them all this time. Trust your own eyes.
+SK0903:164	Ogami	dlg	ありがとう、椿ちゃん。/相談に乗ってくれて……	Thank you, Tsubaki. For listening to my troubles...
+SK0903:165	?	dlg	えらそうなことを言っちゃって/ごめんなさい……	I'm sorry for talking like such a know-it-all...
+SK0903:166	?	dlg	えへっ！/それじゃ、大神さん。/食べましょうよ！	Hee hee! All right, Ogami, let's eat!
+SK0903:167	?	dlg	大神さんと、一回でいいから/ここに来たかったんです。/やっと、夢がかないました！	I wanted to come here with you, even just once. My dream's finally come true!
+== SK0904
+SK0904:1	?	dlg	さて……そろそろ、/見まわりの時間だな。	Well... It's almost time for my patrol.
+SK0904:2	?	dlg	寒い夜だけど……/これも、仕事だ。	It's a cold night... but duty calls.
+SK0904:3	?	dlg	（さてと……/　まずは、みんなの部屋から/　見まわりをするか）	(Now then... I'll start my patrol with everyone's rooms.)
+SK0904:4	?	dlg	（アイリス……/　もう寝てるかな？）	(Iris... Is she asleep already?)
+SK0904:6	?	dlg	大神だけど……/アイリス……まだ/起きてたのかい？	It's Ogami... Iris... Are you still up?
+SK0904:7	?	dlg	お兄ちゃん……/アイリス……眠れないの。/よかったら……入って。	Big Brother... Iris can't sleep... You can come in... if you want to.
+SK0904:8	?	dlg	……そうか。/それじゃ、少しだけ/おじゃまするよ。	...I see. Then I'll come in, just for a little while.
+SK0904:9	?	dlg	アイリス……/どうしたんだい、/そんな顔して？	Iris... What's the matter? Why the long face?
+SK0904:10	Iris	dlg	ジャンポールに……/相談してたの。	Iris was... asking Jean-Paul for advice.
+SK0904:11	Iris	dlg	アイリス、小さすぎるから/ホントに、主役……/できるのかなあ……って。	Iris is so little... Can Iris really... play the lead?
+SK0904:13	Iris	dlg	あーあ……/アイリス、はやく大人に/なりたいな……	Ohhh... Iris wants to hurry and grow up...
+SK0904:14	Iris	dlg	今のアイリスじゃ……/主役は、ムリだよ。	Iris can't play the lead... not the way Iris is now.
+SK0904:15	choice	choice	そんなことはないよ。	That's not true.
+SK0904:16	choice	choice	それが、かえっていいかもな。	That might be a good thing.
+SK0904:17	choice	choice	確かに……無理があるかもな。	It may be a bit too much for you.
+SK0904:18	Ogami	dlg	そんなことはないよ/アイリス……	That's not true, Iris...
+SK0904:19	Ogami	dlg	子供が、大人の役を/やっていけないことは/ないはずだ。	There's no rule that says a child can't play a grown-up.
+SK0904:20	Ogami	dlg	アイリスなら……/きっと、無邪気で純真な/演技ができると思う。	You'd give an innocent, pure-hearted performance, Iris. I'm sure of it.
+SK0904:21	Iris	dlg	……お兄ちゃん、ホント？	...Really, Big Brother?
+SK0904:22	Ogami	dlg	舞台の専門家じゃないから/えらそうなことは言えないけど/俺は……そう思うよ。	I'm no stage expert, so I shouldn't talk big, but... that's what I think.
+SK0904:24	Iris	dlg	ありがとー、お兄ちゃん。/アイリス……何だか/やれそうな気がしてきた！	Thank you, Big Brother! Now Iris feels like... maybe Iris can do it!
+SK0904:25	Iris	dlg	何の役になっても……/アイリス、いっしょうけんめい/がんばるね！	Whatever part it is... Iris will try super hard!
+SK0904:26	Ogami	dlg	ああ。/がんばれよ、アイリス。	That's the spirit. Do your best, Iris.
+SK0904:27	Ogami	dlg	……それじゃ、俺は/そろそろ見まわりに戻るよ。/おやすみ、アイリス。	...Well, I should get back to my patrol. Good night, Iris.
+SK0904:28	Iris	dlg	おやすみなさーい！	Night-night!
+SK0904:29	Ogami	dlg	それが……/かえっていいかも/しれないぞ。	You know... that might actually be a good thing.
+SK0904:30	Iris	dlg	……えっ？	...Huh?
+SK0904:31	Ogami	dlg	小さいアイリスが/大人の役をやるなんて……/おもしろいじゃないか。	Little Iris playing a grown-up... Wouldn't that be fun to see?
+SK0904:32	Ogami	dlg	それに、アイリスなら……/きっと、無邪気で純真な/演技ができると思う。	Besides, you'd give an innocent, pure-hearted performance, Iris. I'm sure of it.
+SK0904:41	Ogami	dlg	確かに……ちょっと/無理があるかもしれないな。	It's true... It may be a bit too much for you.
+SK0904:42	Iris	dlg	……やっぱり、そう思う？	...You think so too, huh?
+SK0904:43	Iris	dlg	みんなは、アイリスでも/できるって/言ってくれたけど……	Everybody told Iris that Iris could do it, but...
+SK0904:44	Iris	dlg	アイリスには……/まだ、難しいよね。	It's still too hard... for Iris, isn't it?
+SK0904:45	Iris	dlg	……ごめんね、お兄ちゃん。/見まわりの/途中だったのに。	...Sorry, Big Brother. You were in the middle of your patrol.
+SK0904:46	Ogami	dlg	いや……/いいんだよ、アイリス。	No... Don't worry about that, Iris.
+SK0904:47	Iris	dlg	今はムリでも……/アイリス、これから/うんとおけいこして……	Even if Iris can't do it now... Iris is going to practice lots and lots...
+SK0904:48	Iris	dlg	大きくなったら/ちゃんと主役がやれるように/がんばるね！	And when Iris is big, Iris will be able to play the lead for real!
+SK0904:49	Ogami	dlg	そうか……/えらいな、アイリス。	I see... Good for you, Iris.
+SK0904:51	Iris	dlg	うん。/おやすみ、お兄ちゃん。	Uh-huh. Night-night, Big Brother.
+SK0904:52	Ogami	dlg	……ごめん、アイリス。/主役を選ぶ立場上、俺からは/何とも言えないよ。	...Sorry, Iris. I'm the one choosing the lead, so I can't really say anything.
+SK0904:53	Iris	dlg	あっ、そうか……/ごめんね、お兄ちゃん。	Oh, that's right... Sorry, Big Brother.
+SK0904:54	Ogami	dlg	ごめんな、アイリス。/力になれなくて……	I'm sorry, Iris. I wish I could be more help...
+SK0904:55	Iris	dlg	ううん。アイリスなら/だいじょーぶだよ。	Nuh-uh. Iris is just fine!
+SK0904:56	Iris	dlg	お兄ちゃんと話してたら、/何だか、少し……/元気が出てきたから。	Talking to you made Iris... feel a little bit better, Big Brother.
+SK0904:58	Ogami	dlg	それじゃ、俺は/そろそろ見まわりに戻るよ。/おやすみ、アイリス。	Well, I should get back to my patrol. Good night, Iris.
+SK0904:60	Ogami	dlg	サロンには、/特に異常はないな……	Nothing unusual in the Salon...
+SK0904:61	Ogami	dlg	ついでに、遊戯室のほうも/のぞいてみるか。	While I'm here, I'll take a look in the Game Room too.
+SK0904:63	Ogami	dlg	すみれくんじゃないか……	Why, it's Sumire...
+SK0904:64	Sumire	dlg	……！/しょ、少尉！？	...! E-Ensign!?
+SK0904:65	Ogami	dlg	こんなところで……/何をしてたんだい？	What were you doing in here?
+SK0904:66	Sumire	dlg	そ、その……/レコードを聴いていた/ところですわ。	W-Well... I was just listening to a record.
+SK0904:67	Sumire	dlg	レコードを聴きながら、主役の/演じかたを考えていましたの。/おほほほほ……	I was considering how to play the lead while I listened. Ohohoho...
+SK0904:71	Ogami	dlg	すみれくん……/レコード、聴かないのかい？	Sumire... Aren't you going to play the record?
+SK0904:72	Sumire	dlg	あっ……/そ、そうですわね。	Ah... Y-Yes, quite so.
+SK0904:74	Ogami	dlg	……すみれくん？	...Sumire?
+SK0904:75	Sumire	dlg	少尉……/お聞きして/よろしいかしら？	Ensign... Might I ask you something?
+SK0904:76	Ogami	dlg	……何だい？	...What is it?
+SK0904:77	Sumire	dlg	今度の『奇跡の鐘』の主役……/わたくし……ですわよね？	The lead in "The Bells of Miracle"... It will be me... won't it?
+SK0904:78	choice	choice	俺は、そのつもりだよ。	That's what I'm planning.
+SK0904:79	choice	choice	まだ、考えてるところだよ。	I'm still thinking about it.
+SK0904:80	choice	choice	……それは、言えないよ。	...I can't tell you that.
+SK0904:81	Ogami	dlg	俺は……	I...
+SK0904:82	Sumire	dlg	あっ……お待ちになって！	Ah... Wait, please!
+SK0904:83	Sumire	dlg	やっぱり……/今は、おっしゃらないで。	On second thought... do not tell me now.
+SK0904:85	Sumire	dlg	わたくし……/主役をやりたい気持ちは、/十分にあるんですけど……	It is not that I lack the desire to play the lead. Far from it...
+SK0904:86	Sumire	dlg	まだ、きっと……/心の準備が/できていませんの。	But I suppose... my heart is not quite ready yet.
+SK0904:87	Sumire	dlg	お答えを聞くのが……/怖いんです。	I am afraid... to hear your answer.
+SK0904:89	Sumire	dlg	明日になったら……/きっと、少尉の答えを/受け止められると思います。	By tomorrow... I am certain I shall be able to accept it, Ensign.
+SK0904:90	Sumire	dlg	それでは……/わたくしは、これで/失礼いたしますわ。	And with that... I shall take my leave.
+SK0904:91	Ogami	dlg	……おやすみ、すみれくん。	...Good night, Sumire.
+SK0904:92	Sumire	dlg	おやすみなさいませ、少尉。/夜の見まわり、/がんばってくださいな。	Good night, Ensign. Do carry on with your patrol.
+SK0904:94	Ogami	dlg	……さて、/見まわりをつづけるか。	...Well, back to my patrol.
+SK0904:95	Ogami	dlg	まだ、考えてるところだよ。	I'm still thinking about it.
+SK0904:96	Sumire	dlg	そうですか……	I see...
+SK0904:97	Sumire	dlg	少尉……/本当に一生懸命、考えて/らっしゃるんですわね。	Ensign... You truly are giving this your most earnest thought.
+SK0904:98	Sumire	dlg	少尉が/これだけ考えてお選びに/なった人なら……	Whomever you choose after so much deliberation...
+SK0904:99	Sumire	dlg	きっと、すばらしい舞台を/観せてくれるはずですわ。	...will surely show us a splendid performance.
+SK0904:101	Sumire	dlg	少尉。/明日のお答えを、/楽しみにしてますわ。	Ensign, I look forward to your answer tomorrow.
+SK0904:102	Ogami	dlg	ありがとう、すみれくん。	Thank you, Sumire.
+SK0904:103	Sumire	dlg	……もちろん、わたくしなら/最高の舞台をお観せすることを/約束いたしますわよ。	...Naturally, were it I, you would be guaranteed the finest performance of all.
+== SK0904
+SK0904:104	Sumire	dlg	それでは、わたくしは/失礼いたしますわ。/おやすみなさい、少尉。	And now I shall take my leave. Good night, Ensign.
+SK0904:105	Ogami	dlg	ああ。/おやすみ、すみれくん。	Right. Good night, Sumire.
+SK0904:107	Ogami	dlg	それは、明日になるまで/言えないよ。	I can't tell you that until tomorrow.
+SK0904:108	Sumire	dlg	そ、そうですわよね。/いやですわ、わたくしったら。	Y-Yes, of course. Oh, how silly of me.
+SK0904:109	Sumire	dlg	少尉のお答えを聞くのは/明日の楽しみに/とっておきましょう……	I shall save your answer, Ensign, as a pleasure for tomorrow...
+SK0904:112	Sumire	dlg	少尉、わたくしなら/最高の舞台をお観せすることを/約束いたしますわよ。	Were it I, Ensign, you would be guaranteed the finest performance of all.
+SK0904:114	Ogami	dlg	……ごめん、すみれくん。/主役を選ぶ立場上、俺からは/何とも言えないよ。	...Sorry, Sumire. I'm the one choosing the lead, so I can't really say anything.
+SK0904:116	Sumire	dlg	明日になるまで……/胸を踊らせながら/待つことにいたしますわ。	Until tomorrow, then... I shall await it with a fluttering heart.
+SK0904:121	Ogami	dlg	ホールには、/異常なし、と……	Nothing unusual in the hall...
+SK0904:122	Ogami	dlg	そうだ……/テラスのほうも/調べてみるか。	I know... I'll check the Terrace too.
+SK0904:123	Maria	dlg	あっ……隊長。	Ah... Captain.
+SK0904:124	Ogami	dlg	マリア……/こんなところで、/何をしてるんだ？	Maria... What are you doing out here?
+SK0904:125	Maria	dlg	すみません……/台本を、読んでいたら/つい夢中になって……	I'm sorry... I was reading the script, and I became absorbed in it...
+SK0904:126	Maria	dlg	こんな時間になっていたなんて/すっかり気づきませんでした。	I had no idea it had gotten so late.
+SK0904:127	Ogami	dlg	ハハハ……/ずいぶん、熱心だね。	Hahaha... You're really putting your heart into it.
+SK0904:128	Maria	dlg	今年は……本当に/いろいろなことが/ありました。	This year... So much has happened.
+SK0904:129	Maria	dlg	今回の公演は……/その一年をしめくくる、/最後の公演です。	This show... will be our last, the one that closes out the year.
+SK0904:131	Maria	dlg	隊長と一緒に/クリスマスの夜に送る/特別公演……	A special show on Christmas night, together with you, Captain...
+SK0904:132	Maria	dlg	私は……どうしても/成功させたいんです。	I want it to be a success... no matter what.
+SK0904:134	choice	choice	大丈夫、きっと成功するさ。	Don't worry. It'll be a success.
+SK0904:135	choice	choice	俺……責任重大だな。	That's a heavy responsibility.
+SK0904:136	choice	choice	もう休んだほうがいいよ。	You should get some rest now.
+SK0904:137	Ogami	dlg	大丈夫、きっと成功するさ。/マリアの思いは……きっと/お客さんにも届くよ。	Don't worry. It'll be a success. I'm sure your feelings will reach the audience, Maria.
+SK0904:139	Ogami	dlg	さあ、ずっとここにいると/風邪をひくぞ。/そろそろ、中に入ろう。	Come on, you'll catch cold if you stay out here. Let's go inside.
+SK0904:140	Maria	dlg	はい。	Yes.
+SK0904:141	Maria	dlg	……隊長。/クリスマス公演、きっと/成功させましょうね。	...Captain. Let us make this Christmas show a success.
+SK0904:142	Ogami	dlg	ああ。/がんばろう、マリア。	Right. Let's give it our best, Maria.
+SK0904:144	Ogami	dlg	俺……責任重大だな。/そんな大事な公演の主役を/選ぶことになるなんて……	That's a heavy responsibility. To think I'm choosing the lead for such an important show...
+SK0904:145	Maria	dlg	大丈夫ですよ、隊長。/花組のみんなには、それぞれの/持ち味と魅力があります。	It will be all right, Captain. Each of us in the Flower Division has her own charm.
+SK0904:146	Maria	dlg	みんな、隊長の期待にこたえる/すばらしい舞台を/見せてくれますよ。	Every one of us would give you a wonderful performance, worthy of your hopes.
+SK0904:147	Maria	dlg	あとは、隊長が……/その人の背中を/押してあげるだけです。	All that remains, Captain... is for you to give her that one little push.
+SK0904:149	Maria	dlg	それでは、隊長。/私は、部屋に戻ります。	Well then, Captain. I will return to my room.
+SK0904:150	Ogami	dlg	ああ。/おやすみ、マリア。	Right. Good night, Maria.
+SK0904:151	Maria	dlg	おやすみなさい、隊長。/見まわり、/がんばってください。	Good night, Captain. Good luck with your patrol.
+SK0904:152	Ogami	dlg	……よし。/見まわりをつづけるか。	...All right. Back to my patrol.
+SK0904:153	Ogami	dlg	マリアの気持ちは/よくわかるけど……今日は、/もう休んだほうがいいよ。	I understand how you feel, Maria, but... you should get some rest now.
+SK0904:154	Ogami	dlg	それに、ここは冷えるから、/中に入ったほうがいいよ、/マリア。	Besides, it's chilly out here. You'd better go inside, Maria.
+SK0904:155	Maria	dlg	ええ、隊長の/おっしゃる通りです。/中に入りましょう。	Yes, you're right, Captain. Let us go inside.
+SK0904:160	Ogami	dlg	俺も、今度の公演の/手伝いをさせて/もらうことになった。	I'll be helping with this show too.
+SK0904:161	Ogami	dlg	それだけに……舞台が/成功してほしいという気持ちは/マリアと変わらないよ。	So I want it to be a success... every bit as much as you do, Maria.
+SK0904:162	Maria	dlg	……そうですね。/隊長、がんばってください。	...I see. Good luck, Captain.
+SK0904:163	Ogami	dlg	ああ。/ありがとう、マリア。	Right. Thank you, Maria.
+SK0904:168	Ogami	dlg	さて……/次はどこに行こう。	Now then... Where to next?
+SK0904:169	Ogami	dlg	……ん？/中庭に……/誰かいるみたいだぞ？	...Hm? Is there someone... in the courtyard?
+SK0904:171	Ogami	dlg	レニじゃないか……/どうしたんだ、こんなところに/突っ立って……	Why, it's Leni... What are you doing, standing around out here?
+SK0904:172	Leni	dlg	隊長か……	Captain...
+SK0904:173	Leni	dlg	何だか、急に体を/動かしたくなって……/ここに来たんだ。	I suddenly felt like moving my body... So I came here.
+SK0904:174	Leni	dlg	隊長……/よかったら、ボクの踊りを/見ていってくれない？	Captain... If you like, will you watch me dance?
+SK0904:176	choice	choice	レニの……踊り？	You... dance?
+SK0904:177	choice	choice	見まわりの途中だから……	I'm in the middle of my patrol...
+SK0904:179	Leni	dlg	ありがとう。/それじゃ……いくよ。	Thank you. Then... here I go.
+SK0904:180	Leni	dlg	はっ！	Hah!
+SK0904:181	Ogami	dlg	（おおっ……）	(Whoa...)
+SK0904:182	Ogami	dlg	（いつもの静かなレニからは/　想像できない/　情熱的な踊りだな）	(What a passionate dance. You'd never imagine it from quiet Leni.)
+SK0904:183	Leni	dlg	舞台には……/神様がいるんだ。	There's a god... on the stage.
+SK0904:184	Ogami	dlg	……神様？	...A god?
+SK0904:185	Leni	dlg	……そう。/ダンスや演技が/あるレベルを超えたとき……	...Yes. When dancing or acting goes beyond a certain level...
+SK0904:186	Leni	dlg	ボクたち役者には、/神様の微笑みが見える。	We actors can see the god smile.
+SK0904:187	Leni	dlg	だから、『奇跡の鐘』にも、/神様が微笑んでくれるように、/ボクは……がんばるよ。	I want the god to smile on "The Bells of Miracle" too. So I'll... do my best.
+SK0904:188	Leni	dlg	今度の舞台は……/絶対に……/成功させたいから……	This show... I want it to succeed... No matter what...
+SK0904:190	Leni	dlg	ごめん、隊長。/見まわりの途中に……	Sorry, Captain. You were on patrol...
+SK0904:191	Ogami	dlg	いや、いいんだよ。/気にしないで。	No, it's fine. Don't worry about it.
+SK0904:192	Leni	dlg	……ありがとう。/それじゃ、ボクは/部屋に帰るよ。	...Thank you. I'll go back to my room now.
+SK0904:193	Ogami	dlg	そうか。/おやすみ、レニ。	I see. Good night, Leni.
+SK0904:194	Leni	dlg	……おやすみ、隊長。	...Good night, Captain.
+SK0904:196	Ogami	dlg	レニの……踊り？	You... dance?
+SK0904:197	Leni	dlg	ボク……/星組の時に、バレエを/習ったんだ。	I learned ballet... in the Star Division.
+SK0904:199	Leni	dlg	それじゃ……いくよ。	Then... here I go.
+SK0904:216	Ogami	dlg	せっかくだけど……/まだ、見まわりの/途中だから……	I'd like to, but... I'm still in the middle of my patrol...
+SK0904:217	Leni	dlg	そうか……/ごめん。	I see... Sorry.
+SK0904:218	Ogami	dlg	それじゃ、俺は行くよ。/レニも、あまり/遅くならないようにな。	Well, I'll be going. Don't stay up too late, Leni.
+SK0904:219	Leni	dlg	うん、わかった。	Right. Understood.
+SK0904:220	Ogami	dlg	……ごめん、レニ。主役を選ぶ/立場上、レニの踊りだけを/見るわけにはいかないよ。	...Sorry, Leni. I'm the one choosing the lead, so I can't watch only you dance.
+SK0904:224	Ogami	dlg	さて……/地下の見まわりを始めるか。	Now then... Time to start on the basement.
+SK0904:225	Ogami	dlg	……ん？/カンナじゃないか。	...Hm? Is that Kanna?
+SK0904:226	Kanna	dlg	おっ、隊長か……	Oh, hey, Captain...
+SK0904:227	Kanna	dlg	聖母様役の/台本を読んでたんだけど……/こりゃあ、難しいなあ。	I was just reading the script for the Holy Mother part... Man, this is a tough one.
+SK0904:228	Kanna	dlg	リア王とか、孫悟空とか……/あたいは、男っぽい役が/ほとんどだったんだ。	King Lear, Sun Wukong... Most of my parts have been kinda manly, y'know?
+SK0904:229	Kanna	dlg	女性らしさが求められる/この役……ホントに、/あたいにできるのかなあ？	But this one's gotta be all womanly... You think I can really pull it off?
+SK0904:230	choice	choice	きっと、できるよ！	Of course you can!
+SK0904:231	choice	choice	さあ……どうだろう。	Well... Who knows?
+SK0904:232	choice	choice	確かに……難しいな。	It's a tough one... for sure.
+SK0904:233	Ogami	dlg	きっと、できるよ！/カンナなら、大丈夫。	Of course you can! You'll do just fine, Kanna.
+SK0904:234	Kanna	dlg	えっ……/ホ、ホントか？	Huh...? Y-You mean it?
+SK0904:235	Ogami	dlg	ああ、ホントさ。/そんなに難しく/考えないで……	Yeah, I mean it. Don't think about it so hard...
+SK0904:236	Ogami	dlg	いつものカンナらしく/体当たりでいけば/いいんだよ。	Just throw yourself at it, the way you always do.
+SK0904:237	Kanna	dlg	隊長……	Captain...
+SK0904:238	Kanna	dlg	ありがとよ、隊長。/何だか……自信が出てきたよ。	Thanks, Captain. I'm kinda... starting to feel like I can do this.
+SK0904:239	Kanna	dlg	確かに……花組の中でも、/あたいにしかできない/演技だって……あるよな。	Yeah... There's gotta be some acting in this outfit that only I can do.
+SK0904:240	Kanna	dlg	あたいは、あたいらしく……/男っぽいヒロインも、/悪くないよな。	I'll just be me... A manly heroine wouldn't be half bad, huh?
+SK0904:241	Kanna	dlg	へへっ……どんな舞台に/なるのか、自分でも/楽しみになってきたぜ。	Heheh... Now even I can't wait to see what kinda show it'll be.
+SK0904:243	Kanna	dlg	ありがとよ、隊長！/主役になっても、なれなくても/いい演技ができそうだ。	Thanks, Captain! Lead or no lead, I'm gonna put on a heck of a show.
+SK0904:244	Kanna	dlg	それじゃ、あたいは/もう寝るよ。/おやすみ、隊長！	Well, I'm hitting the sack. 'Night, Captain!
+SK0904:247	Ogami	dlg	さあ……どうだろうね。/どういう結果になるかは、/誰にもわからない。	Well... Who knows? Nobody can tell how it'll turn out.
+SK0904:248	Ogami	dlg	でも、たとえ何の役でも……/カンナが一生懸命やれば/結果はついてくるよ。	But whatever part it is... if you give it your all, Kanna, the results will follow.
+SK0904:250	Kanna	dlg	そうだよな……/今、悩んだって/はじまらねえ。	Yeah, you're right... No use stewing over it now.
+SK0904:251	Kanna	dlg	あたいは、あたいらしく……/一生懸命、/がんばってみるよ。	I'll just be me... and give it all I've got.
+SK0904:252	Kanna	dlg	へへっ、意外に/男っぽいところが/受けるかもしれねえしな。	Heheh, who knows? Maybe they'll go nuts for my manly side.
+SK0904:258	Ogami	dlg	確かに……難しいな。	It's a tough one... for sure.
+SK0904:259	Kanna	dlg	隊長も……/やっぱり、そう思うか？	So you... figure so too, Captain?
+SK0904:260	Kanna	dlg	あたいには……/大役すぎるよな。	It's just too big a part... for me, huh?
+SK0904:261	Kanna	dlg	まあ、主役でも/そうでなくても、/一生懸命がんばるよ。	Well, lead or no lead, I'm gonna give it all I've got.
+SK0904:263	Kanna	dlg	おっと、いけねえ……/もうこんな時間か。	Whoa, shoot... Is it that late already?
+SK0904:267	Ogami	dlg	……ごめん、カンナ。/主役を選ぶ立場上、俺からは/何とも言えないよ。	...Sorry, Kanna. I'm the one choosing the lead, so I can't really say anything.
+SK0904:268	Kanna	dlg	あっ……/そういえば、そうだったな。	Oh... Yeah, come to think of it, that's right.
+SK0904:269	Kanna	dlg	悪い悪い、/ヘンなこと聞いちゃってよ。	My bad, my bad. Shouldn't have put you on the spot like that.
+SK0904:273	Ogami	dlg	さて……/次は、音楽室だな。	Now then... The Music Room is next.
+SK0904:274	Ogami	dlg	……ん？/織姫くんじゃないか。	...Hm? Is that Orihime?
+SK0904:275	Orihime	dlg	その声は……	That voice...
+SK0904:276	Orihime	dlg	少尉さん……/夜の見まわりですかー。	Mister Ensign... Are you on your night patrol?
+SK0904:277	Ogami	dlg	ピアノを弾いていたのかい？	Were you playing the piano?
+SK0904:278	Orihime	dlg	ええ……/そのつもりで、ここに/来たんですけど……	Yes... Well, that's what I came here to do, but...
+SK0904:279	Orihime	dlg	ピアノを弾こうと思っても……/どうしても、/弾けないんでーす。	I try and I try to play the piano... and it just won't come!
+SK0904:280	Ogami	dlg	えっ？	Huh?
+SK0904:281	Orihime	dlg	ピアノは、指ではなく/心で弾くものなのでーす。	You see, you play the piano not with your fingers, but with your heart!
+SK0904:282	Orihime	dlg	いつもなら、/何も考えずに/指が動き出すのに……	Usually my fingers just start dancing before I even think...
+SK0904:283	Orihime	dlg	たぶん、『奇跡の鐘』の/主役のイメージが、うまく/浮かばないからでーす。	It must be because I can't picture the lead in "The Bells of Miracle" at aaall.
+SK0904:285	choice	choice	自信を持てよ、織姫くん。	Have confidence, Orihime.
+SK0904:286	choice	choice	そういう時もあるよ。	Everyone has times like that.
+SK0904:287	choice	choice	今日は、ゆっくり休みなよ。	Get a good rest tonight.
+SK0904:288	Ogami	dlg	自信を持てよ、織姫くん。/自分なら、きっと/できるんだって……	Have confidence, Orihime. Tell yourself you can do it...
+SK0904:289	Ogami	dlg	いつもの、自信満々の/織姫くんを……/思い出すんだ。	Remember the usual Orihime... the one who's so sure of herself.
+SK0904:292	Orihime	dlg	……！/弾けたでーす！	...! I did it! I played!
+SK0904:293	Ogami	dlg	ほら、織姫くん……/弾けたじゃないか。	See, Orihime...? You can play after all.
+SK0904:294	Orihime	dlg	少尉さん……/ありがとうございまーす。	Mister Ensign... Thank you sooo much!
+SK0904:295	Orihime	dlg	少尉さん、もう心配は/いりませんねー。	You don't have to worry anymore, Mister Ensign!
+SK0904:296	Orihime	dlg	わたし、すっかり/いつもと同じ！/もう自信満々でーす。	I'm totally my old self again! I'm just bursting with confidence!
+SK0904:297	Ogami	dlg	ハハハ……/それはよかった。	Hahaha... I'm glad to hear it.
+SK0904:298	Orihime	dlg	クリスマス公演の主役の/イメージだって、バッチリ/わいてきましたー。	And now I can picture the lead in the Christmas show perfectly, too!
+SK0904:299	Orihime	dlg	少尉さん、ビッグボートに/のったつもりで/安心しててくださーい。	So just sit back and relax, Mister Ensign! It'll be smoooth boating from here!
+SK0904:300	Ogami	dlg	（……ビッグボート？/　大船に乗ったつもりで……/　ってことかな？）	(...Smooth boating? Does she mean... smooth sailing?)
+SK0904:301	Ogami	dlg	そういう時もあるよ。/あせらず、気長に待つといい。	Everyone has times like that. Don't rush it, just be patient.
+SK0904:302	Ogami	dlg	そのうち、自然に/弾けるようになるから。	Before you know it, you'll be playing naturally again.
+SK0904:303	Orihime	dlg	……そうなんですかー？	...You really think so?
+SK0904:304	Ogami	dlg	織姫くんは、いつも/自信満々だから、経験が/ないのかもしれないけど……	You're always so sure of yourself, Orihime, so maybe this is new to you...
+SK0904:305	Ogami	dlg	誰だって、調子が/悪くなる時はあるものさ。	But anyone can have an off day.
+SK0904:307	Ogami	dlg	それじゃ、今日は/ゆっくり休みなよ。	So get a good rest tonight.
+SK0904:308	Orihime	dlg	……わかったでーす。/それじゃ、少尉さん。/おやすみなさーい。	...All riiight. Well then, Mister Ensign. Good niiight!
+SK0904:310	Ogami	dlg	さて……/俺も、そろそろ行くか。	Now then... I should get going too.
+SK0904:311	Ogami	dlg	今日は、ゆっくり休みなよ。/きっと、疲れているんだよ。	Get a good rest tonight. You're probably just tired.
+SK0904:313	Ogami	dlg	さあ、織姫くん……	Come on, Orihime...
+SK0904:314	Orihime	dlg	くやしいですけど……/今日は、いったん部屋に/帰りまーす。	I hate to give up, but... for tonight, I'll go back to my room.
+SK0904:315	Orihime	dlg	それじゃ、少尉さん……/おやすみなさーい。	Well then, Mister Ensign... Good niiight!
+SK0904:318	Ogami	dlg	……ごめん、織姫くん。/主役を選ぶ立場上、俺からは/何とも言えないよ。	...Sorry, Orihime. I'm the one choosing the lead, so I can't really say anything.
+SK0904:319	Orihime	dlg	……そういえば、/そうでしたね。	...Oh, that's right. You are, aren't you?
+SK0904:320	Orihime	dlg	でも、これぐらいは/話にのってくれても/いいと思いますけどー。	But I think you could at leeeast have heard me out about this!
+SK0904:321	Orihime	dlg	……それじゃ、少尉さん。/わたし、部屋に帰りまーす。/おやすみなさーい。	...Well then, Mister Ensign. I'm going back to my room. Good niiight!
+SK0904:324	Ogami	dlg	さて……/楽屋や舞台のほうを/見ておこうかな。	Now then... I'd better check the Dressing Room and the Stage.
+SK0904:325	Ogami	dlg	おっ……/紅蘭じゃないか……	Oh... Is that Kohran?
+SK0904:326	Kohran	dlg	お……大神はん！	O-Ogami!
+SK0904:327	Ogami	dlg	……眠れないのかい？	...Can't you sleep?
+SK0904:328	Kohran	dlg	う、うん……	Y-Yeah...
+SK0904:329	Kohran	dlg	クリスマス公演のことで/ちょっとな……	I've just been thinkin' about the Christmas show...
+SK0904:330	Kohran	dlg	大神はん……/ウチが……もし主役になったら/どうなってまうんやろ？	Ogami... What if I got the lead? How'd that ever turn out?
+SK0904:331	Kohran	dlg	今は三つ編みにしとるから/わからんかもしれんけど……/ウチ、すごいクセッ毛やし。	Ya can't tell now, 'cause of my braids, but... my hair's a frizzy mess.
+SK0904:332	Kohran	dlg	それに……眼鏡をとったら/何も見えへんから、舞台にも/眼鏡をつけて立つと思う。	And without my glasses... I can't see a thing, so I'd hafta wear 'em on stage.
+SK0904:333	Kohran	dlg	眼鏡をつけた/聖母様役なんて……/やっぱり、ヘンやろ？	A Holy Mother in glasses... Now ain't that just plain weird?
+SK0904:334	choice	choice	ヘンじゃないよ。	It's not weird.
+SK0904:335	choice	choice	逆に、いけるかもしれないぞ。	Actually, it could really work.
+SK0904:336	choice	choice	確かに……そうかもな。	You know... maybe it is.
+SK0904:337	Ogami	dlg	いや、ヘンじゃないよ。/紅蘭、気にしすぎだよ。	No, it's not weird. You worry too much, Kohran.
+SK0904:338	Ogami	dlg	演技で大事なのは、/眼鏡とか、髪の毛とか……/そんなことじゃないと思う。	I don't think glasses or hair... are what matters in acting.
+SK0904:339	Ogami	dlg	その人の気持ちが……/きっと、一番/大事なんじゃないかな。	I think it's what's in your heart... that matters the most.
+SK0904:340	Kohran	dlg	大神はん……	Ogami...
+SK0904:341	Kohran	dlg	大神はんと話してたら……/何だか……自信が出てきたわ。	Talkin' to ya, Ogami... I'm startin' to feel like I can do it.
+SK0904:342	Kohran	dlg	ウチ……/がんばってみる。	I'm gonna... give it a try.
+SK0904:343	Kohran	dlg	ウチの気持ちを/思いっきり、舞台に/ぶつけてみる！	I'm gonna take everythin' I feel and let it all loose up on that stage!
+SK0904:345	Kohran	dlg	ほんなら、ウチ……/部屋にもどるわ。	Well, guess I'll be... headin' back to my room.
+SK0904:346	Kohran	dlg	大神はん……/ホンマ、おおきに。/見まわり、がんばってや！	Thanks a heap, Ogami... I mean it. Good luck with your patrol!
+SK0904:348	Ogami	dlg	逆に……/いけるかもしれないぞ。	Actually... it could really work.
+SK0904:349	Ogami	dlg	眼鏡をかけたヒロイン役なんて/新鮮じゃないか！	A heroine in glasses? Now that's something fresh!
+SK0904:350	Kohran	dlg	そ、そうやろか……	Y-Ya think so...?
+SK0904:351	Ogami	dlg	ああ！/自信を持てよ、紅蘭。	Yeah! Have some confidence, Kohran.
+== SK0904
+SK0904:352	Ogami	dlg	いつも、ほがらかなのが/紅蘭のいいところじゃないか。/それを舞台にぶつけるんだ。	You're always so cheerful, Kohran. That's what's great about you. Put that on the stage.
+SK0904:354	Kohran	dlg	大神はん……/ウチ、やってみるわ！	Ogami... I'm gonna do it!
+SK0904:355	Kohran	dlg	主役になっても、ならんでも/思いっきり、ほがらかに/舞台に立ってみせる！	Lead or no lead, I'm gonna get up on that stage and be as cheerful as can be!
+SK0904:356	Kohran	dlg	ウチのええとこを、/お客さんに、いーっぱい/観てもらうんや！	I'm gonna show the folks out there a whole heapin' helpin' of the best of me!
+SK0904:358	Kohran	dlg	……何だか、気分が/すっきりしたわ。	...Shucks, I feel a whole lot better now.
+SK0904:359	Kohran	dlg	ほんなら……/ウチ、部屋に戻るさかい。/見まわり、がんばってや！	Well then... I'm headin' back to my room. Good luck with your patrol!
+SK0904:361	Kohran	dlg	……おやすみ、大神はん。/ホンマ……おおきに。	...'Night, Ogami. Thanks... I really mean it.
+SK0904:363	Ogami	dlg	うーん……/確かに、そうかもな……	Hmm... You know, maybe it is...
+SK0904:364	Kohran	dlg	大神はんも……/そう思う？	You... think so too, Ogami?
+SK0904:365	Kohran	dlg	やっぱり……/眼鏡をかけとったら、/無理やろうなあ……	Guess it just ain't gonna work... with glasses on, huh...
+SK0904:367	Kohran	dlg	……ええんよ、大神はん。	...It's all right, Ogami.
+SK0904:368	Kohran	dlg	ウチはウチなりに……/舞台、がんばるわ！	I'm gonna do my best on that stage... in my own way!
+SK0904:369	Kohran	dlg	ウチのええとこは、たぶん/元気でほがらかな/とこやと思うし……	I figure the best thing about me is I'm full of pep and always cheerful...
+SK0904:370	Kohran	dlg	主役になっても、ならんでも/とにかく、ウチらしく/がんばってみるわ。	So lead or no lead, I'm just gonna be me and give it my best shot.
+SK0904:375	Ogami	dlg	……ごめん、紅蘭。/俺も、誰を主役に選んでいいか/悩んでいるんだ。	...Sorry, Kohran. I'm struggling over who to choose for the lead myself.
+SK0904:376	Ogami	dlg	公平に考えるためにも……/相談には、乗れないよ。	And to be fair to everyone... I can't give you advice.
+SK0904:377	Kohran	dlg	あっ……/そ……そうか！	Oh... Y-Yeah, of course!
+SK0904:378	Kohran	dlg	……言われてみれば、/その通りやな。/……ホンマ、すんまへん。	...Now that ya mention it, you're dead right. ...I'm real sorry about that.
+SK0904:379	Kohran	dlg	ほんなら、大神はん。/ウチ、そろそろ/部屋に戻るわ。	Well then, Ogami, I'd best be gettin' back to my room.
+SK0904:380	Ogami	dlg	ああ。/おやすみ、紅蘭。	Right. Good night, Kohran.
+SK0904:381	Kohran	dlg	おやすみ、大神はん。/見まわり、がんばってや。	'Night, Ogami. Good luck with your patrol.
+SK0904:383	Ogami	dlg	さて……/最後に、舞台の様子を/見ておくか。	Now then... I'll finish up with a look at the Stage.
+SK0904:384	Ogami	dlg	……ん？/誰か……いるみたいだぞ。	...Hm? Looks like... someone's there.
+SK0904:385	Ogami	dlg	右に、まわって……/足を踏み出す……	Turn to the right... then step forward...
+SK0904:386	Ogami	dlg	（さくらくん……/　踊りの練習を/　しているのかな……）	(Sakura... Is she practicing a dance?)
+SK0904:387	Sakura	dlg	……誰ですか？	...Who's there?
+SK0904:388	Ogami	dlg	（……！/　見つかったか！？）	(...! Did she spot me!?)
+SK0904:390	Ogami	dlg	ごめん、さくらくん……/踊りの練習中に/じゃまをしてしまって……	Sorry, Sakura... I didn't mean to interrupt your dance practice...
+SK0904:391	Sakura	dlg	いえ、いいんですよ。/そろそろ、終わりにしようと/思ってたところですし。	Oh, no, it's all right. I was just about to finish up anyway.
+SK0904:393	Ogami	dlg	今度の公演の/けいこかい？	Were you rehearsing for the show?
+SK0904:394	Sakura	dlg	い、いえ……/あれは、昔からやっている/踊りの型なんです。	N-No... Those are dance forms I've been doing since I was little.
+SK0904:395	Sakura	dlg	今、やっている役や/お芝居を見失いそうに/なったとき……	Whenever I feel like I'm losing sight of my role, or of the play...
+SK0904:396	Sakura	dlg	あの型を……/いつも、くり返すことに/しているんです。	I always go through those forms... over and over again.
+SK0904:398	choice	choice	がんばれよ、さくらくん。	Good luck, Sakura.
+SK0904:399	choice	choice	基本は、大事だからね。	The basics are important.
+SK0904:400	choice	choice	……そろそろ、休みなよ。	...You should get some rest.
+SK0904:402	Sakura	dlg	……ありがとうございます。/あたし、がんばります。	...Thank you very much. I'll do my best.
+SK0904:403	Sakura	dlg	「がんばっておけばよかった」/……って、あとで/後悔しないように……	So that I won't look back later and think, "If only I'd tried harder"...
+SK0904:404	Sakura	dlg	初心に帰って……/一生懸命、がんばります。	I'll go back to where I started... and give it everything I have.
+SK0904:406	Sakura	dlg	……それじゃ、大神さん。/あたし、部屋に戻ります。/見まわり、お疲れ様でした。	...Well then, Ogami, I'll go back to my room. Thank you for patrolling so late.
+SK0904:407	Ogami	dlg	ああ、ありがとう。/おやすみ、さくらくん。	Right, thanks. Good night, Sakura.
+SK0904:408	Sakura	dlg	はい。/おやすみなさい、大神さん。	Yes. Good night, Ogami.
+SK0904:409	Ogami	dlg	……さて、そろそろ/見まわりも終わる時間だな。/俺も、部屋に戻るとするか。	...Well, that's about it for the patrol. I'll go back to my room too.
+SK0904:410	Ogami	dlg	基本は、大事だからね。/初心に帰ることも、/時には必要だ。	The basics are important. Sometimes you need to go back to where you started.
+SK0904:411	Sakura	dlg	……ええ、そうですね。	...Yes, you're right.
+SK0904:412	Sakura	dlg	あたしも……/初めて踊りを踊った時の/緊張感と、楽しさを……	How nervous I was the first time I danced... and how much fun it was...
+SK0904:413	Sakura	dlg	舞台に初めて立った時の/感動を……	How moved I was, the first time I stood on a stage...
+SK0904:414	Sakura	dlg	少し、思い出せたような/気がします。	I feel like I've remembered it now... just a little.
+SK0904:420	Ogami	dlg	……あんまり無理すると、/かえって体によくないぞ。/そろそろ、休みなよ。	...If you push yourself too hard, it'll do you more harm than good. Get some rest.
+SK0904:421	Sakura	dlg	……はい、わかりました。	...All right, I will.
+SK0904:422	Sakura	dlg	……それじゃ、大神さん。/見まわり、お疲れ様でした。/おやすみなさい。	...Well then, Ogami. Thank you for patrolling so late. Good night.
+SK0904:423	Ogami	dlg	ああ。/おやすみ、さくらくん。	Right. Good night, Sakura.
+SK0904:425	Ogami	dlg	……ごめん、さくらくん。/主役を選ぶ立場上、俺からは/何とも言えないよ。	...Sorry, Sakura. I'm the one choosing the lead, so I can't really say anything.
+SK0904:426	Sakura	dlg	あ……ご、ごめんなさい。/あたしったら……/ヘンなこと言っちゃって……	Ah... I-I'm sorry. Listen to me, saying strange things...
+SK0904:427	Sakura	dlg	今、あたしが言ったこと……/気にしないでくださいね。	What I said just now... Please don't worry about it.
+SK0904:432	Ogami	dlg	ふう……/見まわりも、ようやく/終わったな。	Whew... The patrol's finally done.
+SK0904:433	Ogami	dlg	しかし……みんな、/クリスマス公演に向けて/がんばってるんだなあ。	But still... They're all working so hard for the Christmas show.
+SK0904:434	Ogami	dlg	俺は、いったい……/誰を選べばいいんだろう。	Which one of them... should I choose?
+== SK0905
+SK0905:2	Ogami	dlg	おはようございます。	Good morning.
+SK0905:12	Ogami	dlg	（俺が……/　主役に選んだのは……）	(The one I've chosen for the lead is...)
+SK0905:13	?	dlg	……大神くん。/花組の信頼に、/こたえてあげて。	...Ogami. Answer the trust the Flower Division has in you.
+SK0905:14	Ogami	dlg	（俺が選ぶのは……/　さくらくんで、いいのか？）	(I'm choosing... Sakura. Am I sure?)
+SK0905:15	choice	choice	さくらくんしか、いない！	It can only be Sakura!
+SK0905:16	choice	choice	もう少し、考えよう。	I'll think a little more.
+SK0905:17	Ogami	dlg	（これは、大事な決定だ。/　もう少し、考えよう）	(This is an important decision. I'll think a little more.)
+SK0905:18	Ogami	dlg	（俺が選ぶのは……/　すみれくんで、いいのか？）	(I'm choosing... Sumire. Am I sure?)
+SK0905:19	choice	choice	すみれくんしか、いない！	It can only be Sumire!
+SK0905:22	Ogami	dlg	（俺が選ぶのは……/　マリアで、いいのか？）	(I'm choosing... Maria. Am I sure?)
+SK0905:23	choice	choice	マリアしか、いない！	It can only be Maria!
+SK0905:26	Ogami	dlg	（俺が選ぶのは……/　カンナで、いいのか？）	(I'm choosing... Kanna. Am I sure?)
+SK0905:27	choice	choice	カンナしか、いない！	It can only be Kanna!
+SK0905:30	Ogami	dlg	（俺が選ぶのは……/　アイリスで、いいのか？）	(I'm choosing... Iris. Am I sure?)
+SK0905:31	choice	choice	アイリスしか、いない！	It can only be Iris!
+SK0905:34	Ogami	dlg	（俺が選ぶのは……/　紅蘭で、いいのか？）	(I'm choosing... Kohran. Am I sure?)
+SK0905:35	choice	choice	紅蘭しか、いない！	It can only be Kohran!
+SK0905:38	Ogami	dlg	（俺が選ぶのは……/　織姫くんで、いいのか？）	(I'm choosing... Orihime. Am I sure?)
+SK0905:39	choice	choice	織姫くんしか、いない！	It can only be Orihime!
+SK0905:42	Ogami	dlg	（俺が選ぶのは……/　レニで、いいのか？）	(I'm choosing... Leni. Am I sure?)
+SK0905:43	choice	choice	レニしか、いない！	It can only be Leni!
+SK0905:46	Ogami	dlg	俺が主役に選んだのは……/さくらくんです。	The one I've chosen for the lead is... Sakura.
+SK0905:48	?	dlg	大神さん……/ホントに……/あたしでいいんですか？	Ogami... Are you really... sure you want me?
+SK0905:49	Ogami	dlg	ああ。/さくらくん、お願いするよ。	Yes. I'm counting on you, Sakura.
+SK0905:51	Ogami	dlg	俺が主役に選んだのは……/すみれくんです。	The one I've chosen for the lead is... Sumire.
+SK0905:52	?	dlg	少尉……/選んでいただけると/信じていましたわ！	Ensign... I never doubted that you would choose me!
+SK0905:53	Ogami	dlg	ああ。/すみれくん、お願いするよ。	Yes. I'm counting on you, Sumire.
+SK0905:55	Ogami	dlg	俺が主役に選んだのは……/マリアです。	The one I've chosen for the lead is... Maria.
+SK0905:56	?	dlg	隊長……/本当に、私で/よろしいんですか？	Captain... Are you truly certain it should be me?
+SK0905:57	Ogami	dlg	ああ。/マリア、お願いするよ。	Yes. I'm counting on you, Maria.
+SK0905:58	?	dlg	……はい！/隊長の期待にこたえられるよう/がんばります。	...Yes, sir! I will do everything I can to live up to your hopes, Captain.
+SK0905:59	Ogami	dlg	俺が主役に選んだのは……/カンナです。	The one I've chosen for the lead is... Kanna.
+SK0905:61	Ogami	dlg	ああ。/カンナ、お願いするよ。	Yes. I'm counting on you, Kanna.
+SK0905:63	Ogami	dlg	俺が主役に選んだのは……/アイリスです。	The one I've chosen for the lead is... Iris.
+SK0905:64	?	dlg	お兄ちゃん、ホント？/ホントに、/アイリスでいいの！？	Really, Big Brother? You really, truly want Iris!?
+SK0905:65	Ogami	dlg	ああ。/アイリス、お願いするよ。	Yes. I'm counting on you, Iris.
+SK0905:66	?	dlg	うん！/アイリス、がんばる！/アイリス、がんばるよ！！	Yay! Iris will try hard! Iris will try super-duper hard!!
+SK0905:67	Ogami	dlg	俺が主役に選んだのは……/紅蘭です。	The one I've chosen for the lead is... Kohran.
+SK0905:68	?	dlg	お、大神はん……/ホンマに、ウチでええんか？	O-Ogami... Ya really sure ya want me?
+SK0905:69	Ogami	dlg	ああ。/紅蘭、お願いするよ。	Yes. I'm counting on you, Kohran.
+SK0905:70	?	dlg	……うん！/おおきに、大神はん！/ウチ、がんばるで！！	...Yeah! Thanks a bunch, Ogami! I'm gonna knock 'em dead!!
+SK0905:71	Ogami	dlg	俺が主役に選んだのは……/織姫くんです。	The one I've chosen for the lead is... Orihime.
+SK0905:72	?	dlg	少尉さん……/きっと、選んでくれると/信じてましたー！	Mister Ensign... I just knew you would choose me!
+SK0905:73	Ogami	dlg	ああ。/織姫くん、お願いするよ。	Yes. I'm counting on you, Orihime.
+SK0905:74	?	dlg	まかせてくださーい！/必ず、最高の舞台に/してみせまーす！	Leave it to meee! I'll make it the best show ever, I promise!
+SK0905:75	Ogami	dlg	俺が主役に選んだのは……/レニです。	The one I've chosen for the lead is... Leni.
+SK0905:76	?	dlg	隊長……/ボクで……いいの？	Captain... Are you sure... you want me?
+SK0905:1	Leni	dlg	おはよう、大神くん。	Good morning, Ogami.
+SK0905:77	Ogami	dlg	ああ。/レニ、お願いするよ。	Yes. I'm counting on you, Leni.
+SK0905:79	?	dlg	大神さんの選択ですもの。/きっと、すばらしい/舞台になりますよ。	It's Ogami's choice, after all. I'm sure it'll be a wonderful show.
+SK0905:80	?	dlg	まあ、今回は/主役はゆずって/さしあげますわ。	Well, just this once, I shall graciously yield the lead.
+SK0905:81	?	dlg	みんなで協力するわ。/楽しいクリスマスの舞台を/つくりましょうね。	We will all work together. Let's create an enjoyable Christmas show.
+SK0905:82	?	dlg	がんばれよ！/熱い舞台にしようぜ。	Go get 'em! Let's make it a red-hot show!
+SK0905:83	?	dlg	アイリスも、天使役で/がんばるよ！	Iris will try hard as an angel too!
+SK0905:84	?	dlg	きっと、すばらしい/舞台になるで！/楽しみやな！！	It's gonna be a humdinger of a show, I just know it! I can't wait!!
+SK0905:85	?	dlg	うかうかしてると、/わたしが主役、/とっちゃいますからねー。	If you don't watch out, I'll steal that lead right out from under yooou!
+SK0905:86	?	dlg	だいじょうぶ。/舞台の神様がついてるよ。	It'll be all right. The god of the stage is with you.
+SK0905:87	?	dlg	主役は、一人だけじゃないわ。/一つにまとまった花組こそが、/本当の主役なのよ。	There isn't just one lead. The Flower Division, united as one, is the true star.
+SK0905:3	Sakura	dlg	それじゃ……/返事を聞かせてくれる？	Well then... Will you give me your answer?
+SK0905:88	Ogami	dlg	みんな……/きっと、すばらしい/クリスマス公演にしような！	Everyone... Let's make this a wonderful Christmas show!
+SK0905:90	Ogami	dlg	こうして、クリスマス公演/『奇跡の鐘』のけいこが/はじまった。	And so rehearsals began for the Christmas show, "The Bells of Miracle".
+SK0905:91	Ogami	dlg	そして、主役を選んだ俺は、/そのまま、舞台の演出を/担当することになった。	And I, having chosen the lead, ended up directing the show as well.
+SK0905:92	Sakura	dlg	大神さん。/舞台のセットの雰囲気は/どんなものにするんですか？	Ogami, what kind of mood do you want for the stage set?
+SK0905:93	Ogami	dlg	そうだなあ……	Let's see...
+SK0905:94	choice	choice	明るい感じでいこう。	Let's make it bright.
+SK0905:95	choice	choice	荘厳な感じでいこう。	Let's make it solemn.
+SK0905:96	choice	choice	あやしげな感じでいこう。	Let's make it eerie.
+SK0905:97	Ogami	dlg	クリスマスにふさわしく、/明るい感じでいこう。	Let's make it bright, just right for Christmas.
+SK0905:98	Sakura	dlg	はい、わかりました。/明るく、きらびやかな/雰囲気にしましょう。	All right! We'll give it a bright and glittering mood.
+SK0905:99	Kohran	dlg	よっしゃ、まかしとき！/照明をふんだんに使って、/輝くような舞台にするで！	You got it! Leave it to me! I'll pile on the lights and make that stage sparkle!
+SK0905:100	Ogami	dlg	クリスマスの奇跡を/描く舞台だし、/荘厳な感じでいこう。	It's a story about a Christmas miracle, so let's make it solemn.
+SK0905:101	Sakura	dlg	なるほど……/聖夜にふさわしい、/神々しい感じですね。	I see... A sacred feeling, just right for the holy night.
+SK0905:102	Kohran	dlg	よっしゃ、まかしとき！/セットを工夫して、/壮大な舞台にしたるさかい！	You got it! Leave it to me! I'll rig up a set that'll look downright majestic!
+SK0905:103	Ogami	dlg	いっそ、あやしげな感じに/してみるのはどうだい？	How about we go all out and make it eerie?
+SK0905:104	Sakura	dlg	えっ！？/あ……あやしげ、ですか？	What!? E... Eerie, you say?
+SK0905:105	Kohran	dlg	あはは！/ええやないの、さくらはん！/それも、おもしろそうや。	Ahaha! Why not, Sakura? Sounds like a hoot to me!
+SK0905:106	Kohran	dlg	それに、今回の舞台は/大神はんの演出に、/おまかせなんやから！	Besides, this time around, the directin's all up to Ogami here!
+SK0905:107	Kohran	dlg	ほんなら、照明を工夫して/舞台をあやしげな雰囲気に/しておくさかい！	All right, I'll play around with the lights and get that stage lookin' good 'n' spooky!
+SK0905:108	Orihime	dlg	少尉さーん。/劇全体の演出は、/どんな風にするですかー？	Mister Ensiiign! What style do you want for the whole play?
+SK0905:110	choice	choice	感動的にしよう。	Let's make it moving.
+SK0905:111	choice	choice	活劇風にしよう。	Let's make it an action play.
+SK0905:112	choice	choice	喜劇っぽくしよう。	Let's make it a comedy.
+SK0905:113	Ogami	dlg	やっぱり、/感動的に盛り上げよう。	I think we should go for something really moving.
+SK0905:114	Sumire	dlg	いいですわね……/お客様の心を暖かくするような/劇にいたしましょう。	How lovely... Let us give them a play to warm the hearts of the audience.
+SK0905:115	Maria	dlg	それじゃ、台本のほうも/少し書き直しましょう。	Then we should rewrite the script a little.
+SK0905:116	Ogami	dlg	思い切って、/活劇風にしてみるのは/どうだい？	How about we go for broke and make it an action play?
+SK0905:117	Kanna	dlg	いいねえ！/劇はやっぱり/活劇だよな、活劇！	Now you're talkin'! You can't beat a good action play! Action!
+SK0905:118	Maria	dlg	それじゃ、台本のほうも/大急ぎで書き直しましょう。	Then we must rewrite the script, and quickly.
+SK0905:119	Ogami	dlg	大胆に、/喜劇っぽくしてみるのは/どうかな？	How about we do something bold and make it a comedy?
+SK0905:120	Kohran	dlg	それ、おもろいなあ！/年末やし、笑って今年を/しめくくりたいしな！	Now that'd be a riot! It's year-end, so let's wrap it up with a good laugh!
+SK0905:121	Maria	dlg	うーん……/台本を、けっこう直さないと/いけないわね……	Hmm... The script would need quite a lot of rewriting...
+SK0905:122	Kanna	dlg	いいじゃねえかよ、マリア！/明るく楽しく、/パーッといこうぜ！	Aw, why not, Maria? Let's make it bright and fun and go out with a bang!
+SK0905:123	Maria	dlg	……わかったわ。それじゃ、/喜劇風『奇跡の鐘』で/いきましょう。	...Very well. Then "The Bells of Miracle" will be a comedy.
+SK0905:124	Leni	dlg	これで、舞台全体の方針が/だいたい固まったね。	That more or less settles the overall direction of the show.
+SK0905:125	Sakura	dlg	それじゃ、もう一度/最初から通して/おけいこをしてみましょう！	Then let's rehearse it one more time, all the way from the top!
+SK0905:126	Ogami	dlg	昼に、夜に……/花組のけいこは、/熱心につづけられた。	Day and night... the Flower Division threw itself into rehearsals.
+SK0905:127	Ogami	dlg	舞台の方向性が見えはじめ、/いよいよ、劇が/動きはじめようとしていた。	The show had found its direction, and at last the play was about to come to life.
+SK0905:128	Ogami	dlg	そして、いよいよ……/みんなの演技に対する/演出をする時が来た。	And finally... the time came for me to direct everyone's acting.
+SK0905:129	Ogami	dlg	『奇跡の鐘』では、/ヒロイン以外の７人は/天使の役をやることになる。	In "The Bells of Miracle", the seven besides the heroine will play angels.
+SK0905:130	Iris	dlg	ねえねえ、お兄ちゃん。/天使の役の/ことなんだけど……	Hey, hey, Big Brother? About the angel parts...
+SK0905:131	Iris	dlg	アイリスたち、/どんなふうに演技をすれば/いいかなあ？	How do you want Iris and everybody to act?
+SK0905:132	Leni	dlg	……隊長。/天使の役のことなんだけど……	...Captain. About the angel parts...
+SK0905:133	Leni	dlg	ボクたち、どんなふうに/演技をすればいい？	How should we act?
+SK0905:134	choice	choice	息をあわせて、まとまりよく。	Move together, as one.
+SK0905:135	choice	choice	なるべく、ひかえめに。	Keep it as subtle as you can.
+SK0905:136	choice	choice	みんなにまかせるよ。	I'll leave it to all of you.
+SK0905:137	Ogami	dlg	息をあわせて、まとまりよく/演技をしてくれるかな？	Could you all act in harmony and move together, as one?
+SK0905:138	Ogami	dlg	７人がちゃんとそろって/演技をすれば、見た目も/すごくきれいだと思うよ。	If all seven of you are perfectly in step, I think it'll look beautiful, too.
+SK0905:139	Iris	dlg	うん、わかった！/みんなで、きれいに並んで/踊るね！	Okay! We'll all line up nice and neat and dance together!
+== SK0905
+SK0905:140	Leni	dlg	了解。/息をあわせて、だね。	Roger. Move as one. Got it.
+SK0905:141	Ogami	dlg	ヒロインを目立たせるために/なるべく、ひかえめに/お願いできるかな？	Could you keep it as subtle as you can, so the heroine stands out?
+SK0905:142	Iris	dlg	……ちょっとつまんないけど/お兄ちゃんがそう言うなら/そうするね。	...That's not as much fun, but if you say so, Big Brother, that's what we'll do.
+SK0905:143	Leni	dlg	了解。/なるべくひかえめ、だね。	Roger. As subtle as we can. Got it.
+SK0905:144	Ogami	dlg	みんなにまかせるから、/自由に演技をしてくれよ。	I'll leave it to all of you, so act it however you like.
+SK0905:145	Iris	dlg	うん、わかった！/えへへっ、/うまくできるといいなー！	Okay! Tee-hee! Iris hopes we do it right!
+SK0905:146	Leni	dlg	……了解。/各自の判断に/まかせるということだね。	...Roger. It's left to our individual judgment. Got it.
+SK0905:147	?	dlg	そして、いよいよ……/ヒロイン役の/	And now, at last... it's time|to direct our heroine,|
+SK0905:148	?	dlg	の演出だ。	, in her role.
+SK0905:149	Sakura	dlg	……大神さん。/いよいよ、公演の日が/近づいてきましたね。	...Ogami. The day of the show is almost here, isn't it?
+SK0905:150	Sakura	dlg	最後に……/あたしに、演技指導を/お願いします。	There's one last thing... Would you please coach me on my acting?
+SK0905:151	choice	choice	清らかにいこう。	Go for purity.
+SK0905:152	choice	choice	明るくいこう。	Go for cheer.
+SK0905:153	choice	choice	優雅にいこう。	Go for elegance.
+SK0905:154	Ogami	dlg	清らかな感じでいこう。/さくらくんのイメージに/ぴったりだよ。	Let's go for purity. It suits you perfectly, Sakura.
+SK0905:156	Sakura	dlg	清らかに、純真な演技が/できるように……/あたし、がんばります！	I'll do my best... to give a pure and innocent performance!
+SK0905:158	Ogami	dlg	明るく、元気にいこう。/さくらくんのイメージに/ぴったりだよ。	Let's go for cheer and energy. It suits you perfectly, Sakura.
+SK0905:160	Sakura	dlg	明るく、元気に/演じられるように……/あたし、がんばります！	I'll do my best... to play her with cheer and energy!
+SK0905:162	Ogami	dlg	優雅に、格調高くいこう。/さくらくんなら、/きっとできるはずだ。	Let's go for elegance and refinement. I know you can do it, Sakura.
+SK0905:163	Sakura	dlg	優雅、ですか……/うふふっ。/何だか、照れますね。	Elegant? Me...? Hee hee. You're making me blush.
+SK0905:164	Sakura	dlg	ここまで、みんなで/やってこれたのも……/大神さんのおかげです。	We've all come this far together... and it's thanks to you, Ogami.
+SK0905:165	Sakura	dlg	大神さん……/本当に、/ありがとうございます。	Ogami... Thank you, from the bottom of my heart.
+SK0905:167	Sakura	dlg	大神さんのためにも……/きっと、すばらしい舞台に/してみせます！	For your sake too, Ogami... I'm going to make this a wonderful show!
+SK0905:168	Sumire	dlg	……少尉。/いよいよ、公演の日が/近づいてきましたわね。	...Ensign. The day of the show is nearly upon us.
+SK0905:169	Sumire	dlg	最後に……/わたくしに、演技指導を/してくださいな。	One last thing... Do give me some guidance on my acting.
+SK0905:173	Ogami	dlg	清らかな感じでいこう。/すみれくんのイメージに/ぴったりだよ。	Let's go for purity. It suits you perfectly, Sumire.
+SK0905:175	Sumire	dlg	少尉の期待を裏切らない/すばらしい演技を/見せてさしあげますわ。	I shall show you a splendid performance, one that will not betray your hopes, Ensign.
+SK0905:176	Ogami	dlg	ああ、/楽しみにしているよ。	Right. I'm looking forward to it.
+SK0905:177	Ogami	dlg	明るく、元気にいこう。/すみれくんのイメージに/ぴったりだよ。	Let's go for cheer and energy. It suits you perfectly, Sumire.
+SK0905:178	Sumire	dlg	……困りましたわね。/それでは、わたくしの持ち味が/でないと思うのですけど……	...Oh, dear. I hardly think that would bring out my particular charms...
+SK0905:179	Ogami	dlg	でも、元気で活発な/聖母様なんて、とても/おもしろいと思うよ。	But a lively, energetic Holy Mother would be really interesting, I think.
+SK0905:180	Sumire	dlg	そうまで言われては、/しかたありませんわね。/わかりましたわ。	If you insist to that extent, I suppose I have no choice. Very well.
+SK0905:181	Ogami	dlg	期待してるよ、/すみれくん。	I'm expecting great things, Sumire.
+SK0905:182	Ogami	dlg	優雅に、格調高くいこう。/すみれくんなら、/きっとできるはずだ。	Let's go for elegance and refinement. I know you can do it, Sumire.
+SK0905:183	Sumire	dlg	ええ、おまかせください！	Yes, you may leave it to me!
+SK0905:184	Sumire	dlg	優雅さにかけては、この/神崎すみれの右に出るものは/いませんもの。	When it comes to elegance, Sumire Kanzaki has no equal, after all.
+SK0905:185	Ogami	dlg	ハハハ……/頼もしいな。	Hahaha... That's reassuring.
+SK0905:186	Sumire	dlg	わたくしたちが、ここまで/やってこれたのも……/少尉のおかげですわ。	That we have come as far as this... is thanks to you, Ensign.
+SK0905:187	Sumire	dlg	少尉……/本当に、/ありがとうございます。	Ensign... You have my most heartfelt thanks.
+SK0905:189	Sumire	dlg	少尉のためにも……/きっと、すばらしい舞台に/してみせますわ！	For your sake too, Ensign... I shall make this a truly splendid show!
+SK0905:190	Maria	dlg	……隊長。/いよいよ、公演の日が/近づいてきました。	...Captain. The day of the show is almost here.
+SK0905:191	Maria	dlg	最後に……/私に、演技指導を/よろしくお願いします。	One last thing... Please give me your guidance on my acting.
+SK0905:195	Ogami	dlg	清らかな感じでいこう。/りんとしたイメージなら/マリアに、ぴったりだよ。	Let's go for purity. That dignified air of yours is perfect for it, Maria.
+SK0905:196	Maria	dlg	りんと……ですね。/わかりました。	Dignified... Understood.
+SK0905:197	Ogami	dlg	マリア……/楽しみにしているよ。	Maria... I'm looking forward to it.
+SK0905:198	Ogami	dlg	ここはひとつ……/明るく、元気に/いってみようか。	Tell you what... Let's try going for cheer and energy.
+SK0905:199	Maria	dlg	元気に……ですか？/私に、できるかしら……	Energy...? I wonder if I can do that...
+SK0905:200	Ogami	dlg	大丈夫。/マリアなら、きっと/できるはずだよ。	Don't worry. I know you can do it, Maria.
+SK0905:201	Maria	dlg	隊長が、そこまで/おっしゃるなら……/やってみます。	If you believe in me that much, Captain... I will try.
+SK0905:202	Ogami	dlg	期待してるよ、マリア。	I'm expecting great things, Maria.
+SK0905:203	Ogami	dlg	優雅に、格調高くいこう。/マリアなら、/きっとできるはずだ。	Let's go for elegance and refinement. I know you can do it, Maria.
+SK0905:204	Maria	dlg	優雅に……ですか？/私に、できるかしら……	Elegance...? I wonder if I can do that...
+SK0905:208	Maria	dlg	私たちが、今日まで/やってこられたのも……/隊長のおかげです。	That we have come this far... is thanks to you, Captain.
+SK0905:209	Maria	dlg	隊長……/本当に、/ありがとうございます。	Captain... Thank you. Truly.
+SK0905:211	Maria	dlg	みんなのためにも……/きっと、すばらしい舞台に/してみせます。	For everyone's sake too... I will make this a wonderful show.
+SK0905:212	Kanna	dlg	……隊長。/いよいよ、公演が/近づいてきたな。	...Captain. Not long now till the show, huh?
+SK0905:213	Kanna	dlg	最後に……/あたいに演技指導を/頼むぜ。	One last thing... Gimme some pointers on my acting, will ya?
+SK0905:217	Ogami	dlg	清らかな感じでいこう。/カンナの純真なところを/強調するんだ。	Let's go for purity. We'll play up your innocent side, Kanna.
+SK0905:218	Kanna	dlg	清らか、ねえ……/へへっ、何だか/くすぐってえなぁ。	Purity, huh...? Heheh, that makes me feel all ticklish.
+SK0905:219	Ogami	dlg	……大丈夫、/カンナならできるよ。	...Don't worry. You can do it, Kanna.
+SK0905:220	Kanna	dlg	……わかった。隊長が/そう言ってくれるなら/やってみるよ。	...All right. If you say so, Captain, I'll give it a shot.
+SK0905:221	Ogami	dlg	ありがとう、カンナ。	Thank you, Kanna.
+SK0905:222	Ogami	dlg	カンナなら、やっぱり/明るく元気に、だな。	For you, Kanna, it's got to be cheer and energy.
+SK0905:223	Kanna	dlg	へへっ、そうこなくっちゃ！/明るさと元気なら、/誰にも負けねえぜ！	Heheh, now that's more like it! When it comes to cheer and pep, nobody beats me!
+SK0905:224	Kanna	dlg	隊長、飛びっきり元気に/演じてみせるから、/楽しみにしててくれよ！	I'm gonna play her with more pep than you've ever seen, Captain! Just you wait!
+SK0905:225	Ogami	dlg	ハハハ……/期待してるよ、カンナ。	Hahaha... I'm expecting great things, Kanna.
+SK0905:226	Ogami	dlg	思い切って、/優雅に、格調高く/いってみようか。	Let's be daring and try going for elegance and refinement.
+SK0905:227	Kanna	dlg	優雅に、だってえ？/うーん……困ったなあ。	Elegance? Me? Hmm... That's a tough one.
+SK0905:228	Ogami	dlg	カンナ……/難しそうかい？	Kanna... Is it too hard?
+SK0905:229	Kanna	dlg	……いや、やってみるよ。/何事も、挑戦だからな。	...Nah, I'll do it. You gotta take on every challenge, right?
+SK0905:230	Kanna	dlg	あたい自身……/どんなことになるか/楽しみだからな。	Heck, even I can't wait... to see how it turns out.
+SK0905:232	Kanna	dlg	隊長……あたいたちが/ここまでやってこれたのも……/あんたのおかげさ。	Captain... The reason we made it this far... is you.
+SK0905:233	Kanna	dlg	本当に……/本当に、ありがとう。/あらためて、礼を言うよ。	Thanks... I mean it, thank you. I just wanted to say it properly.
+SK0905:235	Kanna	dlg	隊長のためにも……/きっと、すばらしい舞台に/してみせるからな！	For your sake too, Captain... I'm gonna make this one heck of a show!
+SK0905:237	Iris	dlg	きゃはっ！/クリスマス公演、/もうすぐだね！	Yay! It's almost time for the Christmas show!
+SK0905:238	Iris	dlg	お兄ちゃん……/アイリス、どんな感じで/舞台に立てばい～い？	Big Brother... How should Iris be on the stage?
+SK0905:242	Ogami	dlg	清らかな感じでいこう。/アイリスの純真で無邪気な/ところを見せてあげるんだ。	Let's go for purity. Show them how innocent and sweet you are, Iris.
+SK0905:243	Iris	dlg	うん！/アイリス、がんばる！！	Okay! Iris will try super hard!!
+SK0905:244	Ogami	dlg	ハハハ、/その調子だ、アイリス。	Hahaha, that's the spirit, Iris.
+SK0905:245	Ogami	dlg	アイリスは、やっぱり/明るく、元気に、だな。	For you, Iris, it's got to be cheer and energy.
+SK0905:246	Iris	dlg	うん！/アイリス、がんばるよー！	Okay! Iris will try super hard!
+SK0905:247	Ogami	dlg	ハハハ……/その調子だ、アイリス。	Hahaha... That's the spirit, Iris.
+SK0905:248	Ogami	dlg	アイリス……/思いきって、優雅な感じで/いってみようか。	Iris... Let's be daring and try going for elegance.
+SK0905:249	Iris	dlg	ゆーが？/ゆーがって、何？	Ellie-gants? What's ellie-gants?
+SK0905:250	Ogami	dlg	うーん……/何ていうか、その……	Hmm... How do I put it... Um...
+SK0905:251	Ogami	dlg	まあ、大人っぽく……/って感じかな？	Well, kind of... grown-up, I guess?
+SK0905:252	Iris	dlg	おとなっぽく？/うん、いいよ！/アイリス、やってみる！	Grown-up? Okay, sure! Iris will try it!
+SK0905:253	Ogami	dlg	そうか……/アイリス、楽しみにしてるよ。	Good... I'm looking forward to it, Iris.
+SK0905:254	Iris	dlg	お兄ちゃん……/ホントに……ホントに/ありがとう。	Big Brother... Thank you... Really, really thank you.
+SK0905:255	Iris	dlg	アイリスたちが/ここまでやってこれたのは/お兄ちゃんのおかげだよ。	Iris and everybody came this far because of you, Big Brother.
+SK0905:257	Iris	dlg	お兄ちゃんのためにも……/アイリス、いっしょうけんめい/がんばるからね！	For your sake too, Big Brother... Iris is going to try as hard as she can!
+SK0905:258	Kohran	dlg	……大神はん。/いよいよ、公演の日が/近づいてきたな。	...Ogami. The day of the show's gettin' real close, ain't it?
+SK0905:259	Kohran	dlg	最後に……/ウチに演技指導を/お願いできますやろか？	One last thing... Could ya gimme a little coachin' on my actin'?
+SK0905:263	Ogami	dlg	清らかな感じでいこう。/紅蘭の純粋なイメージを/前面に押し出すんだ。	Let's go for purity. We'll put that pure heart of yours front and center, Kohran.
+SK0905:264	Kohran	dlg	ウチに……/できるやろか？	Ya think... I can pull it off?
+SK0905:265	Ogami	dlg	ああ、紅蘭なら/きっとできる。/心配いらないよ。	Yes, I know you can, Kohran. There's nothing to worry about.
+SK0905:266	Kohran	dlg	うん！/ウチ、がんばってみる！	All right! I'm gonna give it a go!
+SK0905:267	Ogami	dlg	明るく、ほがらかな/紅蘭のいいところを/どんどん出していこう！	You're bright and cheerful, Kohran. Let's bring out that side of you as much as we can!
+SK0905:268	Kohran	dlg	よっしゃ、まかしとき！/そういうことなら、/ウチは得意やで！	You got it! Leave it to me! That's right up my alley!
+SK0905:269	Kohran	dlg	観た人が/楽しい気分になれるように/ウチ、がんばるさかい！	I'm gonna do my best to give everyone who sees it a real good time!
+SK0905:270	Ogami	dlg	紅蘭……/期待しているよ。	Kohran... I'm expecting great things.
+SK0905:272	Kohran	dlg	優雅？/大神はん、本気か？	Elegance? Are ya serious, Ogami?
+SK0905:273	Ogami	dlg	優雅な紅蘭を/見てみたいんだけど……/どうかな……	I'd like to see an elegant Kohran... What do you say?
+SK0905:274	Kohran	dlg	うーん……	Hmm...
+SK0905:275	Kohran	dlg	よっしゃ！/こうなったら、覚悟をきめて/やったろうやないか！	All right! Nothin' for it but to grit my teeth and go for it!
+SK0905:276	Kohran	dlg	眼鏡をかけた/優雅なヒロイン……/これは、すごいで！	An elegant heroine in glasses... This is gonna be somethin' else!
+SK0905:277	Ogami	dlg	ハハハ……/紅蘭、期待してるぞ！	Hahaha... I'm expecting great things, Kohran!
+SK0905:278	Kohran	dlg	ウチらがここまで/やってこれたのも……/大神はんのおかげや。	If we've made it this far... it's all 'cause of you, Ogami.
+SK0905:279	Kohran	dlg	大神はん……/ホンマ、おおきに。/感謝しとるで。	Ogami... Thanks a heap. I'm real grateful to ya.
+SK0905:281	Kohran	dlg	大神はんのためにも……/きっと、すばらしい舞台に/したるさかいな！	For your sake too, Ogami... I'm gonna make this one dandy of a show!
+SK0905:282	Orihime	dlg	……少尉さん。/いよいよ、クリスマス公演が/近づいてきたですねー。	...Mister Ensign. The Christmas show is almooost here, isn't it?
+SK0905:283	Orihime	dlg	今回は特別に、/わたしに演技指導を/つけさせてあげまーす。	Just this once, as a special favor, I'll let you coach me on my acting!
+SK0905:287	Ogami	dlg	清らかな感じでいこう。/織姫くんのイメージに/ぴったりだよ。	Let's go for purity. It suits you perfectly, Orihime.
+SK0905:288	Orihime	dlg	わかりましたー。/少尉さんのために、/わたし、がんばりまーす。	Got it! I'll do my best, just for you, Mister Ensign!
+SK0905:289	Ogami	dlg	ありがとう、織姫くん。	Thank you, Orihime.
+SK0905:291	Orihime	dlg	まかせてくださーい。/どんな演技だって/こなしてみせまーす。	Leave it to meee! There's no kind of acting I can't do!
+SK0905:292	Ogami	dlg	織姫くん……/楽しみにしてるよ。	Orihime... I'm looking forward to it.
+SK0905:293	Ogami	dlg	やっぱり、織姫くんなら/優雅で格調高く、かな。	For you, Orihime, it's got to be elegance and refinement.
+SK0905:294	Orihime	dlg	わかりましたー。/いつもどおりにやれば/問題ありませーん。	Got it! I'll just be the way I always am. No problem at aaall!
+SK0905:295	Ogami	dlg	ハハハ……/すごい自信だな。	Hahaha... You're so sure of yourself.
+SK0905:296	Orihime	dlg	わたしたちが、ここまで/やってこれたのも/少尉さんのおかげ……	We've come this far, and it's all thanks to you, Mister Ensign...
+SK0905:297	Orihime	dlg	少尉さんのためにも……/きっと、すばらしい舞台に/してみせまーす！	For your sake too, Mister Ensign... I'm going to make this a fantaaastic show!
+SK0905:298	Leni	dlg	……隊長。/公演が近づいてきたね。	...Captain. The show's getting close.
+SK0905:299	Leni	dlg	ボクに……/演技指導を、お願い。	Please... coach me on my acting.
+SK0905:303	Ogami	dlg	清らかな感じでいこう。/レニの純粋なイメージを/強調するんだ。	Let's go for purity. We'll play up how pure-hearted you are, Leni.
+SK0905:304	Leni	dlg	わかった。/そうするよ。	Understood. I'll do that.
+SK0905:305	Ogami	dlg	ここはひとつ……/難しいかもしれないが、/明るくやってみようか。	Tell you what... It may be difficult, but let's try going for cheer.
+SK0905:306	Leni	dlg	別に難しくないよ。/心配しないで。	It's not difficult. Don't worry.
+SK0905:307	Leni	dlg	それが舞台の上なら/どんな役でも/こなしてみせるから。	If it's on stage, I can play any role.
+SK0905:308	Ogami	dlg	そ、そうだな。/がんばれよ、レニ。	R-Right, of course. Good luck, Leni.
+SK0905:309	Ogami	dlg	ここはひとつ……/難しいかもしれないが、/優雅にやってみようか。	Tell you what... It may be difficult, but let's try going for elegance.
+SK0905:310	Leni	dlg	……わかった。/そうするよ。	...Understood. I'll do that.
+SK0905:311	Leni	dlg	言葉の意味は知ってるから/これから、研究するよ。	I know what the word means. I'll research the rest.
+SK0905:312	Ogami	dlg	そうか……/楽しみにしてるよ。	I see... I'm looking forward to it.
+SK0905:313	Leni	dlg	ボクたちが、ここまで/やってこれたのも……/隊長のおかげだ。	We've come this far... because of you, Captain.
+SK0905:314	Leni	dlg	隊長。/きっと、いい舞台に/してみせるよ。	Captain. I'll make this a good show. I promise.
+== SK0906
+SK0906:1	?	dlg	いよいよ、本番に向けて/花組の本格的な/けいこがはじまった。	And so, with the big day ahead, the Flower Division began rehearsing in earnest.
+SK0906:2	?	dlg	演目は『奇跡の鐘』。/聖夜に起こった奇跡を/描いた作品だ。	The play is "The Bells of Miracle", the story of a miracle that happened on the holy night.
+SK0906:3	?	dlg	公演日は、１２月２４日。/クリスマスイブ、/たった一日だけの公演だ。	The date is December 24, Christmas Eve. It will be performed on that one day only.
+SK0906:4	?	dlg	残るは、二週間。/花組のけいこにも、/自然と気合が入る。	Two weeks to go. The Flower Division is putting more and more spirit into its rehearsals.
+SK0906:5	?	dlg	昼間は/舞台での全体げいこ……	By day, full rehearsals on the Stage...
+SK0906:6	?	dlg	夜は、/衣装あわせに、照明の調整。/舞台セットの用意……	By night, costume fittings, lighting adjustments, set preparations...
+SK0906:7	Ogami	dlg	花組のみんなは、/寝る間も惜しんでがんばった。	The Flower Division worked so hard they barely found time to sleep.
+SK0906:8	Ogami	dlg	そして、いくつもの/昼と夜とが繰り返され……	And so day followed night, over and over again...
+SK0906:9	Ogami	dlg	{s8}ついに、その日が/やってきた。{page90}	{s8}Until at last, the day came.{page90}
+SK0906:10	Ogami	dlg	{s8}１２月２４日……/帝国歌劇団クリスマス公演/『奇跡の鐘』の公演日。{page90}	{s8}December 24... The day of the Imperial Opera Revue's Christmas show, "The Bells of Miracle".{page90}
+SK0906:11	Ogami	dlg	{s8}開演前から大帝国劇場には、/あふれんばかりの/観客がおしよせ……{page90}	{s8}Even before the curtain rose, the Grand Imperial Theater was full to overflowing...{page90}
+SK0906:12	Ogami	dlg	{s8}期待と興奮で、客席は/息がつまるほどの/熱気につつまれた。{page90}	{s8}The seats were wrapped in a breathless heat of anticipation and excitement.{page90}
+SK0906:13	Ogami	dlg	{s8}明るく、きらびやかな/舞台のセットに、/観客は大喜び。{page90}	{s8}The audience was delighted with the bright, glittering stage set.{page90}
+SK0906:14	Ogami	dlg	{s8}クリスマスにふさわしい/輝かしい舞台とともに、/劇は進行していった。{page90}	{s8}The play unfolded on a radiant stage, just right for Christmas.{page90}
+== SK0906
+SK0906:15	Ogami	dlg	{s8}荘厳で、重々しく/スケールの大きい舞台は/観客の驚きの声を誘った。{page90}	{s8}The solemn, weighty set, built on such a grand scale, drew gasps of wonder.{page90}
+SK0906:16	Ogami	dlg	{s8}クリスマスにふさわしい/厳粛な舞台とともに、/劇は進行していった。{page90}	{s8}The play unfolded on a stage full of majesty, just right for Christmas.{page90}
+SK0906:17	Ogami	dlg	{s8}あやしげな舞台のセットに/最初は観客席から/どよめきがおこったが……{page90}	{s8}At first, the eerie stage set sent a murmur running through the seats...{page90}
+SK0906:18	Ogami	dlg	{s8}やがて、観客の目は/舞台の上で繰り広げられる/劇に釘づけになった。{page90}	{s8}But soon, every eye was glued to the drama unfolding on the stage.{page90}
+SK0906:19	Ogami	dlg	{s8}花組が繰り広げる/感動的なストーリー……{page170}	{s8}The moving story brought to life by the Flower Division...{page170}
+SK0906:20	Ogami	dlg	{s8}花組が繰り広げる/聖夜の大活劇……{page170}	{s8}The holy night's grand adventure, brought to life by the Flower Division...{page170}
+SK0906:21	Ogami	dlg	{s8}花組が繰り広げる/聖夜の喜劇……{page170}	{s8}The comedy of the holy night, brought to life by the Flower Division...{page170}
+SK0906:22	Ogami	dlg	{s8}天使たちの、一糸乱れぬ/息のあった演技……{page170}	{s8}The angels' acting, in perfect step and perfect harmony...{page170}
+SK0906:23	Ogami	dlg	{s8}天使たちの、ひかえめで/奥ゆかしい演技……{page170}	{s8}The angels' acting, subtle and modest...{page170}
+SK0906:24	Ogami	dlg	{s8}天使たちの、自由きままで/アドリブのきいた演技……{page170}	{s8}The angels' acting, free and easy and full of ad-libs...{page170}
+SK0906:25	Ogami	dlg	{s8}この日のために……/この時のために……/みんなは、がんばってきた。{page170}	{s8}It was for this day... for this very moment... that everyone had worked so hard.{page170}
+SK0906:26	Ogami	dlg	{s8}舞台と観客が一つになる/この瞬間のために、みんなは/がんばってきたんだ。{page170}	{s8}For this moment, when stage and audience become one, everyone had worked so hard.{page170}
+SK0906:27	Ogami	dlg	{s8}そして、ついに……/劇はクライマックスを/迎えようとしていた。{page90}	{s8}And then, at last... the play drew near its climax.{page90}
+SK0906:28	Ogami	dlg	{s8}清らかな聖母役の演技に/観客は割れんばかりの/拍手、拍手、拍手……{page90}	{s8}For the pure performance of the Holy Mother, thunderous applause, on and on...{page90}
+SK0906:29	Ogami	dlg	{s8}明るく元気な聖母役の演技に/観客は割れんばかりの/拍手、拍手、拍手……{page90}	{s8}For the cheerful, lively Holy Mother, thunderous applause, on and on...{page90}
+SK0906:30	Ogami	dlg	{s8}優雅で格調高い聖母役の姿に/観客は割れんばかりの/拍手、拍手、拍手……{page90}	{s8}For the elegant, refined Holy Mother, thunderous applause, on and on...{page90}
+SK0906:31	Ogami	dlg	{s8}さくらくんの清らかな/聖母役の姿に、観客は/ただため息をつくばかり……{page90}	{s8}At the sight of Sakura's pure Holy Mother, the audience could only sigh...{page90}
+SK0906:32	Ogami	dlg	{s8}すみれくんの優雅な/聖母役の姿に、観客は/ただため息をつくばかり……{page90}	{s8}At the sight of Sumire's elegant Holy Mother, the audience could only sigh...{page90}
+SK0906:33	Ogami	dlg	{s8}マリアの、りんとした/聖母役の姿に、観客は/ただため息をつくばかり……{page90}	{s8}At the sight of Maria's dignified Holy Mother, the audience could only sigh...{page90}
+SK0906:34	Ogami	dlg	{s8}明るく元気な、カンナの/聖母役の姿に、客席は/割れんばかりの大歓声……{page90}	{s8}At the sight of Kanna's bright, lively Holy Mother, the house burst into cheers...{page90}
+SK0906:35	Ogami	dlg	{s8}アイリスの無邪気で純真な/聖母役の姿に、客席は/割れんばかりの大歓声……{page90}	{s8}At the sight of Iris's sweet, innocent Holy Mother, the house burst into cheers...{page90}
+SK0906:36	Ogami	dlg	{s8}明るくほがらかな紅蘭の/聖母役の姿に、客席は/割れんばかりの大歓声……{page90}	{s8}At the sight of Kohran's sunny, cheerful Holy Mother, the house burst into cheers...{page90}
+SK0906:37	Ogami	dlg	{s8}織姫くんの、格調高い/聖母役の姿に、観客は/ただため息をつくばかり……{page90}	{s8}At the sight of Orihime's refined Holy Mother, the audience could only sigh...{page90}
+SK0906:38	Ogami	dlg	{s8}純粋で素直なレニの/聖母役の姿に、観客は/ただため息をつくばかり……{page90}	{s8}At the sight of Leni's pure, honest Holy Mother, the audience could only sigh...{page90}
+SK0906:39	Ogami	dlg	{s5}劇場をいっぱいにつつんだ/拍手は、いつまでたっても/鳴りやむことはなかった。{page60}	{s5}The applause that filled the theater went on and on, as if it would never end.{page60}
+SK0906:40	Ogami	dlg	{s5}舞台の上の花組の夢と……/客席のお客さんの夢……{page60}	{s5}The dreams of the Flower Division on the stage... and those of the audience...{page60}
+SK0906:41	Ogami	dlg	{s5}たくさんの夢が/今夜、一つになって……/響きあった。{page60}	{s5}Tonight, all those many dreams became one... and rang out together.{page60}
+SK0906:42	Ogami	dlg	{s5}聖し、この夜……/奇跡の鐘が、劇場に/鳴り響いたのだ。{page60}	{s5}On this holy night... the bells of miracle rang through the theater.{page60}
+== SK0907
+SK0907:1	?	dlg	では……/クリスマス公演『奇跡の鐘』の/大成功を祝して！	And now... a toast to the great success of our Christmas show, "The Bells of Miracle"!
+SK0907:3	?	dlg	大神さん！/本当にお疲れさま！	Ogami! You worked so hard! Well done!
+SK0907:85	Sakura	dlg	……ああ、いいとも。/よし、行ってみよう。	...Sure, of course. All right, let's go and see.
+SK0907:4	Ogami	dlg	ありがとう。/いま、すごく感動してる……	Thank you. I'm really moved right now...
+SK0907:5	?	dlg	今年をしめくくるにふさわしい/本当にすばらしい/舞台でしたわ。	It was a truly splendid show, a fitting way to bring the year to a close.
+SK0907:6	?	dlg	それに、今日はレニの/誕生日やったんやて！/ええことはつづくもんやな！	And get this: today's Leni's birthday, too! Good things sure come in bunches!
+SK0907:7	?	dlg	それじゃ、みんないくよー！/レ～ニ……	Okay, everybody, here we go! Leeeni...
+SK0907:8	?	dlg	お誕生日、おめでとう！	Happy birthday!
+SK0907:10	?	dlg	こんなお祝いを/してもらったのは……/初めてだ。	This is the first time... anyone has ever celebrated it like this.
+SK0907:11	?	dlg	そして、もう一つ。/聖しこの夜……/クリスマスをお祝いして……	And one more thing. On this holy night... let us celebrate Christmas...
+SK0907:12	?	dlg	メリー・クリスマス！	Merry Christmas!
+SK0907:13	?	dlg	いやあ、楽しい舞台だった！/大成功だ！/さあ、打ち上げだ！！	Hah, now that was one fun show! A smash hit! Come on, let's get this party started!!
+SK0907:14	?	dlg	よかったら、私たちも/お仲間に入れて/もらおうかしら。	I wonder if we might join you, if you don't mind.
+SK0907:86	Sumire	dlg	クリスマスの教会って/あこがれていたんです……	I've always dreamed of seeing a church at Christmas...
+SK0907:87	Kohran	dlg	静かだね……/中には、誰も/いないみたいだな。	It's quiet... It looks like there's nobody inside.
+SK0907:88	Iris	dlg	大神さん。/ちょっと中に/入ってみませんか？	Ogami, shall we go in for a little while?
+SK0907:89	Leni	dlg	そうだな。/よし、入ってみるか。	Good idea. All right, let's go in.
+SK0907:90	Leni	dlg	クリスマスの教会に行くのは/あたりまえなんだよな。/西洋じゃ……	I guess in the West, it's only natural to go to church at Christmas...
+SK0907:91	Orihime	dlg	そうですね。クリスマスは/たくさんの愛を感じる日/ですよね。	Yes. Christmas is a day when you feel so much love, isn't it?
+SK0907:92	Yoneda	dlg	そして、感謝して/祈りをささげる日……	And a day to give thanks, and to offer up a prayer...
+SK0907:93	Kaede	dlg	大神さんの愛に……あたし、/感謝しています……	For your love, Ogami... I give thanks...
+SK0907:15	Ogami	dlg	支配人に、かえでさん！/さあ、どうぞどうぞ。	Manager! Kaede! Please, come right in.
+SK0907:16	?	dlg	帝都の人々を守るのが/帝国華撃団の仕事ならば……	If the job of the Imperial Combat Revue is to protect the people of this capital...
+SK0907:17	?	dlg	帝都の人々に夢を与えるのが/花組のもう一つの姿……/帝国歌劇団の仕事だ。	Then the job of its other face, the Imperial Opera Revue, is to give 'em dreams.
+SK0907:18	?	dlg	みんな、今日は本当に/よくやってくれた。	You all did one hell of a job today.
+SK0907:94	Yoneda	dlg	あ……ご、ごめんなさい。/あたしったら……	Ah... I-I'm sorry. Listen to me...
+SK0907:95	Yoneda	dlg	さくらくん……	Sakura...
+SK0907:96	Yoneda	dlg	大神さん……/あたし……	Ogami... I...
+SK0907:20	?	dlg	どうせ、舞台がはねた後は、/興奮してるからなぁ。	Your blood's always up once the curtain's down, anyway.
+SK0907:21	?	dlg	体はつかれてても/眠れねえもんだ。/思いっきりさわいじまえっ！	You're dog-tired, but you can't sleep a wink. So go on, raise the roof!
+SK0907:22	?	dlg	よっしゃあ！/みんな、今夜は朝まで/大騒ぎしようぜ！	All riiight! Tonight we're gonna party till the sun comes up, gang!
+SK0907:98	Yoneda	dlg	キスをする。	Kiss her.
+SK0907:99	Kanna	dlg	さくらくん……	Sakura...
+SK0907:24	Ogami	dlg	ふう……/少し酔いをさますか。	Whew... I'd better sober up a little.
+SK0907:25	Ogami	dlg	それにしても……/まだ体の中が熱い。	But still... I feel like I'm burning up inside.
+SK0907:26	Ogami	dlg	お客さんと舞台が/一つになって……/すばらしい舞台だった。	The audience and the stage became one... It was a wonderful show.
+SK0907:28	Ogami	dlg	さくらくん……/今日は、お疲れさま。/すばらしい舞台だったよ。	Sakura... Well done today. It was a wonderful show.
+SK0907:29	?	dlg	今日の舞台は……/あたしにとって、/一生の思い出です。	Today's show... is a memory I'll treasure all my life.
+SK0907:101	Sakura	dlg	……はっ！？	...Oh!?
+SK0907:102	Sakura	dlg	か……/鐘の音か……	Th-The... bell...
+SK0907:103	Sumire	dlg	……はっ！？	...Oh!?
+SK0907:33	Ogami	dlg	やあ、すみれくん。/今日は、お疲れさま。/すばらしい舞台だったよ。	Hi, Sumire. Well done today. It was a wonderful show.
+SK0907:34	?	dlg	今まで、たくさんの公演に/出演してまいりましたけど……	I have appeared in a great many shows until now, but...
+SK0907:35	?	dlg	今日ほど、舞台に立てて/よかったと思えたことは/ありませんでしたわ。	Never have I felt so glad to be standing on a stage as I did today.
+SK0907:104	Sumire	dlg	か……/鐘の音か……	Th-The... bell...
+SK0907:105	Sumire	dlg	１２時……/そろそろ魔法の時間は/終わりですね……	It's midnight... The magic hour is almost over, isn't it...?
+SK0907:106	Maria	dlg	魔法の時間……か。	The magic hour...
+SK0907:38	Ogami	dlg	やあ、マリア。/今日は、お疲れさま。/すばらしい舞台だったよ。	Hi, Maria. Well done today. It was a wonderful show.
+SK0907:39	?	dlg	私に、女役の主演が/つとまるかどうか、とても/不安だったのですが……	I was very worried whether I could carry the lead in a female role, but...
+SK0907:40	?	dlg	隊長のおかげで、新しい自分を/発見したような気がします。/ありがとうございました。	Thanks to you, Captain, I feel I have discovered a new side of myself. Thank you.
+SK0907:107	Maria	dlg	劇場に……戻らなくちゃ……	We have to go back... to the Theater...
+SK0907:108	Maria	dlg	さくらくん……	Sakura...
+SK0907:109	Kanna	dlg	大神さん……	Ogami...
+SK0907:43	Ogami	dlg	カンナじゃないか……/今日は、お疲れさま。/すばらしい舞台だったよ。	Hey, Kanna... Well done today. It was a wonderful show.
+SK0907:44	?	dlg	あたいが、女役で/主演をつとめたなんて……/今でも、信じられないよ。	Me, a leading lady... I still can't believe it.
+SK0907:45	?	dlg	これって……夢じゃないよな？/あたい……/信じても、いいんだよな？	This ain't... a dream, right? It's okay for me... to believe it, right?
+SK0907:110	Kanna	dlg	これからも……/ずっと一緒に/いてくださいね……	From now on, too... please stay by my side, always...
+SK0907:47	?	dlg	あっ、お兄ちゃん！/こんなところにいたの？	Oh, Big Brother! Is this where you were?
+SK0907:112	Iris	dlg	ああ。/これからも……/ずっと、一緒さ。	Yes. From now on, too... we'll always be together.
+SK0907:48	Ogami	dlg	アイリス……/今日は、本当によくやったね。	Iris... You did a really great job today.
+SK0907:49	?	dlg	アイリス、がんばったよ！/いっしょうけんめい、/がんばったよ！！	Iris did her best! Iris tried super-duper hard!!
+SK0907:50	?	dlg	お兄ちゃんが/はげましてくれたから……/アイリス、がんばれたよ！	You cheered Iris on, Big Brother... That's why Iris could do it!
+SK0907:114	Iris	dlg	少尉……/よろしければ、少し/外に出てみませんこと？	Ensign... If you would care to, shall we step outside for a while?
+SK0907:115	Kohran	dlg	クリスマスの帝都を/少尉と二人っきりで/歩いてみたいんですの。	I should like to stroll through the capital at Christmas, just the two of us.
+SK0907:53	Ogami	dlg	やあ、紅蘭。/今日は、お疲れさま。/すばらしい舞台だったよ。	Hi, Kohran. Well done today. It was a wonderful show.
+SK0907:54	?	dlg	今日の舞台、お客さんに/喜んでもらえたみたいで/ウチ、ホンマにうれしいわ。	Looks like the folks out there really liked the show today. I'm just tickled pink!
+SK0907:55	?	dlg	これも、大神はんがくれた/勇気のおかげや。/おおきに、大神はん。	And it's all 'cause of the courage ya gave me. Thanks a heap, Ogami.
+SK0907:116	Kohran	dlg	ああ、いいとも。/１２時になるまでの……/聖夜のデートだね。	Sure, I'd love to. A holy night date... until the clock strikes twelve.
+SK0907:117	Kohran	dlg	それじゃあ……/行こうか、すみれくん。	Well then... shall we go, Sumire?
+SK0907:118	Orihime	dlg	ええ。	Yes.
+SK0907:58	Ogami	dlg	織姫くん……/今日は、お疲れさま。/すばらしい舞台だったよ。	Orihime... Well done today. It was a wonderful show.
+SK0907:59	?	dlg	少尉さんのはたらきも/すばらしかったでーす。	Your work was wonderful too, Mister Ensign!
+SK0907:60	?	dlg	……それにしても/最高の舞台でした。これなら/イタリーでも通用しまーす。	...And what a fantaaastic show it was! It would be a hit even in Italy!
+SK0907:119	Orihime	dlg	まあ、雪……/舞台でほてった体に/とても気持ちいいですわ。	Oh my, snow... It feels delightful, after the heat of the stage.
+SK0907:120	Orihime	dlg	ホントだ……/こんなに積もってる……	You're right... Look how deep it is already...
+SK0907:61	Ogami	dlg	ハハハ……/それはうれしいな。	Hahaha... I'm happy to hear that.
+SK0907:121	Leni	dlg	クリスマスに、雪が/降るなんて……	Imagine, snow on Christmas...
+SK0907:63	Ogami	dlg	やあ、レニ……/今日は、お疲れさま。/すばらしい舞台だったよ。	Hi, Leni... Well done today. It was a wonderful show.
+SK0907:64	?	dlg	たくさんの準備、/たくさんの情熱……/たくさんのお客様の愛情……	So much preparation. So much passion... So much love from the audience...
+SK0907:65	?	dlg	そして、舞台の神様が/ほんの少し微笑する瞬間……/舞台が奇跡のように輝く。	Then, for just a moment, the god of the stage smiles... and the stage shines like a miracle.
+SK0907:66	?	dlg	今日みたいな舞台を/いつもやりたいと思う。	I want every show to be like today's.
+SK0907:122	Leni	dlg	まるで、雪が……/わたくしたちを祝福して/いるみたいですわ。	It is as though the snow... were giving us its blessing.
+SK0907:123	Leni	dlg	雪が、祝福か……	The snow's blessing, huh...
+SK0907:124	Leni	dlg	今年も……/いろいろなことが/ありましたわね。	This year, too... so many things have happened, haven't they?
+SK0907:68	?	dlg	おっ……/二人とも、/こんなところにいたのか。	Well, well... So this is where you two have been.
+SK0907:125	Yoneda	dlg	わたくしも、あやうく/結婚させられそうに/なったりしましたし……	I, for one, very nearly found myself married off...
+SK0907:69	Ogami	dlg	あっ……/米田支配人？	Ah... Manager Yoneda?
+SK0907:70	?	dlg	クリスマスのデートかぁ？/ハハハ……/若いってのはいいよな。	Off on a Christmas date, eh? Hahaha... Ah, to be young.
+SK0907:71	?	dlg	……まあ、今日は特別な日だ。/そのかわり、１２時までには/ちゃんと戻って来いよ。	...Well, today's special. But you make damn sure you're back by midnight.
+SK0907:126	Yoneda	dlg	ああ、そうだったね……	Oh, yes, that's right...
+SK0907:127	Yoneda	dlg	わたくし、あの時は……/二度と帝劇の舞台は踏めないと/覚悟いたしました。	At that time... I had resigned myself to never setting foot on our stage again.
+SK0907:128	?	dlg	二度と、少尉に会えないと……/覚悟いたしました。	To never seeing you again, Ensign... I had resigned myself to that, too.
+SK0907:129	?	dlg	けれど、クリスマス公演では/主役として舞台に/立つことができましたし……	And yet I was able to take the stage in the Christmas show, in the leading role...
+SK0907:130	?	dlg	今は、こうして……/少尉と、二人きりで/いられるなんて……	And now, to be here like this, Ensign... all alone with you...
+SK0907:131	?	dlg	思えば、不思議な/ものですわね……	It is a curious thing, when one thinks of it...
+SK0907:73	?	dlg	大神さん……/よろしかったら、少し/外に出てみませんか？	Ogami... If you'd like, shall we go outside for a little while?
+SK0907:74	?	dlg	大神さんと……/クリスマスの帝都を/歩いてみたいんです。	I'd like to walk through the capital at Christmas... with you, Ogami.
+SK0907:184	Sakura	dlg	……マリアは、/何をお祈りしたんだい？	...What did you pray for, Maria?
+SK0907:185	Sakura	dlg	生きている喜びを……/感謝しました。	I gave thanks... for the joy of being alive.
+SK0907:75	Ogami	dlg	ああ、いいとも。/１２時になるまでの……/聖夜のデートだね。	Sure, I'd love to. A holy night date... until the clock strikes twelve.
+SK0907:77	?	dlg	わあ……雪だ！	Wow... It's snowing!
+SK0907:186	Sakura	dlg	生きている……喜び？	The joy... of being alive?
+SK0907:187	Sakura	dlg	生きていれば……/つらいこと、悲しいことは/たくさんあります。	When you are alive... there are many painful things, many sad things.
+SK0907:78	Ogami	dlg	ホントだ……/こんなに、積もってる。	You're right... Look how deep it is already.
+SK0907:79	?	dlg	何だか……/夢を見ているみたいです。	It's like... I'm dreaming.
+SK0907:80	?	dlg	まだ舞台が/続いているみたい……	It's as if the play were still going on...
+SK0907:81	?	dlg	大神さんと、こうして/二人っきりでクリスマスを/過ごせて……	Spending Christmas like this, just the two of us, Ogami...
+SK0907:188	Sakura	dlg	時には、大事な人と……/永遠に別れなくては/ならないこともあります。	At times, you must even part forever... from someone dear to you.
+SK0907:190	Sakura	dlg	でも、出会ったことの喜びを/大切にしていようと……	But I try to cherish the joy of having met them...
+SK0907:83	?	dlg	１２時まで、魔法の時間を/ください。/ね、大神さん。	Please give me this magic hour, until midnight. Will you, Ogami?
+SK0907:84	?	dlg	この先の教会に/行ってみたいんです。/クリスマスだから……	I'd like to go to the church up ahead. It's Christmas, after all...
+== SK0907
+SK0907:191	Sakura	dlg	生きているからこそ……/たくさんの出会いが/あるんですから。	It is because we are alive that we can meet so many people.
+SK0907:192	Sakura	dlg	そのことを、感謝したい。/これからも、みんなと/一緒に生きていきたいと……	I want to give thanks for that. And to go on living, together with everyone...
+SK0907:193	Sakura	dlg	……そう、お祈りしました。	...That was my prayer.
+SK0907:194	Sakura	dlg	マリア……	Maria...
+SK0907:195	Sakura	dlg	……隊長。/これからも……/ずっと……	...Captain. From now on, too... Always...
+SK0907:196	Sakura	dlg	ずっと……何だい？	Always... what?
+SK0907:197	Sakura	dlg	……いえ、何でもありません。	...No, it's nothing.
+SK0907:198	Sakura	dlg	さあ、もうすぐ１２時です。/そろそろ、帰りましょうか。	Come, it's almost midnight. We should be getting back.
+SK0907:199	Sakura	dlg	な……何だよ、マリア。/気になるなあ。	C-Come on, Maria. Now I'm curious.
+SK0907:200	Ogami	dlg	さあ、ぐずぐずしてると/置いていきますよ。	If you keep dawdling, I'll leave you behind.
+SK0907:201	Sakura	dlg	隊長、その……/よかったら……/外に出てみねえか？	Captain, uh... If you feel like it... you wanna go outside for a bit?
+SK0907:202	Sakura	dlg	隊長と二人っきりで/いろいろ/話したいこともあるしさ……	There's a bunch of stuff I wanna talk about with you, just the two of us...
+SK0907:203	Sakura	dlg	ああ、いいとも。/１２時になるまでの……/聖夜のデートだね。	Sure, I'd love to. A holy night date... until the clock strikes twelve.
+SK0907:204	Sakura	dlg	それじゃあ……/行こうか、カンナ。	Well then... shall we go, Kanna?
+SK0907:205	Sakura	dlg	ああ！/ありがとよ、隊長。	Yeah! Thanks, Captain.
+SK0907:206	Ogami	dlg	あっ！/隊長、雪だ！	Whoa! Captain, it's snowing!
+SK0907:234	Sumire	dlg	……理由なんかないよ。/カンナを選びたかったから/カンナを選んだのさ。	...There's no reason. I chose you because I wanted to choose you, Kanna.
+SK0907:235	Sumire	dlg	そうか……/たしかに、こういうことは/理屈じゃねえもんな。	Yeah...? Guess that's not the kinda thing you can put a reason to, huh?
+SK0907:236	Sumire	dlg	正直言って……/あたい、最初は/不安だったんだ。	To be honest... I was pretty scared at first.
+SK0907:237	Sumire	dlg	あたいなんかに、/主役が/つとまるのかな……って。	Like, can somebody like me really carry the lead?
+SK0907:238	Sumire	dlg	でも、あたいを選んでくれた/隊長を/信じることにしたんだ。	But then I figured I'd believe in you, Captain. 'Cause you picked me.
+SK0907:239	Sumire	dlg	隊長が選んでくれたんだ。/だから、自分のことを/信じよう……ってね。	The Captain picked me, so I'm gonna believe in myself. That's what I decided.
+SK0907:240	Sumire	dlg	カンナ……	Kanna...
+SK0907:241	Sumire	dlg	……隊長。/そろそろ、外に出ようぜ。	...C'mon, Captain. Let's head outside.
+SK0907:242	Sumire	dlg	ひゃっほーっ！	Yahoooo!
+SK0907:243	Sumire	dlg	ハハハ……/カンナ、元気だなあ。	Hahaha... You're full of energy, Kanna.
+SK0907:244	Sumire	dlg	ああ！/今は、とっても/気分がいいんだ。	Yeah! I'm feeling just great right now.
+SK0907:245	Sumire	dlg	隊長が、あたいを/選んでくれて……	You picked me, Captain...
+SK0907:246	Sumire	dlg	お客さんに、すごく/喜んでもらえて……	And the crowd was so darn happy...
+SK0907:132	choice	choice	たしかに、不思議だね。	Yes, it is curious.
+SK0907:133	choice	choice	いや、不思議じゃないよ。	No, it isn't curious.
+SK0907:134	Ogami	dlg	たしかに、不思議だね……	Yes, it is curious...
+SK0907:135	?	dlg	神様のイタズラかしら……	Some whim of the gods, perhaps...
+SK0907:247	Sumire	dlg	あたい、こんなに……/こんなにうれしいことないよ！	I've never... I've never been this happy in my life!
+SK0907:136	Ogami	dlg	いや、不思議じゃないよ。/二人が、それぞれの思いで/行動したからこそ……	No, it isn't curious. We each followed our own heart, and we acted on it...
+SK0907:137	Ogami	dlg	今、俺たちは/ここに、こうして/いられるんだ。	And that's why we can be here like this right now.
+SK0907:138	Ogami	dlg	二人で、がんばったから……/こうして、雪も俺たちを/祝福してくれてるんだよ。	Because we both did our best... even the snow is giving us its blessing.
+SK0907:248	Sumire	dlg	ありがとう、隊長。/ホントに、ありがとう！	Thanks, Captain. I mean it, thank you!
+SK0907:141	?	dlg	そういえば……/この先に、教会が/ありましたわね。	That reminds me... There is a church up ahead, is there not?
+SK0907:142	?	dlg	少尉……/ちょっと行ってみませんこと？	Ensign... Shall we pay it a little visit?
+SK0907:250	Sumire	dlg	おっと、いけねえ！/隊長、もうじき/１２時になっちまうぜ。	Oh, shoot! Captain, it's almost midnight!
+SK0907:143	Ogami	dlg	ああ、いいとも。/よし、行ってみよう。	Sure, of course. All right, let's go and see.
+SK0907:144	Ogami	dlg	本当だ……/こんなところに/教会があったなんて……	You're right... I had no idea there was a church here...
+SK0907:145	?	dlg	少尉……/中に入ってみましょう。	Ensign... Let us go inside.
+SK0907:146	?	dlg	わたくし……神さまに/一つだけ、お礼を/言いたいんですの……	There is one thing... for which I should like to thank God...
+SK0907:251	Sumire	dlg	それじゃあ/帝劇まで、競走だ！	Then I'll race you back to the Theater!
+SK0907:252	Sumire	dlg	よーし、のった！/隊長、あたいに勝てるかな？/アハハハハハ！	You're on! Think you can beat me, Captain? Ahahahaha!
+SK0907:147	Ogami	dlg	へえ……/何のお礼だい？	Oh...? What do you want to thank him for?
+SK0907:149	?	dlg	こうして……/少尉とクリスマスを/迎えられたことを……	For letting me greet Christmas like this... with you, Ensign...
+SK0907:150	?	dlg	二人で、一緒に/いられることを……/素直に感謝したいのです。	For the two of us being together... I simply wish to give my honest thanks.
+SK0907:253	Ogami	dlg	アイリス……/どうしようか？	Iris... What shall we do?
+SK0907:254	Sumire	dlg	あーっ！/お兄ちゃん、外見て！/ほら、雪がふってるよ！	Oooh! Big Brother, look outside! Look, it's snowing!
+SK0907:255	Sumire	dlg	ねえ、お外に出てみようよ！/お兄ちゃん、いいでしょ～？	Hey, let's go outside! Can we, Big Brother? Pleeease?
+SK0907:153	?	dlg	隊長……/ちょっと行ったところに/教会があるんです。	Captain... There is a church a short way from here.
+SK0907:154	?	dlg	もし、よろしければ……/一緒に、行ってみませんか？	If you would like to... will you go there with me?
+SK0907:256	Sumire	dlg	ハハハ、そうだな。/よし、行ってみるか。	Hahaha, good idea. All right, let's go.
+SK0907:257	?	dlg	わーいわーい！/行こ行こ、お兄ちゃん！！	Yay, yay! Let's go, let's go, Big Brother!!
+SK0907:258	?	dlg	ほら、お兄ちゃん！/雪、こんなに降ってるよ！	Look, Big Brother! Look how much it's snowing!
+SK0907:284	Maria	dlg	アイリス……/そんなことはないよ。	Iris... That's not true.
+SK0907:285	Maria	dlg	ある意味では……/そうかもしれないな。	In a way... you may be right.
+SK0907:156	Ogami	dlg	それじゃあ……/行こうか、マリア。	Well then... shall we go, Maria?
+SK0907:158	?	dlg	あっ……/隊長……雪です。	Ah... Captain... It's snowing.
+SK0907:286	Maria	dlg	お兄ちゃん……	Big Brother...
+SK0907:287	Maria	dlg	でも、アイリス。/俺は、だからこそアイリスを/主役に選んだんだ。	But you know, Iris, that's exactly why I chose you for the lead.
+SK0907:159	Ogami	dlg	ホントだ……/こんなに積もってる……	You're right... Look how deep it is already...
+SK0907:160	Ogami	dlg	マリアはロシア生まれだから/雪は、あまりめずらしく/ないんじゃないか？	You were born in Russia, Maria, so I guess snow is nothing new to you.
+SK0907:161	?	dlg	ええ。ロシアの冬は/長くて厳しいです……	Yes. The Russian winter is long and harsh...
+SK0907:162	?	dlg	だから、きっと、人と人との/ふれあいや、ぬくもりを/大切にするんです。	And so people come to treasure one another's company, one another's warmth.
+SK0907:163	?	dlg	人と人とが手をつなぎ合って/冬を乗り切って……	Hand in hand, they make it through the winter...
+SK0907:164	?	dlg	そして歓喜の春を/待ちわびるのです。	And they long for the joyous spring to come.
+SK0907:288	Maria	dlg	アイリスのいうことは/間違ってはいないけど、/正しくもないな。	What you're saying isn't wrong, Iris, but it's not quite right, either.
+SK0907:289	Maria	dlg	えっ？/お兄ちゃん、どういう意味？	Huh? What do you mean, Big Brother?
+SK0907:290	Maria	dlg	アイリスのいいところは……/明るくて、元気で、/無邪気で……	What's wonderful about you, Iris... is that you're bright and lively and innocent...
+SK0907:291	Maria	dlg	そして、とても素直なことだ。/年なんて、関係ない。	And very honest with your feelings. Your age has nothing to do with it.
+SK0907:166	?	dlg	……行きましょうか、隊長。	...Shall we go in, Captain?
+SK0907:167	?	dlg	やっぱりクリスマスは教会に/来ないと……	It wouldn't be Christmas without coming to church...
+SK0907:292	Maria	dlg	そんなアイリスだからこそ、/主役の純粋さを/表現できたんだと思う。	I think that's just why you could show how pure the heroine is, Iris.
+SK0907:168	Ogami	dlg	そうか……/クリスマスは教会か……	I see... Christmas means going to church...
+SK0907:169	?	dlg	隊長。/お祈りをしましょう。	Captain, let us say a prayer.
+SK0907:294	Maria	dlg	アイリス……/わかってくれたかい？	Iris... Do you understand now?
+SK0907:170	Ogami	dlg	ああ……	Right...
+SK0907:171	Ogami	dlg	マリア、お祈りのしかたは/こうでいいのかい？	Maria, is this how you're supposed to pray?
+SK0907:172	?	dlg	隊長、形のことは/あまり考えなくても/いいですよ。	Captain, you needn't worry too much about the form.
+SK0907:173	?	dlg	大事なのは……/形ではなくて、心ですから……	What matters... is not the form, but the heart...
+SK0907:295	Maria	dlg	……うん！/ありがとー、お兄ちゃん！	...Uh-huh! Thank you, Big Brother!
+SK0907:296	Maria	dlg	アイリス、やっぱり/お兄ちゃんのこと、/だーい好き！	Iris just looooves you, Big Brother!
+SK0907:174	Ogami	dlg	（形ではなくて、心か……）	(Not the form, but the heart...)
+SK0907:175	Ogami	dlg	（何のことを、/　お祈りしようかな……）	(What should I pray about...?)
+SK0907:176	choice	choice	これまでのことを感謝する。	Give thanks for all that has been.
+SK0907:177	choice	choice	これからの幸せを祈る。	Pray for happiness to come.
+SK0907:178	Ogami	dlg	（帝国華撃団のみんなに/　出会えたこと……）	(For having met everyone in the Imperial Combat Revue...)
+SK0907:179	Ogami	dlg	（そして、マリアに/　出会えたことを……/　感謝します）	(And for having met Maria... I give thanks.)
+SK0907:180	Ogami	dlg	（これからも、/　帝国華撃団のみんなが……/　そして、マリアが……）	(From now on, too, may everyone in the Imperial Combat Revue... and may Maria...)
+SK0907:181	Ogami	dlg	（楽しく、幸せに/　暮らせますように……）	(...live in joy and happiness...)
+SK0907:183	?	dlg	……さあ、隊長。/そろそろ、行きましょうか。	...Come, Captain. Shall we be going?
+SK0907:297	Maria	dlg	来年も、ずーっと/お兄ちゃんといっしょに/いられるといいなー。	Iris hopes we can be together all next year too, Big Brother.
+SK0907:298	Maria	dlg	ハハハ……/そうだね。	Hahaha... So do I.
+SK0907:299	Maria	dlg	そうだ！/アイリス、いいこと考えたよ！	Oh! Iris just had a great idea!
+SK0907:300	Maria	dlg	ここは、教会だし……/お兄ちゃん、今からアイリスと/ケッコン式をしようよ！	We're in a church, so... Big Brother, let's have a wedding, you and Iris, right now!
+SK0907:301	Maria	dlg	いいっ！？/け……結婚！？	Whaaa!? A w... A wedding!?
+SK0907:302	Maria	dlg	そ、その……/気持ちはうれしいけど、/アイリスは、まだ年が……	W-Well... I'm flattered, but, Iris, at your age...
+SK0907:303	Maria	dlg	えーっ！？/さっき、年は関係ないって/言ってたじゃなーい！	Whaaat!? But you just said age has nothing to do with it!
+SK0907:304	Maria	dlg	そ……それとこれとは/話が違うよ！	Th-That's a completely different matter!
+SK0907:305	Maria	dlg	お兄ちゃん。/ケッコン式、やろうよー！！	Big Brotherrr! Let's have a wedding!!
+SK0907:306	Maria	dlg	あ……アイリス、もうそろそろ/１２時だぞ。/俺……帝劇に帰るよ。	I-Iris, it's almost midnight! I'm... I'm going back to the Theater!
+SK0907:307	Maria	dlg	あーっ、逃げたー！！/お兄ちゃん、待てぇ～！！{page90}	Hey, he ran away!! Big Brother, waaait!!{page90}
+SK0907:308	Maria	dlg	大神はん……/その……よかったら/外に出てみいひん？	Ogami... Um... If ya like, wanna go outside with me?
+SK0907:309	?	dlg	舞台が終わったら、大神はんと/いろいろ話したいと/思とったんやけど……	I'd been thinkin' I wanted to have a nice long talk with ya once the show was over...
+SK0907:334	Kanna	dlg	メガネをかけた主役が/お客さんには/大人気だったじゃないか。	The audience went wild for a heroine in glasses, didn't they?
+SK0907:335	Kanna	dlg	俺は、紅蘭の/素直で飾らないところが/好きだな。	I like how honest you are, Kohran. You never put on airs.
+SK0907:336	Kanna	dlg	大神はん……	Ogami...
+SK0907:337	Kanna	dlg	……そうやな。/ウチは、ウチや。/背のびしてもしゃあない。	...Yeah, you're right. I'm me. No use tryin' to be somebody I ain't.
+SK0907:207	Ogami	dlg	ホントだ……/いつの間に、こんなに/積もってたんだろう。	You're right... When did it get so deep?
+SK0907:208	?	dlg	アハハハハ！/雪だ、雪だ！/隊長、雪だよ！	Ahahahaha! Snow! It's snow! Look, Captain, snow!
+SK0907:338	Kanna	dlg	ここに、こうして/大神はんと一緒に/いられることを……	Bein' here like this, together with ya, Ogami...
+SK0907:209	Ogami	dlg	そうか……/カンナは沖縄生まれだから/雪はめずらしいだろうね。	Oh, I see... You were born in Okinawa, Kanna. Snow must be a rare sight for you.
+SK0907:210	?	dlg	そうなんだよ。/まだ、数えるほどしか/見たことがないんだ。	You bet it is. I can still count the times I've seen it on my fingers.
+SK0907:211	?	dlg	あたいが主役なんか/やったから、雪が降ったんじゃ/ねえのかな？　アハハハハ！	Maybe it's only snowing 'cause a gal like me got the lead! Ahahahaha!
+SK0907:339	Kanna	dlg	ウチは、ウチなりに……/喜んだらええんやな。	I oughta just be happy about it... in my own way, right?
+SK0907:340	Kanna	dlg	そうそう。/紅蘭は、紅蘭らしいのが/一番だよ。	That's right. You're at your best when you're just being you, Kohran.
+SK0907:212	Ogami	dlg	だとすると……/雪合戦とかで/遊びたくなったら……	In that case... whenever I feel like having a snowball fight...
+SK0907:213	Ogami	dlg	カンナに主役を/やってもらえば/いいわけだな。	All I have to do is give you the lead, Kanna.
+SK0907:214	?	dlg	……隊長、言ったな～？/それじゃ、さっそく/雪合戦を始めるか！？	...Oh, you're gonna get it now, Captain! How about we start that snowball fight right here!?
+SK0907:341	Kanna	dlg	……うん！/おおきに、大神はん！	...Yeah! Thanks a heap, Ogami!
+SK0907:215	Ogami	dlg	おっと……/ボコボコにされる前に/逃げるとするか。	Uh-oh... I'd better run for it before I get pummeled.
+SK0907:216	?	dlg	へへっ、逃がさねえぜ！/待てーっ、隊長！/アハハハハ！	Heheh, you're not getting away! C'mere, Captain! Ahahahaha!
+SK0907:342	Kanna	dlg	ほんなら、そろそろ行こ！/１２時まで、雪の帝都でも/ぶらぶら散歩しよか？	Well then, c'mon! Wanna take a stroll 'round the snowy capital till midnight?
+SK0907:217	Ogami	dlg	おっ……/こんなところに、/教会があるぞ。	Oh... There's a church here.
+SK0907:218	?	dlg	せっかくのクリスマスだ。/教会ってのも悪くないぜ。/入ってみようか。	Hey, it's Christmas and all. A church doesn't sound half bad. Let's go in.
+SK0907:343	Kanna	dlg	いいねえ！/よし、そうしよう。	Sounds great! All right, let's do that.
+SK0907:219	Ogami	dlg	静かだな……/中には誰もいないみたいだ。	It's quiet... It looks like there's nobody inside.
+SK0907:220	?	dlg	教会で騒いじゃ/いけねえんだよな……	You're not supposed to horse around in church, huh...
+SK0907:221	?	dlg	……でもよー、/クリスマスってお祭りだろ。/踊りたくなっちまうよ。	...But Christmas is a party, right? Makes me wanna get up and dance!
+SK0907:344	Kanna	dlg	あっ、大神はん！/見てみい、教会や。	Oh, Ogami! Look over there, it's a church!
+SK0907:345	Kanna	dlg	ホントだ……/こんなところに、/教会があったなんて……	You're right... I had no idea there was a church here...
+SK0907:222	Ogami	dlg	カンナらしいな……	That's just like you, Kanna...
+SK0907:224	?	dlg	隊長……/一つ……聞いていいか？	Captain... Can I ask you... one thing?
+SK0907:346	Kanna	dlg	おもしろそうやな。/大神はん、/入ってみいひん？	Looks like fun! Wanna go in, Ogami?
+SK0907:226	?	dlg	何で、あたいを……/主役に選んだんだ？	How come you picked me... for the lead?
+SK0907:347	Kanna	dlg	そうだな……/よし、入ってみるか。	Let's see... All right, let's go in.
+SK0907:228	choice	choice	カンナが一番だと思ったのさ。	I thought you were the best.
+SK0907:229	choice	choice	おもしろそうだったからさ。	I thought it would be fun.
+SK0907:230	Ogami	dlg	みんなの中で……/カンナが一番だと/思ったからさ。	Because out of everyone... I thought you were the best, Kanna.
+SK0907:231	?	dlg	……ありがとよ、隊長。/そう言ってもらえると、/うれしいよ。	...Thanks, Captain. It makes me real happy to hear you say that.
+SK0907:348	Kanna	dlg	静かだな……/中には、誰も/いないみたいだ。	It's quiet... It looks like there's nobody inside.
+SK0907:232	Ogami	dlg	カンナが主役をやったら/おもしろそうだったからさ。	Because I thought it would be fun to see you play the lead, Kanna.
+SK0907:233	?	dlg	ちぇっ。/どうせ、そんなことだろうと/思ったよ。	Tch. Figures. I knew it had to be something like that.
+SK0907:349	Kanna	dlg	大神はんと、こうして二人で/クリスマスの鐘の音を/教会で聴けるやなんて……	Hearin' the Christmas bells in a church, just the two of us, Ogami... Who'd have thought...
+SK0907:350	Kanna	dlg	今夜は……/ウチにとって、最高の/クリスマスになったわ……	Tonight... turned out to be the best Christmas I ever had...
+SK0907:351	Kanna	dlg	紅蘭……	Kohran...
+SK0907:352	Kanna	dlg	……そうや、大神はん！/ウチ、大事なことを/忘れてた！	...Hey, that's right! Ogami, I plumb forgot somethin' important!
+SK0907:353	Kanna	dlg	こんなこともあろうかと/クリスマスをお祝いするモンを/発明しとったんや！	I figured somethin' like this might come up, so I went and invented a Christmas gizmo!
+SK0907:354	Kanna	dlg	へーっ……/何を用意したんだい？	Ohhh... What did you make?
+SK0907:355	Kanna	dlg	１６回の連射が可能な/特製クラッカー……その名も/『ばくちくくん』や！	A custom party popper that fires sixteen shots in a row... I call it Mr. Firecracker!
+SK0907:356	Kanna	dlg	ば……ばくちくだって！？	F... Firecracker!?
+SK0907:357	Kanna	dlg	ほんなら、いくでー！/せーのっ……	Okay, here goes! Ready, and...!
+SK0907:358	Kanna	dlg	や……やっぱり……/こうなると……思った……	I... I just knew... it would... end like this...
+SK0907:359	Kanna	dlg	す、すんまへん、大神はん……/何で爆発したんやろ……	S-Sorry, Ogami... How come it blew up, I wonder...
+SK0907:360	Kanna	dlg	ハハハ……/紅蘭の爆発には、/もう慣れたよ。	Hahaha... I'm used to your explosions by now, Kohran.
+SK0907:361	Kanna	dlg	やっぱり紅蘭は紅蘭らしい/のが一番だ。	You really are at your best when you're just being you.
+SK0907:362	Kanna	dlg	アハハハ！/それ、ホンマにほめてんの？/ま、ええか。	Ahahaha! Is that s'posed to be a compliment? Ah, well, never mind.
+SK0907:363	Kanna	dlg	……大神はん。/改めて……/メリー・クリスマスや。	...Ogami. Lemme say it again... Merry Christmas.
+SK0907:384	Iris	dlg	織姫くんも、変わったなあ……	You've changed too, Orihime...
+SK0907:385	Iris	dlg	織姫くん……/これからも、ずっと一緒だよ。	Orihime... From now on, too, we'll always be together.
+SK0907:386	Iris	dlg	少尉さん……	Mister Ensign...
+SK0907:387	Iris	dlg	それにしても……/織姫くんも、変わったなあ……	But still... You've really changed, Orihime...
+SK0907:260	?	dlg	えへへっ！/お兄ちゃんに、雪だるまを/作ってあげるね。	Tee-hee! Iris is going to make you a snowman, Big Brother!
+SK0907:388	Iris	dlg	う、うるさいですねー！	Oh, be quiiiet!
+SK0907:261	Ogami	dlg	ありがとう、アイリス。/でも、手が/冷たくないかい？	Thank you, Iris. But aren't your hands cold?
+SK0907:262	?	dlg	だいじょーぶだよ！/お兄ちゃん、もうちょっと/待っててね。	Iris is just fine! Wait a little bit more, okay, Big Brother?
+== SK0907
+SK0907:263	?	dlg	……でーきた！/はい、お兄ちゃん。	...All done! Here, Big Brother.
+SK0907:389	Iris	dlg	そんなこと言ってると、/少尉さん、置いてくでーす！	If you're going to say things like that, I'll leave you behind, Mister Ensign!
+SK0907:390	Iris	dlg	ハハハ……/冗談だよ、冗談。	Hahaha... I'm joking, I'm joking.
+SK0907:264	Ogami	dlg	ありがとう、アイリス。/かわいい雪だるまだね。	Thank you, Iris. What a cute snowman.
+SK0907:265	?	dlg	えへへっ！/あしたになったら、もっと/大きいのを作ってあげるね！	Tee-hee! Tomorrow, Iris will make you an even bigger one!
+SK0907:266	?	dlg	そうだ！/お兄ちゃん、この先に/教会があるんだよ。	Oh! Big Brother, there's a church up ahead.
+SK0907:267	?	dlg	ねえねえ、行ってみようよ！/１２時までには、/もどってこられるよ。	Hey, hey, let's go and see! We can be back by midnight.
+SK0907:391	Ogami	dlg	でも、わたしとさくらでは/一つだけ、違うことが/ありまーす。	But there is juuust one thing that's different between Sakura and me.
+SK0907:392	Iris	dlg	……何だい、それは？	...What's that?
+SK0907:393	Iris	dlg	それは……/一番明るい光になるのは/わたし、だってことでーす！	It's that the brightest light of all... is going to be me!
+SK0907:269	Ogami	dlg	ホントだ……/こんなところに、教会が/あったなんて……	You're right... I had no idea there was a church here...
+SK0907:270	?	dlg	お兄ちゃん、中に入ろうよ！/はやくはやく！	Let's go in, Big Brother! Hurry, hurry!
+SK0907:394	Iris	dlg	ハハハ……/いつもの織姫くんが/もどってきたね。	Hahaha... Now that's the Orihime I know.
+SK0907:271	Ogami	dlg	ハハハ……/アイリス、元気だなあ。	Hahaha... You're full of energy, Iris.
+SK0907:272	Ogami	dlg	静かだな……/中には、誰もいないみたいだ。	It's quiet... It looks like there's nobody inside.
+SK0907:273	?	dlg	アイリス、いい子でいますって/お祈りしよう。	Iris is going to pray and say she's being a good girl.
+SK0907:395	Iris	dlg	うふふっ！/さあ、少尉さん。/そろそろ、行きましょー！	Hee hee! Come on, Mister Ensign. Let's get going!
+SK0907:274	Ogami	dlg	アイリスはいい子だよ……	You are a good girl, Iris...
+SK0907:275	?	dlg	えへっありがとうお兄ちゃん。/じゃあアイリス、お兄ちゃんの/ためにお祈りしよう……	Tee-hee! Thank you, Big Brother. Then Iris will say a prayer for you...
+SK0907:396	Iris	dlg	おっ……/こんなところに、/教会があったのか……	Oh... I didn't know there was a church here...
+SK0907:277	Ogami	dlg	……？/どうした、アイリス。	...? What is it, Iris?
+SK0907:278	?	dlg	アイリス……子供だよね……/みんなみたいに大人じゃない。	Iris is... just a kid, right...? Not a grown-up like everybody else.
+SK0907:279	?	dlg	お兄ちゃんの恋人にも/なれないし……	Iris can't even be your sweetheart, Big Brother...
+SK0907:280	?	dlg	今度の舞台だって、/やっぱりアイリスが主役じゃ/小さすぎだよ……	And in the show, too... Iris really was too little to play the lead...
+SK0907:397	Iris	dlg	クリスマスツリーが/きれいですねー……	What a beautiful Christmas treee...
+SK0907:398	Iris	dlg	あっ……/星がひとつ、/落っこちてまーす！	Oh...! One of the stars fell off!
+SK0907:399	Iris	dlg	少尉さん、/手伝ってくださーい。/あの星をもとに戻すでーす！	Mister Ensign, help me, pleeease! Let's put that star back where it belongs!
+SK0907:283	choice	choice	そうかもしれないな。	You may be right.
+SK0907:400	Iris	dlg	よし、まかせとけ！	All right, leave it to me!
+SK0907:401	Iris	dlg	織姫くん……/気をつけて。	Orihime... Be careful.
+SK0907:402	Iris	dlg	ありがとう、少尉さん。/わたしなら、大丈夫でーす。	Thank you, Mister Ensign. But don't you worry about me!
+SK0907:403	Iris	dlg	さあ、お前……/仲間の星のところに/お帰り……	Now then, little one... Go on home to all your fellow stars...
+SK0907:404	Iris	dlg	……少尉さん。わたしたちも/そろそろ、みんなのところに/帰りましょうか。	...Mister Ensign. Shall we go home to all our friends, too?
+SK0907:405	Iris	dlg	そうだな。/そろそろ、１２時だしね。	Yes, let's. It's almost midnight, after all.
+SK0907:408	Iris	dlg	最後に、もう一度だけ……/メリー・クリスマス。	One last time, before we go... Merry Christmas.
+SK0907:409	Iris	dlg	……ああ。/メリー・クリスマス。	...Yes. Merry Christmas.
+SK0907:410	Iris	dlg	レニ……/どうしようか？	Leni... What shall we do?
+SK0907:411	?	dlg	ボク……/少し、外に出たい。	I... want to go outside for a while.
+SK0907:412	?	dlg	みんなで騒いだりするのに/まだ慣れてないし……/静かな所に行きたい。	I'm still not used to noisy parties... I want to go somewhere quiet.
+SK0907:434	Kohran	dlg	感謝をささげてみたら？	How about giving thanks?
+SK0907:435	Kohran	dlg	何か、お願いをしてみたら？/自分の希望がかなうように/強く思ってみるんだ。	How about making a wish? Think hard about it, so that what you hope for comes true.
+SK0907:311	Ogami	dlg	それじゃあ……/行こうか、紅蘭。	Well then... shall we go, Kohran?
+SK0907:312	?	dlg	ホンマか？/おおきに、大神はん。/ほんなら、行きまひょ。	Ya mean it? Thanks a heap, Ogami! Then let's get goin'!
+SK0907:313	?	dlg	わあ……/大神はん、雪やで……	Wow... Ogami, it's snowin'...
+SK0907:436	Kohran	dlg	……うん、わかった。	...Okay. Understood.
+SK0907:437	Kohran	dlg	ボクは、これからも……/ずっと、帝劇のみんなと/一緒にいたい。	From now on, too... I want to be with everyone at the Theater, always.
+SK0907:438	Kohran	dlg	ずっと、隊長と……/一緒にいたい。	And with you, Captain... I want to be with you, always.
+SK0907:316	Ogami	dlg	ああ……/雪のクリスマスだね。	Yeah... It's a white Christmas.
+SK0907:318	Ogami	dlg	……紅蘭？/どうしたんだい？	...Kohran? What's wrong?
+SK0907:319	?	dlg	クリスマスの日に……/大神はんと、二人っきりで/いられるなんて……	Bein' all alone with ya, Ogami... and on Christmas, too...
+SK0907:320	?	dlg	ウチには……何か/もったいなさすぎるわ。	It's just... way too good for the likes of me.
+SK0907:439	Kohran	dlg	レニ……	Leni...
+SK0907:440	Kohran	dlg	何か、うれしかったことに/感謝をしてみたらどうだい？	How about giving thanks for something that made you happy?
+SK0907:322	?	dlg	デート言うても……/ウチじゃ、やっぱり/役不足やないかな……	Callin' it a date and all... I just don't think I'm cut out for the part...
+SK0907:323	?	dlg	ウチは、他の花組の/みんなみたいに/華やかやないし……	I ain't glamorous like the other gals in the Flower Division...
+SK0907:441	Kohran	dlg	わかった。/やってみる。	Understood. I'll try.
+SK0907:442	Kohran	dlg	帝劇のみんなに出会えて……/本当によかった。	I met everyone at the Theater... I'm truly glad.
+SK0907:324	choice	choice	そんなことないよ。	That's not true.
+SK0907:325	choice	choice	それでもいいじゃないか。	What's wrong with that?
+SK0907:326	Ogami	dlg	紅蘭……/役不足だなんて、/そんなことないよ。	Kohran... Not cut out for it? That's not true at all.
+SK0907:327	Ogami	dlg	紅蘭といっしょにいられて……/俺は、本当にうれしいよ。	Being here with you, Kohran... It makes me really happy.
+SK0907:443	Kohran	dlg	隊長に出会えて……/本当によかった。/ありがとう。	I met you, Captain... I'm truly glad. Thank you.
+SK0907:329	Ogami	dlg	紅蘭……/それでもいいじゃないか。	Kohran... What's wrong with that?
+SK0907:330	Ogami	dlg	いつもの紅蘭で/俺は、いいと思うよ。	I like you just the way you always are, Kohran.
+SK0907:461	Kohran	dlg	シロ{page}	Shiro{page}
+SK0907:332	Ogami	dlg	紅蘭……/そんなこと、/気にしなくてもいいよ。	Kohran... You don't have to worry about that.
+SK0907:333	Ogami	dlg	紅蘭は、紅蘭さ。/背のびをする必要はないよ。	You're you, Kohran. There's no need to try to be anyone else.
+SK0907:445	Kohran	dlg	……隊長。/これで、いいの？	...Captain. Was that right?
+SK0907:446	Kohran	dlg	……ああ。/それでいいんだよ、レニ。	...Yes. That was just right, Leni.
+SK0907:447	Kohran	dlg	おっ……/もうそろそろ、１２時だな。	Oh... It's almost midnight.
+SK0907:448	Ogami	dlg	レニ、帰ろうか。/みんなが待ってる、帝劇へ。	Shall we go home, Leni? To the Theater, where everyone's waiting for us.
+SK0907:449	Ogami	dlg	……うん。	...Okay.
+SK0907:450	Kohran	dlg	すいません、大神さん。/同じ人のは、一枚ずつしか/お売りできないんです。	Sorry, Ogami. I can only sell you one of each girl.
+SK0907:451	Kohran	dlg	……そうか。/残念だな……	...I see. That's too bad...
+SK0907:452	Kohran	dlg	残念ですぅ、大神さん。/同じ人のは、一枚ずつしか/お売りできないんですぅ。	It's such a shaaame, Ogami! I can only sell you one of each girl!
+SK0907:453	Kohran	dlg	あっ、そうだったね。/残念だな……	Oh, that's right. That's too bad...
+SK0907:454	Kohran	dlg	シロ	Shiro
+SK0907:455	Kohran	dlg	花丸	Hanamaru
+SK0907:456	Ogami	dlg	ダイ	Dai
+SK0907:457	Ogami	dlg	トルテ	Torte
+SK0907:458	Kohran	dlg	ロン	Long
+SK0907:459	Ogami	dlg	アルタイル	Altair
+SK0907:460	Ogami	dlg	フント	Hund
+SK0907:364	Ogami	dlg	……ああ。/メリークリスマス、紅蘭。	...Yeah. Merry Christmas, Kohran.
+SK0907:365	?	dlg	少尉さん。/せっかくですから、/外に出てみませんか～？	Mister Ensign! It's such a special night, so why don't we go outsiiide?
+SK0907:366	?	dlg	クリスマスの夜は、少尉さんと/過ごしたいな、って……/ずっと思ってたんで～す。	Christmas night with you, Mister Ensign... I've been dreaming of it for sooo long!
+SK0907:484	Orihime	dlg	すみれくん	Sumire
+SK0907:485	Orihime	dlg	マリア	Maria
+SK0907:368	?	dlg	そうと決まれば/さっそく出発で～す。/少尉さん、はやくはやく！	Then it's settled, and off we go! Hurry, hurry, Mister Ensign!
+SK0907:486	Orihime	dlg	カンナ	Kanna
+SK0907:369	Ogami	dlg	お、おいおい……/そんなに/ひっぱらないでくれよ。	H-Hey, hey... Don't pull so hard!
+SK0907:370	?	dlg	わあ……/少尉さん、雪でーす！	Wow... Mister Ensign, it's snowing!
+SK0907:487	Orihime	dlg	アイリス	Iris
+SK0907:372	?	dlg	クリスマスに、ちょうど/雪が降るなんて……/タイミングいいでーす。	Snow, right on Christmas... What perfect timing!
+SK0907:373	?	dlg	……きっと、わたしたちを/祝福してくれてるでーす！	...I just know it's giving us its blessing!
+SK0907:488	Orihime	dlg	紅蘭	Kohran
+SK0907:489	Orihime	dlg	織姫くん	Orihime
+SK0907:374	Ogami	dlg	ハハハ……/そうかもしれないな。	Hahaha... Maybe you're right.
+SK0907:375	Ogami	dlg	それにしても……/雪と、街の灯が/とてもきれいだね……	But still... The snow and the city lights are really beautiful...
+SK0907:376	?	dlg	わたしが、まだ/日本に来たばかりのころ……/さくらが言ってました。	Back when I had only just come to Japan... Sakura told me something.
+SK0907:377	?	dlg	この街の灯のように/他の灯といっしょになって/舞台で輝いていたい……	She said she wanted to shine on the stage together with others, like these city lights...
+SK0907:378	?	dlg	そして、人の足元を照らす/強くて暖かい街の灯のように/平和を守りたい、って……	And to protect the peace, like the strong, warm lights that show people their way...
+SK0907:379	?	dlg	あの時のわたしには……/この街の灯は、とっても/ちっぽけな光に見えました。	To me, back then... these city lights looked sooo tiny.
+SK0907:380	?	dlg	でも、今は……/さくらの言っていたことが/よくわかりまーす。	But now... I understand very well what Sakura was saying.
+SK0907:381	?	dlg	わたしも、少尉さんや/花組のみなさんと一緒に……/ずっと輝いていたいでーす。	I want to go on shining, too... with you, Mister Ensign, and all the Flower Division!
+SK0907:490	Orihime	dlg	レニ	Leni
+SK0907:491	Orihime	dlg	魔神器の一つ、珠。/薔薇組から託された。	The Jewel, one of the Sacred Artifacts. Entrusted to me by the Rose Division.
+SK0907:492	Orihime	dlg	霊剣荒鷹。/真宮寺家に伝わる秘剣。	The Spirit Sword Arataka. Secret sword handed down in the Shinguji family.
+SK0907:493	Orihime	dlg	神剣白羽鳥。/かえでから託された/藤枝家に伝わる秘剣。	Shinken Shirahadori. Secret sword of the Fujieda family, entrusted to me by Kaede.
+SK0907:494	Orihime	dlg	光刀無形。/山崎真之介が元の所有者。/一馬から託された秘刀。	Koutou Mukei. Secret blade once owned by Shinnosuke Yamazaki, entrusted to me by Kazuma.
+SK0907:495	Orihime	dlg	神刀滅却。/米田から託された秘刀。	Shintou Mekkyaku. Secret blade entrusted to me by Yoneda.
+SK0907:383	choice	choice	ずっと、一緒だよ。	We'll always be together.
+SK0907:496	Orihime	dlg	帝劇での大神の制服。/夏・冬兼用。	Ogami's uniform at the Theater. For both summer and winter.
+SK0907:497	Orihime	dlg	旅館から預かったライター。	A lighter the inn asked me to look after.
+SK0907:498	Orihime	dlg	アイリスが、レニのために/作った花かざり。	A flower garland Iris made for Leni.
+SK0907:499	Orihime	dlg	歓迎会で使うお皿。/さくらに持ってくるように/頼まれた。	Plates for the welcome party. Sakura asked me to bring them.
+SK0907:500	Orihime	dlg	さくらのブロマイド。	A bromide of Sakura.
+SK0907:501	Orihime	dlg	さくらのブロマイド。/お正月だけの/スペシャル限定版。	A bromide of Sakura. Special limited edition, New Year's only.
+SK0907:502	Orihime	dlg	すみれのブロマイド。	A bromide of Sumire.
+SK0907:503	Orihime	dlg	すみれのブロマイド。/お正月だけの/スペシャル限定版。	A bromide of Sumire. Special limited edition, New Year's only.
+SK0907:504	Orihime	dlg	マリアのブロマイド。	A bromide of Maria.
+SK0907:505	Orihime	dlg	マリアのブロマイド。/お正月だけの/スペシャル限定版。	A bromide of Maria. Special limited edition, New Year's only.
+SK0907:506	Orihime	dlg	カンナのブロマイド。	A bromide of Kanna.
+SK0907:507	Orihime	dlg	カンナのブロマイド。/お正月だけの/スペシャル限定版。	A bromide of Kanna. Special limited edition, New Year's only.
+SK0907:508	Orihime	dlg	アイリスのブロマイド。	A bromide of Iris.
+SK0907:509	Orihime	dlg	アイリスのブロマイド。/お正月だけの/スペシャル限定版。	A bromide of Iris. Special limited edition, New Year's only.
+SK0907:514	Leni	dlg	レニのブロマイド。	A bromide of Leni.
+SK0907:515	Leni	dlg	レニのブロマイド。/お正月だけの/スペシャル限定版。	A bromide of Leni. Special limited edition, New Year's only.
+SK0907:413	Ogami	dlg	そうか……/それじゃ、少し外を/散歩してみようか。	I see... Then let's take a little walk outside.
+SK0907:415	?	dlg	あ……/雪だ……	Ah... Snow...
+SK0907:516	Leni	dlg	歓迎会で使うくす玉。	A paper party ball for the welcome party.
+SK0907:517	Leni	dlg	歓迎会で使う花びん。	A flower vase for the welcome party.
+SK0907:417	Ogami	dlg	そういえば、レニ……/今日が誕生日なんだって？/いくつになったんだい？	Come to think of it, Leni... Today's your birthday, right? How old are you now?
+SK0907:418	?	dlg	１６だよ。	Sixteen.
+SK0907:518	Leni	dlg	歓迎会で使うたれ幕。	A banner for the welcome party.
+SK0907:419	Ogami	dlg	そうか……/改めて、おめでとう。	I see... Let me say it again. Happy birthday.
+SK0907:420	?	dlg	……誕生日なんて、/成長度をはかるための/基準点だと思ってた。	...I thought a birthday was only a reference point for measuring growth.
+SK0907:421	?	dlg	生まれた日を祝うなんて……/意味がないと思ってた。	I thought celebrating the day you were born... had no meaning.
+SK0907:422	?	dlg	でも……今は違う。/生まれてきたから、/みんなに出会えたんだ。	But... it's different now. I was born, and so I could meet everyone.
+SK0907:423	?	dlg	自分が一人で/生きてるんじゃないと/知る意味で……	It lets you know that you're not living all alone. In that sense...
+SK0907:519	Leni	dlg	キネマトロン。/紅蘭が発明した、相手の顔を/見ながら話せる通信機。	A Kinematron. Kohran's invention: a communicator that lets you see who you talk to.
+SK0907:520	Leni	dlg	魔神器の一つ、剣。/鬼王から取り戻した。	The Sword, one of the Sacred Artifacts. Taken back from Oni-Oh.
+SK0907:521	Leni	dlg	魔神器の一つ、鏡。/鬼王から取り戻した。	The Mirror, one of the Sacred Artifacts. Taken back from Oni-Oh.
+SK0907:522	Leni	dlg	キネマトロンの破片。/旅館の子供が、海岸で/拾ったらしい。	A fragment of a Kinematron. A child at the inn seems to have found it on the shore.
+SK0907:425	Ogami	dlg	おっ……/こんなところに、/教会があったのか……	Oh... I didn't know there was a church here...
+SK0907:426	Ogami	dlg	レニ、せっかくだから/少しお祈りしていこうか？	Leni, while we're here, why don't we say a little prayer?
+SK0907:427	?	dlg	でも……/ボク、お祈りなんか/したことないよ。	But... I've never prayed before.
+SK0907:524	Leni	dlg	すみれからもらった手紙。	A letter from Sumire.
+SK0907:428	Ogami	dlg	難しく考えなくても/大丈夫だよ。/さあ、中に入ろう。	Don't think of it as something difficult. Come on, let's go in.
+SK0907:429	?	dlg	隊長……/どうすればいいの？	Captain... What should I do?
+SK0907:525	Leni	dlg	マリアからもらった手紙。	A letter from Maria.
+SK0907:430	Ogami	dlg	自分の心の中の気持ちを/強く思えばいいんだよ。	Just think hard about the feelings in your heart.
+SK0907:431	?	dlg	たとえば？	For example?
+SK0907:526	Leni	dlg	カンナからもらった手紙。	A letter from Kanna.
+SK0907:432	Ogami	dlg	たとえば？/そうだなあ……	For example? Let's see...
+SK0907:433	choice	choice	何か、お願いをしたら？	How about making a wish?
+SK0907:527	Leni	dlg	アイリスからもらった手紙。	A letter from Iris.
+SK0907:528	Leni	dlg	紅蘭からもらった手紙。	A letter from Kohran.
+SK0907:529	Leni	dlg	織姫からもらった手紙。	A letter from Orihime.
+SK0907:530	Leni	dlg	レニからもらった手紙。	A letter from Leni.
+SK0907:531	Leni	dlg	さくらからもらったマフラー。/大神の好きな赤で/編んでくれた。	A scarf from Sakura. She knitted it in Ogami's favorite color, red.
+SK0907:532	Leni	dlg	さくらからもらったマフラー。/大神の好きな青で/編んでくれた。	A scarf from Sakura. She knitted it in Ogami's favorite color, blue.
+SK0907:533	Leni	dlg	さくらからもらったマフラー。/大神の好きな黄色で/編んでくれた。	A scarf from Sakura. She knitted it in Ogami's favorite color, yellow.
+SK0907:315	choice	choice	ホンマ……きれいやわ……	It sure is... real pretty...
+== SK1001
+SK1001:1	?	dlg	/　　{s20}太正十五年　{w30}元旦{page180}	{s20}Taisho 15, {w30}New Year's Day{page180}
+SK1001:2	?	dlg	あけまして、/おめでとうございまーす！	Happy New Yeeear!
+SK1001:3	?	dlg	あけましておめでとう。/今年も一年、/よろしくお願いします。	Happy New Year. I look forward to working with you all this year too.
+SK1001:4	?	dlg	みんな、今年もがんばろう。	Let's all do our best again this year, everyone.
+SK1001:5	?	dlg	はい！/今年もよろしくお願いします！	Yes! Here's to another good year together!
+SK1001:6	?	dlg	レニ、/ことしもよろしくね！	Leni, let's have lots of fun this year too!
+SK1001:7	?	dlg	よろしく。	Yes. Let's.
+SK1001:8	?	dlg	レニったら、去年と/全然変わってないでーす！	Leni, you haven't changed one bit since last year!
+SK1001:9	?	dlg	まあまあ、いいじゃねえか！/騒々しいより、しとやかな/女のほうがよっぽどいいぜ！	Aw, what's wrong with that? I'll take a quiet, ladylike gal over a noisy one any day!
+SK1001:10	?	dlg	騒々しいカンナさんが言っても/全然説得力ありませんわね。	Coming from someone as noisy as you, Kanna, that is not the least bit convincing.
+SK1001:11	?	dlg	こら、二人とも。/新年そうそう/ケンカするつもり？	Now, you two. Are you going to start the new year with a fight?
+SK1001:12	Ogami	dlg	アハハ……/みんな変わってないなあ。	Ahaha... Nobody's changed a bit.
+SK1001:13	?	dlg	ほな、ウチの発明した/「もちつきくん」で/もちつき大会でもやろか！	Well then, how 'bout a rice cake poundin' party with my new invention, Mr. Pounder!
+SK1001:14	Ogami	dlg	こ、紅蘭も相変わらずだな……/新年そうそう大爆発は/勘弁してくれよ！	Y-You haven't changed either, Kohran... Please, no big explosions on New Year's Day!
+SK1001:15	?	dlg	ほー。/大神はん、モチの代わりに/どつかれたいんかいな。	Ohhh? So you'd rather take a poundin' instead of the rice cakes, huh, Ogami?
+SK1001:16	Ogami	dlg	いいっ！？/冗談だよ、冗談！！	Whaaa!? I'm joking, I'm joking!!
+SK1001:69	choice	choice	１．年明け	1. New Year begins
+SK1001:70	choice	choice	２．帝劇の正月	2. New Year at the Theater
+SK1001:71	choice	choice	３．帰省勧誘	3. Invitation home
+SK1001:72	choice	choice	４．フリー移動	4. Free movement
+SK1001:73	choice	choice	５．帰省イベント	5. Trip home event
+SK1001:74	choice	choice	６．生きていた京極	6. Kyogoku lives
+== SK1002
+SK1002:1	?	dlg	ところで、みんな。/今年の抱負は、考えた？	By the way, everyone, have you thought of your New Year's resolutions?
+SK1002:2	?	dlg	もっともっと強く！/これしかねえだろ。	To get stronger and stronger! What else is there?
+SK1002:3	?	dlg	アイリスはねえ、/もっともっと大人になるの！	Iris is going to get more and more grown-up!
+SK1002:4	?	dlg	……それって、/抱負っていうんですかー。	...Does that really count as a resolution?
+SK1002:5	?	dlg	大神くんの抱負……/よかったら、/聞かせてくれない？	What about your resolution, Ogami...? Won't you tell us?
+SK1002:6	?	dlg	俺の抱負ですか……	My resolution...?
+SK1002:7	?	dlg	平和のために努力する。	Work hard for peace.
+SK1002:8	?	dlg	みんなと仲良く。	Get along with everyone.
+SK1002:9	?	dlg	おもしろおかしく暮らす。	Live a life full of fun.
+== SK1002
+SK1002:10	?	dlg	今年の抱負は……/平和のために努力する/ですね。	My resolution for this year... is to work hard for peace.
+SK1002:11	?	dlg	ふふっ……/さすがは、花組の隊長ね。/しっかりしてるじゃない。	Hee hee... Spoken like the captain of the Flower Division. How very responsible.
+SK1002:12	?	dlg	今年の抱負は……/みんなと仲良く/ですね。	My resolution for this year... is to get along with everyone.
+SK1002:13	?	dlg	ふふっ……/大神くんらしい答えね。	Hee hee... That answer is just like you, Ogami.
+SK1002:14	?	dlg	今年の抱負は……/おもしろおかしく暮らす、/ですね。	My resolution for this year... is to live a life full of fun.
+SK1002:15	?	dlg	あら……/ずいぶんストレートな抱負ね。	My... That's a remarkably frank resolution.
+SK1002:16	?	dlg	確かに/そういうふうに暮らせたら/楽しいでしょうけど……	I'm sure it would be enjoyable to live like that, but...
+SK1002:17	?	dlg	あなたも花組の隊長なんだから/もう少し前向きな/抱負を立てたら？	You are the captain of the Flower Division. How about something a bit more ambitious?
+SK1002:19	?	dlg	……特に、/考えてないんですが。	...I haven't really thought about it.
+SK1002:20	?	dlg	あら、そうなの？	Oh, you haven't?
+SK1002:21	?	dlg	一年の始めなんだし、/自分に何か目標を立てたほうが/いいと思うわよ。	It's the start of the year. I think you'd do well to set yourself a goal.
+SK1002:22	?	dlg	うーん……/それじゃ、考えておきます。	Hmm... Then I'll give it some thought.
+SK1002:23	?	dlg	さくらも、何か抱負が/ありそうね……/聞かせてくれない？	Sakura, you look like you have a resolution too... Won't you tell us?
+SK1002:24	?	dlg	あたしの抱負は……/この一年で、剣の腕を/もっと磨くことです。	My resolution is... to hone my skill with the sword this year.
+SK1002:25	?	dlg	お父様の/あのスキのない構えに/少しでも近づけるように……	So I can come even a little closer to that perfect stance of Father's...
+SK1002:26	?	dlg	今年は、剣術の基本……/「構え」から、しっかり/おけいこするつもりです。	This year I'm going to practice hard, starting from the basics... from my stance.
+SK1002:27	?	dlg	なるほど……/いい抱負じゃねえか。	I get it... Now that's a fine resolution.
+SK1002:28	Sakura	dlg	そのためにも……/故郷の仙台に、帰省しようと/思ってるんです。	And for that... I'm thinking of going home to Sendai.
+SK1002:29	Ogami	dlg	なるほど……/他のみんなは、/お正月はどうするんだい？	I see... What about the rest of you? What are you doing for New Year's?
+SK1002:30	Sumire	dlg	わたくしも、/神崎の実家へ戻ろうと/思っていますの。	I, too, intend to return to the Kanzaki family home.
+SK1002:31	Kanna	dlg	へへっ、/あたいも沖縄に帰って/親父の墓参りさ。	Heheh, I'm heading home to Okinawa too, to visit my pop's grave.
+SK1002:32	Ogami	dlg	そうか……/マリアはどうするんだい？	I see... What about you, Maria?
+SK1002:33	Maria	dlg	お世話になった花小路伯爵の/お宅へ、新年のごあいさつに/うかがうつもりです。	Count Hanakoji has been very good to me. I will pay him a New Year's visit.
+SK1002:34	Kohran	dlg	ウチも、昔世話になった人に/あいさつをしに/神戸まで行く予定なんや。	I'm goin' all the way to Kobe, to say hello to somebody who took care of me way back when.
+SK1002:36	Iris	dlg	ねえねえ、お兄ちゃん！/聞いて聞いて！	Hey, hey, Big Brother! Listen, listen!
+SK1002:37	Iris	dlg	アイリスはねえ、/パパとママがフランスから/こっちに来てくれてるの！	Papa and Mama came all the way from France to see Iris!
+SK1002:38	Ogami	dlg	そうか……/それはよかったな。	Is that so...? That's great.
+SK1002:39	Ogami	dlg	うん！/しばらくパパとママと/いっしょにいるんだ！	Uh-huh! Iris is going to stay with Papa and Mama for a while!
+SK1002:40	Orihime	dlg	わたしも、ママが/イタリアから、パパに会いに/日本に来るでーす！	My mama is coming to Japan too, aaall the way from Italy, to see Papa!
+SK1002:41	Ogami	dlg	そうか……/ついに、再会できるんだね。/よかったじゃないか。	I see... So they'll finally be reunited. That's wonderful.
+SK1002:42	Orihime	dlg	はーい！/本当に、よかったでーす！	Yesss! It really, truly is!
+SK1002:43	Kaede	dlg	ところで……/大神くんは、どうするの？	By the way... What are you going to do, Ogami?
+SK1002:44	choice	choice	俺は、留守番してますよ。	I'll stay and mind the Theater.
+SK1002:45	choice	choice	どこかに行きたいですね。	I'd like to go somewhere.
+SK1002:46	choice	choice	正月は寝て過ごします。	I'll sleep the holidays away.
+SK1002:47	Ogami	dlg	俺は、留守番してますよ。	I'll stay and mind the Theater.
+SK1002:48	Ogami	dlg	黒鬼会を倒したとは言え、/帝劇を空けてしまうのは/不安ですし……	We may have beaten the Black Demon Society, but I'd worry about leaving it empty...
+SK1002:49	Kaede	dlg	ふふっ……/ずいぶん、まじめなのね。	Hee hee... My, how conscientious you are.
+SK1002:50	Ogami	dlg	そうですね……/俺も、どこかに/行きたいですね。	Let's see... I'd like to go somewhere too.
+SK1002:51	Kaede	dlg	あら、行きたかったら/行ってきてもいいのよ。	Well, if you'd like to go somewhere, then by all means, go.
+SK1002:52	Kaede	dlg	こんな時しか、私たちも/お休みはとれないんだから/遠慮する必要はないわよ。	Even we can only take time off at times like this. There's no need to hold back.
+SK1002:53	Ogami	dlg	やっぱり、お正月は/ごろごろ寝て過ごします。	I think I'll just laze around and sleep the holidays away.
+SK1002:54	Kaede	dlg	ふふっ、寝正月ね。/でも、それもけっこう/悪くないかもしれないわね。	Hee hee, a New Year's in bed. You know, that might not be half bad.
+SK1002:55	Ogami	dlg	まだ、特に/決めてないですけど……	I haven't really decided yet...
+SK1002:56	Kaede	dlg	ふふっ……/のんびりしてるのね。/大神くんらしいわ。	Hee hee... Always so easygoing. That's just like you, Ogami.
+SK1002:57	Kaede	dlg	……それじゃ、みんな。/お正月休み、ゆっくり/過ごしてらっしゃい。	...Well then, everyone. Go and have a nice, relaxing New Year's holiday.
+SK1002:58	Kaede	dlg	帰省する人は、/道中気をつけてね。	Those of you going home, take care on the way.
+== SK1003
+SK1003:1	?	dlg	さて、と……/俺は、とりあえず/部屋に戻るとするか。	Now then... I guess I'll head back to my room for the moment.
+SK1003:2	?	dlg	あの……大神さん。/ちょっと……よろしいですか？	Um... Ogami? Could I... have a moment?
+SK1003:4	?	dlg	やあ、さくらくん。/何か用かい？	Hi, Sakura. What can I do for you?
+SK1003:5	?	dlg	あ、あの……/あたし、お正月は/仙台の実家に戻るんです。	Um, well... I'm going home to Sendai for New Year's.
+SK1003:6	?	dlg	それで、その……/あつかましいお願いだとは/思うんですけど……	And, um... I know this is an awful lot to ask, but...
+SK1003:7	?	dlg	もし、よろしかったら……/大神さんもいっしょに/行ってもらえませんか？	If you'd like to... would you come with me, Ogami?
+SK1003:9	?	dlg	その、/お母様に紹介もしたいし……/お願いします。	I, um... I'd like you to meet my mother, too... Please?
+SK1003:11	?	dlg	こ、心の準備が……	I-I'm not mentally prepared...
+SK1003:12	?	dlg	……婚約者みたいだね。	...It's like we're engaged.
+SK1003:13	?	dlg	俺でよければ……/喜んで、行かせてもらうよ。	If you'll have me... I'd be happy to come along.
+SK1003:14	?	dlg	本当ですか？/ありがとうございます！	Really? Oh, thank you!
+SK1003:15	?	dlg	勇気を出してお誘いして……/本当によかったです。	I'm so glad... I worked up the courage to ask you.
+SK1003:17	?	dlg	大丈夫ですよ、大神さん。/そんなに/かしこまらなくても……	It'll be all right, Ogami. You don't have to be so formal about it...
+SK1003:18	?	dlg	ちょっとした旅行だと思って/来ていただければ/かまいませんから。	You can just think of it as a little trip.
+SK1003:20	?	dlg	親御さんに/ごあいさつなんて……/なんだか婚約者みたいだね。	Paying my respects to your mother... It's almost like we're engaged.
+SK1003:21	?	dlg	や、やだ……/婚約者だなんて、あたし/そんなつもりじゃ……	O-Oh, stop it... Engaged? I didn't mean it like that...
+SK1003:22	?	dlg	大神さんに、あたしの育った/街を見てもらいたくて/お誘いしたんですけど……	I only asked because I wanted you to see the town where I grew up...
+SK1003:23	?	dlg	そ、そうか……/ごめん、ごめん。	O-Oh, I see... Sorry about that.
+SK1003:24	?	dlg	ご一緒させてもらおうかな？	Then may I come along with you?
+SK1003:25	?	dlg	そ、そうですか！/ありがとうございます。	Y-You will? Thank you so much.
+SK1003:27	?	dlg	大神さん……/そんなに大げさに考えなくても/かまいませんから……	Ogami... You really don't have to make such a big thing of it...
+SK1003:29	Ogami	dlg	そうか……/それなら、いいけど……	I see... Well, if you're sure...
+SK1003:30	Sakura	dlg	それじゃ、あたし……/部屋で待ってますから。	Well then... I'll be waiting in my room.
+SK1003:31	Sakura	dlg	大神さんの準備ができたら/いつでも声を/かけてくださいね。	Just let me know whenever you're ready, Ogami.
+SK1003:32	Ogami	dlg	さくらくんと、仙台か……/何だか、急に/忙しくなってきたな。	Sendai with Sakura, huh... All of a sudden, I'm a busy man.
+SK1003:33	Ogami	dlg	とりあえず、この服で/実家に行くのも何だな……	For a start, I can't very well visit her family in these clothes...
+SK1003:34	Ogami	dlg	よし、いったん部屋に戻って/着がえてくるか。その後で/さくらくんの部屋に行こう。	All right, I'll go back to my room and change. Then I'll go to Sakura's room.
+SK1003:35	Sumire	dlg	少尉……/ちょっとよろしいかしら？	Ensign... Might I have a word?
+SK1003:37	Ogami	dlg	やあ、すみれくん。/何か用かい？	Hi, Sumire. What can I do for you?
+SK1003:38	Sumire	dlg	さきほども申し上げましたが、/わたくし、お正月は神崎の家へ/戻ろうと思いますの。	As I mentioned earlier, I intend to return to the Kanzaki home for New Year's.
+SK1003:39	Sumire	dlg	もし、よろしければ……/少尉を、特別にご招待しても/よろしくてよ。	If you should care to come... I would be willing to extend you a special invitation, Ensign.
+SK1003:40	choice	choice	俺でよければ、喜んで。	If you'll have me, I'd be happy to.
+SK1003:41	choice	choice	俺……行っても大丈夫かな？	Is it... all right for me to go?
+SK1003:42	Ogami	dlg	俺でよければ、喜んで。/縁談の件も、一度きちんと/話をしておきたかったんだ。	If you'll have me, I'd be happy to. I wanted a proper talk about that marriage business.
+SK1003:43	Sumire	dlg	なるほど……/このお正月にお話しされれば/ちょうどよろしいですわね。	I see... Then the New Year would be the perfect occasion to discuss it.
+SK1003:44	Ogami	dlg	俺……行っても大丈夫かな？	Is it... all right for me to go?
+SK1003:45	Ogami	dlg	前に、すみれくんの縁談を/めちゃくちゃに/してしまったしなあ……	I did make a complete mess of your marriage arrangements, after all...
+SK1003:46	Sumire	dlg	心配はご無用ですわ。/今度は、このわたくしが/ご招待するのですから。	You need not worry. This time, it is I who am inviting you.
+SK1003:47	Sumire	dlg	誰がなんと言おうと/少尉は堂々となさっていれば/よろしいのですわ。	Whatever anyone may say, Ensign, you need only hold your head high.
+SK1003:48	Ogami	dlg	……そうだね/それじゃ、思いきって/ご招待にあずかろうかな。	...You're right. Then I'll take the plunge and accept your invitation.
+SK1003:49	Sumire	dlg	ええ、それが/よろしいですわ。	Yes, that would be best.
+SK1003:51	Sumire	dlg	少尉……以前の縁談のことなら/心配はご無用ですわよ。	Ensign... If it is that marriage business that troubles you, you need not worry.
+SK1003:52	Sumire	dlg	今回の少尉は、/わたくしがお招きする/ゲストなのですから。	This time, Ensign, you shall be a guest, invited by me.
+SK1003:53	Sumire	dlg	堂々と、わたくしと一緒に/神崎の門をくぐりましょう。	Let us walk through the Kanzaki gates together, with our heads held high.
+SK1003:56	Sumire	dlg	それでは、わたくしは/部屋でお待ちしていますわ。	Well then, I shall be waiting in my room.
+SK1003:57	Sumire	dlg	少尉の準備が整いましたら/わたくしの部屋まで/来てくださいな。	When your preparations are complete, Ensign, do come to my room.
+SK1003:58	Ogami	dlg	すみれくんの実家か……/ちゃんとした格好で/行ったほうがよさそうだな。	Sumire's family home... I'd better go properly dressed.
+SK1003:59	Ogami	dlg	よし、いったん部屋に戻って/着がえてくるか。その後で/すみれくんの部屋に行こう。	All right, I'll go back to my room and change. Then I'll go to Sumire's room.
+SK1003:60	Maria	dlg	隊長……/ちょっとよろしいですか？	Captain... May I have a moment?
+SK1003:62	Ogami	dlg	やあ、マリア。/何か用かい？	Hi, Maria. What can I do for you?
+SK1003:63	Maria	dlg	隊長……よろしかったら/花小路邸へ、ご一緒して/いただけませんか？	Captain... If you wouldn't mind, would you come with me to the Hanakoji residence?
+SK1003:64	Maria	dlg	隊長が来てくれれば、/きっと伯爵もお喜びに/なると思うのですが……	I'm sure the Count would be delighted to see you, Captain...
+SK1003:67	Ogami	dlg	よし、行こうか。/俺でよければ、つきあうよ。	All right, let's go. I'll gladly keep you company.
+SK1003:68	Maria	dlg	そうですか……/ありがとうございます。	Will you...? Thank you very much.
+SK1003:69	Ogami	dlg	うーん……/正月から、めんどうだなあ……	Hmm... On New Year's? What a bother...
+SK1003:70	Maria	dlg	……隊長。お正月休みを/ゆっくり過ごしたい気持ちも/わかりますが……	...Captain. I understand that you want to spend the holiday relaxing, but...
+SK1003:71	Maria	dlg	花小路伯爵も多忙な方ですし/こんな時でないと、ごあいさつ/できませんからね。	Count Hanakoji is a busy man. This is our only chance to pay our respects.
+SK1003:72	Ogami	dlg	わ、わかったよ。/よし、行こう。	A-All right. Let's go, then.
+SK1003:73	Maria	dlg	ありがとうございます/隊長。	Thank you, Captain.
+SK1003:75	Maria	dlg	……隊長。/お正月の街の空気を吸うのも/悪くありませんよ。	...Captain. A breath of New Year's air in the city would do you good.
+SK1003:76	Maria	dlg	せっかくですから/帝劇にとじこもっていないで/外に出ませんか。	Rather than shutting yourself up in the Theater, why not go out?
+SK1003:77	Ogami	dlg	……それも、そうだな。/よし、行こうか。	...You've got a point. All right, let's go.
+SK1003:78	Maria	dlg	そうですか。/ありがとうございます。	Will you? Thank you very much.
+SK1003:79	Maria	dlg	それでは、私は/部屋でお待ちしています。	Then I will be waiting in my room.
+SK1003:80	Maria	dlg	準備ができたら/声をかけてください。	Please let me know when you are ready.
+SK1003:81	Ogami	dlg	花小路伯爵にお会いするなら/ちゃんとした格好で/行ったほうがよさそうだな。	If I'm going to meet Count Hanakoji, I'd better go properly dressed.
+SK1003:82	Ogami	dlg	よし、いったん部屋に戻って/着がえてくるか。その後で/マリアの部屋に行こう。	All right, I'll go back to my room and change. Then I'll go to Maria's room.
+SK1003:83	Kanna	dlg	隊長、/ちょっと待ってくれよ。	Hey, Captain, hang on a sec.
+SK1003:85	Ogami	dlg	やあ、カンナ。/何か用かい？	Hi, Kanna. What can I do for you?
+SK1003:86	Kanna	dlg	その……/あたい、さっき言ったみたいに/沖縄に帰るんだけどさあ……	Uh... You know how I said I'm going home to Okinawa...?
+SK1003:87	Kanna	dlg	よかったら、隊長も/一緒に行かねえか？	If you feel like it, how about you come with me, Captain?
+SK1003:88	Ogami	dlg	えっ！？/沖縄へかい？	What!? To Okinawa?
+SK1003:89	Kanna	dlg	ああ。/いいだろ、隊長？	Yeah. C'mon, Captain, whaddaya say?
+SK1003:91	choice	choice	どうやって行くんだい？	How would we get there?
+SK1003:92	Ogami	dlg	俺でよければ、喜んで。/沖縄で正月を過ごすのも/悪くなさそうだしね。	If you'll have me, I'd be happy to. New Year's in Okinawa doesn't sound bad at all.
+SK1003:93	Kanna	dlg	へへっ、そうそう！/沖縄は、冬もあったかくて/快適だぜ！	Heheh, that's the spirit! Okinawa's nice and warm even in winter. You'll love it!
+SK1003:94	Ogami	dlg	沖縄か……/どうやって行くんだい？	Okinawa, huh... How would we get there?
+SK1003:95	Kanna	dlg	船で行くのさ。/のんびり船旅ってのも/悪くないぜ。	By ship! A nice, lazy sea voyage ain't half bad, y'know.
+SK1003:96	Kanna	dlg	まあ、ちょっと海が荒れると/沈んじまったりも/するけどな。	Well, sometimes the ship sinks if the sea gets a little choppy...
+SK1003:97	Ogami	dlg	いいっ！？/その場合、どうするんだ？	Whaaa!? What do we do if that happens?
+SK1003:98	Kanna	dlg	その時は/一緒に泳いでいこうぜ。/アハハハハ！	Then we just swim the rest of the way together! Ahahahaha!
+SK1003:99	Ogami	dlg	（……ホントに、/　大丈夫なのかなあ？）	(...Is this really going to be all right?)
+SK1003:101	Kanna	dlg	隊長、せっかくの休みに/家の中に閉じこもってちゃ/体がなまるぜ！	Captain, stay cooped up indoors the whole holiday and you'll go all soft!
+SK1003:102	Kanna	dlg	冬の沖縄は、あったかくて/過ごしやすいからさ……/な、行こうぜ隊長。	Okinawa's warm in winter, real easy living... C'mon, let's go, Captain!
+SK1003:103	Ogami	dlg	……そうだな。/よし、思いきって/行ってみるか。	...You're right. All right, I'll go for it.
+SK1003:104	Kanna	dlg	へへっ……/そうこなくっちゃ！	Heheh... Now you're talkin'!
+SK1003:105	Kanna	dlg	それじゃ、準備ができたら/声をかけてくれよ。	Well, gimme a shout when you're ready to go.
+SK1003:106	Kanna	dlg	あたいは、部屋にいるからさ。/じゃあな、待ってるぜ。	I'll be in my room. See ya, Captain! I'll be waiting!
+SK1003:107	Ogami	dlg	カンナと、沖縄か……/親父さんの墓参りをするって/言ってたしな……	Okinawa with Kanna, huh... She did say she was going to visit her father's grave...
+SK1003:108	Ogami	dlg	俺も、ちゃんとした格好で/行ったほうがいいかもな。	Maybe I'd better go properly dressed, too.
+SK1003:109	Ogami	dlg	よし、いったん部屋に戻って/着がえてくるか。その後で/カンナの部屋に行こう。	All right, I'll go back to my room and change. Then I'll go to Kanna's room.
+SK1003:112	Ogami	dlg	やあ、アイリス。/何か用かい？	Hi, Iris. What can I do for you?
+SK1003:113	Iris	dlg	ねえねえ、お兄ちゃん。/お正月、ヒマなんだよね？	Hey, hey, Big Brother? You're not doing anything for New Year's, right?
+SK1003:114	Ogami	dlg	ああ……/特に、予定はないけど。	Well... I don't have any plans.
+SK1003:115	Iris	dlg	じゃ、アイリスといっしょに/アイリスのパパとママに/会いに行こ！	Then come with Iris and meet Papa and Mama!
+SK1003:116	Ogami	dlg	ええっ！？/俺もかい？	What!? Me too?
+SK1003:117	Iris	dlg	うん！/パパとママも、お兄ちゃんに/会いたがってるんだ。	Uh-huh! Papa and Mama want to meet you too, Big Brother.
+SK1003:118	Iris	dlg	ねえ、お兄ちゃん。/いいでしょ？	Hey, Big Brother? Can you, please?
+SK1003:120	choice	choice	こ、心の準備が……	I-I'm not mentally prepared...
+SK1003:121	Ogami	dlg	ああ、いいとも。/俺でよければ、喜んで。	Sure, of course. If you'll have me, I'd be happy to.
+SK1003:123	Iris	dlg	今年のお正月は、/お兄ちゃんとパパとママと/みーんないっしょだ！	This New Year's it'll be Big Brother and Papa and Mama, all of us together!
+SK1003:124	Ogami	dlg	ハハハ、/そんなに喜んでくれると/俺もうれしいよ。	Hahaha, it makes me happy to see you so happy.
+SK1003:125	Ogami	dlg	と、突然言われても/心の準備が……	Th-This is so sudden... I'm not mentally prepared...
+SK1003:126	Iris	dlg	あーっ……/お兄ちゃん、もしかして/きんちょーしてる？	Oooh... Big Brother, are you nervous?
+SK1003:127	Iris	dlg	だいじょーぶだよ、/アイリスがついてるから！	You'll be just fine! Iris will be right there with you!
+SK1003:128	Ogami	dlg	（うーん……/　そういう問題でも/　ないんだけどな……）	(Hmm... That's not really the problem here...)
+SK1003:130	Iris	dlg	いいじゃない、お兄ちゃん！/どうせヒマなんでしょー。	Aw, come on, Big Brother! You're not doing anything anyway!
+SK1003:131	Iris	dlg	それとも……/アイリスといっしょじゃ、/イヤなの？	Or is it... that you don't want to go with Iris?
+== SK1003
+SK1003:133	Iris	dlg	それじゃ、行こ！/はい、もうきまりー！	Then let's go! Okay, it's all decided!
+SK1003:134	Ogami	dlg	（やれやれ……/　何だか、強引に/　決められちゃったな）	(Good grief... She just went and decided it for me.)
+SK1003:135	Iris	dlg	それじゃ、アイリス/お部屋で待ってるね。	Then Iris will wait in Iris's room, okay?
+SK1003:136	Iris	dlg	お兄ちゃん、じゅんびできたら/お部屋までよびに来てねー。/じゃ、バイバーイ！	Come and get Iris when you're all ready, Big Brother. Bye-byeee!
+SK1003:137	Ogami	dlg	アイリスのご両親に会うなら/ちゃんとした格好で/行ったほうがよさそうだな。	If I'm going to meet Iris's parents, I'd better go properly dressed.
+SK1003:138	Ogami	dlg	よし、いったん部屋に戻って/着がえてくるか。その後で/アイリスの部屋に行こう。	All right, I'll go back to my room and change. Then I'll go to Iris's room.
+SK1003:139	Kohran	dlg	大神はん、/ちょっとええ？	Hey, Ogami, got a sec?
+SK1003:141	Ogami	dlg	やあ、紅蘭。/何か用かい？	Hi, Kohran. What can I do for you?
+SK1003:142	Kohran	dlg	大神はん……/もしよかったら、ウチと/神戸に行かへんか？	Ogami... If ya like, how 'bout comin' to Kobe with me?
+SK1003:143	Ogami	dlg	ええっ！？/神戸にかい？	What!? To Kobe?
+SK1003:144	Kohran	dlg	前に話したかもしれんけど、/神戸には、ウチが日本に/来てからのお父はん……	I might've told ya this before, but Kobe's where my dad lives, here in Japan...
+SK1003:145	Kohran	dlg	パーシー・ホワードちゅう人が/住んどるんや。	I mean the fella who took me in when I came over. Name of Percy Howard.
+SK1003:146	Kohran	dlg	ウチに、機械のことを/本格的に教えてくれたのが/ホワードはんなんやで。	It was Mr. Howard who taught me all about machines, right and proper.
+SK1003:147	Ogami	dlg	へえ……/そうだったのか。	Ohhh... I didn't know that.
+SK1003:148	Kohran	dlg	大神はんに、ホワードはんを/どうしても会わせたくてな。/どう、大神はん？	I just gotta have you two meet, Ogami. So, what d'ya say?
+SK1003:150	choice	choice	……どんな人なんだい？	...What kind of person is he?
+SK1003:151	Ogami	dlg	よし、行こうか。/その、ホワードさんという人に/会ってみたいしね。	All right, let's go. I'd like to meet this Mr. Howard.
+SK1003:152	Kohran	dlg	おおきに、大神はん。/そう言うてくれると/思うてたわ。	Thanks a heap, Ogami. I just knew ya'd say that.
+SK1003:153	Ogami	dlg	その、ホワードさんって……/どんな人なんだい？	This Mr. Howard... What kind of person is he?
+SK1003:154	Ogami	dlg	紅蘭に機械のことを/教えたぐらいだから、/すごい人だとは思うけど……	If he taught you about machines, Kohran, he must be quite something...
+SK1003:155	Kohran	dlg	へへっ……/それは、会ってみてからの/お楽しみやな。	Heheh... You'll just hafta meet him and find out.
+SK1003:156	Ogami	dlg	そ、そうか……/何だか、気になるなあ。	O-Oh... Now you've got me curious.
+SK1003:158	Kohran	dlg	ええやないか、大神はん。/せっかくの休みなんやし、/ちょっと遠出しよ！	Aw, c'mon, Ogami! We finally got us a holiday, so let's take a li'l trip!
+SK1003:159	Kohran	dlg	キネマトロンを持ってけば/いざという時も/安心やないか。	If we take a Kinematron along, we'll be all set if somethin' comes up.
+SK1003:160	Ogami	dlg	なるほど……/それもそうだな。	I see... That's true enough.
+SK1003:161	Kohran	dlg	ほんなら、ウチは/部屋で待ってるさかい。	Well then, I'll be waitin' in my room.
+SK1003:162	Kohran	dlg	大神はん、準備できたら/声をかけたってや。	Gimme a holler when you're ready, Ogami.
+SK1003:163	Ogami	dlg	紅蘭がお世話になった人か……/ちゃんとした格好で/行ったほうがよさそうだな。	The person who took care of Kohran... I'd better go properly dressed.
+SK1003:164	Ogami	dlg	よし、いったん部屋に戻って/着がえてくるか。その後で/紅蘭の部屋に行こう。	All right, I'll go back to my room and change. Then I'll go to Kohran's room.
+SK1003:165	Orihime	dlg	少尉さーん！	Mister Ensiiign!
+SK1003:167	Ogami	dlg	やあ、織姫くん。/何か用かい？	Hi, Orihime. What can I do for you?
+SK1003:168	Orihime	dlg	さっきも言いましたけど、/あたしのママが/日本に来るんでーす。	Like I said just now, my mama is coming to Japan!
+SK1003:169	Orihime	dlg	パパも、ケガが治って/退院できたし……	And Papa is all better now and out of the hospital...
+SK1003:170	Orihime	dlg	みんなで大帝国ホテルで/会う約束をしてるんですけど、/少尉さんも行きませんかー？	We're all going to meet at the Grand Imperial Hotel. Won't you come too, Mister Ensign?
+SK1003:171	choice	choice	喜んで、行かせてもらうよ。	I'd be happy to come along.
+SK1003:172	choice	choice	俺が……行ってもいいのかい？	Is it... all right for me to go?
+SK1003:173	choice	choice	いや……ジャマしたら悪いよ。	No... I'd only be in the way.
+SK1003:174	Ogami	dlg	喜んで、行かせてもらうよ。/織姫くんのお母さんに/ごあいさつしたいしね。	I'd be happy to come along. I'd like to pay my respects to your mother.
+SK1003:175	Orihime	dlg	ありがとうございまーす！/ママも、きっと/喜んでくれるでーす！	Thank you sooo much! Mama will be thrilled, I just know it!
+SK1003:176	Ogami	dlg	親子水入らずの/再会なのに……/俺が行ってもいいのかい？	It's a private family reunion... Is it really all right for me to go?
+SK1003:177	Orihime	dlg	もちろんでーす！	Of course it is!
+SK1003:178	Orihime	dlg	少尉さんのおかげで/パパとママも/再会できたんですから。	It's thanks to you that Papa and Mama can be together again, Mister Ensign.
+SK1003:179	Ogami	dlg	そうか……それじゃ、/ご一緒させてもらおうかな？	I see... Then may I come along with you?
+SK1003:180	Orihime	dlg	行ってくれるですか？/ありがとうございまーす！	You'll come? Thank you sooo much!
+SK1003:181	Ogami	dlg	いや……ジャマしたら悪いよ。/久しぶりの/再会なんだし……	No... I'd only be in the way. They haven't seen each other for so long...
+SK1003:182	Orihime	dlg	何言ってるですかー！/少尉さんが来ないと/はじまりませーん！	What are you saaaying!? We can't even start without you, Mister Ensign!
+SK1003:183	Orihime	dlg	少尉さんのおかげで/パパとママも/再会できたんですからねー。	It's thanks to you that Papa and Mama can be together again, you know!
+SK1003:184	Ogami	dlg	うーん、でも……	Hmm, but...
+SK1003:185	Orihime	dlg	いいから、少尉さん。/行きましょー！	No buts, Mister Ensign! Let's gooo!
+SK1003:186	Ogami	dlg	……それじゃ、/ご一緒させてもらおうかな？	...Then may I come along with you?
+SK1003:189	Orihime	dlg	少尉さん、/いいじゃないですかー。	Oh, come ooon, Mister Ensign!
+SK1003:190	Orihime	dlg	少尉さんをつれてこないと/パパとママも/がっかりしまーす。	Papa and Mama will be sooo disappointed if I don't bring you.
+SK1003:192	Orihime	dlg	じゃあ、一緒に/行ってくれるですか？/ありがとうございまーす！	Then you'll come with me? Thank you sooo much!
+SK1003:193	Orihime	dlg	それじゃ、少尉さんの/準備ができたら/声をかけてくださーい。	Just give me a call when you're all ready, Mister Ensign!
+SK1003:194	Orihime	dlg	わたしは、部屋で/待ってるでーす。/それじゃ、失礼しまーす。	I'll be waiting in my room. See you sooon!
+SK1003:195	Ogami	dlg	織姫くんのご両親か……/ちゃんとした格好で/行ったほうがよさそうだな。	Orihime's parents... I'd better go properly dressed.
+SK1003:196	Ogami	dlg	よし、いったん部屋に戻って/着がえてくるか。その後で/織姫くんの部屋に行こう。	All right, I'll go back to my room and change. Then I'll go to Orihime's room.
+SK1003:199	Ogami	dlg	あっ、かえでさん。/何かご用ですか？	Ah, Kaede. Is there something you need?
+SK1003:200	Kaede	dlg	私じゃなくて、/レニのことなんだけど……	Not me. It's about Leni...
+SK1003:201	Kaede	dlg	レニには、/故郷も家族もなくて……/お正月も、一人ぼっちなの。	Leni has no hometown and no family... She'll be all alone at New Year's.
+SK1003:202	Ogami	dlg	そうか……/レニ……	I see... Poor Leni...
+SK1003:203	Kaede	dlg	大神くん……よかったら/レニと一緒に/いてあげてくれないかしら。	Ogami... If you don't mind, could you spend some time with Leni?
+SK1003:204	Kaede	dlg	お正月だし、/二人で初もうでにでも/行ってきたら？	It's New Year's, so why don't the two of you make a shrine visit together?
+SK1003:206	choice	choice	レニ……喜ぶでしょうか？	Do you think... Leni would like it?
+SK1003:207	Ogami	dlg	はい、わかりました。/レニを誘ってみます。	Yes, all right. I'll go and invite Leni.
+SK1003:208	Kaede	dlg	ありがとう、大神くん。/レニも、きっと/喜んでくれるわ。	Thank you, Ogami. I'm sure Leni will be very happy.
+SK1003:209	Ogami	dlg	レニ……/初もうでとかに行って/喜ぶでしょうか？	Do you think... Leni would like something like a New Year's shrine visit?
+SK1003:210	Kaede	dlg	大丈夫よ。/レニも、初もうでなんて/初めての経験なんだから。	Don't worry. It'll be the first one she's ever been on.
+SK1003:211	Kaede	dlg	それに……/大神くんが一緒だし、ね。	Besides... she'll have you with her, won't she?
+SK1003:212	Ogami	dlg	は、はい……	Y-Yes...
+SK1003:214	Kaede	dlg	ねぇ、大神くん……	You know, Ogami...
+SK1003:215	Kaede	dlg	たぶんレニは、誰かと一緒に/お正月を過ごしたことなんて/なかったはずよ。	I doubt Leni has ever spent New Year's together with anyone.
+SK1003:217	Kaede	dlg	でも、今年は違うわ。/今のレニには、大神くんが/ついているもの。	But this year is different. Leni has you by her side now, Ogami.
+SK1003:218	Kaede	dlg	大神くんが一緒なら、/レニもきっと、楽しいお正月を/過ごせるはずよ。	With you there, I'm sure Leni can have a happy New Year.
+SK1003:219	Kaede	dlg	大神くん。/行ってくれるわね？	You'll go with her, won't you, Ogami?
+SK1003:220	Ogami	dlg	わかりました。/レニを、誘ってみます。	All right. I'll go and invite Leni.
+SK1003:222	Kaede	dlg	レニは、たぶん/部屋にいるはずだから/声をかけてみてね。	Leni should be in her room, so go and speak to her.
+SK1003:224	Kaede	dlg	大神くんも/たまにはおしゃれをして/楽しんでらっしゃいな。	You should dress up once in a while too, Ogami. Go and enjoy yourself.
+SK1003:225	Ogami	dlg	そうだな……せっかくだから/外出着でも着ていくか。	She's right... It's a special day. Maybe I'll wear my going-out clothes.
+SK1003:226	Ogami	dlg	よし、いったん部屋で/服を着がえて、その後で/レニの部屋に行こう。	All right, I'll go to my room and change. Then I'll go to Leni's room.
+== SK1004
+SK1004:1	Ogami	dlg	おっと……/もう、８時半か。	Whoops... Is it eight-thirty already?
+SK1004:2	Ogami	dlg	あんまり、のんびりも/してられないし……/部屋に戻って着がえるか。	I can't dawdle too much... I'll go back to my room and change.
+SK1004:3	Ogami	dlg	おっと……/まだ、着がえてなかったな。	Whoops... I haven't changed yet.
+SK1004:4	Ogami	dlg	さくらくんの実家に/行くんだから、ちゃんと/外出着に着がえていこう。	I'm going to Sakura's family home, so I should change into my going-out clothes.
+SK1004:5	Ogami	dlg	さくらくん……/準備、できたかな？	Sakura... Is she ready yet?
+SK1004:7	Ogami	dlg	これ以上待たせるのも悪いし/はやく声をかけてあげよう。	I shouldn't keep her waiting any longer. I'll go and call her.
+SK1004:8	Ogami	dlg	さくらくん、/迎えに来たよ。	Sakura, I'm here to pick you up.
+SK1004:9	Sakura	dlg	はーい！/すぐ、出まーす！	Yes! I'll be right out!
+SK1004:10	Sakura	dlg	すみません、/お待たせしました。	I'm sorry to keep you waiting.
+SK1004:11	Sakura	dlg	わあ……/大神さん、よそいきの服に/着がえたんですか？	Oh, my... Ogami, did you change into your best clothes?
+SK1004:12	choice	choice	失礼のないようにね。	I want to make a good impression.
+SK1004:13	choice	choice	似合うかい？	Does it suit me?
+SK1004:14	Ogami	dlg	さくらくんのお母さんに/お会いするんだし、/失礼のないようにね。	I'm going to meet your mother, so I want to make a good impression.
+SK1004:15	Sakura	dlg	うふふっ……/そんなに気をつかわなくても/よかったのに……	Hee hee... You didn't have to go to so much trouble...
+SK1004:16	Sakura	dlg	でも、大神さん……/よく、お似合いですよ。	But, Ogami... It really does suit you.
+SK1004:17	Ogami	dlg	そ、そうかい？/ありがとう。	Y-You think so? Thank you.
+SK1004:18	Ogami	dlg	せっかく出かけるんだし/着がえてみたんだけど……/似合うかい？	It's a special trip, so I thought I'd change... Does it suit me?
+SK1004:19	Sakura	dlg	ええ、とってもよく/お似合いですよ。	Yes, it suits you very well.
+SK1004:20	Sakura	dlg	大神さん……/あたしのために、/着がえてくれたんですね……	Ogami... You changed just for me, didn't you...?
+SK1004:21	Sakura	dlg	何だか……/とっても、うれしいです。	It makes me feel... really happy, somehow.
+SK1004:23	Ogami	dlg	そ、その……	W-Well...
+SK1004:24	Sakura	dlg	うふふっ……/大神さん、照れなくても/いいじゃないですか。	Hee hee... Oh, Ogami, there's no need to be shy.
+SK1004:25	Sakura	dlg	そのお洋服……/とっても、お似合いですよ。	Those clothes... They suit you very well.
+SK1004:26	Ogami	dlg	そ、そうかい？/ありがとう、さくらくん。	Y-You think so? Thank you, Sakura.
+SK1004:27	Sakura	dlg	それじゃ、大神さん。/米田支配人にごあいさつをして/出発しましょう。	Well then, Ogami, let's say goodbye to Manager Yoneda and be on our way.
+SK1004:28	Ogami	dlg	ああ、わかった。/留守の間のことを/お願いしておこう。	Right, okay. I'll ask him to look after things while we're gone.
+SK1004:29	Sakura	dlg	はい！/それじゃ、支配人室へ/行きましょう。	Yes! Then let's go to the Manager's Office.
+SK1004:31	Sakura	dlg	あっ、大神さん。/何か、ご用でしたか？	Oh, Ogami. Did you need something?
+SK1004:32	Ogami	dlg	いや、特に/用というわけじゃ/ないんだけど……	No, it's not that I need anything in particular...
+SK1004:33	Sakura	dlg	そうですか、よかった。/あたし、今から仙台に/帰るところだったんです。	Oh, good. I was just about to leave for Sendai.
+SK1004:34	Sakura	dlg	急がないと、汽車の時間に/間に合わないので……/あたし、行きますね。	If I don't hurry, I won't make my train... I'd better go.
+SK1004:35	choice	choice	お母さんに、よろしくね。	Give my best to your mother.
+SK1004:36	choice	choice	おみやげ、よろしくね。	Don't forget my souvenir!
+SK1004:37	Ogami	dlg	道中、気をつけて……/お母さんに、よろしくね。	Take care on the way... And give my best to your mother.
+SK1004:38	Sakura	dlg	ありがとうございます。/母にも、伝えておきます。	Thank you very much. I'll be sure to tell her.
+SK1004:39	Ogami	dlg	さくらくん……/おみやげ、よろしくね。	Sakura... Don't forget my souvenir!
+SK1004:40	Sakura	dlg	ふふっ、わかりました。/楽しみにしててくださいね。	Hee hee, all right. You can look forward to it.
+SK1004:41	Sakura	dlg	……大神さん。/汽車の時間に遅れるので/あたし、そろそろ……	...Ogami. I'll be late for my train, so I really should...
+SK1004:42	Ogami	dlg	あ、ああ、そうだったね。/ごめんごめん。	O-Oh, that's right. Sorry about that.
+SK1004:43	Sakura	dlg	それじゃ、行ってきます。/大神さんも、/いいお正月休みを。	Well, I'm off. Have a nice New Year's holiday, Ogami.
+SK1004:44	Ogami	dlg	ああ、行ってらっしゃい。	Right. Have a good trip.
+SK1004:45	Ogami	dlg	さくらくん……/行っちゃったな。	Sakura... There she goes.
+SK1004:46	Ogami	dlg	さて、俺も/そろそろ着がえて/出かける準備をしないとな。	Well, it's about time I changed and got ready to go out, too.
+SK1004:47	Ogami	dlg	さくらくん、/さっき仙台に/帰っていったっけ……	That's right, Sakura left for Sendai a little while ago...
+SK1004:48	Ogami	dlg	さくらくんがいないんじゃ/ここにいてもしょうがない。/他の部屋に行くか。	There's no point staying here if Sakura's gone. I'll try another room.
+SK1004:50	Ogami	dlg	すみれくんの実家に/行くんだから、ちゃんと/外出着に着がえていこう。	I'm going to Sumire's family home, so I should change into my going-out clothes.
+SK1004:51	Ogami	dlg	すみれくん……/準備、できたかな？	Sumire... Is she ready yet?
+SK1004:54	Ogami	dlg	すみれくん、/迎えに来たよ。	Sumire, I'm here to pick you up.
+SK1004:55	Sumire	dlg	……はい、/少々、お待ちになって。	...Yes, one moment, if you please.
+SK1004:56	Sumire	dlg	少尉、/お待たせしましたわ。	I have kept you waiting, Ensign.
+SK1004:57	Sumire	dlg	まあ、少尉……/お着がえに/なったんですわね。	Why, Ensign... You have changed your clothes.
+SK1004:58	choice	choice	ご両親にお会いするからね。	I'll be meeting your parents.
+SK1004:60	Ogami	dlg	すみれくんのご両親に/お会いするわけだし、/失礼のないようにね。	I'll be meeting your parents, so I want to make a good impression.
+SK1004:61	Sumire	dlg	まあ、少尉ったら……/そのようなお気づかいは/無用ですのに……	Oh, Ensign, really... You needn't have gone to such trouble...
+SK1004:62	Sumire	dlg	でも、そのお洋服……/ステキですわよ。	But those clothes... They look simply splendid.
+SK1004:63	Ogami	dlg	そ、そうかい？/ありがとう、すみれくん。	Y-You think so? Thank you, Sumire.
+SK1004:65	Sumire	dlg	ええ……/とてもよくお似合いですわ。	Yes... They suit you very well indeed.
+SK1004:66	Sumire	dlg	街の視線が、わたくしたちに/釘づけになるのは/間違いありませんわね。	Every eye in town will be riveted on the pair of us. Of that there can be no doubt.
+SK1004:67	Ogami	dlg	そ、そうかい？/何だか、照れるな……	Y-You think so? I'm a little embarrassed...
+SK1004:69	Sumire	dlg	少尉……/照れなくても/よろしいんですのよ。	Ensign... There is no need to be bashful.
+SK1004:70	Sumire	dlg	そのお洋服、少尉に/とてもよくお似合いですわ。/自信をお持ちになって。	Those clothes suit you very well indeed. Do have some confidence.
+SK1004:72	Ogami	dlg	それじゃ、すみれくん……/そろそろ行こうか。	Well then, Sumire... Shall we get going?
+SK1004:73	Sumire	dlg	少尉。出かける前に一応、/米田支配人にごあいさつを/していきませんこと？	Ensign, ought we not to pay our respects to Manager Yoneda before we leave?
+SK1004:74	Ogami	dlg	ああ、そうだな。/念のために、/一声かけておくか。	Yes, you're right. We'd better have a word with him, just in case.
+SK1004:75	Sumire	dlg	それでは、支配人室へ/まいりましょう。	Then let us proceed to the Manager's Office.
+SK1004:76	Sumire	dlg	カギは、ちゃんと/かけましたわね……	Now, I did lock the door, did I not...?
+SK1004:77	Ogami	dlg	やあ、すみれくん。/もう、行くのかい？	Hi, Sumire. Are you leaving already?
+SK1004:79	Sumire	dlg	ええ、ちょうど/出発するところでしたの。	Yes, I was just about to depart.
+SK1004:80	Sumire	dlg	まあ、出発と言っても/わたくしの実家は横浜ですから/すぐに着きますけれど。	Though my family home is only in Yokohama, so I shall be there in no time.
+SK1004:81	choice	choice	ご家族に、よろしくね。	Give my best to your family.
+SK1004:82	choice	choice	今度は、帰って来れるのかい？	Will you be able to come back?
+SK1004:83	Ogami	dlg	道中、気をつけて……/ご家族に、よろしくね。	Take care on the way... And give my best to your family.
+SK1004:84	Ogami	dlg	すみれくんの縁談の時には/ずいぶん強引に/押しかけてしまったからね。	I did barge in on them pretty roughly over that marriage business, after all.
+SK1004:85	Sumire	dlg	わかりましたわ。/一応、伝えておきましょう。	Very well. I shall tell them, for what it is worth.
+SK1004:86	Ogami	dlg	すみれくん……/今度は、ちゃんと/帰って来れるのかい？	Sumire... Will you really be able to come back this time?
+SK1004:87	Sumire	dlg	おほほほほ……/少尉、心配は無用ですわ。	Ohohohoho... You need not worry, Ensign.
+SK1004:88	Sumire	dlg	もう、家族の者も/わたくしを引き留めたりは/しないでしょうし……	My family will hardly try to detain me again...
+SK1004:89	Sumire	dlg	それに、今度は……/わたくしが、自分自身で/力づくでも帰ってきますわ。	And this time... I shall come back on my own, by force if need be.
+SK1004:91	Sumire	dlg	……少尉。/何か、ご用ですの？	...Ensign. Is there something you require?
+SK1004:92	Ogami	dlg	い、いや……/そういうわけでは/ないんだけど……	N-No... It's not that, really...
+== SK1004
+SK1004:93	Sumire	dlg	それじゃ、行ってまいります。/少尉も、よいお正月を/お過ごしになってください。	Well then, I am off. Do have a pleasant New Year's, Ensign.
+SK1004:94	Ogami	dlg	ああ、ありがとう。	Right, thank you.
+SK1004:95	Ogami	dlg	すみれくん……/行っちゃったな。	Sumire... There she goes.
+SK1004:97	Ogami	dlg	すみれくんは、もう実家に/帰ってしまったっけ……	That's right, Sumire already left for her family home...
+SK1004:98	Ogami	dlg	ここにいても/しょうがないな。/他の部屋に行くか。	There's no point staying here. I'll try another room.
+SK1004:100	Ogami	dlg	花小路伯爵のお宅に/うかがうんだから、ちゃんと/外出着に着がえていこう。	I'm going to Count Hanakoji's residence, so I should change into my going-out clothes.
+SK1004:101	Ogami	dlg	マリア……/準備、できたかな？	Maria... Is she ready yet?
+SK1004:104	Ogami	dlg	マリア、/迎えに来たよ。	Maria, I'm here to pick you up.
+SK1004:105	Maria	dlg	隊長ですか？/今、出ます。	Is that you, Captain? I'm coming.
+SK1004:106	Maria	dlg	隊長、/お待たせいたしました。	Captain, I'm sorry to have kept you waiting.
+SK1004:107	Maria	dlg	あっ……/隊長、外出着に/着がえられたんですね。	Ah... Captain, you changed into your going-out clothes.
+SK1004:108	choice	choice	失礼がないようにね。	I want to make a good impression.
+SK1004:110	Ogami	dlg	花小路伯爵に/お会いするんだし、/失礼のないようにね。	I'm going to meet Count Hanakoji, so I want to make a good impression.
+SK1004:111	Maria	dlg	そうですか。/さすがは隊長、/よく気がつかれますね。	I see. You think of everything, Captain.
+SK1004:113	Maria	dlg	……ええ。/よくお似合いだと思います。	...Yes. I think they suit you well.
+SK1004:114	Ogami	dlg	そうか。/そう言ってもらえると/着てきたかいがあったよ。	Good. Hearing you say that makes it worth wearing them.
+SK1004:115	Maria	dlg	隊長……/そ、その……	Captain... W-Well...
+SK1004:116	Maria	dlg	よく……お似合いだと/思います。	I think... they suit you well.
+SK1004:117	Ogami	dlg	マリア……/ありがとう。	Maria... Thank you.
+SK1004:118	Ogami	dlg	それじゃ、マリア。/そろそろ行こうか。	Well then, Maria. Shall we get going?
+SK1004:119	Maria	dlg	隊長、出かける前に/米田支配人にごあいさつを/していきませんか？	Captain, shall we pay our respects to Manager Yoneda before we leave?
+SK1004:120	Ogami	dlg	ああ、そうだな。/出かける前に、/一声かけておくか。	Yes, you're right. We'd better have a word with him before we go.
+SK1004:121	Maria	dlg	はい。/それでは、支配人室へ/行きましょう。	Yes. Then let us go to the Manager's Office.
+SK1004:123	Ogami	dlg	マリア、そろそろ出発かい？	Maria, are you about to leave?
+SK1004:124	Maria	dlg	ええ。/花小路伯爵に、年始の/ごあいさつに行ってきます。	Yes. I am going to pay Count Hanakoji a New Year's visit.
+SK1004:125	choice	choice	よろしく伝えておいてくれよ。	Give him my best.
+SK1004:126	choice	choice	わざわざ、大変だね。	That's a lot of trouble to go to.
+SK1004:127	Ogami	dlg	俺は、あいにく一緒に/行けないけど、よろしく/伝えておいてくれよ。	I'm afraid I can't go with you, but please give him my best.
+SK1004:128	Maria	dlg	ええ、わかりました。/隊長のぶんも/ごあいさつしておきます。	Yes, certainly. I will pay him your respects as well, Captain.
+SK1004:129	Ogami	dlg	わざわざ、大変だね。/年始まわりなんて……	That's a lot of trouble to go to, making New Year's calls...
+SK1004:130	Maria	dlg	花小路伯爵には、/いろいろとお世話に/なっていますからね。	I am indebted to Count Hanakoji for a great many things.
+SK1004:131	Maria	dlg	……隊長。/ご用がなければ、そろそろ/出発したいのですが。	...Captain. If there is nothing else, I would like to be on my way.
+SK1004:132	Ogami	dlg	そ、そうか。/ごめんごめん。	O-Oh, right. Sorry about that.
+SK1004:133	Maria	dlg	それでは、行ってきます。/隊長も、よいお正月を/お過ごしになってください。	Then I will be going. I hope you have a pleasant New Year's, Captain.
+SK1004:134	Ogami	dlg	ああ、ありがとう。/行ってらっしゃい。	Right, thank you. See you later.
+SK1004:135	Ogami	dlg	さて、と……/俺も、そろそろ着がえて/出かける準備をしないとな。	Now then... It's about time I changed and got ready to go out, too.
+SK1004:136	Ogami	dlg	マリアは、/花小路伯爵のお宅に行くと/言ってたっけ……	That's right, Maria said she was going to Count Hanakoji's residence...
+SK1004:139	Ogami	dlg	せっかく沖縄まで/行くんだから、ちゃんと/外出着に着がえていこう。	I'm going all the way to Okinawa, so I should change into my going-out clothes.
+SK1004:140	Ogami	dlg	カンナ……/準備、できたかな？	Kanna... Is she ready yet?
+SK1004:143	Ogami	dlg	カンナ、/迎えに来たよ。	Kanna, I'm here to pick you up.
+SK1004:144	Kanna	dlg	おう、待ってたぜ！/今、出るよ。	Hey, I've been waiting! Be right out!
+SK1004:145	Kanna	dlg	いよう、お待たせ！	Yo! Thanks for waiting!
+SK1004:146	Kanna	dlg	おっ！/隊長、よそいきの服かい？	Whoa! Captain, are those your Sunday best?
+SK1004:147	choice	choice	せっかく出かけるんだからね。	Well, it's a special trip.
+SK1004:149	Ogami	dlg	せっかく沖縄まで/出かけるんだし、/ピシッとしようと思ってね。	We're going all the way to Okinawa, so I thought I'd look sharp.
+SK1004:150	Kanna	dlg	アハハハハ！/そんなに気合いれなくても/いいのによ。	Ahahahaha! You didn't have to go all out like that!
+SK1004:151	Kanna	dlg	でも、隊長……/おせじぬきで、/カッコいいぜ。	But, Captain... No kidding, you look great.
+SK1004:152	Ogami	dlg	ハハハ、そうかい？/ありがとう、カンナ。	Hahaha, you think so? Thank you, Kanna.
+SK1004:153	Ogami	dlg	外出着に/着がえてみたんだけど……/似合うかい？	I thought I'd change into my going-out clothes... Does it suit me?
+SK1004:154	Kanna	dlg	ああ。/カッコいいぜ、隊長。	Yeah. You look great, Captain.
+SK1004:155	Kanna	dlg	いつもの服を/見慣れてただけに、/何だか新鮮な感じだよ。	I'm so used to seeing you in your usual getup, it's like a breath of fresh air.
+SK1004:157	Kanna	dlg	それにしても……/隊長も、そんな服を/持ってたんだな。	But man... I had no idea you even owned clothes like that, Captain.
+SK1004:159	Ogami	dlg	ハハハ……/確かに、外出着を着る機会は/ほとんどなかったからね。	Hahaha... It's true I've hardly ever had a chance to wear them.
+SK1004:160	Ogami	dlg	さて、カンナ……/そろそろ行こうか。	Well then, Kanna... Shall we get going?
+SK1004:161	Kanna	dlg	隊長、その前に/米田支配人にあいさつを/していかねえか？	Hey, Captain, before that, wanna go say bye to Manager Yoneda?
+SK1004:162	Ogami	dlg	……ああ、そうだな。/出かける前に、/一声かけておくか。	...Yes, you're right. We'd better have a word with him before we go.
+SK1004:163	Kanna	dlg	それじゃ、支配人室に/ちょっと寄ってくか。	Then let's swing by the Manager's Office.
+SK1004:164	Ogami	dlg	カンナ……/部屋にいるかな。	Kanna... Is she in her room?
+SK1004:165	Kanna	dlg	おっ、隊長じゃねえか。/どうしたんだい？	Hey, if it isn't the Captain. What's up?
+SK1004:166	Ogami	dlg	いや、カンナは/もう出発したのかな、と/思ってね。	Nothing, I was just wondering if you'd left already, Kanna.
+SK1004:167	Kanna	dlg	ちょうど、今から/出ようと思ってたところさ。	I was just about to head out.
+SK1004:168	Kanna	dlg	親父の墓参りをして/沖縄でのんびり/過ごしてくるよ。	I'm gonna visit my pop's grave and take it easy in Okinawa for a while.
+SK1004:169	choice	choice	おみやげ、楽しみにしてるよ。	I'm looking forward to my souvenir.
+SK1004:170	choice	choice	今度は、早く帰ってこいよ。	Come back soon this time.
+SK1004:171	Ogami	dlg	道中、気をつけて……/おみやげ、楽しみにしてるよ。	Take care on the way... And I'm looking forward to my souvenir.
+SK1004:172	Kanna	dlg	ああ、まかせとけって。/沖縄の珍しいみやげを、/山ほど持ってくるからさ。	Yeah, leave it to me! I'll bring you a whole mountain of weird stuff from Okinawa.
+SK1004:173	Ogami	dlg	今度は、早く帰ってこいよ。	Come back soon this time.
+SK1004:174	Kanna	dlg	ああ、わかってるよ。/今度は、修行じゃなくて/墓参りに帰るだけだから。	Yeah, I know. I'm not going off to train this time, just to visit a grave.
+SK1004:175	Kanna	dlg	正月休みが/終わらないうちに/ちゃんと戻ってくるよ。	I'll be back before the New Year's holiday's over, promise.
+SK1004:176	Kanna	dlg	……隊長。/用がなければ、あたい/そろそろ行きたいんだけど。	...Captain. If you don't need anything, I kinda wanna get going.
+SK1004:178	Kanna	dlg	それじゃ、行ってくるぜ。/また、休み明けに会おうな。	Well, I'm off. See you after the holiday, okay?
+SK1004:179	Ogami	dlg	ああ。/気をつけて行ってこいよ。	Right. Take care of yourself out there.
+SK1004:180	Kanna	dlg	ああ、わかってるって。/じゃあな、隊長。	Yeah, yeah, I know. See ya, Captain.
+SK1004:181	Ogami	dlg	カンナも、出発したか。	So Kanna's gone too.
+SK1004:183	Ogami	dlg	カンナは、もう/沖縄に出発したんだったな。	That's right, Kanna already left for Okinawa.
+SK1004:184	Ogami	dlg	ここにいても/しょうがない。/他の部屋に行こう。	There's no point staying here. I'll try another room.
+SK1004:186	Ogami	dlg	アイリスのご両親に/会うんだから、ちゃんと/外出着に着がえていこう。	I'm going to meet Iris's parents, so I should change into my going-out clothes.
+SK1004:187	Ogami	dlg	アイリス……/準備、できたかな？	Iris... Is she ready yet?
+SK1004:190	Ogami	dlg	アイリス、/迎えに来たよ。	Iris, I'm here to pick you up.
+SK1004:191	Iris	dlg	はーい！/ちょっと待ってー！	Okaaay! Wait a minute!
+SK1004:192	Iris	dlg	お兄ちゃん、お待たせ……	Sorry you had to wait, Big Brother...
+SK1004:193	Iris	dlg	わあーっ……/お兄ちゃん、カッコい～い！	Wooow... Big Brother, you look so cooool!
+SK1004:196	Ogami	dlg	アイリスのご両親に/お会いするわけだし、/失礼のないようにね。	I'm going to meet your parents, so I want to make a good impression.
+SK1004:197	Ogami	dlg	ありがとー、お兄ちゃん。/パパとママも、きっと/よろこんでくれるよ。	Thank you, Big Brother. Papa and Mama will be really happy, too.
+SK1004:199	Ogami	dlg	うん！/お兄ちゃん、すっごく/カッコいいよ！	Uh-huh! Big Brother, you look super-duper cool!
+SK1004:200	Iris	dlg	何だか、お兄ちゃんと/デートに行くみたいで/うれしいな！	It feels like Iris is going on a date with you, Big Brother! Yay!
+SK1004:202	Iris	dlg	……ありがとー、お兄ちゃん。/アイリスのために、こんなに/いい服を着てくれて……	...Thank you, Big Brother. You put on such nice clothes, just for Iris...
+SK1004:203	Ogami	dlg	ハハハ、俺も/いつも同じ服ばかり/着ているからね。	Hahaha, well, I'm always wearing the same old thing.
+SK1004:204	Ogami	dlg	さて……/アイリス、そろそろ/出発しようか。	Now then... Shall we be off, Iris?
+SK1004:205	Iris	dlg	お兄ちゃん、出かける前に/米田のおじちゃんに/あいさつして行こ！	Big Brother, let's go say bye-bye to Uncle Yoneda first!
+SK1004:206	Ogami	dlg	ああ、そうだな。/一応、一声かけておくか。	Yes, you're right. We'd better have a word with him.
+SK1004:207	Iris	dlg	それじゃ、ジャンポール。/そろそろ行こうね。	Okay, Jean-Paul. It's time to go.
+SK1004:209	Ogami	dlg	やあ、アイリス。/パパとママに/会いに行くのかい？	Hi, Iris. Are you going to see your papa and mama?
+SK1004:210	Iris	dlg	うん！/ジャンポールも/いっしょだよ！	Uh-huh! Jean-Paul's coming too!
+SK1004:211	Iris	dlg	パパとママ、フランスから/お船で日本に来たんだよ。/だから、港まで行くんだ。	Papa and Mama came from France on a boat. So Iris is going to the harbor.
+SK1004:212	choice	choice	ご両親に、よろしくね。	Give my best to your parents.
+SK1004:213	choice	choice	一人で行けるのかい？	Can you get there by yourself?
+SK1004:214	Ogami	dlg	あいにく、俺は/ごあいさつに行けないけど……/ご両親に、よろしくね。	I'm afraid I can't come and greet them... but give my best to your parents.
+SK1004:215	Iris	dlg	うん。お兄ちゃんのお話を/パパとママに、たーっくさん/してあげるね！	Okay. Iris will tell Papa and Mama lots and lots of stories about you, Big Brother!
+SK1004:217	Ogami	dlg	アイリス……/一人で行けるのかい？	Iris... Can you get there by yourself?
+SK1004:218	Iris	dlg	かえでお姉ちゃんに/行きかたを教えてもらったから/だいじょーぶだよ！	Big Sister Kaede taught Iris how to get there, so it's just fine!
+SK1004:219	Iris	dlg	パパとママを/「一人で来れたよ」って言って/びっくりさせるんだ！	Iris is going to surprise Papa and Mama and say, "Iris came all alone!"
+SK1004:220	Ogami	dlg	ハハハ、なるほど。/でも、道をわたるときは/気をつけるんだぞ。	Hahaha, I see. But be careful when you cross the street.
+SK1004:222	Iris	dlg	アイリス、パパとママと/一緒にごはんを食べて……	Iris is going to eat with Papa and Mama...
+SK1004:223	Iris	dlg	たーっくさんお話しして/それから、それからね……	And talk lots and lots, and then, and then...
+SK1004:224	Iris	dlg	それから、パパやママと/ずーっと/いっしょにいるの！	And then Iris will stay with Papa and Mama the whooole time!
+SK1004:225	Ogami	dlg	ハハハ、そうか。/たっぷり、楽しんでこいよ。	Hahaha, I see. Go and have all the fun you can.
+SK1004:226	Iris	dlg	それじゃ、アイリス/そろそろ行くね。/お兄ちゃん、バイバイ！	Okay, Iris has to go now. Bye-bye, Big Brother!
+SK1004:228	Ogami	dlg	アイリスも/行っちゃったか……	So Iris is gone too...
+SK1004:230	Ogami	dlg	アイリスは、ご両親に会いに/港に行くと言ってたな。	Iris said she was going to the harbor to meet her parents.
+SK1004:231	Ogami	dlg	俺も、そろそろ/出かける準備をしないとな。	It's about time I got ready to go out, too.
+SK1004:233	Ogami	dlg	わざわざ神戸まで/行くんだから、ちゃんと/外出着に着がえていこう。	I'm going all the way to Kobe, so I should change into my going-out clothes.
+SK1004:234	Ogami	dlg	紅蘭……/準備、できたかな？	Kohran... Is she ready yet?
+SK1004:237	Ogami	dlg	紅蘭、/迎えに来たよ。	Kohran, I'm here to pick you up.
+SK1004:238	Kohran	dlg	あっ、大神はんか？/今、出るさかい。	Oh, that you, Ogami? I'm comin' right out.
+SK1004:239	Kohran	dlg	へへっ、/ほんなら、行こ……	Heheh, all right, let's g...
+SK1004:240	Kohran	dlg	……お、大神はん？/その服……どないしたん？	...O-Ogami? What's with the fancy duds?
+SK1004:243	Ogami	dlg	せっかく神戸まで/出かけるんだし、/ピシッとしようと思ってね。	We're going all the way to Kobe, so I thought I'd look sharp.
+SK1004:244	Kohran	dlg	そうやったんか……/おおきに、大神はん！	Is that a fact...? Thanks a heap, Ogami!
+SK1004:245	Kohran	dlg	わざわざ、ウチのために/こんなええ服を着てもろて……/ホンマ、おおきに。	Gettin' all dressed up in these nice clothes, just for me... I really mean it, thanks.
+SK1004:247	Ogami	dlg	せっかくだから、/外出着に着がえたんだけど……/似合うかい？	It's a special trip, so I put on my going-out clothes... Does it suit me?
+SK1004:248	Kohran	dlg	最初はびっくりしたけど……/よう似合うとるで！	It gave me a start at first, but... they look swell on ya!
+SK1004:249	Kohran	dlg	それにしても……/いつもの服の印象が強いさかい/何か、新鮮な感じやなー。	Gotta say, though... I always picture ya in your usual clothes, so it feels kinda fresh!
+SK1004:250	Ogami	dlg	ハハハ、そうか。	Hahaha, is that so?
+SK1004:251	Kohran	dlg	それにしても……/大神はんも、そんな服を/持っとったんやな。	Gotta say, though... I never knew ya even had clothes like that, Ogami.
+SK1004:252	Kohran	dlg	いつもの服を/見慣れとっただけに/何だか新鮮な感じやわ。	I'm so used to seein' ya in your usual clothes, it feels kinda fresh.
+SK1004:254	Kohran	dlg	ほんなら、出発する前に/米田はんにひとこと/あいさつしとこか。	Well then, before we head out, let's go say so long to ol' Yoneda.
+SK1004:255	Ogami	dlg	ああ、そうだな。/一声かけておくか。	Yes, you're right. We'd better have a word with him.
+SK1004:256	Kohran	dlg	あっ、大神はん！	Oh, Ogami!
+SK1004:257	Ogami	dlg	やあ、紅蘭。/そろそろ、出発かい？	Hi, Kohran. Are you about to leave?
+SK1004:258	Kohran	dlg	そうなんや。/神戸まで、/のんびり船旅やな。	Sure am. Gonna take a nice, lazy boat trip all the way to Kobe.
+SK1004:259	Kohran	dlg	ホワードはんに会うのも/久しぶりやさかい、/ホンマに楽しみやわ。	It's been ages since I saw Mr. Howard. I just can't wait!
+SK1004:260	choice	choice	よろしくお伝えしてくれよ。	Give him my best.
+SK1004:261	choice	choice	どんな人なんだい？	What kind of person is he?
+SK1004:262	Ogami	dlg	そのホワードさんに/よろしくお伝えしてくれよ。	Give this Mr. Howard my best.
+SK1004:263	Kohran	dlg	ああ、まかしとき。/大神はんの話で/盛り上がることにするわ。	Sure, leave it to me. We're gonna have a high old time talkin' about ya.
+SK1004:264	Ogami	dlg	お、俺の話で？/どんなことを/話すつもりなんだ？	A-About me? What exactly are you planning to tell him?
+SK1004:265	Ogami	dlg	あははっ！/さあて、どうやろな？	Ahaha! Well now, I wonder...
+SK1004:266	Ogami	dlg	ホワードさんか……/どんな人なんだい？	Mr. Howard, huh... What kind of person is he?
+SK1004:267	Kohran	dlg	ウチに、/機械のことをいろいろ/教えてくれた人なんや。	He's the fella who taught me all kinds of stuff about machines.
+SK1004:268	Kohran	dlg	ウチの日本語も/ホワードはんじこみなんやで。	Matter of fact, I picked up my Japanese from Mr. Howard, too.
+SK1004:269	Ogami	dlg	そ、そうだったのか……/何だか、ずいぶん/すごそうな人だな……	O-Oh, really...? He sounds like... quite a character...
+SK1004:270	Kohran	dlg	……大神はん。/用がないんなら/ウチ、そろそろ行くわ。	...Ogami. If ya don't need anythin', I'm gonna get goin'.
+SK1004:271	Ogami	dlg	そうか……/気をつけてね。	I see... Take care.
+SK1004:272	Kohran	dlg	ほんなら、大神はん。/船の時間もあるし、/そろそろ行くわ。	Well then, Ogami, I got a boat to catch, so I'd best be goin'.
+SK1004:273	Ogami	dlg	せっかくのお休みだし/ゆっくりしてきなよ。	It's a well-earned holiday, so take your time and enjoy it.
+SK1004:274	Kohran	dlg	うん、そうするわ。/ほんなら、行ってきます！	Yeah, I sure will. Well then, I'm off!
+SK1004:275	Ogami	dlg	ホワードさんか……/いったい、どんな/人なんだろう……	Mr. Howard, huh... I wonder what kind of person he is...
+SK1004:276	Ogami	dlg	……さて、俺も/そろそろ着がえて/出かける準備をしないとな。	...Well, it's about time I changed and got ready to go out, too.
+SK1004:277	Ogami	dlg	紅蘭は、さっき/出かけていったっけ……	That's right, Kohran left a little while ago...
+SK1004:280	Ogami	dlg	織姫くんのご両親に/会うんだから、ちゃんと/外出着に着がえていこう。	I'm going to meet Orihime's parents, so I should change into my going-out clothes.
+SK1004:281	Ogami	dlg	織姫くん……/準備、できたかな？	Orihime... Is she ready yet?
+SK1004:284	Ogami	dlg	織姫くん、/迎えに来たよ。	Orihime, I'm here to pick you up.
+SK1004:285	Orihime	dlg	はーい。/今、出まーす。	Yesss! I'm coming right out!
+SK1004:286	Orihime	dlg	少尉さん、/お待たせしたでーす。	Mister Ensign, sorry to keep you waiting!
+SK1004:287	Orihime	dlg	あっ……/少尉さん、着がえたですか？	Oh...! Mister Ensign, did you change your clothes?
+SK1004:290	Ogami	dlg	織姫くんのご両親に/お会いするわけだし、/失礼のないようにね。	I'm going to meet your parents, so I want to make a good impression.
+SK1004:291	Orihime	dlg	さすが少尉さん、/ジェントルマンでーす。	That's my Mister Ensign! You're such a gentleman!
+SK1004:292	Orihime	dlg	ママも、きっと少尉さんを/気にいってくれると/思いまーす。	I'm sure Mama will take a liking to you too, Mister Ensign!
+SK1004:293	Ogami	dlg	ハハハ……/だと、いいけどね。	Hahaha... I hope so.
+SK1004:295	Orihime	dlg	ええ、とっても/よく似合ってるでーす！	Yes, they look sooo good on you!
+SK1004:296	Orihime	dlg	少尉さんなら、/ヨーロッパの社交界でも/十分通用しまーす！	You could walk right into high society in Europe, Mister Ensign!
+SK1004:297	Ogami	dlg	ハハハ……/ありがとう、織姫くん。	Hahaha... Thank you, Orihime.
+SK1004:298	Ogami	dlg	そ、そんなに/じっと見られると……/何だか、照れるな。	Y-You're staring at me so hard... I'm a little embarrassed.
+SK1004:299	Orihime	dlg	少尉さん、/照れることないでーす。	Mister Ensign, you don't have to be shyyy!
+SK1004:300	Orihime	dlg	身だしなみだって、/男の立派な/武器の一つなんですから。	Dressing well is one of a man's finest weapons, you know.
+SK1004:302	Orihime	dlg	そうだ、少尉さん。/帝劇を留守にするんだし……	Oh, I know, Mister Ensign! Since we'll be away from the Theater...
+== SK1004
+SK1004:303	Orihime	dlg	念のために、米田さんに/あいさつをしといたほうが/いいと思いまーす。	I think we should say goodbye to Mister Yoneda, just in case!
+SK1004:304	Ogami	dlg	ああ、そういえばそうだね。/それじゃ、支配人室に/寄っていくか。	Oh, that's right. Then let's stop by the Manager's Office.
+SK1004:305	Orihime	dlg	戸じまりは、これで/オッケーですねー。	Everything's locked up now. Okaaay!
+SK1004:306	Ogami	dlg	やあ、織姫くん。/もう、出かけるのかい？	Hi, Orihime. Are you going out already?
+SK1004:307	Orihime	dlg	あっ、少尉さん。	Oh! Mister Ensign!
+SK1004:308	Ogami	dlg	確か、お母さんが/おみえになってるんだよね。	Your mother's come to visit, hasn't she?
+SK1004:309	Orihime	dlg	ええ、そうなんでーす。/ママが、イタリアから/日本にやってきたでーす。	Yes, she has! Mama came to Japan, aaall the way from Italy!
+SK1004:310	Orihime	dlg	パパとママ……/やっと、やっと/再会できるんでーす！	Papa and Mama... At last, at looong last, they'll be together again!
+SK1004:312	choice	choice	織姫くん……よかったね。	I'm so glad for you, Orihime.
+SK1004:313	Ogami	dlg	俺は、会いに行けないけど……/ご両親に、よろしくね。	I can't come and see them, but... give my best to your parents.
+SK1004:314	Orihime	dlg	ええ、わかったでーす。/少尉さんのこと、ママにも/よく話しておくでーす。	Okaaay! I'll tell Mama all about you too, Mister Ensign!
+SK1004:315	Ogami	dlg	織姫くん……よかったね。/ご両親、やっと/再会できるんだね。	I'm so glad for you, Orihime. Your parents will finally be reunited.
+SK1004:316	Orihime	dlg	はーい！/これも、本当に/少尉さんのおかげでーす！	Yesss! And it's really all thanks to you, Mister Ensign!
+SK1004:317	Ogami	dlg	俺は、あいにく/会いに行けないけど……	I'm afraid I can't come and see them, but...
+SK1004:318	Ogami	dlg	親子水入らずで、ゆっくり/語り合ってきなよ。	Take your time and have a good long talk, just the three of you.
+SK1004:320	Orihime	dlg	ホントは……/少尉さんと一緒に/行きたかったですけど……	To tell the truth... I wanted you to come with me, Mister Ensign...
+SK1004:321	Ogami	dlg	……ごめん、織姫くん。/本当は、俺もあいさつに/行くべきなんだろうけど……	...I'm sorry, Orihime. I know I really ought to go and pay my respects...
+SK1004:322	Orihime	dlg	大丈夫でーす！	Don't you worry!
+SK1004:323	Orihime	dlg	少尉さんのことは、/わたしがパパとママに/ちゃんと話しておきまーす！	I'll be sure to tell Papa and Mama aaall about you, Mister Ensign!
+SK1004:324	Orihime	dlg	それじゃ、少尉さん。/わたし、そろそろ行きまーす。	Well then, Mister Ensign. It's time for me to go!
+SK1004:325	Ogami	dlg	それじゃ、気をつけて。/いってらっしゃい。	Take care, then. See you later.
+SK1004:326	Ogami	dlg	ご両親が、十何年ぶりに/再会するんだ。織姫くんも/本当にうれしいだろうな。	Her parents are meeting again after more than ten years. She must be so happy.
+SK1004:328	Ogami	dlg	織姫くんは、さっき/出かけて行ったっけ……	That's right, Orihime left a little while ago...
+SK1004:331	Ogami	dlg	せっかく初もうでに/行くんだから、ちゃんと/外出着に着がえていこう。	I'm going on a New Year's shrine visit, so I should change into my going-out clothes.
+SK1004:332	Ogami	dlg	レニ……/部屋にいるかな。	Leni... Is she in her room?
+SK1004:333	Ogami	dlg	せっかくのお正月だ。/レニを初もうでに/誘ってあげよう。	It's New Year's, after all. I'll invite Leni on a shrine visit.
+SK1004:335	Ogami	dlg	大神だけど……/レニ、いるかい？	It's Ogami... Leni, are you in?
+SK1004:336	Leni	dlg	……隊長か。/ちょっと待って。	...Captain. Wait a moment.
+SK1004:337	Leni	dlg	……お待たせ。	...Thanks for waiting.
+SK1004:338	Leni	dlg	……隊長。/いつもの服と、違うね。	...Captain. Those aren't your usual clothes.
+SK1004:339	Ogami	dlg	ああ。レニと初もうでに/行こうと思って、/着がえてきたのさ。	No. I changed because I thought I'd go on a New Year's shrine visit with you, Leni.
+SK1004:340	Leni	dlg	ボクと……初もうで？	A shrine visit... with me?
+SK1004:341	Ogami	dlg	ああ。/せっかくのお正月だし/出かけてみようよ。	Yes. It's New Year's, after all. Let's go out.
+SK1004:342	Leni	dlg	でも……	But...
+SK1004:343	choice	choice	いいから、行こうよ。	Never mind that. Let's go.
+SK1004:344	choice	choice	行きたくないのかい？	Don't you want to go?
+SK1004:345	Ogami	dlg	いいから、行こうよ。/明冶神宮は、ここから/すぐ近くだし。	Never mind that. Let's go. Meiji Shrine is very close to here.
+SK1004:346	Ogami	dlg	レニ、初もうでは初めてだろ？/おもしろいものが、いろいろ/見られるぞ。	It's your first one, isn't it, Leni? You'll see all kinds of interesting things.
+SK1004:347	Leni	dlg	……確かに、未知の風習が/いろいろ/見られるかもしれない。	...It's true. I may be able to observe various unknown customs.
+SK1004:348	Leni	dlg	それじゃ、隊長。/ボクも行くよ。	All right, Captain. I'll go too.
+SK1004:349	Ogami	dlg	そうか……/よし、行こう！	Good... Then let's go!
+SK1004:350	Ogami	dlg	レニ……/行きたくないのかい？	Leni... Don't you want to go?
+SK1004:351	Leni	dlg	そうじゃないけど……	It isn't that...
+SK1004:352	Ogami	dlg	せっかくのお正月なんだし/帝劇にとじこもってないで/外に出ようよ。	It's New Year's. Don't shut yourself up in the Theater. Let's go out.
+SK1004:353	Leni	dlg	……うん、わかった。/確かに、未知の風習がいろいろ/見られるかもしれない。	...Okay. Understood. It's true, I may be able to observe various unknown customs.
+SK1004:354	Ogami	dlg	ハハハ……/なるほど、未知の風習か。/レニらしいな。	Hahaha... I see, unknown customs. That's just like you, Leni.
+SK1004:355	Ogami	dlg	それじゃ、レニ。/そろそろ行こうか。	Well then, Leni. Shall we get going?
+SK1004:356	Leni	dlg	……隊長。/ボクといっしょで、いいの？	...Captain. Are you sure you want to go with me?
+SK1004:357	Ogami	dlg	何言ってるんだ、レニ。/いいにきまってるじゃないか。	What are you saying, Leni? Of course I'm sure.
+SK1004:358	Ogami	dlg	俺は、レニと一緒に/行きたいんだ。だから/誘ってるんじゃないか。	You're the one I want to go with, Leni. That's why I'm inviting you.
+SK1004:360	Ogami	dlg	さあ、レニ。/そろそろ行こう。	Come on, Leni. Let's get going.
+SK1004:364	Ogami	dlg	やあ、レニ。/今、部屋に戻ってきたのかい？	Hi, Leni. Did you just get back to your room?
+SK1004:365	Leni	dlg	うん。/隊長、何か用？	Yes. Do you need something, Captain?
+SK1004:366	Ogami	dlg	いや……/お正月、レニは/どうするのかと思ってね。	No... I was just wondering what you were doing for New Year's, Leni.
+SK1004:367	Leni	dlg	……あとで、かえでさんと/初もうでに行くんだ。	...I'm going on a shrine visit with Kaede later.
+SK1004:368	Leni	dlg	ボクにとっては/未知の行事だし、/いい経験になると思う。	It's an unknown event for me. I think it will be a useful experience.
+SK1004:369	choice	choice	楽しんできなよ。	Have a good time.
+SK1004:370	choice	choice	初もうで、どこに行くんだい？	Which shrine are you going to?
+SK1004:371	Ogami	dlg	確かに、日本のお正月は/レニも初めてだもんな。/初もうで、楽しんできなよ。	That's right, it's your first New Year's in Japan. Have a good time at the shrine.
+SK1004:372	Leni	dlg	うん、そうする。	Right. I will.
+SK1004:373	Ogami	dlg	初もうで、/どこに行くんだい？	Which shrine are you going to?
+SK1004:374	Leni	dlg	明冶神宮という所だよ。	A place called Meiji Shrine.
+SK1004:375	Ogami	dlg	そうか、あそこは毎年/たくさんの人が/初もうでに行く所だからな。	I see. Lots of people go there every year for their New Year's visit.
+SK1004:376	Leni	dlg	……ところで、隊長。/ボクに、何か用なの？	...By the way, Captain. Do you need me for something?
+SK1004:377	Ogami	dlg	いや、特に/用があったわけじゃ/ないんだけど……	No, it's not that I need anything in particular...
+SK1004:378	Leni	dlg	そう。/それなら、いいけど。	I see. Then it's fine.
+SK1004:379	Leni	dlg	それじゃ、ボクは/部屋に戻るから。	I'll go back to my room now.
+SK1004:380	Ogami	dlg	そうか……/レニ、俺がいない間/留守をよろしくな。	All right... Leni, look after things while I'm away, will you?
+SK1004:381	Leni	dlg	わかった。/隊長も、道中気をつけて。	Understood. Take care on the way, Captain.
+SK1004:382	Ogami	dlg	レニは、帝劇に残って/初もうでか……	So Leni's staying at the Theater and visiting the shrine...
+SK1004:383	Ogami	dlg	……さて、そろそろ/俺も出かける準備を/しないとな。	...Well, it's about time I got ready to go out, too.
+SK1004:384	Ogami	dlg	レニは、かえでさんと/初もうでに行くと/言ってたっけ……	That's right, Leni said she was going on a shrine visit with Kaede...
+SK1004:386	Ogami	dlg	さて……/俺も、外出する準備をするか。	Now then... I'd better get ready to go out, too.
+SK1004:387	Kayama	dlg	よぉ、大神。/久しぶりだなあ。	Yo, Ogami. It's been a while.
+SK1004:388	Ogami	dlg	その声は……加山か？	That voice... Is that you, Kayama?
+SK1004:389	Kayama	dlg	大神……/正月はいいなあ。	Ogami... Ah, New Year's is grand.
+SK1004:390	Kayama	dlg	こうして、お前と/新しい年を迎えることができて/俺は、幸せだなあ……	To greet the new year like this, with you... Ah, what a happy man I am...
+SK1004:391	Ogami	dlg	お前も、相変わらずだな。/月組は、正月は休みなのか？	You never change, do you? Does the Moon Division get New Year's off?
+SK1004:392	Kayama	dlg	ああ。/ただし、事が起これば/すぐに出動だ。	That we do. But the moment something happens, we're off and running.
+SK1004:393	Kayama	dlg	「一年の計は元旦にあり」。/正月だからこそ、気を/引きしめていかないとな。	"The whole year hangs on New Year's Day." Now is the time to stay on our toes.
+SK1004:395	Kayama	dlg	では……さらばだ、大神。/お互い、よい正月を/過ごしたいものだな。	And with that... farewell, Ogami. Here's to a happy New Year for us both.
+SK1004:396	Ogami	dlg	タキシードまで着て……/あいつも、わざわざ/大げさなやつだ。	He even wore a tuxedo... Trust him to make a grand production of it.
+SK1004:397	Ogami	dlg	……外出着に袖を通すのも/久しぶりだな。	...It's been a while since I last put on my going-out clothes.
+SK1004:398	Ogami	dlg	よし、これで/準備万端だ。	All right, now I'm all set.
+SK1004:399	?	dlg	さくらの部屋に行く。	Go to Sakura's room.
+SK1004:400	?	dlg	すみれの部屋に行く。	Go to Sumire's room.
+SK1004:401	?	dlg	マリアの部屋に行く。	Go to Maria's room.
+SK1004:402	?	dlg	カンナの部屋に行く。	Go to Kanna's room.
+SK1004:403	?	dlg	アイリスの部屋に行く。	Go to Iris's room.
+SK1004:404	?	dlg	紅蘭の部屋に行く。	Go to Kohran's room.
+SK1004:405	?	dlg	織姫の部屋に行く。	Go to Orihime's room.
+SK1004:407	Ogami	dlg	おっと……遠出するなら/キネマトロンを/持っていかないとな。	Whoops... If I'm going that far, I'd better take my Kinematron.
+SK1004:408	Ogami	dlg	これなら、何かあっても/すぐに帝劇と/連絡が取れるはずだ。	With this, I can contact the Theater right away if anything happens.
+SK1004:409	Ogami	dlg	まあ、キネマトロンを/持っていくまでもないだろう。/よし、行くか。	Well, I hardly need to take my Kinematron along. All right, let's go.
+SK1004:410	Ogami	dlg	それじゃ/レニの部屋に/行くとするか。	Well then, I guess I'll go to Leni's room.
+SK1004:412	Ogami	dlg	よし、/他の部屋に行くか。	All right, I'll try another room.
+SK1004:415	Ogami	dlg	あれ、いないのかな？/かえでさん……/どこに行ったんだろう。	Huh, isn't she in? I wonder where Kaede went...
+SK1004:418	Ogami	dlg	大神ですけど……/支配人、いらっしゃいますか？	It's Ogami... Manager, are you in?
+SK1004:420	Ogami	dlg	……あれ？/支配人、部屋には/いらっしゃらないようだな。	...Huh? It looks like the Manager's not in his room.
+SK1004:421	Tsubaki	dlg	あ、大神さん！/あけましておめでとう/ございます！	Oh, Ogami! Happy New Year!
+SK1004:422	Ogami	dlg	やあ、椿ちゃん。/あけましておめでとう。	Hi, Tsubaki. Happy New Year.
+SK1004:423	Tsubaki	dlg	うふふっ……/大神さん、いいところに/来ましたね。	Hee hee... You've come at just the right time, Ogami.
+SK1004:425	Tsubaki	dlg	実は……いつもブロマイドを/買ってくださる/お得意様のために……	You see... for our loyal customers who are always buying bromide photos...
+SK1004:426	Tsubaki	dlg	お正月限定の、/スペシャルブロマイドが/あるんです！	We have special bromides, for New Year's only!
+SK1004:427	Tsubaki	dlg	いつもブロマイドを/買ってくれる大神さんのために/特別にご用意したんですよ！	You're always buying bromides, Ogami, so I got them ready specially for you!
+SK1004:428	Tsubaki	dlg	さあ、大神さん。/お好きなブロマイドを/一枚だけ選んでくださいね。	Go ahead, Ogami. Please choose one bromide, whichever you like.
+SK1004:429	Tsubaki	dlg	それは、さくらさんの/スペシャルブロマイドです。	That's Sakura's special bromide.
+SK1004:430	Tsubaki	dlg	水着のさくらさんの/いたずらっぽい笑顔が/かわいいブロマイドですよ。	It's Sakura in her swimsuit, with a cute, mischievous smile.
+SK1004:431	Ogami	dlg	じゃあ、さくらくんのを/もらおうかな。	Then I'll take Sakura's.
+SK1004:432	Tsubaki	dlg	はい、さくらさんの/スペシャルブロマイドですね。/毎度ありがとうございます！	Okay, Sakura's special bromide it is. Thank you for your business!
+SK1004:433	Tsubaki	dlg	それは、すみれさんの/スペシャルブロマイドです。	That's Sumire's special bromide.
+SK1004:434	Tsubaki	dlg	「リア王」のゴネリル役の/珍しいブロマイドですよ。	It's a rare one of her as Goneril in "King Lear".
+SK1004:435	Ogami	dlg	じゃあ、すみれくんのを/もらおうかな。	Then I'll take Sumire's.
+SK1004:436	Tsubaki	dlg	はい、すみれさんの/スペシャルブロマイドですね。/毎度ありがとうございます！	Okay, Sumire's special bromide it is. Thank you for your business!
+SK1004:437	Tsubaki	dlg	それは、マリアさんの/スペシャルブロマイドです。	That's Maria's special bromide.
+SK1004:438	Tsubaki	dlg	浴衣姿のマリアさんが、/とっても色っぽいですよ。	Maria's in a yukata. Isn't she alluring?
+SK1004:439	Ogami	dlg	じゃあ、マリアのを/もらおうかな。	Then I'll take Maria's.
+SK1004:440	Tsubaki	dlg	はい、マリアさんの/スペシャルブロマイドですね。/毎度ありがとうございます！	Okay, Maria's special bromide it is. Thank you for your business!
+SK1004:441	Tsubaki	dlg	それは、カンナさんの/スペシャルブロマイドです。	That's Kanna's special bromide.
+SK1004:442	Tsubaki	dlg	リア王の衣装が、とっても/かっこいいですよね。	Doesn't she look so cool in her King Lear costume?
+SK1004:443	Ogami	dlg	じゃあ、カンナのを/もらおうかな。	Then I'll take Kanna's.
+SK1004:444	Tsubaki	dlg	はい、カンナさんの/スペシャルブロマイドですね。/毎度ありがとうございます！	Okay, Kanna's special bromide it is. Thank you for your business!
+SK1004:445	Tsubaki	dlg	それは、アイリスの/スペシャルブロマイドです。	That's Iris's special bromide.
+SK1004:446	Tsubaki	dlg	「青い鳥」のミチルちゃんの/ブロマイドです。/すっごくかわいいんですよ！	It's her as Mytyl in "The Blue Bird". She's just adorable!
+SK1004:447	Ogami	dlg	じゃあ、アイリスのを/もらおうかな。	Then I'll take Iris's.
+SK1004:448	Tsubaki	dlg	はい、アイリスの/スペシャルブロマイドですね。/毎度ありがとうございます！	Okay, Iris's special bromide it is. Thank you for your business!
+SK1004:449	Tsubaki	dlg	それは、紅蘭さんの/スペシャルブロマイドです。	That's Kohran's special bromide.
+SK1004:450	Tsubaki	dlg	作業服を着た紅蘭さんの/プライベートブロマイドです。/まさに、限定品ですね！	It's a private shot of Kohran in her work clothes. Now that's a limited edition!
+SK1004:451	Ogami	dlg	じゃあ、紅蘭のを/もらおうかな。	Then I'll take Kohran's.
+SK1004:452	Tsubaki	dlg	はい、紅蘭さんの/スペシャルブロマイドですね。/毎度ありがとうございます！	Okay, Kohran's special bromide it is. Thank you for your business!
+SK1004:453	Tsubaki	dlg	それは、織姫さんの/スペシャルブロマイドです。	That's Orihime's special bromide.
+SK1004:454	Tsubaki	dlg	スタイルのいい/織姫さんならではの、/水着のブロマイドですよ。	It's a swimsuit bromide. It takes a figure like Orihime's to pull that off!
+SK1004:455	Ogami	dlg	じゃあ、織姫くんのを/もらおうかな。	Then I'll take Orihime's.
+SK1004:456	Tsubaki	dlg	はい、織姫さんの/スペシャルブロマイドですね。/毎度ありがとうございます！	Okay, Orihime's special bromide it is. Thank you for your business!
+SK1004:457	Tsubaki	dlg	それは、レニさんの/スペシャルブロマイドです。	That's Leni's special bromide.
+SK1004:458	Tsubaki	dlg	レニさんが、「青い鳥」で/チルチル役になったときの/ブロマイドですよ。	It's from when Leni played Tyltyl in "The Blue Bird".
+SK1004:459	Ogami	dlg	じゃあ、レニのを/もらおうかな。	Then I'll take Leni's.
+SK1004:460	Tsubaki	dlg	はい、レニさんの/スペシャルブロマイドですね。/毎度ありがとうございます！	Okay, Leni's special bromide it is. Thank you for your business!
+SK1004:461	Tsubaki	dlg	大神さん、遠慮しないで/お好きなブロマイドを/お選びになってください。	Don't be shy, Ogami. Please choose the bromide you like.
+SK1004:462	Ogami	dlg	ありがとう、椿ちゃん。/このブロマイド、/大事にするよ。	Thank you, Tsubaki. I'll take good care of this bromide.
+SK1004:463	Tsubaki	dlg	いえ、こちらこそ/いつも売店をご利用いただいて/ありがとうございます。	Oh, no, thank you for always shopping with us.
+SK1004:464	Tsubaki	dlg	今年も、新しいブロマイドを/どんどん入荷しますから/楽しみにしててくださいね！	Lots of new bromides will be coming in this year too, so look forward to it!
+SK1004:465	Tsubaki	dlg	それじゃ、あたしは/もう少し仕事がありますから/これで失礼します。	Well, I still have a little more work to do, so please excuse me.
+SK1004:467	Ogami	dlg	さて……/どうしようかな。	Now then... What should I do?
+SK1004:468	Tsubaki	dlg	あっ、大神さん！	Oh, Ogami!
+SK1004:470	Tsubaki	dlg	おめでとうございます！/今年も、/よろしくお願いします！	Happy New Year! Here's to another good year!
+SK1004:471	Ogami	dlg	……あれ？/売店、やってないのかい？	...Huh? Isn't the shop open?
+SK1004:472	Tsubaki	dlg	ええ……/お正月の間は、/営業してないんです。	No... We're closed over New Year's.
+SK1004:473	Ogami	dlg	そ、そうなのか……/残念だなあ。	O-Oh, really...? That's too bad.
+SK1004:474	Tsubaki	dlg	休みが明けたら、/いつもどおりにブロマイドも/販売しますから……	We'll be selling bromides as usual once the holiday's over...
+SK1004:475	Tsubaki	dlg	それまでは、/ガマンしてくださいね。	So please hang in there until then.
+SK1004:476	Ogami	dlg	……そうだな。/それじゃ、休み明けに/またくるよ。	...All right. Then I'll come back after the holiday.
+SK1004:477	Tsubaki	dlg	はい！/お待ちしています。	Yes! I'll be waiting for you.
+SK1004:478	Ogami	dlg	さて、と……/それじゃ、どうしようかな。	Now then... What should I do next?
+SK1004:479	Ogami	dlg	やあ、椿ちゃん。/精が出るね。	Hi, Tsubaki. You're hard at work.
+SK1004:480	Tsubaki	dlg	はい！/あたしも、明日から/お正月休みなんです。	Yes! My New Year's holiday starts tomorrow, too.
+SK1004:481	Tsubaki	dlg	休み明けに、気持ちよく仕事を/始められるように、商品を/整理してるんですよ。	I'm tidying up the stock, so we can get off to a fresh start after the break.
+SK1004:483	Tsubomi	dlg	あっ、大神さん！/あけまして、おめでとう/ございますです！	Oh, it's Ogami! Happy, happy New Year to you, sir!
+SK1004:484	Ogami	dlg	やあ、つぼみちゃん。/あけましておめでとう。	Hi, Tsubomi. Happy New Year.
+SK1004:485	Tsubomi	dlg	ウェイトレスとして/働くようになってから/もう、一ヶ月たちました。	It's already been a whole month since I started working as a waitress!
+SK1004:486	Tsubomi	dlg	何とか、この仕事にも/少しずつ慣れてきました。	I'm finally getting used to the job, little by little!
+SK1004:487	Ogami	dlg	そうか……/よかったね。	I see... That's good to hear.

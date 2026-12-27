@@ -1,6 +1,6 @@
 """Sakura 2 text. The game draws a 32x32 cell per 16-bit unit and advances by the cell's ink width + 2, so a unit can be two English letters:
 Pairs gives every letter pair in use the code of a kanji and paint() draws the pair into that kanji's cell. A line holds 20 units (sw2_exe) and 3 lines fit.
-script(d, f) -> SK*.CMP content with every line replaced by f(index, Japanese) (None = keep)."""
+build(d, units, raw) -> SK*.CMP content with new lines."""
 import os, struct, sys
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -103,18 +103,20 @@ def jp(u):
     return ''.join('\n' if x == NL else struct.pack('>H', x).decode('cp932', 'replace') for x in u)
 
 
-def script(raw, f, P):
-    d = s8c.unpack(raw); H, L = parse(d); body, off = [], []
-    for i, u in enumerate(L, 1):
-        t = f(i, jp(u)); off.append(len(body)); body += P.text(t) if t is not None else u + [END]
-    n = len(off); blob = struct.pack('<%dH' % len(body), *body)
+def build(d, units, raw):
+    """d: unpacked SK file, units: unit list of every line -> packed file"""
+    H, L = parse(d); body, off = [], []
+    for u in units:
+        off.append(len(body)); body += u + [END]
+    n = len(off); assert n == len(L)
     head = bytearray(d[:H[3]]); struct.pack_into('<%dI' % n, head, H[2] + 4, *off)
-    o = bytes(head) + blob; struct.pack_into('<I', head, 16, len(o) // 4 * 4 + 4)
+    blob = struct.pack('<%dH' % len(body), *body); struct.pack_into('<I', head, 16, (len(head) + len(blob)) // 4 * 4 + 4)
     return s8c.pack(bytes(head) + blob, raw)
 
 
 if __name__ == '__main__':       # self-check: keeping every line gives the original back
     for f in sys.argv[1:]:
         d = open(f, 'rb').read()
-        assert s8c.unpack(script(d, lambda i, t: None, None)) == s8c.unpack(d), f
+        if not s8c.head(d): continue
+        assert s8c.unpack(build(s8c.unpack(d), parse(s8c.unpack(d))[1], d)) == s8c.unpack(d), f
     print('ok', len(sys.argv) - 1)

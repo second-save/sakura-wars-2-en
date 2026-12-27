@@ -60,6 +60,227 @@ def battle(d):
     return bytes(d)
 
 
+ADV_W = PIX + N * 0x800                 # byte table in the font sheet: advance of code 0x8140 + i in the system windows
+assert ADV_W + 0x9fff - 0x8140 <= FONT + 1785860
+
+
+def sh4(src, labels=None):
+    """tiny SH-4 assembler: one 'op args' per line, 'name:' labels, '.long v', '.word v'"""
+    R = lambda x: int(x.strip('@r+-')); out, at, pc = [], dict(labels or {}), 0
+    lines = [l.split(';')[0].strip() for l in src.strip().splitlines()]; lines = [l for l in lines if l]
+    for l in lines:
+        if l.endswith(':'): at[l[:-1]] = pc
+        else: pc += 4 if l.startswith('.long') else 2
+    pc = 0
+    two = {'mov': 0x6003, 'add': 0x300c, 'extu.w': 0x600d, 'extu.b': 0x600c, 'cmp/eq': 0x3000, 'cmp/hs': 0x3002, 'sub': 0x3008, 'tst': 0x2008}
+    for l in lines:
+        if l.endswith(':'): continue
+        op, _, a = l.partition(' '); a = [x.strip() for x in a.split(',')] if a else []
+        if op == '.long': v = int(a[0], 0); out += [v & 0xffff, v >> 16]; pc += 4; continue
+        if op == '.word': w = int(a[0], 0)
+        elif op in ('nop', 'rts'): w = {'nop': 9, 'rts': 0xb}[op]
+        elif op in ('bt', 'bf', 'bra', 'bsr'):
+            d = (at[a[0]] - pc - 4) // 2
+            assert -128 <= d < 128 or op in ('bra', 'bsr'); w = {'bt': 0x8900 | d & 255, 'bf': 0x8b00 | d & 255, 'bra': 0xa000 | d & 4095, 'bsr': 0xb000 | d & 4095}[op]
+        elif op == 'mov.l' and a[0] in at:
+            assert at[a[0]] % 4 == 0; d = (at[a[0]] - (pc & ~3) - 4) // 4; assert 0 <= d < 256; w = 0xd000 | R(a[1]) << 8 | d
+        elif op == 'jsr': w = 0x400b | R(a[0]) << 8
+        elif op == 'shll2': w = 0x4008 | R(a[0]) << 8
+        elif op == 'shll': w = 0x4000 | R(a[0]) << 8
+        elif op == 'shlr': w = 0x4001 | R(a[0]) << 8
+        elif op == 'sts.l': w = 0x4022 | R(a[1]) << 8
+        elif op == 'lds.l': w = 0x4026 | R(a[0]) << 8
+        elif op == 'mov' and a[0][0] == '#': w = 0xe000 | R(a[1]) << 8 | int(a[0][1:], 0) & 255
+        elif op == 'add' and a[0][0] == '#': w = 0x7000 | R(a[1]) << 8 | int(a[0][1:], 0) & 255
+        elif op == 'and': w = 0xc900 | int(a[0][1:], 0)            # and #i,r0
+        elif op in two: w = two[op] | R(a[1]) << 8 | R(a[0]) << 4
+        elif op == 'mov.l' and a[1].startswith('@-'): w = 0x2006 | R(a[1]) << 8 | R(a[0]) << 4
+        elif op in ('mov.l', 'mov.w') and a[0].endswith('+'): w = (0x6006 if op == 'mov.l' else 0x6005) | R(a[1]) << 8 | R(a[0]) << 4
+        elif op == 'mov.l': w = 0x6002 | R(a[1]) << 8 | R(a[0]) << 4
+        elif op == 'mov.w': w = 0x6001 | R(a[1]) << 8 | R(a[0]) << 4
+        elif op == 'mov.b.x': w = 0x000c | R(a[1]) << 8 | R(a[0]) << 4   # mov.b @(r0,rm),rn
+        elif op == 'mov.w.x': w = 0x000d | R(a[1]) << 8 | R(a[0]) << 4   # mov.w @(r0,rm),rn
+        else: raise ValueError(l)
+        out.append(w); pc += 2
+    return struct.pack('<%dH' % len(out), *out)
+
+
+# message(r4 number, r5 x, r6 y, r7 port*2+slot, stack: free blocks): letters are placed by their width.
+# codes: 1 new line, 2 number of blocks, 3 port letter, 4 slot number, 0x0d0a end, others = character
+MSG = """
+mov.l r8,@-r15
+mov.l r9,@-r15
+mov.l r10,@-r15
+mov.l r11,@-r15
+mov.l r12,@-r15
+mov.l r13,@-r15
+mov.l r14,@-r15
+sts.l pr,@-r15
+mov r15,r0
+add #32,r0
+mov.l @r0,r13
+extu.b r13,r13          ; blocks
+mov.l tab,r0
+shll2 r4
+add r4,r0
+mov.l @r0,r8            ; text
+mov.l left,r9
+add r5,r9
+mov r9,r10              ; line start, x
+mov r6,r11              ; y
+extu.b r7,r12           ; port and slot
+next:
+mov.w @r8+,r6
+extu.w r6,r6
+mov.l end,r0
+cmp/eq r0,r6
+bt done
+mov #1,r0
+cmp/eq r0,r6
+bt line
+mov #2,r0
+cmp/eq r0,r6
+bt number
+mov #3,r0
+cmp/eq r0,r6
+bt port
+mov #4,r0
+cmp/eq r0,r6
+bt slot
+bsr put
+nop
+bra next
+nop
+line:
+mov r9,r10
+add #16,r11
+bra next
+nop
+port:
+mov r12,r0
+shlr r0
+and #3
+add #10,r0
+bra one
+nop
+slot:
+mov r12,r0
+and #1
+add #1,r0
+one:
+bsr digit
+nop
+bra next
+nop
+number:                 ; without leading zeros; r14 = started
+mov #0,r14
+mov #0,r2
+mov #100,r1
+h:
+cmp/hs r1,r13
+bf t
+sub r1,r13
+add #1,r2
+bra h
+nop
+t:
+mov r2,r0
+tst r0,r0
+bt tens
+mov #1,r14
+bsr digit
+nop
+tens:
+mov #0,r2
+mov #10,r1
+t1:
+cmp/hs r1,r13
+bf t2
+sub r1,r13
+add #1,r2
+bra t1
+nop
+t2:
+mov r2,r0
+add r2,r14
+tst r14,r14
+bt units
+bsr digit
+nop
+units:
+mov r13,r0
+bra one
+nop
+digit:                  ; r0 = 0-9, 10-13 = A-D
+mov.l digits,r1
+shll r0
+mov.w.x r1,r6
+extu.w r6,r6
+put:                    ; draw r6 at r10,r11 and move on
+sts.l pr,@-r15
+mov.l r6,@-r15
+mov r10,r4
+mov r11,r5
+mov.l draw,r2
+jsr @r2
+mov #9,r7
+mov.l @r15+,r0
+mov.l first,r1
+sub r1,r0
+mov.l widths,r1
+mov.b.x r1,r2
+add r2,r10
+lds.l @r15+,pr
+rts
+nop
+done:
+lds.l @r15+,pr
+mov.l @r15+,r14
+mov.l @r15+,r13
+mov.l @r15+,r12
+mov.l @r15+,r11
+mov.l @r15+,r10
+mov.l @r15+,r9
+rts
+mov.l @r15+,r8
+%s
+tab:
+.long %d
+left:
+.long 0xffffff64
+end:
+.long 0x0d0a
+first:
+.long 0x8140
+widths:
+.long %d
+draw:
+.long %d
+digits:
+.long %d
+"""
+
+
+def windows(d, msgs, digits):
+    """System windows of SK2_ADV.BIN or SLGNTSV.BIN. msgs: [(columns, rows, codes)], digits: codes of 0-9 A-D"""
+    d = bytearray(d); pro = bytes.fromhex('e62fd62fc62fb62fa62f962f862f224fe87f3dd2'); f = d.find(pro); assert d.count(pro) == 1
+    draw = d.find(bytes.fromhex('6d63224f2033'), f, f + 0x2b0) - 2; assert draw > f + 0x280
+    size, tab = struct.unpack_from('<2I', d, f + 0x114); base = A if len(d) > 300000 else 0x8cf3e000
+    s, t = size - base, tab - base; n = 116; text = struct.unpack_from('<I', d, t)[0] - base
+    assert len(msgs) == n and s - text == 0x316a and t - s == 0x1d2
+    blob, seen = bytearray(struct.pack('<14H', *digits)), {}
+    for i, (c, r, u) in enumerate(msgs):
+        b = struct.pack('<%dH' % (len(u) + 1), *u, 0x0d0a)
+        if b not in seen: seen[b] = len(blob); blob += b
+        struct.pack_into('<2H', d, s + 4 * i, c, r); struct.pack_into('<I', d, t + 4 * i, base + text + seen[b])
+    assert len(blob) <= s - text, 'system messages: %d bytes too many' % (len(blob) - (s - text))
+    d[text:text + len(blob)] = blob
+    a = (tab, ADV_W, base + draw, base + text); code = sh4(MSG % (('',) + a))
+    # literals are at 4-byte addresses
+    assert f % 4 == 0 and len(code) <= draw - f; d[f:f + len(code)] = code
+    return bytes(d)
+
+
 if __name__ == '__main__':
     import glob
     print({k: hex(v) for k, v in AT.items()}, hex(PIX))

@@ -1,0 +1,116 @@
+0	Checking the memory card.\nDo not remove the memory card or turn off the power.
+1	There is no memory card inserted.\nTo create a Sakura Wars 2 system file, you need a memory card with {n} or more free blocks.
+2	The memory card in the controller does not have enough free space.\nTo create a Sakura Wars 2 system file, you need a memory card with {n} or more free blocks.
+3	The memory card for the system file was not found.\nInsert the card you first chose, or a card with {n} or more free blocks, into slot {p}-{s}.
+4	The system file was not found.\nInsert the card you first chose, or a card with {n} or more free blocks, into slot {p}-{s}.
+5	The memory card chosen for the system file at the start of the game has been removed.\nThe Sakura Wars 2 system file cannot be saved.\nInsert the card you first chose, or a card with {n} or more free blocks, into Port {p}, socket {s}.
+6	If you play without saving the system file, clear data and other game information will not be recorded.\nIs that all right?
+7	The system file will not be saved during the game.
+8	Please insert a memory card with {n} or more free blocks.
+9	Insert the memory card for the system file into slot {p}-{s}.
+10	Choose the memory card for the system file.
+11	There is no system file on this memory card.
+12	Load the system file?
+13	This system file cannot be used.
+14	The system file was loaded.
+15	The system file could not be loaded.
+16	The system file was saved.
+17	The system file could not be saved.
+18	Create a system file?
+19	The system file was created.
+20	The system file could not be created.
+21	Your Sakura Wars clear data will not be used.\nIs that all right?
+22	The clear data will not be loaded.
+23	Choose the memory card that holds the clear data.
+24	Sakura Wars clear data was found. Load it?
+25	There is a suspended battle.\nContinue from there?
+26	This suspended battle file cannot be used.
+27	The suspended battle was loaded.
+28	The suspended battle could not be loaded.
+29	The memory card was not found.\nTo save a suspended battle, you need a memory card with {n} or more free blocks.
+30	The memory card does not have enough free space.\nTo save a suspended battle, you need a memory card with {n} or more free blocks.
+31	Suspend the battle?
+32	The battle will resume.
+33	Choose the memory card for the suspended battle.
+34	Suspend the battle and save it to a file?
+35	The file already exists.\nOverwrite it?
+36	The suspended battle was saved.
+37	The suspended battle could not be saved.
+38	Delete it?
+39	Deleting.\nDo not remove the memory card or turn off the power.
+40	The file was deleted.
+41	The file could not be deleted.
+42	Copy it?
+43	Copying. Do not remove the memory card or turn off the power.
+44	The file was copied.
+45	The file could not be copied.
+46	Choose where your save is stored.
+47	This save cannot be used.
+48	The memory card does not have enough free space.\nTo save your progress, you need a memory card with {n} or more free blocks.
+49	You will return to the eyecatch without saving.\nIs that all right?
+50	Returning to the eyecatch.
+51	Choose where to save your progress.
+52	The game cannot be saved if the memory card is removed. Please try again.
+53	Save the game?
+54	Saving.\nDo not remove the memory card or turn off the power.
+55	The save is complete.
+56	The game could not be saved.
+57	Choose where the extra scenario is stored.
+58	The game cannot be loaded if the memory card is removed. Please try again.
+59	Load this file?
+60	This extra scenario cannot be used.
+61	Loading.\nDo not remove the memory card or turn off the power.
+62	Loading is complete.
+63	The file could not be loaded.
+64	The LCD screen can only be shown if the memory card is in slot A-1.
+65	The LCD screen can only be shown if the memory card is in slot A-1.\nIs that all right?
+66	The LCD screen will not be shown.
+67	Insert the memory card into slot A-1.
+68	This clear data cannot be used.
+69	The clear data was loaded.
+70	The clear data could not be loaded.
+71	The suspended battle will not be resumed.\nIs that all right?
+72	Choose the memory card that holds the suspended battle.
+73	New Sakura Wars clear data was found.\nBring it into your Sakura Wars 2 data?
+74	The Sakura Wars clear data was brought in.
+75	The Sakura Wars clear data will not be brought in.
+76	The system file will be deleted.
+77	The system file was deleted.
+78	The system file could not be deleted.
+79	The system file will be copied.
+80	The system file will be overwritten.
+81	The system file was copied.
+82	The system file could not be copied.
+83	The card's volume icon will be changed to the Sakura Wars 2 icon.\nIs that all right?
+84	The file cannot be deleted if the memory card is removed. Please try again.
+85	The settings needed to connect have not been made.\nPlease register with the latest Dream Passport.
+86	This memory card does not have enough free space.
+87	The file cannot be copied if the memory card is removed. Please try again.
+88	Saving the system file.\nDo not remove the memory card or turn off the power. Do not remove the card holding the system file while playing, or the game may go on without recording your progress.
+89	Save the game data without saving the Sakura Wars 2 system file?
+90	From now on, the system file will not be saved when you save.\nIf you go on, clear data and other game information will not be recorded.\nIs that all right?
+91	The memory card in Port {p}, socket {s} is not the one chosen for the system file at the start of the game, so the Sakura Wars 2 system data cannot be saved.\nCreate a new Sakura Wars 2 system file on this memory card?
+92	The Sakura Wars 2 system file on the card in Port {p}, socket {s} is not the one chosen at the start of the game, so the system data cannot be saved.\nOverwrite the Sakura Wars 2 system file on this memory card?
+93	Insert the memory card for the system file into Port {p}, socket {s}.
+94	There is no memory card inserted.\nTo save a suspended battle, you need a memory card with {n} or more free blocks.
+95	There is no memory card inserted.\nPlease insert the card that holds your Sakura Wars 2 save file.
+96	There is no memory card inserted.\nTo create a Sakura Wars 2 save file, you need a memory card with {n} or more free blocks.
+97	The Sakura Wars 2 system file on the card in Port {p}, socket {s} is not the one chosen at the start of the game, so the clear data cannot be saved.\nOverwrite the Sakura Wars 2 system file on this memory card?
+98	The memory card in Port {p}, socket {s} is not the one chosen for the system file at the start of the game, so the Sakura Wars 2 clear data cannot be saved.\nCreate a new Sakura Wars 2 system file on this memory card?
+99	The memory card in Port {p}, socket {s} is not the one chosen for the system file at the start of the game, so the Sakura Wars 2 clear data cannot be saved.\nInsert the card you first chose, or a card with {n} or more free blocks, into Port A, socket 1.
+100	The memory card chosen for the system file at the start of the game has been removed.\nThe Sakura Wars 2 clear data cannot be saved.\nInsert the card you first chose, or a card with {n} or more free blocks, into Port {p}, socket {s}.
+101	There is no Sakura Wars 2 save file on the memory card in the controller.\nPlease insert the card that holds your Sakura Wars 2 save file.
+102	The memory card in the controller does not have enough free space.\nTo save a suspended battle, you need a memory card with {n} or more free blocks.
+103	Quit without saving the Sakura Wars 2 system file?
+104	The memory card chosen for the system file at the start of the game has been removed.\nThe minigame clear data cannot be saved.\nInsert the card you first chose, or a card with {n} or more free blocks, into Port {p}, socket {s}.
+105	The memory card in Port {p}, socket {s} is not the one chosen for the system file at the start of the game, so the minigame clear data cannot be saved.\nInsert the card you first chose, or a card with {n} or more free blocks, into Port {p}, socket {s}.
+106	The memory card in Port {p}, socket {s} is not the one chosen for the system file at the start of the game, so the minigame clear data cannot be saved.\nCreate a new Sakura Wars 2 system file on this memory card?
+107	The Sakura Wars 2 system file on the card in Port {p}, socket {s} is not the one chosen at the start of the game, so the minigame clear data cannot be saved.\nOverwrite the Sakura Wars 2 system file on this memory card?
+108	=100
+109	The memory card in Port {p}, socket {s} is not the one chosen for the system file at the start of the game, so the Sakura Wars 2 clear data cannot be saved.\nInsert the card you first chose, or a card with {n} or more free blocks, into Port {p}, socket {s}.
+110	=98
+111	=97
+112	The memory card in Port {p}, socket {s} is not the one chosen for the system file at the start of the game, so the Sakura Wars 2 system data cannot be saved.\nInsert the card you first chose, or a card with {n} or more free blocks, into Port {p}, socket {s}.
+113	The memory card in the controller does not have enough free space.\nTo create a Sakura Wars 2 save file, you need a memory card with {n} or more free blocks.
+114	The memory card chosen for the system file at the start of the game has been removed.\nSaving will be cancelled and the memory card will be checked.
+115	It cannot be used.

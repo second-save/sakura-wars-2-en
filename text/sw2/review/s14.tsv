@@ -1,0 +1,2213 @@
+== EV13001
+EV13001:0	Ogami	dlg	ふぅ、裏口とはいえ/敵の警戒も馬鹿にできないな。/ん……あれは？	Phew. Even at the back door, their guard is nothing to sneeze at. Hm... What's that?
+EV13001:1	Ogami	dlg	敵の防衛線か！/……よし！　ここは/突破して先に進むぞ！	An enemy defense line! ...All right! We break through here and push on!
+== EV13002
+EV13002:0	Ogami	dlg	……よし！/なんとか突破できたな。/このまま進もう！！	...Good! We made it through. Let's keep moving!!
+== EV15001
+EV15001:0	Iris	dlg	うわあ……！/見て見て、お兄ちゃん。/すごい滝～！！	Wooow...! Look, look, Big Brother! What a huge waterfall!!
+EV15001:1	Maria	dlg	隊長、まわりに/十分注意してください。	Captain, please keep a close watch on our surroundings.
+EV15001:2	Ogami	dlg	ああ、わかってるよ。/油断は禁物だ。	Yes, I know. We can't let our guard down.
+EV15001:3	Orihime	dlg	フフフ、弱いヤツほど/危険に敏感だと言うが……/本当だねえ。	Heh heh heh. They say the weaker the prey, the quicker it smells danger... How true.
+EV15001:4	Ogami	dlg	誰だ！？	Who's there!?
+EV15001:5	Kasha	dlg	フフフ……/狩人がいちいち獲物に、/名乗ったりするかい？	Heh heh heh... Does a hunter stop to give her name to every bit of game?
+EV15001:6	Sumire	dlg	お前は……土蜘蛛！	You are... Tsuchigumo!
+EV15001:7	Kanna	dlg	へへっ！/あの時みたいに、/ボコボコにやられてえのか？	Heheh! Lookin' to get pounded flat again, just like last time?
+EV15001:8	Kasha	dlg	わかってないねえ。/ここは、黒鬼会の本拠地……	You just don't get it, do you? This is the stronghold of the Black Demon Society...
+EV15001:9	Kasha	dlg	いわば、アタシの巣さ。/この前とは、ワケが違うよ。	My own nest, you might say. It won't go the way it did last time.
+EV15001:10	Kasha	dlg	お前たち、全員……/狩りとってやるわ！！	Every last one of you... is mine to hunt down!!
+== EV15002
+EV15002:0	Kasha	dlg	くっ……獲物の分際で、/二度までもこのアタシに/かみつくとは……	Gah... Mere prey, and you dare sink your teeth into me... not once, but twice...
+EV15002:1	Sumire	dlg	覚悟なさい！/もう後がありませんわよ！	Prepare yourself! You have nowhere left to run!
+EV15002:2	Kasha	dlg	チッ……キサマらに/殺られるくらいなら、/いっそ……	Tch... Before I let the likes of you kill me, I'd sooner...
+EV15002:3	Kasha	dlg	うわあぁぁぁー！！	Uwaaaaaagh!!
+EV15002:4	Orihime	dlg	わたしたちの力を/見くびっていたから、/負けたのでーす！	You lost because you looked down on our power! Sooo silly!
+EV15002:5	Kanna	dlg	ああ。戦場で相手の強さを/読めないヤツは、/決して勝てないからな。	Yeah. If you can't read how strong the other guy is, you're never gonna win a fight.
+EV15002:6	Ogami	dlg	……よし、先を急ごう。/洞窟の最深部まで、/あとわずかだ。	...Right, let's hurry on. It's only a little farther to the bottom of the cave.
+== EV16001
+EV16001:0	Orihime	dlg	正面突破っていうから/もっと敵がいると思ってたけど/ちょろいもんでーす。	A frontal assault, you said, so I expected more enemies! This is a piece of cake!
+EV16001:1	Leni	dlg	……いや、/まだ来るよ。	...No. More are coming.
+EV16001:2	Sumire	dlg	簡単には進ませない/つもりですわね。	It seems they have no intention of letting us stroll on through.
+EV16001:3	Kohran	dlg	大神はん！/下まで着くには/まだまだかかりそうやで！	Ogami! Looks like we got a long, long way to go before we hit bottom!
+EV16001:4	Ogami	dlg	みんな、ここに退路はない！/出てくる敵は/全て撃破するんだ！	Everyone, there's no retreat from here! Destroy every enemy that shows itself!
+== EV16002
+EV16002:0	Ogami	dlg	増援が止まった……/さすがに敵も/あきらめたか……	The reinforcements have stopped... Even they must have given up at last...
+== EV16035
+EV16035:0	Orihime	dlg	少尉さーん！/作戦を変える必要/ありませんかー？	Mister Ensign! Don't you think we need a change of tactics?
+EV16035:1	Ogami	dlg	織姫くん。/そうだな……	Orihime. Let me see...
+EV16035:2	Ogami	dlg	火作戦で行こう！	Let's go with Fire Tactics!
+EV16035:6	Orihime	dlg	ＯＫでーす！/攻撃重視で敵をイッキに/やっちゃいましょー！	Okaaay! All-out attack! Let's finish them off in one go!
+EV16035:8	Orihime	dlg	わっかりましたー！/ここはガマンの時ですねー！	Understooood! Now is the time to grit our teeth, yes?
+EV16035:10	Orihime	dlg	そうですねー！/了解でーす！	Yes, I think so too! Roger!
+EV16035:12	Orihime	dlg	そ、そうですかー？/わっかりましたー！	Oh, r-really? Well, all riiight!
+== EV16051
+EV16051:0	Ogami	dlg	くそっ、新手か！！/本拠正面から入ってきただけに/敵の数が多いな。	Damn, a new wave!! We did come in by the front door. No wonder there are so many.
+== EV16052
+EV16052:0	Ogami	dlg	くっ、さらに増援が……/しかし、やるしかない！！	Ngh, still more reinforcements... But we have to do this!!
+== EV16053
+EV16053:0	Ogami	dlg	ま、まだ来るのか……/一体ここにはどれだけの/魔操機兵がいるんだ！？	Th-They're still coming... Just how many demon automata are in this place!?
+== EV17001
+EV17001:0	Kyogoku	dlg	……やはり、来たか。	...So you have come after all.
+EV17001:1	Ogami	dlg	帝国華撃団、参上	The Imperial Combat Revue has arrived
+EV17001:2	Ogami	dlg	鬼王！/決着をつけにきたぞ！	Oni-Oh! We've come to settle this!
+EV17001:3	Kyogoku	dlg	いいだろう……	Very well...
+EV17001:4	Kyogoku	dlg	この光刀無形の斬れ味……/身をもって味わうがよい！！	The edge of this blade, Koutou Mukei... Taste it with your own flesh!!
+EV17001:5	Kanna	dlg	隊長！/いよいよ、最後の決戦だな！	Captain! This is it, the final showdown!
+EV17001:6	Sumire	dlg	役者は、そろいましたわね。	The players are all on stage, I see.
+EV17001:7	Maria	dlg	みんな！/自分の力を信じて！	Everyone! Believe in your own strength!
+EV17001:8	Kohran	dlg	そや、ウチらの/団結、見せたろ！	Yeah, let's show 'em how us gals stick together!
+EV17001:9	Iris	dlg	アイリスだって、/がんばるもん！	Iris is gonna fight hard, too!
+EV17001:10	Orihime	dlg	１本の矢は折れても/９本の矢は折れませーん！	You can break one arrow, but you can never break nine!
+EV17001:11	Leni	dlg	戦闘準備、完了。	Combat preparations complete.
+EV17001:12	Sakura	dlg	さあ行きましょう、/大神さん！	Come on, Ogami! Let's go!
+EV17001:13	Ogami	dlg	……勝負だ、鬼王！	...Face us, Oni-Oh!
+== EV17002
+EV17002:0	Oni-O	dlg	……ば、馬鹿な。/破邪の力もなしに、/これほどの力を……	...I-Impossible. Such strength, even without the evil-smiting power...
+EV17002:1	Oni-O	dlg	……この私が、/負けるのか……	...Am I... to be defeated...?
+EV17002:2	Oni-O	dlg	だが……/お前達を生きて/帰すわけにはいかぬ……	And yet... I cannot let you leave here alive...
+EV17002:3	Ogami	dlg	な、何っ！？	Wh-What!?
+EV17002:4	Kyogoku	dlg	ぬあああああああああっ！！	Nraaaaaaaaagh!!
+EV17002:5	Kanna	dlg	うわあーっ！/やべえよ、隊長！！	Whoaaa! This is bad, Captain!!
+EV17002:6	Maria	dlg	急いで脱出しないと……/このままでは危険です！！	We must get out at once... It's too dangerous to stay here!!
+EV17002:7	Kyogoku	dlg	さらばだ。/……帝国華撃団。	Farewell... Imperial Combat Revue.
+EV17002:8	Ogami	dlg	みんな、遅れるな！/脱出するぞ！！	Everyone, keep up! We're getting out of here!!
+== EV17030
+EV17030:0	Ogami	dlg	鬼王！/お前の仲間は全て倒したぞ。/お前の野望もここまでだ！	Oni-Oh! All your comrades have fallen. Your ambitions end here!
+EV17030:1	Kyogoku	dlg	……我らはあの方の望みを/果たすためのみの存在だ。/いわばあの方の道具……	...We exist only to fulfill that man's wishes. We are, so to speak, his tools...
+EV17030:2	Kyogoku	dlg	役に立たぬ道具は必要ない、/私一人であの方の望みを/果たすまでだ……	Tools that serve no purpose are not needed. I alone shall fulfill his wishes...
+EV17030:3	Ogami	dlg	クーデターを起こすことが/お前たちの望みだったのか！？/そんなことして何になる！？	Was a coup d'etat what you all wished for!? What good would that do!?
+EV17030:4	Kyogoku	dlg	あれはただの目くらましだ……/混乱に乗じ、大帝国劇場から/魔神器を奪うためのな……	That was a mere diversion... to seize the Sacred Artifacts from the Theater in the chaos...
+EV17030:5	Kyogoku	dlg	我らにとっては、破邪の力を/封じることこそ目的。/そしてそれは達成された！	Our true aim was to seal away the evil-smiting power. And that has been achieved!
+EV17030:6	Ogami	dlg	くっ、たった/それだけのために……/許さん、鬼王！！	Ngh... All of it, just for that...? I won't forgive you, Oni-Oh!!
+== EV17031
+EV17031:0	Sakura	dlg	鬼王……/観念しなさい！	Oni-Oh... It's over! Give up!
+EV17031:1	Kyogoku	dlg	破邪の血をひく者か……/魔神器はなくなったが/あなどれぬ。	She who bears the evil-smiting blood... Even with the Artifacts gone, you are a threat.
+EV17031:2	Kyogoku	dlg	あとの憂いを完全に取り除いて/おくために、破邪の血も/断たせてもらおう。	To leave no cause for worry behind, I shall end the evil-smiting blood as well.
+EV17031:3	Sakura	dlg	あたしは絶対に負けない！！/破邪の力でなく、みんなの力で/あなたを倒すわ！！	I will never lose!! Not the evil-smiting power, but all of us together will defeat you!!
+EV17031:4	Kyogoku	dlg	それではお前の仲間もろとも/お前を切り捨ててやろう……	Then I shall cut you down, and your comrades with you...
+== EV17035
+EV17035:0	Maria	dlg	隊長、作戦を変える/必要はありませんか？	Captain, do we need to change tactics?
+EV17035:1	Maria	dlg	風作戦で行こう！	Let's go with Wind Tactics!
+EV17035:2	Maria	dlg	山作戦で行こう！	Let's go with Mountain Tactics!
+EV17035:3	Maria	dlg	このままでいいよ。	We're fine as we are.
+EV17035:4	Maria	dlg	火作戦で行こう！	Let's go with Fire Tactics!
+EV17035:5	Maria	dlg	林作戦で行こう！	Let's go with Forest Tactics!
+EV17035:16	Maria	dlg	了解です！	Understood!
+EV17035:18	Maria	dlg	了解！	Roger!
+== EV18001
+EV18001:0	Ogami	dlg	ど、どうしたんだ……これは？/王子で一体なにが……	Wh-What is this...? What on earth happened here in Oji...?
+EV18001:1	Sakura	dlg	みんなはどこにいるの！？/ここに来ているはずなのに……	Where is everyone!? They were supposed to be here...
+EV18001:2	Sumire	dlg	少尉……みんなは/どこにいるのでしょう！？	Ensign... Where could everyone be!?
+EV18001:3	Maria	dlg	みんなはどこ？/先行しているはずなのに……	Where is everyone? They should have gotten here ahead of us...
+EV18001:4	Kanna	dlg	おかしいな……/みんなどこいったんだ！？	That's weird... Where'd everybody go!?
+EV18001:5	Iris	dlg	お兄ちゃん……/みんないないよ……/どうしたのかなぁ？	Big Brother... Nobody's here... What happened to them?
+EV18001:6	Kohran	dlg	みんなどないしたん！？/隠れとるんなら出てきて！	What's goin' on, everybody!? If you're hidin', come on out!
+EV18001:7	Orihime	dlg	みんなどこですかー！？/出てきてくださーい！	Everyone, where aaare you!? Please come ouuut!
+EV18001:8	Leni	dlg	人の気配がしない……/みんなは……どこ？	I sense no one... Where... is everyone?
+EV18001:9	Ogami	dlg	みんなどうした！？/返事をしてくれ！！	What happened, everyone!? Answer me!!
+EV18001:10	Oni-O	dlg	仲間のことが心配か？	Worried for your comrades?
+EV18001:11	Kyogoku	dlg	ひさしぶりだな……/大神一郎。	It has been a while... Ichiro Ogami.
+EV18001:12	Ogami	dlg	……な、何いっ！？	...Wh-Whaaat!?
+EV18001:13	Ogami	dlg	ま、まさか……	It c-can't be...
+EV18001:14	Ogami	dlg	あの時……赤坂で/死んだんじゃなかったのか！？	Back in Akasaka... Didn't you die there!?
+EV18001:15	Oni-O	dlg	フフフフフ……/我らが大願、成就されるまで、/この命、尽きはせぬ……	Heh heh heh... Until our great wish is fulfilled, this life of mine shall not end...
+EV18001:16	Oni-O	dlg	へへっ、そういうこった。/さっきのやつらも/返り討ちにしてやったぜ。	Heheh, that's how it is. That bunch from before got what was comin' to 'em, too.
+EV18001:17	Sakura	dlg	返り討ちですって？/み、みんなをっ！？	What was coming to them? Wh-What did you do to them!?
+EV18001:18	Sumire	dlg	さっきの奴らって……/花組をどうしたんですの！？/答えなさい！！	That bunch from before...? What have you done with the Flower Division!? Answer me!!
+EV18001:19	Maria	dlg	返り討ちですって！？/まさか……	What was coming to them!? You don't mean...
+EV18001:20	Kanna	dlg	返り討ちだって……/みんなを……みんなを……/どうしたんだ！！	What was comin' to 'em...? My friends... What'd you do... to my friends!?
+EV18001:21	Iris	dlg	みんなをどこにやったのーっ？	What did you do with everybody!?
+EV18001:22	Kohran	dlg	さっきの奴らやて！！/まさか……みんなのことか！？	That bunch from before!? You don't mean... our gals!?
+EV18001:23	Orihime	dlg	さっきの奴らですって……/それ、どーゆうことでーす！？/答えるでーす！！	That bunch from before...? What is that supposed to mean!? Answer me!!
+EV18001:24	Leni	dlg	みんなをどうしたんだ！？	What have you done with them!?
+EV18001:25	Kasha	dlg	会いたいかい……？/なら、会わせてあげるよ！	Want to see them, do you...? Then I'll let you see them!
+EV18001:26	Kasha	dlg	よく見ておくんだね！/もう二度と会うことも/ないんだからさ！！	Take a good, long look! You'll never be seeing them again!!
+EV18001:27	Maria	dlg	た、隊長……/申し訳ありません。	C-Captain... I am so sorry.
+EV18001:28	Sakura	dlg	お……大神さん……/ごめんなさい……	O... Ogami... I'm sorry...
+EV18001:29	Oni-O	dlg	我らに逆らう者は……/こうなるのだ。	Those who defy us... end like this.
+EV18001:30	Ogami	dlg	み、みんな！！	E-Everyone!!
+EV18001:31	Oni-O	dlg	よく見ておけ……華撃団。/八鬼門封魔陣、最後の封印が/開放される時を……	Watch closely... Combat Revue. The Eight Demon Gates Seal: its last lock will now open...
+EV18001:32	Ogami	dlg	はちきもん……/ふうまじん！？	Eight Demon Gates... Seal!?
+EV18001:33	Ogami	dlg	何だ、それは！？	What is that!?
+EV18001:34	Ogami	dlg	何をたくらんでいる！？	What are you plotting!?
+EV18001:36	Oni-O	dlg	フフフ……ならば/死にゆく者に教えてやろう……	Heh heh heh... Then I shall enlighten those about to die...
+EV18001:37	Oni-O	dlg	この帝都の呪われし力を/封じ込めている門……/それが、八鬼門封魔陣……	The gates that hold back the cursed power of this capital... are the Eight Demon Gates Seal...
+EV18001:38	Ogami	dlg	お前たち……/何をたくらんでいる！？	You fiends... What are you plotting!?
+EV18001:39	Oni-O	dlg	フフフ……ならば、/死にゆく者に教えてやろう……	Heh heh heh... Then I shall enlighten those about to die...
+EV18001:40	Oni-O	dlg	帝都に封じられし/呪われし力……/それを開放するのだ。	The cursed power sealed within the capital... We shall set it free.
+EV18001:42	Oni-O	dlg	恐いか……大神……	Are you afraid... Ogami...?
+EV18001:43	Oni-O	dlg	最後の封印さえ開放すれば/全ての準備は整う……	Once the last seal is opened, all will be ready...
+EV18001:44	Kyogoku	dlg	この地に流れし魔の血脈……/帝都を封じし八つめの門……/開きて我が前に姿をさらせ！！	O demon blood that courses through this land... Eighth gate that binds the capital... Open, and show yourself!!
+EV18001:45	Sakura	dlg	きゃぁぁっ！！	Eeeek!!
+EV18001:46	Sumire	dlg	な、なんですの！？	Wh-What is this!?
+EV18001:47	Maria	dlg	な、なに！？	Wh-What!?
+EV18001:48	Kanna	dlg	う、うわぁぁっ！！	Wh-Whoaaa!!
+EV18001:49	Iris	dlg	お兄ちゃぁぁぁん！！	Big Brotherrrr!!
+EV18001:50	Kohran	dlg	な、なんやぁっ！？	Wh-What in the world!?
+EV18001:51	Orihime	dlg	きゃぁぁぁぁっ！！	Kyaaaaaah!!
+EV18001:52	Leni	dlg	何かが……起こる！	Something is... about to happen!
+EV18001:53	Ogami	dlg	こ、これは……！？	Wh-What is this...!?
+EV18001:54	Oni-O	dlg	テメエらとは、サシで/勝負をしたかったが……/命令じゃあ、しかたねえ。	I wanted to take you on man to man... but orders are orders.
+EV18001:55	Kasha	dlg	ワタシは、あいにくと/ワナにかかった獲物には/興味ないんでね。	Sadly for you, I've no interest in prey that's already in the trap.
+EV18001:56	Oni-O	dlg	あとは、貴様らを始末すれば/すべてがおわる。	Now we need only dispose of you, and all will be done.
+EV18001:57	Oni-O	dlg	出でよ、降魔！/貪欲なる牙をもって/奴らを食らい尽くすがいい！！	Come forth, demons! Devour them to the last with your ravenous fangs!!
+EV18001:58	Sakura	dlg	こ、これは……降魔！？	Are those... demons!?
+EV18001:59	Sumire	dlg	降魔！！/な……なんてことですの！？	Demons!! H-How can this be!?
+EV18001:60	Maria	dlg	まさか……降魔！？	It can't be... Demons!?
+EV18001:61	Kanna	dlg	げっ！/こ……降魔が出てきやがった！	Yikes! D... Demons are poppin' out!
+EV18001:62	Iris	dlg	お兄ちゃん、こうまが……/こんなにたくさん！！	Big Brother, demons... There's so many of them!!
+EV18001:63	Kohran	dlg	あ……あかん、降魔や！/しかも……機械が/埋め込まれとる！！	Aw no... Demons! And they got machines stuck inside 'em!!
+EV18001:64	Orihime	dlg	これが……降魔ですかー！？/気持ち悪いですねー！	So these are... demons!? Ewww, they're disgusting!
+EV18001:65	Leni	dlg	降魔……/しかも、機械が/埋め込まれている！	Demons... with machines implanted in them!
+EV18001:66	Ogami	dlg	くっ……/囲まれたか……	Ngh... We're surrounded...
+EV18001:67	Ogami	dlg	だが、あきらめるな！/みんなを助け出し、/降魔を撃退するんだ！！	But don't give up! We'll rescue everyone and drive these demons back!!
+== EV18002
+EV18002:0	Ogami	dlg	あとはお前一人だ、鬼王！	You're the only one left, Oni-Oh!
+EV18002:1	Oni-O	dlg	もうおそい……/すでに……時は満ちる……	You are too late... The time... has already come...
+EV18002:2	Sakura	dlg	時が満ちる……！？	The time has come...!?
+EV18002:3	Oni-O	dlg	すべては……/あのお方の御心のままに……	All is... as that man wills it...
+EV18002:4	Kyogoku	dlg	ご苦労……鬼王。/それに、帝国華撃団……/ひさしぶりですね。	Well done... Oni-Oh. And the Imperial Combat Revue... It has been some time.
+EV18002:5	Ogami	dlg	お、お前は……/京極！？	Y-You're... Kyogoku!?
+== EV18020
+EV18020:0	Kaede	dlg	大神くん、あなたたちの天武で/接近すれば、花組のメンバーを/救出することができるわ。	Ogami, if you bring your Tenbu in close, you can rescue the Flower Division members.
+EV18020:1	Kaede	dlg	包囲されて不利な状況だけど、/二人が分散して、/早くみんなを助けるか……	You're surrounded and at a disadvantage. Will you two split up to save them quickly...
+EV18020:2	Kaede	dlg	それとも二人かたまって/慎重に進んでいくか……/それは大神くんに任せるわ。	...or stay together and advance with care? I'll leave that to you, Ogami.
+EV18020:3	Kaede	dlg	でも気をつけて、/花組を救出することも、/もちろん大事だけど……	But be careful. Rescuing the Flower Division is important, of course...
+EV18020:4	Kaede	dlg	敵を全滅させることが/今は何よりも重要なことよ。	...but right now, wiping out the enemy matters more than anything.
+EV18020:5	Kaede	dlg	みんなの救出に/気をとられすぎない/ようにしてね。	Try not to get too caught up in the rescue.
+== EV18030
+EV18030:0	Ogami	dlg	何故……/こんなに多数の降魔が……/生き残りがいたのか？	How...? Why are there so many demons...? Were there survivors?
+EV18030:1	Sakura	dlg	大神さん……/「降魔」は葵叉丹との戦いで/完全に滅んだはずです。	Ogami... The demons were completely destroyed in the battle with Satan Aoi.
+EV18030:2	Sumire	dlg	少尉……/「降魔」はわたくしたちが/滅ぼしたはずですわ……	Ensign... I was quite certain we had exterminated the demons...
+EV18030:3	Maria	dlg	隊長……/「降魔」は葵叉丹とともに/確かに、滅んだはずです。	Captain... The demons were surely destroyed along with Satan Aoi.
+EV18030:4	Kanna	dlg	でもさ、隊長。/「降魔」はあたいたちが/前に全部倒したんだよな？	But hey, Captain. Didn't we beat every last one of those demons already?
+EV18030:5	Iris	dlg	でも、お兄ちゃん……/「こうま」って、もう、/いなくなったんだよね。	But Big Brother... The demons were all gone, weren't they?
+EV18030:6	Kohran	dlg	いや、よう見てみい。/降魔は降魔でも、機械じかけに/改造されとるみたいやで。	Nah, take a good look. They're demons, sure, but somebody's gone and rigged 'em up with machinery.
+EV18030:7	Orihime	dlg	まったく……/日本には、変な生き物が/たくさんいるんですねー。	Honestly... Japan is just full of weird creatures, isn't it?
+EV18030:8	Leni	dlg	「降魔」……/攻撃力、耐久力共に/天武と互角か、それ以上……	Demons... Attack power and durability equal to the Tenbu, or greater...
+EV18030:9	Oni-O	dlg	フフフ……この戦いこそ/「降魔兵器」の実験台に/ふさわしい……	Heh heh heh... This battle is a fitting test for our demon weapons...
+EV18030:10	Ogami	dlg	「降魔兵器」だと！？	Demon weapons!?
+EV18030:11	Oni-O	dlg	そうだ、一昨年前の戦いで/陸軍は傷ついた/「降魔」を捕獲し……	Indeed. In the war two years ago, the army captured wounded demons...
+EV18030:12	Oni-O	dlg	京極様の指揮のもと、/密かに兵器としての/実用化に成功したのだ。	Under Lord Kyogoku's command, they were made into working weapons in secret.
+EV18030:13	Oni-O	dlg	まぁ、木喰の死によって、/完成はいささか遅れたがな。	Though Mokujiki's death did delay their completion somewhat.
+EV18030:14	Ogami	dlg	な、なんてことだ……	H-How horrible...
+EV18030:15	Kyogoku	dlg	さぁ行け、降魔兵器よ！/お前たちの力で、華撃団を/根絶やしにするのだ。	Now go, demon weapons! With your power, wipe out the Combat Revue, root and branch.
+== EV18041
+EV18041:0	Ogami	dlg	大丈夫か？　さくらくん……	Are you all right, Sakura...?
+EV18041:1	Sakura	dlg	はい。/ありがとうございます、/大神さん……	Yes. Thank you, Ogami...
+EV18041:2	Ogami	dlg	……さくらくん、/後は俺たちにまかせて、/君は退避してくれ。	...Sakura, leave the rest to us and fall back.
+EV18041:3	Sakura	dlg	大丈夫です！/あたしはまだ戦えます！/いえ、戦わせてください！！	I'm all right! I can still fight! No... please, let me fight!!
+== EV18041
+EV18041:4	Sakura	dlg	いきましょう、大神さん！/一緒に黒鬼会のたくらみを/打ち破りましょう！	Come on, Ogami! Let's put a stop to the Black Demon Society's schemes together!
+EV18041:5	Sumire	dlg	さくらさん、/おケガはなくって？	Sakura, you aren't hurt, are you?
+EV18041:6	Sakura	dlg	はい、大丈夫です。/ご心配をおかけしました。	No, I'm fine. I'm sorry I made you worry.
+EV18041:7	Sumire	dlg	後は、このわたくしに/おまかせになって、あなたは、/お下がりなさい。	You may leave the rest to me. Now step back, if you please.
+EV18041:9	Sakura	dlg	いきましょう、すみれさん！/一緒に黒鬼会のたくらみを/打ち破りましょう！	Come on, Sumire! Let's put a stop to the Black Demon Society's schemes together!
+EV18041:10	Maria	dlg	さくら、大丈夫？	Sakura, are you all right?
+EV18041:11	Sakura	dlg	はい。/ありがとうございます、/マリアさん……	Yes. Thank you, Maria...
+EV18041:12	Maria	dlg	……さくら、/後は私たちにまかせて、/あなたは退避しなさい。	...Sakura, leave the rest to us and fall back.
+EV18041:14	Sakura	dlg	いきましょう、マリアさん！/一緒に黒鬼会のたくらみを/打ち破りましょう！	Come on, Maria! Let's put a stop to the Black Demon Society's schemes together!
+EV18041:15	Kanna	dlg	おいっ、さくら！/大丈夫か！？	Hey, Sakura! You okay!?
+EV18041:16	Sakura	dlg	はい、カンナさん……/助かりました。	Yes, Kanna... You saved me.
+EV18041:17	Kanna	dlg	……さくら、後は/あたいたちが引き受けた。/おめぇは休んでな。	...Sakura, we'll take it from here. You go get some rest.
+EV18041:19	Sakura	dlg	いきましょう、カンナさん！/一緒に黒鬼会のたくらみを/打ち破りましょう！	Come on, Kanna! Let's put a stop to the Black Demon Society's schemes together!
+EV18041:20	Iris	dlg	さくらぁ……	Sakuraaa...
+EV18041:21	Sakura	dlg	あたしなら大丈夫よ。/ありがとう、アイリス……	I'm all right. Thank you, Iris...
+EV18041:22	Iris	dlg	……ねぇ、ホントに大丈夫？/あとはアイリスたちが戦うから/休んでていいよ。	...Are you really, really okay? Iris and the others can fight now, so you can rest.
+EV18041:23	Sakura	dlg	大丈夫よ。/あたしはまだ戦えるわ。/いえ、戦わせてちょうだい！	I'm all right. I can still fight. No... please, let me fight!
+EV18041:24	Sakura	dlg	いきましょう、アイリス！/一緒に黒鬼会のたくらみを/打ち破るのよ！	Come on, Iris! Let's put a stop to the Black Demon Society's schemes together!
+EV18041:25	Kohran	dlg	さくらはん、大丈夫かいな？	Sakura, you okay there?
+EV18041:26	Sakura	dlg	ありがとう紅蘭、/助かったわ……	Thank you, Kohran. You saved me...
+EV18041:27	Kohran	dlg	なぁ、ホンマに平気なんか？/あとはウチらが戦うさかい/休んでてもええで？	You sure you're all right? We can do the fightin' from here. Go on and rest, if ya want.
+EV18041:29	Sakura	dlg	いきましょう、紅蘭！/一緒に黒鬼会のたくらみを/打ち破るのよ！	Come on, Kohran! Let's put a stop to the Black Demon Society's schemes together!
+EV18041:30	Orihime	dlg	さくら……/大丈夫ですかー？	Sakura... Are you okaaay?
+EV18041:31	Sakura	dlg	はい、ありがとう……/織姫さん。	Yes. Thank you... Orihime.
+EV18041:32	Orihime	dlg	わたしが来たからには/もう安心でーす！	Now that I'm here, there is nothing to worry about!
+EV18041:33	Orihime	dlg	後はわたしにまかせて/あなたは、安全な所に/ひっこんでなさーい！！	Leave the rest to me, and go tuck yourself away somewhere safe!!
+EV18041:34	Sakura	dlg	あたしは大丈夫です！/まだ戦えます！/いえ、戦わせてください！！	I'm all right! I can still fight! No... please, let me fight!!
+EV18041:35	Sakura	dlg	いきましょう、織姫さん！/一緒に黒鬼会のたくらみを/打ち破りましょう！	Come on, Orihime! Let's put a stop to the Black Demon Society's schemes together!
+EV18041:36	Leni	dlg	動ける……？	Can you move...?
+EV18041:37	Sakura	dlg	ええ、ありがとうレニ。	Yes. Thank you, Leni.
+EV18041:38	Leni	dlg	今のさくらの戦闘力は/本来のレベルじゃない。/休んだほうがいい。	Your combat strength is below its normal level, Sakura. You should rest.
+EV18041:40	Sakura	dlg	いきましょう、レニ！/一緒に黒鬼会のたくらみを/打ち破るのよ！	Come on, Leni! Let's put a stop to the Black Demon Society's schemes together!
+== EV18042
+EV18042:0	Ogami	dlg	大丈夫かい？　すみれくん……	Are you all right, Sumire...?
+EV18042:1	Sumire	dlg	ありがとうございます、/少尉……	Thank you, Ensign...
+EV18042:2	Ogami	dlg	……すみれくん、/後は俺たちにまかせて、/君は退避してくれ。	...Sumire, leave the rest to us and fall back.
+EV18042:3	Sumire	dlg	まあ、これからという時に/ヒロインが退場して/どうするんですの？	My! Have the heroine make her exit just as things are getting good? Whatever for?
+EV18042:4	Sumire	dlg	少尉、/見ていてくださいな。/本番はこれからですわ！	Do keep watching, Ensign. The real show is only just beginning!
+EV18042:5	Sakura	dlg	大丈夫ですか？/すみれさん……	Are you all right, Sumire...?
+EV18042:6	Sumire	dlg	これしきのこと、/何ともありませんわよ、/さくらさん……	A trifle like this is nothing at all, Sakura...
+EV18042:7	Sakura	dlg	……すみれさん、/後はあたしたちにまかせて、/退避なさってください。	...Sumire, please leave the rest to us and fall back.
+EV18042:9	Sumire	dlg	あなただけには、/いい格好はさせませんわよ。/見ていらっしゃい！	You are the one person I will not have showing me up. Just you watch!
+EV18042:10	Maria	dlg	すみれ、大丈夫？	Sumire, are you all right?
+EV18042:11	Sumire	dlg	あら、これぐらい/何ともありませんわよ、/マリアさん……	Oh, this is nothing at all, Maria...
+EV18042:12	Maria	dlg	……ダメよ、すみれ。/後は私たちにまかせて、/退避しなさい。	...No, Sumire. Leave the rest to us and fall back.
+EV18042:14	Sumire	dlg	わたくしは、/まだ戦えますわ。/見ていてくださいな！	I am still perfectly able to fight. Do keep watching!
+EV18042:15	Kanna	dlg	おいっ……/大丈夫か、すみれ！？	Hey... You okay, Sumire!?
+EV18042:16	Sumire	dlg	遅いですわ、カンナさん！/どうしてもっと早く、/来れないんですの？	You're late, Kanna! Couldn't you have come any sooner?
+EV18042:17	Kanna	dlg	っんだとぉー！　人が/ワザワザ助けに来てやれば、/この……イヤミ女！！	Whaddaya mean, late!? I go outta my way to save ya, and you... you snooty witch!!
+EV18042:18	Sumire	dlg	……あ～ら、その程度で/偉そうにしていただきたく/ありませんわね。	...Oh, please. I'll thank you not to put on airs over so small a thing.
+EV18042:19	Sumire	dlg	……ま、それでも/借りはできましたから、/お返しはいたしますけど。	...Well, a debt is a debt, all the same. I shall see that it's repaid.
+EV18042:20	Kanna	dlg	へっ、いらねえよ！/それより、その減らず口閉じて/戦いに集中しなよ！	Hah, don't bother! Just zip that smart mouth of yours and keep your mind on the fight!
+EV18042:21	Sumire	dlg	望むところですわ！/わたくしの華麗なる舞い、/見せてさしあげてよ！！	Just as I'd wish! I shall show you a dance of true magnificence!!
+EV18042:22	Kanna	dlg	へぇ、そりゃ楽しみだ！/それじゃ、行くぜ！！	Heh, can't wait to see it! All right, let's go!!
+EV18042:23	Iris	dlg	……ねぇ、すみれ、/だいじょーぶ？	...Hey, Sumire, are you okay?
+EV18042:24	Sumire	dlg	ええ、アイリス……/大丈夫ですわ。心配しなくても/よろしいですわよ。	Yes, Iris... I'm quite all right. You needn't worry.
+EV18042:26	Sumire	dlg	アイリス、/ヒロインのでてこない/最終章などありませんわよ。	Iris, there's no such thing as a final act without its heroine.
+EV18042:27	Sumire	dlg	見てらっしゃい、/この戦い、ここからが/真の本番ですわ！	Just you watch. This battle's real performance starts now!
+EV18042:28	Kohran	dlg	すみれはん。大丈夫かいな？	Sumire, you okay there?
+EV18042:29	Sumire	dlg	ええ、紅蘭……/助かりましたわ。	Yes, Kohran... You were a great help.
+EV18042:32	Sumire	dlg	わたくしは、/まだ戦えますわ。/見ていらっしゃいな！	I am still perfectly able to fight. Just you watch!
+EV18042:33	Orihime	dlg	すみれさん、大丈夫ですかー？	Sumire, are you okaaay?
+EV18042:34	Sumire	dlg	ええ、大丈夫ですわ。/織姫さん。	Yes, I'm quite all right, Orihime.
+EV18042:37	Sumire	dlg	ふふふ、これからという時に/ヒロインが退場して/どうするのです？	Hee hee. Have the heroine make her exit just as things are getting good? Whatever for?
+EV18042:38	Sumire	dlg	わたくしは、/まだ戦えますわ。/見てらっしゃい！	I am still perfectly able to fight. Just you watch!
+EV18042:40	Sumire	dlg	ええ、レニ……/大丈夫ですわよ。	Yes, Leni... I'm quite all right.
+EV18042:41	Leni	dlg	今のすみれの戦闘力は/本来のレベルじゃない。/休んだほうがいい。	Your combat strength is below its normal level, Sumire. You should rest.
+== EV18043
+EV18043:0	Ogami	dlg	マリア、大丈夫かい？	Maria, are you all right?
+EV18043:1	Maria	dlg	はい、ありがとうございます。/隊長……	Yes. Thank you, Captain...
+EV18043:2	Ogami	dlg	……マリア、/後は俺たちがやる/君は退避してくれ。	...Maria, we'll handle the rest. Fall back.
+EV18043:3	Maria	dlg	隊長、お気持ちはありがたいの/ですが、この緊急時に私一人/休んではいられません。	I appreciate the thought, Captain, but I can't be the only one resting in this crisis.
+EV18043:4	Maria	dlg	……私も戦います！/行きましょう、隊長！	...I'll fight, too! Let's go, Captain!
+EV18043:5	Sakura	dlg	大丈夫ですか？　マリアさん。	Are you all right, Maria?
+EV18043:6	Maria	dlg	ええ、ありがとう/さくら……	Yes. Thank you, Sakura...
+EV18043:7	Sakura	dlg	……マリアさん、/後はあたしたちにまかせて、/退避なさってください。	...Maria, please leave the rest to us and fall back.
+EV18043:8	Maria	dlg	気持ちはうれしいけど/この緊急時に私一人/休んでいられないわよ。	I appreciate the thought, but I can't be the only one resting in this crisis.
+EV18043:9	Maria	dlg	……さあ、行くわよ！/さくら！	...Now, let's go, Sakura!
+EV18043:10	Sumire	dlg	マリアさん、/おケガありません！？	Maria, you aren't hurt, are you!?
+EV18043:11	Maria	dlg	ええ、大丈夫よ、/すみれ……	No, I'm all right, Sumire...
+EV18043:12	Sumire	dlg	後は、わたくしたちに/まかせて、マリアさんは、/お下がりになって！	Leave the rest to us, Maria, and do step back!
+EV18043:13	Maria	dlg	気持ちはうれしいけど/この緊急時に私一人/休んでいられないわ。	I appreciate the thought, but I can't be the only one resting in this crisis.
+EV18043:14	Maria	dlg	……さあ、行くわよ！/すみれ！	...Now, let's go, Sumire!
+EV18043:15	Kanna	dlg	大丈夫か？　マリア！	You okay, Maria!?
+EV18043:16	Maria	dlg	ええ、助かったわ……/カンナ、ありがとう。	Yes, you saved me... Thank you, Kanna.
+EV18043:17	Kanna	dlg	……マリア、後は/あたいたちが引き受けた。/後ろで休んでてくれよ。	...Maria, we'll take it from here. You hang back and rest up.
+EV18043:19	Maria	dlg	……さあ、行くわよ！/カンナ！	...Now, let's go, Kanna!
+EV18043:20	Iris	dlg	マリア、だいじょーぶ？	Maria, are you okay?
+EV18043:21	Maria	dlg	ええ、ありがとう/アイリス。	Yes. Thank you, Iris.
+EV18043:23	Maria	dlg	ありがとう、アイリス。/ホントに大丈夫よ。/心配いらないわ。	Thank you, Iris. I really am all right. There's no need to worry.
+EV18043:24	Maria	dlg	……さあ、行くわよ！/アイリス！	...Now, let's go, Iris!
+EV18043:25	Kohran	dlg	マリアはん、大丈夫でっか？	Maria, you okay there?
+EV18043:26	Maria	dlg	ええ、大丈夫よ。/ありがとう、紅蘭。	Yes, I'm all right. Thank you, Kohran.
+EV18043:29	Maria	dlg	……さあ、行くわよ！/紅蘭！	...Now, let's go, Kohran!
+EV18043:30	Orihime	dlg	マリアさん、大丈夫ですかー？	Maria, are you okaaay?
+EV18043:31	Maria	dlg	ええ、ありがとう……/助かったわ、織姫。	Yes, thank you... You saved me, Orihime.
+EV18043:33	Orihime	dlg	後はわたしにまかせて/マリアさんは、安全な所に/さがってくださーい！！	Leave the rest to me, Maria, and get back to somewhere safe, pleeease!!
+EV18043:34	Maria	dlg	ありがとう、織姫。/でも私は大丈夫よ。/まだ戦えるわ。	Thank you, Orihime. But I'm all right. I can still fight.
+EV18043:35	Maria	dlg	……さあ、行くわよ！/織姫！	...Now, let's go, Orihime!
+EV18043:37	Maria	dlg	大丈夫よ、レニ……	I'm all right, Leni...
+EV18043:38	Leni	dlg	今のマリアの戦闘力は/本来のレベルじゃない。/休んだほうがいい。	Your combat strength is below its normal level, Maria. You should rest.
+EV18043:39	Maria	dlg	ありがとう、レニ。/でも私は大丈夫よ。/まだ戦えるわ。	Thank you, Leni. But I'm all right. I can still fight.
+EV18043:40	Maria	dlg	……さあ、行くわよ！/レニ！	...Now, let's go, Leni!
+== EV18044
+EV18044:0	Ogami	dlg	大丈夫か？　カンナ……	Are you all right, Kanna...?
+EV18044:1	Kanna	dlg	ああ、なんとかな。/つまらねぇ世話かけちゃって/悪いね、隊長！	Yeah, more or less. Sorry to put you to all that trouble, Captain!
+EV18044:2	Ogami	dlg	……カンナ、/後は俺たちにまかせて、/君は退避してくれ。	...Kanna, leave the rest to us and fall back.
+EV18044:3	Kanna	dlg	おいおい、こんな/オイシイ場面に引っこめって/言うんじゃねぇだろうな？	Whoa, whoa! You're not tellin' me to duck out right at the juicy part, are ya?
+EV18044:4	Kanna	dlg	いこうぜ、隊長！/早いとこ、あのヤバそうなのを/やっつけちまわねぇとな！	Let's go, Captain! We gotta take down that nasty-lookin' one, and quick!
+EV18044:5	Sakura	dlg	大丈夫ですか？　カンナさん！	Are you all right, Kanna!?
+EV18044:6	Kanna	dlg	ああ、あたいは大丈夫さ！/ありがとな、さくら。	Yeah, I'm okay! Thanks, Sakura.
+EV18044:7	Sakura	dlg	……カンナさん、/後はあたしたちにまかせて、/退避なさってください。	...Kanna, please leave the rest to us and fall back.
+EV18044:9	Kanna	dlg	いこうぜ、さくら！/早いとこ、あのヤバそうなのを/やっつけちまわねぇとな！	Let's go, Sakura! We gotta take down that nasty-lookin' one, and quick!
+EV18044:10	Sumire	dlg	カンナさん！/生きてますの？	Kanna! Are you alive in there?
+EV18044:11	Kanna	dlg	へっ、大丈夫に/決まってんだろ？　おめぇとは/鍛え方が違うんだよ。	Hah, 'course I'm okay! I'm built tougher than you are.
+EV18044:12	Sumire	dlg	助けてさしあげたのに、/その言い草は何ですの！？/心配して損しましたわ。	I come to your rescue, and that is how you speak to me!? I wasted good worry on you.
+EV18044:13	Kanna	dlg	へへっ！　おめえが心配だぁ！？/雪でも降るんじゃねぇか？/……って、今は冬か。	Heheh! You, worried!? What, is it gonna snow? ...Oh, right. It's winter.
+EV18044:14	Sumire	dlg	フン！　あいかわらず、/つまらない冗談ですわね……！！	Hmph! Your jokes are as dreadful as ever...!!
+EV18044:15	Kanna	dlg	つまらなくて悪かったな。/……でも、まあ今回は/借りを作っちまったからな。	Well, 'scuse me for bein' dreadful. ...But hey, I guess I do owe you one this time.
+EV18044:16	Kanna	dlg	この借りは戦いで返すぜ。/それでおめぇとは、チャラだ。/……いいな？	I'll pay you back with my fists. Then you and me are square... Got it?
+EV18044:17	Sumire	dlg	よろしいですわ。/せいぜい張りきりすぎて/ケガをしませんように……	Very well. Do try not to get so carried away that you hurt yourself...
+EV18044:18	Kanna	dlg	へっ、そっちこそ！/さあ！　あのヤバそうなのを/やっつけちまおうぜ！	Hah, same to you! Come on! Let's go take down that nasty-lookin' one!
+EV18044:19	Maria	dlg	カンナ、大丈夫？	Kanna, are you all right?
+EV18044:20	Kanna	dlg	ああ、なんとかな。/マリア、ありがとよ。	Yeah, more or less. Thanks, Maria.
+EV18044:21	Maria	dlg	……カンナ、/後は私たちにまかせて、/あなたは退避しなさい。	...Kanna, leave the rest to us and fall back.
+EV18044:23	Kanna	dlg	いこうぜ、マリア！/早いとこ、あのヤバそうなのを/やっつけちまわねぇとな！	Let's go, Maria! We gotta take down that nasty-lookin' one, and quick!
+EV18044:24	Iris	dlg	カンナ～、/大丈夫～？	Kannaaa, are you okaaay?
+EV18044:25	Kanna	dlg	おう、アイリス、/ありがとな！！	Yeah! Thanks, Iris!!
+EV18044:27	Kanna	dlg	おいおい、こんな/オイシイ場面で、あたいが/引っこんでどうするよ？	Whoa, whoa! What good am I if I duck out right at the juicy part?
+EV18044:28	Kanna	dlg	さあ、いこうぜ、アイリス！/早いとこ、あのヤバそうなのを/やっつけちまわねぇとな！	C'mon, Iris, let's go! We gotta take down that nasty-lookin' one, and quick!
+EV18044:29	Kohran	dlg	カンナはん、/大丈夫でっか？	Kanna, you okay there?
+EV18044:30	Kanna	dlg	ああ、紅蘭、ありがとな。/あたいなら、大丈夫だ。	Yeah, thanks, Kohran. Me, I'm okay.
+EV18044:33	Kanna	dlg	いこうぜ、紅蘭！/早いとこ、あのヤバそうなのを/やっつけちまわねぇとな！	Let's go, Kohran! We gotta take down that nasty-lookin' one, and quick!
+EV18044:34	Orihime	dlg	カンナさん、/大丈夫ですかー？	Kanna, are you okaaay?
+EV18044:35	Kanna	dlg	サンキュ、織姫！	Thank you, Orihime!
+EV18044:37	Orihime	dlg	後はわたしにまかせて/カンナさんは、安全な所で/休んでていいでーす！	Leave the rest to me, Kanna! You can go take a nice rest somewhere safe!
+EV18044:38	Kanna	dlg	おいおい、織姫、こんな/オイシイ場面に引っこめって/いうのはナシだぜ？	Whoa, whoa, Orihime! No fair tellin' me to duck out right at the juicy part!
+EV18044:39	Kanna	dlg	さあ、いくぜ！/早いとこ、あのヤバそうなのを/やっつけちまわねぇとな！	All right, let's go! We gotta take down that nasty-lookin' one, and quick!
+EV18044:41	Kanna	dlg	レニ、ありがとな。/助かったぜ。/ところで、敵はどこだ？	Thanks, Leni. You saved my hide. So, where's the enemy?
+EV18044:42	Leni	dlg	今のカンナの戦闘力は/本来のレベルじゃない。/休んだほうがいい。	Your combat strength is below its normal level, Kanna. You should rest.
+EV18044:43	Kanna	dlg	おいおい、レニ、こんな/オイシイ場面に引っこめって/いうのはナシだぜ？	Whoa, whoa, Leni! No fair tellin' me to duck out right at the juicy part!
+== EV18045
+EV18045:0	Ogami	dlg	アイリス、大丈夫か？	Iris, are you all right?
+EV18045:1	Iris	dlg	わぁ、お兄ちゃんだ！/お兄ちゃんがアイリスを/助けてくれたんだね？	Wow, it's Big Brother! You came and saved Iris, didn't you?
+EV18045:2	Ogami	dlg	……アイリス、/後は俺たちにまかせて、/そこで待っているんだ！	...Iris, leave the rest to us and wait right there!
+EV18045:3	Iris	dlg	え～！？　やだやだー！/アイリス、元気だもん！/まだ戦えるもんっ！！	Whaaat!? No, no, no! Iris is feeling fine! Iris can still fight!!
+EV18045:4	Iris	dlg	アイリス、悪いやつ/いっぱいやっつけるんだもん！/ね、お兄ちゃん！	Iris is gonna beat up lots and lots of bad guys! Right, Big Brother?
+EV18045:5	Sakura	dlg	アイリス、大丈夫？	Iris, are you all right?
+EV18045:6	Iris	dlg	うん、さくら。/アイリス、だいじょうぶだよ。	Uh-huh, Sakura. Iris is okay.
+EV18045:7	Sakura	dlg	……アイリス、/後はあたしたちにまかせて、/そこでじっとしててね。	...Iris, leave the rest to us and stay right there, okay?
+EV18045:9	Iris	dlg	アイリス、悪いやつ/いっぱいやっつけるんだもん！/ね、さくら！	Iris is gonna beat up lots and lots of bad guys! Right, Sakura?
+EV18045:10	Sumire	dlg	アイリス、大丈夫ですの？	Iris, are you all right?
+EV18045:11	Iris	dlg	うん！/アイリス、へいきだもん！	Uh-huh! Iris is just fine!
+EV18045:12	Sumire	dlg	後はわたくしたちにまかせて/アイリスは、そこでおとなしく/してらっしゃい。	Leave the rest to us, Iris, and be a good girl and stay there.
+EV18045:14	Iris	dlg	アイリス、悪いやつ/いっぱいやっつけるんだもん！/ね、すみれ！	Iris is gonna beat up lots and lots of bad guys! Right, Sumire?
+EV18045:15	Maria	dlg	アイリス、怪我はない？	Iris, you aren't hurt, are you?
+EV18045:17	Maria	dlg	……アイリス、/後は大丈夫だから、あなたは/ここで待っていて。	...Iris, everything will be all right now, so wait here.
+== EV18045
+EV18045:19	Iris	dlg	アイリス、悪いやつ/いっぱいやっつけるんだもん！/ね、マリア！	Iris is gonna beat up lots and lots of bad guys! Right, Maria?
+EV18045:20	Kanna	dlg	大丈夫か？　アイリス！！	You okay, Iris!?
+EV18045:22	Kanna	dlg	あとは大丈夫だぜ、/アイリス。そこでゆっくり/休んでいてくれよ。	We got this covered now, Iris. You just take it easy right there.
+EV18045:24	Iris	dlg	アイリス、悪いやつ/いっぱいやっつけるんだもん！/ね、カンナ！	Iris is gonna beat up lots and lots of bad guys! Right, Kanna?
+EV18045:25	Kohran	dlg	アイリス、/ケガしてへんか？	Iris, you ain't hurt, are ya?
+EV18045:27	Kohran	dlg	あとはウチらがやるさかい/アイリスはそこで/休んでてええで？	We'll do the rest, Iris. You can sit tight there and take a breather, okay?
+EV18045:29	Iris	dlg	アイリス、悪いやつ/いっぱいやっつけるんだもん！/ね、紅蘭！	Iris is gonna beat up lots and lots of bad guys! Right, Kohran?
+EV18045:30	Orihime	dlg	アイリス、/大丈夫ですかー？	Iris, are you okaaay?
+EV18045:31	Iris	dlg	うん、織姫。/アイリス、だいじょうぶだよ。	Uh-huh, Orihime. Iris is okay.
+EV18045:33	Orihime	dlg	アイリスは、そこで/見物してると/いいでーす！	You can sit right there and enjoy the show, Iris!
+EV18045:35	Iris	dlg	アイリス、悪いやつ/いっぱいやっつけるんだもん！/ね、織姫！	Iris is gonna beat up lots and lots of bad guys! Right, Orihime?
+EV18045:36	Leni	dlg	アイリス……大丈夫？	Iris... Are you all right?
+EV18045:37	Iris	dlg	うん、大丈夫だよ。/ありがとう、レニ！	Uh-huh, I'm okay. Thank you, Leni!
+EV18045:38	Iris	dlg	アイリス、きっとレニが/助けに来てくれると/思ってたよ。	Iris just knew you'd come and save her, Leni.
+EV18045:39	Leni	dlg	う、うん。/無事で……良かった……	Y-Yes. I'm glad... you're safe...
+EV18045:40	Iris	dlg	じゃあ、レニ！　アイリスと/いっしょに、悪いやつ/いっぱいやっつけようよ！	Okay, Leni! Let's go beat up lots and lots of bad guys together!
+== EV18046
+EV18046:0	Ogami	dlg	紅蘭、大丈夫かい？	Kohran, are you all right?
+EV18046:1	Kohran	dlg	ああ、大神はん。/おおきに、もう大丈夫や。	Oh, Ogami. Thanks a bunch, I'm okay now.
+EV18046:2	Ogami	dlg	……いや、/後は俺たちにまかせて、/紅蘭は退避してくれ。	...No, leave the rest to us and fall back, Kohran.
+EV18046:3	Kohran	dlg	何言うとりますのん！/こんな大事な戦いに、ウチが/いなくてどないするの！	What're ya talkin' about!? A fight this big, and me not in it? No way!
+EV18046:4	Kohran	dlg	ウチは戦うで！/大神はんと一緒に！！	I'm gonna fight! Right alongside you, Ogami!!
+EV18046:5	Sakura	dlg	大丈夫？　紅蘭。	Are you all right, Kohran?
+EV18046:6	Kohran	dlg	ああ、さくらはん。/ウチはもう大丈夫や……/おおきにな。	Oh, Sakura. I'm okay now... Thanks a bunch.
+EV18046:7	Sakura	dlg	……紅蘭、/後はあたしたちにまかせて、/退避してちょうだい！	...Kohran, please leave the rest to us and fall back!
+EV18046:8	Kohran	dlg	何言うてるの！/こんな大事な戦いに、ウチが/いなくてどないするんや！	What're ya talkin' about!? A fight this big, and me not in it? No way!
+EV18046:9	Kohran	dlg	ウチは戦うで！/さくらはんと一緒に！！	I'm gonna fight! Right alongside you, Sakura!!
+EV18046:10	Sumire	dlg	紅蘭、大丈夫ですの？	Kohran, are you all right?
+EV18046:11	Kohran	dlg	あ、すみれはん、おおきに。/もう大丈夫や。	Oh, Sumire, thanks a bunch. I'm okay now.
+EV18046:12	Sumire	dlg	後は、わたくしたちに/まかせて、紅蘭は、/お下がりなさい！	Leave the rest to us, Kohran, and step back at once!
+EV18046:14	Kohran	dlg	ウチは戦うで！/すみれはんと一緒に！！	I'm gonna fight! Right alongside you, Sumire!!
+EV18046:15	Maria	dlg	だいじょうぶ、紅蘭？	Are you all right, Kohran?
+EV18046:16	Kohran	dlg	おおきに、マリアはん。/何とか大丈夫や。	Thanks a bunch, Maria. I'm okay, more or less.
+EV18046:17	Maria	dlg	……紅蘭、/後は私たちにまかせて、/退避しなさい。	...Kohran, leave the rest to us and fall back.
+EV18046:19	Kohran	dlg	ウチは戦うで！/マリアはんと一緒に！！	I'm gonna fight! Right alongside you, Maria!!
+EV18046:20	Kanna	dlg	紅蘭、大丈夫か？	Kohran, you okay?
+EV18046:21	Kohran	dlg	カンナはん、おおきに。/ウチはもう、大丈夫や。	Thanks a bunch, Kanna. I'm okay now.
+EV18046:22	Kanna	dlg	……紅蘭、後は/あたいたちが引き受けた。/後ろで休んでてくれよ。	...Kohran, we'll take it from here. You hang back and rest up.
+EV18046:24	Kohran	dlg	ウチは戦うで！/カンナはんと一緒に！！	I'm gonna fight! Right alongside you, Kanna!!
+EV18046:25	Iris	dlg	紅蘭～！　大丈夫～？	Kohraaan! Are you okaaay?
+EV18046:26	Kohran	dlg	おおきにな、アイリス。/大丈夫やで！	Thanks a bunch, Iris. I'm okay!
+EV18046:29	Kohran	dlg	ウチは戦うで！/アイリスと一緒に！！	I'm gonna fight! Right alongside you, Iris!!
+EV18046:30	Orihime	dlg	紅蘭さーん……/大丈夫ですかー？	Kohraaan... Are you okaaay?
+EV18046:31	Kohran	dlg	織姫はん、おおきに……/ウチはもう大丈夫や。	Thanks a bunch, Orihime... I'm okay now.
+EV18046:33	Orihime	dlg	後はわたしにまかせて/あなたは、安全な所に/ひっこんでていいでーす！！	Leave the rest to me! You can go tuck yourself away somewhere safe!!
+EV18046:35	Kohran	dlg	ウチは戦うで！/織姫はんと一緒に！！	I'm gonna fight! Right alongside you, Orihime!!
+EV18046:37	Kohran	dlg	おおきにな、レニ。/もう大丈夫や。	Thanks a bunch, Leni. I'm okay now.
+EV18046:38	Leni	dlg	今の紅蘭の戦闘力は/本来のレベルじゃない。/休んだほうがいい。	Your combat strength is below its normal level, Kohran. You should rest.
+EV18046:40	Kohran	dlg	ウチは戦うで！/レニと一緒に！！	I'm gonna fight! Right alongside you, Leni!!
+== EV18047
+EV18047:0	Ogami	dlg	大丈夫かい？　織姫くん！！	Are you all right, Orihime!?
+EV18047:1	Orihime	dlg	もう、平気でーす。/少尉さん、/ありがとうございまーす。	I'm just fine now! Thank you sooo much, Mister Ensign!
+EV18047:2	Ogami	dlg	……織姫くん、/後は俺たちにまかせて、/君は退避してくれ。	...Orihime, leave the rest to us and fall back.
+EV18047:3	Orihime	dlg	何言ってるですかー？/わたしが参加しないで/勝てるわけないでしょー！	What are you saaaying? How could you possibly win without me?
+EV18047:4	Orihime	dlg	さっきは油断しましたけど、/今度はそうはいきませーん！/少尉さん、行くでーす！	I was careless before, but it won't happen again! Mister Ensign, here we go!
+EV18047:5	Sakura	dlg	大丈夫ですか？　織姫さん。	Are you all right, Orihime?
+EV18047:6	Orihime	dlg	もう、平気でーす。/サンキューでーす、さくら。	I'm just fine now! Thank you, Sakura!
+EV18047:7	Sakura	dlg	……織姫さん、/後はあたしたちにまかせて、/退避なさってください。	...Orihime, please leave the rest to us and fall back.
+EV18047:9	Orihime	dlg	さっきは油断しましたけど、/今度はそうはいきませーん！/さくら、行くでーす！	I was careless before, but it won't happen again! Sakura, here we go!
+EV18047:10	Sumire	dlg	織姫さん、大丈夫ですの？	Orihime, are you all right?
+EV18047:11	Orihime	dlg	もう、平気でーす。/すみれさん、/ありがとうございまーす。	I'm just fine now! Thank you sooo much, Sumire!
+EV18047:12	Sumire	dlg	後は、わたくしたちに/まかせて、あなたは、/お下がりなさい！	Leave the rest to us, and step back at once!
+EV18047:14	Orihime	dlg	さっきは油断しましたけど、/今度はそうはいきませーん！/すみれさん、行くでーす！	I was careless before, but it won't happen again! Sumire, here we go!
+EV18047:15	Maria	dlg	織姫！　怪我はない？	Orihime! You aren't hurt, are you?
+EV18047:16	Orihime	dlg	大丈夫でーす。/マリアさん、/ありがとうございまーす。	I'm okaaay! Thank you sooo much, Maria!
+EV18047:17	Maria	dlg	……織姫、/後は私たちにまかせて、/退避しなさい。	...Orihime, leave the rest to us and fall back.
+EV18047:19	Orihime	dlg	さっきは油断しましたけど、/今度はそうはいきませーん！/マリアさん、行くでーす！	I was careless before, but it won't happen again! Maria, here we go!
+EV18047:20	Kanna	dlg	織姫、生きてるか？	Orihime, you still alive?
+EV18047:21	Orihime	dlg	カンナさん、/サンキューでーす！	Kanna, thank yooou!
+EV18047:22	Kanna	dlg	……織姫、後は/あたいたちが引き受けた。/後ろで休んでてくれよ。	...Orihime, we'll take it from here. You hang back and rest up.
+EV18047:24	Orihime	dlg	さっきは油断しましたけど、/今度はそうはいきませーん！/カンナさん、行くでーす！	I was careless before, but it won't happen again! Kanna, here we go!
+EV18047:25	Iris	dlg	織姫、だいじょうぶ～？	Orihime, are you okaaay?
+EV18047:26	Orihime	dlg	平気でーす。/アイリス、サンキューでーす。	I'm just fine! Thank you, Iris!
+EV18047:29	Orihime	dlg	さっきは油断しましたけど、/今度はそうはいきませーん！/アイリス、行くでーす！	I was careless before, but it won't happen again! Iris, here we go!
+EV18047:30	Kohran	dlg	織姫はん、大丈夫でっか？	Orihime, you okay there?
+EV18047:31	Orihime	dlg	もう、平気でーす。/紅蘭、/ありがとうございまーす。	I'm just fine now! Thank you sooo much, Kohran!
+EV18047:34	Orihime	dlg	さっきは油断しましたけど、/今度はそうはいきませーん！/紅蘭、行くでーす！	I was careless before, but it won't happen again! Kohran, here we go!
+EV18047:35	Leni	dlg	……動ける？	...Can you move?
+EV18047:36	Orihime	dlg	レニ……あなたが/仲間を助けに来るなんて、/やっぱり変わりましたねー。	Leni... You, coming to save a comrade? You really have changed, haven't you?
+EV18047:38	Orihime	dlg	うふふっ、/レニ、サンキューでーす。	Hee hee! Thank you, Leni!
+EV18047:39	Leni	dlg	でも、今の織姫の戦闘力は/本来のレベルじゃない。/やっぱり休んだほうがいい。	But your combat strength is below its normal level, Orihime. You should still rest.
+EV18047:41	Orihime	dlg	さっきは油断しましたけど、/今度はそうはいきませーん！/レニ、行くでーす！	I was careless before, but it won't happen again! Leni, here we go!
+== EV18048
+EV18048:0	Ogami	dlg	大丈夫かい？　レニ……	Are you all right, Leni...?
+EV18048:1	Leni	dlg	……問題なし。	...No problems.
+EV18048:2	Leni	dlg	援護、ありがとう。/……進撃再開。	Thank you for the support. ...Resuming advance.
+EV18048:3	Sakura	dlg	大丈夫？　レニ……	Are you all right, Leni...?
+EV18048:5	Leni	dlg	援護、ありがとう。/……任務続行。	Thank you for the support. ...Continuing mission.
+EV18048:6	Sumire	dlg	レニ、大丈夫ですの？	Leni, are you all right?
+EV18048:9	Maria	dlg	レニ、大丈夫？	Leni, are you all right?
+EV18048:12	Kanna	dlg	大丈夫か？　レニ！！	You okay, Leni!?
+EV18048:15	Iris	dlg	レニ、大丈夫！？	Leni, are you okay!?
+EV18048:16	Leni	dlg	……大丈夫。	...I'm all right.
+EV18048:17	Iris	dlg	よかったー！/アイリス、心配したんだよ！	Oh, good! Iris was so worried!
+EV18048:18	Leni	dlg	……心配かけたね。/ごめん。	...I made you worry. I'm sorry.
+EV18048:19	Leni	dlg	二度目だね。/助けられるの……	That's twice now... that you've saved me.
+EV18048:20	Iris	dlg	レニのためなら何度でも/助けてあげるよ。/お友達だもんね！	Iris will save you as many times as it takes, Leni. We're friends, after all!
+EV18048:21	Leni	dlg	わかった……行こう。	Understood... Let's go.
+EV18048:23	Kohran	dlg	大丈夫かいな？　レニ。	You okay there, Leni?
+EV18048:26	Orihime	dlg	レニ、大丈夫ですかー？	Leni, are you okaaay?
+== EV19001
+EV19001:0	Kasha	dlg	フフフ……/何とか、機関部に/侵入できたようだねえ。	Heh heh heh... Looks like we've made it into the engine section.
+EV19001:1	Kasha	dlg	ミカサだか何だか知らないが/このワタシが、息の根を/止めてやるよ！	Mikasa or whatever it's called, I'm going to choke the life out of it!
+EV19001:2	Sakura	dlg	そこまでよ！	That's far enough!
+EV19001:3	Sumire	dlg	そこまでですわ！	That will be quite enough!
+EV19001:4	Maria	dlg	そこまでよ！	That's as far as you go!
+EV19001:5	Kanna	dlg	そこまでだ！	Hold it right there!
+EV19001:6	Iris	dlg	そこまでだよ！	Stop right there!
+EV19001:7	Kohran	dlg	そこまでや！	That's far enough, pal!
+EV19001:8	Orihime	dlg	そこまででーす！	Stooop right there!
+EV19001:9	Leni	dlg	そこまでだ。	That's as far as you go.
+EV19001:10	Sakura	dlg	帝国華撃団、参上！	The Imperial Combat Revue has arrived!
+EV19001:11	Sumire	dlg	帝国華撃団、参上！	The Imperial Combat Revue has arrived!
+EV19001:12	Maria	dlg	帝国華撃団、参上！	The Imperial Combat Revue has arrived!
+EV19001:13	Kanna	dlg	帝国華撃団、参上！	The Imperial Combat Revue has arrived!
+EV19001:14	Iris	dlg	帝国華撃団、参上！	The Imperial Combat Revue has arrived!
+EV19001:15	Kohran	dlg	帝国華撃団、参上！	The Imperial Combat Revue has arrived!
+EV19001:16	Orihime	dlg	帝国華撃団、参上！	The Imperial Combat Revue has arrived!
+EV19001:18	Kasha	dlg	フッ……/来たな、帝国華撃団。/ひさしぶりだねえ。	Heh... So you've come, Imperial Combat Revue. It's been a while.
+EV19001:19	Kasha	dlg	来たな、帝国華撃団。/赤坂では、やってくれたねえ。	So you've come, Imperial Combat Revue. You got me good back in Akasaka.
+EV19001:20	Ogami	dlg	お前は……土蜘蛛！	You are... Tsuchigumo!
+EV19001:21	Kasha	dlg	お前たちを、/今すぐこの場で/狩りたいところだが……	I'd love to hunt you down right here and now, but...
+EV19001:22	Kasha	dlg	京極様のご命令だ。/今は、このデカブツを/落とす方が先なのさ。	Lord Kyogoku's orders. Bringing down this great hulk comes first.
+EV19001:24	Kasha	dlg	獲物をしとめるには……/急所をつくのが/一番だからねえ。	If you want to finish off your prey... it's always best to go for the vitals.
+EV19001:25	Kasha	dlg	降魔！/さっさとやっちまいな！	Demons! Hurry up and tear it apart!
+EV19001:26	Ogami	dlg	そうはさせるか！/みんな、まず降魔を/すべて撃退するんだ！	Not if we can help it! Everyone, drive off all the demons first!
+== EV19002
+EV19002:0	Ogami	dlg	よしっ！/残るはお前だけだ、/覚悟しろ、土蜘蛛！！	All right! You're the only one left. Prepare yourself, Tsuchigumo!!
+EV19002:1	Kasha	dlg	ふん、キサマらなど/ワタシだけで十分だ！/こちらに上がってきな！！	Hmph, I'm more than enough for the likes of you! Get up here!!
+== EV19003
+EV19003:0	Ogami	dlg	し、しまった！	Oh, no!
+EV19003:1	Yuri	dlg	エンジン、出力低下！/霊子エンジン停止！/船首傾斜！	Engine output falling! Spiricle engine stopped! We're pitching forward!
+EV19003:2	Kasumi	dlg	航行不能！/高度、落ちます！	We can't stay on course! Losing altitude!
+EV19003:3	Tsubaki	dlg	もう……ダメです！	It's... no use!
+EV19003:4	Yoneda	dlg	くそおおおっ！/ここまでかあっ！！	Dammiiit! Is this as far as we go!?
+== EV19020
+EV19020:0	Kaede	dlg	大神くん！　/侵入した敵の目標は/ミカサの「機関部」よ。	Ogami! The intruders are after the Mikasa's engine section.
+EV19020:1	Kaede	dlg	機関部は７つの区画に/わかれているわ。/１つでも航行可能だけど……	It's divided into seven compartments. We can fly with even one of them, but...
+EV19020:2	Kaede	dlg	全てを破壊されたら、/ミカサは推進力を失って/墜落してしまうわ。	If they're all destroyed, the Mikasa will lose propulsion and crash.
+EV19020:3	Kaede	dlg	大神くん、/機関部の守備は/任せたわよ！	Ogami, I'm counting on you to defend the engine section!
+EV19020:4	Ogami	dlg	かえでさん、分かりました！	Understood, Kaede!
+== EV19021
+EV19021:0	Yuri	dlg	ミカサ機関部損傷！！	Damage to the Mikasa's engine section!!
+EV19021:1	Tsubaki	dlg	出力、低下していますっ！	Output is dropping!
+EV19021:2	Kasumi	dlg	航行に異常無し！/上昇を続けます。	No effect on our flight! Continuing to climb.
+EV19021:3	Kaede	dlg	大神くん！　/まだ、ミカサは大丈夫だけど、/しっかり守ってね。	Ogami! The Mikasa's still all right, but guard it well.
+EV19021:4	Ogami	dlg	はい、かえでさん。	Yes, Kaede.
+== EV19022
+EV19022:0	Yuri	dlg	ミカサ機関部、/第１から第３区画まで/破壊されました！	Mikasa engine section, compartments one through three have been destroyed!
+EV19022:1	Tsubaki	dlg	まだ、残り４区画は/無傷ですっ！	The other four are still in one piece!
+EV19022:2	Kasumi	dlg	出力は６割を維持！/現状の上昇速度は/維持可能です！	Output holding at sixty percent! We can keep climbing at our present speed!
+EV19022:3	Kaede	dlg	大神くん、聞こえる？/これ以上は危険だわ。/守備、よろしくね！	Ogami, can you hear me? Any more than this is dangerous. Defend that section!
+EV19022:4	Ogami	dlg	わかりました、かえでさん。	Understood, Kaede.
+== EV19023
+EV19023:0	Kasumi	dlg	ミカサ機関部、/第６区画まで停止！/緊急警報！！	Mikasa engine section, six compartments are down! Emergency alert!!
+EV19023:1	Tsubaki	dlg	残る区画は、/あと……１つだけです！	We only have... one compartment left!
+EV19023:2	Yuri	dlg	速度、危険域まで低下！！/飛行状態を維持するのが/精一杯です……！	Speed has dropped to the danger zone!! It's all we can do to stay in the air...!
+EV19023:3	Kaede	dlg	大神くん……/みんなの力を信じてるわ。/……お願い、がんばって！	Ogami... I believe in all of you. ...Please, hang in there!
+== EV19041
+EV19041:0	Sakura	dlg	あの……大神さん……/あたしを選んでくれて/ありがとうございます。	Um... Ogami... Thank you for choosing me.
+EV19041:2	Ogami	dlg	俺の大切な人だからね。	Because you're precious to me.
+EV19041:3	Ogami	dlg	大事な戦力だからね。	You're a big help in a fight.
+EV19041:4	Ogami	dlg	……さくらくんは/俺の大切な人だからね。	...Because you're precious to me, Sakura.
+EV19041:5	Ogami	dlg	戦いに行くなら、/どうしても俺のそばにいて/欲しかったんだ。	If I was going into battle, I wanted you by my side, no matter what.
+EV19041:6	Sakura	dlg	ありがとうございます……/大神さん……	Thank you... Ogami...
+EV19041:7	Sakura	dlg	大神さんの気持ちに/答えられるように、あたし/精一杯がんばります！	I'll give it everything I have, so that I'm worthy of your feelings!
+EV19041:8	Ogami	dlg	ああ！/一緒にがんばろう、/さくらくん！	Right! Let's do this together, Sakura!
+EV19041:9	Ogami	dlg	さくらくんは、/大事な戦力だからね。	You're a big help in a fight, Sakura.
+EV19041:10	Sakura	dlg	ありがとうございます。　/大神さんの力になれるように/あたしもがんばります！	Thank you. I'll work hard, so that I can be a help to you, Ogami!
+EV19041:13	Sakura	dlg	ふふっ、大神さん、/どうしたんですか？/難しい顔して。	Hee hee, what's wrong, Ogami? You look so serious.
+EV19041:14	Ogami	dlg	……ああ、ごめん。	...Oh, sorry.
+EV19041:15	Sakura	dlg	なにも難しいこと/ありませんよ。あたしは/大神さんと一緒に行きます！	There's nothing to think so hard about. I'm going with you, Ogami!
+EV19041:16	Sakura	dlg	がんばりましょう、/大神さん！	Let's give it our all, Ogami!
+== EV19042
+EV19042:0	Sumire	dlg	少尉……なぜこのわたくしを/パートナーに選んで/くださったんですの？	Ensign... Why is it that you chose me as your partner?
+EV19042:2	Ogami	dlg	俺の大事な人だからね。	Because you're dear to me.
+EV19042:3	Ogami	dlg	一人じゃ心細いからね。	I'd feel uneasy on my own.
+EV19042:4	Ogami	dlg	すみれくんは/俺の大事な人だからね。/一人にしてはおけないよ。	Because you're dear to me, Sumire. I couldn't leave you on your own.
+EV19042:5	Sumire	dlg	ほほほ！　そのとおりですわ、/やはり騎士は女王に/かしずくものですもの。	Hohoho! Quite right. A knight's place is in attendance on his queen, after all.
+EV19042:6	Sumire	dlg	さあ、はりきって/参りますわよ、少尉！	Now, let us go forth in high spirits, Ensign!
+EV19042:7	Ogami	dlg	ああ、そうだね。/行こう、すみれくん！	Yes, you're right. Let's go, Sumire!
+EV19042:8	Ogami	dlg	一人じゃ心細いからね。/一番頼れるすみれくんと/いっしょに来たかったんだ。	I'd feel uneasy on my own. I wanted the one I can count on most with me: you, Sumire.
+EV19042:9	Sumire	dlg	ふふっ、本当ですの？/でも、まあ……	Hee hee, is that so? But, well...
+EV19042:10	Sumire	dlg	そのようにおっしゃられると/わたくしも、悪い気は/いたしませんわね。	When you put it that way, I can't say I'm displeased.
+EV19042:11	Sumire	dlg	ご希望どおり、ご助力/さしあげますわ。/……参りましょう、少尉！	I shall lend you my aid, as you wish. ...Shall we go, Ensign?
+EV19042:13	Sumire	dlg	少尉……/何もおっしゃらなくても/結構ですわよ。	Ensign... You needn't say a word.
+EV19042:14	Sumire	dlg	やはり少尉の隣に/わたくしがいない作戦など/考えられませんものね。	After all, a mission without me at your side is simply unthinkable.
+EV19042:15	Ogami	dlg	ははは……/あいかわらずだな、/すみれくん。	Ha ha ha... You never change, Sumire.
+== EV19043
+EV19043:0	Maria	dlg	……隊長。/同行を許していただいて/ありがとうございます。	...Captain. Thank you for allowing me to accompany you.
+EV19043:1	Maria	dlg	もしよろしければ、/私を選んでくださった理由を、/教えていただけませんか？	If you don't mind, would you tell me why you chose me?
+EV19043:3	Ogami	dlg	マリアが必要だからね。	Because I need you, Maria.
+EV19043:4	Ogami	dlg	マリアは戦力になるからね。	You're a real asset, Maria.
+== EV19043
+EV19043:5	Ogami	dlg	理由なんて、/決まっているじゃないか。/俺にはマリアが必要なんだ。	Isn't the reason obvious? I need you, Maria.
+EV19043:6	Ogami	dlg	俺の戦っている横には/いつでもマリアに/いて欲しいんだよ。	Wherever I'm fighting, I always want you there beside me.
+EV19043:8	Maria	dlg	……ありがとうございます。/隊長の期待にそえるように/がんばります。	...Thank you. I'll do all I can to live up to your expectations, Captain.
+EV19043:9	Ogami	dlg	ああ、/よろしくたのむよ、マリア。	Good. I'm counting on you, Maria.
+EV19043:10	Ogami	dlg	それはもちろん、/マリアが戦力になるからさ。	Because you're a real asset, Maria. That goes without saying.
+EV19043:11	Ogami	dlg	特に二人で行動するとき/マリア以上に頼れる人は/いないからね。	Especially when it's just two of us, there's no one I can rely on more than you.
+EV19043:12	Maria	dlg	ありがとうございます。/ご期待にそえるように、/がんばります。	Thank you. I'll do all I can to live up to your expectations.
+EV19043:14	Maria	dlg	あ……すみません。/変なことをおききして/しまって……	Ah... I'm sorry. That was a strange thing to ask...
+EV19043:15	Maria	dlg	理由なんてなくても、/隊長が私を選んでくれただけで/私は、十分ですから。	I don't need a reason. That you chose me is enough, Captain.
+EV19043:17	Ogami	dlg	さあ、それじゃ/行こうか、マリア！	Well then, shall we go, Maria?
+== EV19044
+EV19044:0	Kanna	dlg	隊長……/あたいを選んでくれて/ありがとな。	Captain... Thanks for pickin' me.
+EV19044:1	Kanna	dlg	……ところでさ、/なんで、あたいを選んだのか/聞いてもいいかい？	...So, uh, mind if I ask why you went with me?
+EV19044:2	Kanna	dlg	心強いから……	You give me courage...
+EV19044:3	Kanna	dlg	力強いから……	You're so strong...
+EV19044:4	Ogami	dlg	それは決まっているよ。/カンナと一緒だと/俺が心強いからさ。	That's easy. When you're with me, Kanna, I feel like I can do anything.
+EV19044:5	Kanna	dlg	そ、そうかあ……？/いやぁ、なんだか/照れるなぁ……	Y-Yeah...? Aw, geez, you're makin' me blush...
+EV19044:6	Kanna	dlg	ま、そこまで期待されちゃ/しょうがねぇな。/いっちょやったるか！	Well, if you're expectin' that much of me, I got no choice. Let's give 'em what for!
+EV19044:7	Ogami	dlg	ああ、/よろしくたのむよ、カンナ。	Good. I'm counting on you, Kanna.
+EV19044:8	Ogami	dlg	理由はカンナの力強さだよ。/その攻撃力・突破力は/だれもマネできないからね。	It's your strength, Kanna. No one can match you for hitting hard and breaking through.
+EV19044:9	Kanna	dlg	ハハハ！/確かにそういうことは/あたいが一番だろうな。	Ha ha ha! Yeah, guess I'm number one when it comes to that!
+EV19044:10	Kanna	dlg	まあ、あたいがいる限り/何も心配いらないよ！/行こうぜ、隊長！	Well, as long as I'm here, you got nothin' to worry about! Let's go, Captain!
+EV19044:12	Ogami	dlg	理由は、特にないよ。/カンナと一緒に戦いたかった。/それだけじゃ、ダメかい？	No special reason. I just wanted to fight alongside you, Kanna. Isn't that enough?
+EV19044:13	Kanna	dlg	ハハハ！/隊長らしい答えだな。/気に入ったぜ！	Ha ha ha! Now that's an answer just like you, Captain. I like it!
+EV19044:14	Kanna	dlg	さあ、それじゃ/行こうか、隊長！	All right, let's get goin', Captain!
+== EV19045
+EV19045:0	Iris	dlg	ねぇねぇ、お兄ちゃん……/ひとつ聞いていい？	Hey, hey, Big Brother... Can Iris ask you something?
+EV19045:1	Ogami	dlg	なんだい？　アイリス……	What is it, Iris...?
+EV19045:2	Iris	dlg	どうして、アイリスを/一緒につれてきてくれたの？	Why did you bring Iris along with you?
+EV19045:4	Ogami	dlg	そばにいてほしいから。	Because I want you near me.
+EV19045:5	Ogami	dlg	守ってほしいから。	Because I want you to protect me.
+EV19045:6	Ogami	dlg	そばにいてほしいからさ。/決まってるだろ？	Because I want you near me. Isn't that obvious?
+EV19045:7	Iris	dlg	えっ！　お兄ちゃん、/それ、ホント？	Huh!? Big Brother, really and truly?
+EV19045:8	Ogami	dlg	ああ、もちろんさ！/一緒にがんばろうな、/アイリス。	Yes, of course! Let's do our best together, Iris.
+EV19045:9	Iris	dlg	うん！　アイリス、/いっしょうけんめい、/がんばるもん！	Uh-huh! Iris is gonna try super, super hard!
+EV19045:10	Ogami	dlg	実は、一人じゃ心細くてね。/アイリスに守って/ほしかったんだ。	To tell the truth, I felt uneasy on my own. I wanted you to protect me, Iris.
+EV19045:11	Iris	dlg	うん！　いいよ！/お兄ちゃんは、アイリスが/守ってあげる！	Uh-huh! Okay! Iris will protect you, Big Brother!
+EV19045:12	Iris	dlg	アイリス、/お兄ちゃんのためなら/うんと強くなれるもん！	Iris can get really, really strong if it's for you, Big Brother!
+EV19045:13	Ogami	dlg	ハハハ、それは心強いなぁ。/それじゃ、行くよ！/アイリス！	Ha ha ha, now I feel much braver. Well then, let's go, Iris!
+EV19045:15	Ogami	dlg	理由か……うーん……	The reason, huh...? Hmm...
+EV19045:16	Iris	dlg	……？　お兄ちゃん、/なーんにも、考えないで/アイリスをつれてきたの？	...? Big Brother, did you bring Iris without thinking about it at all?
+EV19045:17	Ogami	dlg	ハハハ、冗談だよ。/俺はアイリスといっしょに/いたかったんだよ。	Ha ha ha, I'm just joking. I wanted to be with you, Iris.
+EV19045:18	Ogami	dlg	さあ、もう時間がない。/行くぞ、アイリス！	Now, there's no time left. Let's go, Iris!
+== EV19046
+EV19046:0	Kohran	dlg	なあ、大神はん……/どうしてウチを/選んでくれはったん？	Say, Ogami... How come ya picked me?
+EV19046:1	Ogami	dlg	ああ、それは……	Oh, well...
+EV19046:2	Ogami	dlg	一緒に戦いたいんだ。	I want to fight alongside you.
+EV19046:3	Ogami	dlg	ミカサに詳しいからね。	You know the Mikasa so well.
+EV19046:4	Ogami	dlg	俺は、紅蘭と一緒に/戦いたいんだ。/これからも、ずっとね……	I want to fight alongside you, Kohran. Now, and always...
+EV19046:5	Kohran	dlg	いやぁ、大神はんが/そこまで言うてくれるなんて、/ウチ、感激やわ～！	Aw, hearin' you go and say a thing like that... I'm all choked up here!
+EV19046:6	Kohran	dlg	よっしゃ！/ウチ、がんばらせてもらうで、/大神はん！	All righty! I'm gonna give it everything I got, Ogami!
+EV19046:7	Ogami	dlg	ああ……/がんばろうな、紅蘭！	Yes... Let's give it our all, Kohran!
+EV19046:8	Ogami	dlg	紅蘭はミカサに詳しいからね。/一緒なら、困ったときに色々と/聞けるだろうと思って……	You know the Mikasa so well. If I run into trouble, I can ask you all sorts of things...
+EV19046:9	Kohran	dlg	よっしゃ！　それなら/確かにウチが適任や。/まかしとき！	All righty! Then I'm the gal for the job, sure enough. Leave it to me!
+EV19046:10	Ogami	dlg	ああ、/よろしくたのむよ、紅蘭。	Good. I'm counting on you, Kohran.
+EV19046:11	Ogami	dlg	紅蘭が必要だと思ったから/来てもらったんだ。これじゃ、/答えになってないかな？	I had you come because I felt I needed you, Kohran. Or isn't that much of an answer?
+EV19046:12	Kohran	dlg	ううん。/そんなことないで……/ウチはそれで十分や。	Nah. Don't say that... That's plenty for me.
+EV19046:13	Kohran	dlg	よっしゃ！/はりきって行こうで、/大神はん！	All righty! Let's go get 'em, Ogami!
+== EV19047
+EV19047:0	Orihime	dlg	少尉さ～ん！　わたしを/パートナーに選んだのは、/とっても正しい選択でーす！	Mister Ensign! Choosing me as your partner was a very, very wise choice!
+EV19047:1	Orihime	dlg	でも、少尉さんは/わたしに、何を/期待してるですかー？	But tell me, Mister Ensign, what is it you're expecting from me?
+EV19047:3	Ogami	dlg	突撃してほしいな。	I want you to charge in.
+EV19047:4	Ogami	dlg	援護してほしいな。	I want you to back me up.
+EV19047:5	Ogami	dlg	突撃してほしいな。/先頭に立って、みんなを/引っ張ってほしいよ。	I want you to charge in. Take the lead and pull everyone along with you.
+EV19047:6	Ogami	dlg	やっぱり織姫くんには/華麗に戦える/最前線が似合うからね。	The front line, where you can fight with style, is the place for you, Orihime.
+EV19047:7	Orihime	dlg	うふふっ！/さすが、少尉さん、/よくわかってまーす！	Hee hee! Mister Ensign, you understand me sooo well!
+EV19047:8	Orihime	dlg	細かい戦術は少尉さんに/まかせまーす！/さ、行きましょー！	I'll leave the fiddly tactics to you, Mister Ensign! Now, let's gooo!
+EV19047:9	Ogami	dlg	ああ、/よろしくたのむよ、織姫くん。	Good. I'm counting on you, Orihime.
+EV19047:10	Ogami	dlg	援護してほしいな。/織姫くんを危険な目に/あわせたくないからね……	I want you to back me up. I don't want to put you in any danger, Orihime...
+EV19047:11	Orihime	dlg	……わかりました。でも、/わたしも少尉さんのことが/心配でーす。	...All right. But I'm worried about you, too, Mister Ensign.
+EV19047:12	Orihime	dlg	少尉さん……/無理しないでくださいねー。	Mister Ensign... Don't do anything reckless, okay?
+EV19047:13	Ogami	dlg	ああ、ありがとう、/織姫くん。	I won't. Thank you, Orihime.
+EV19047:14	Ogami	dlg	理由は……ないんだ。/なぜか、わからないけど/織姫くんを選びたかった。	There is... no reason. I don't know why, but I wanted to choose you, Orihime.
+EV19047:15	Ogami	dlg	だから……理由はない。/それじゃ、だめかな……？	So... there's no reason. Is that not good enough...?
+EV19047:16	Orihime	dlg	そんなことありませーん。/なんていうかー/とってもうれしいでーす。	Of course it is! How can I put it...? It makes me sooo happy!
+EV19047:17	Orihime	dlg	少尉さん、/がんばりましょー！	Mister Ensign, let's give it our all!
+EV19047:18	Ogami	dlg	ああ、がんばろう。	Yes, let's.
+== EV19048
+EV19048:0	Leni	dlg	隊長……/どうしてボクを同行させたの？	Captain... Why did you bring me along?
+EV19048:2	Ogami	dlg	落ち着けるから。	I feel calm with you.
+EV19048:3	Ogami	dlg	戦闘能力が高いから。	Your combat ability is high.
+EV19048:4	Ogami	dlg	俺は……レニと一緒だと、/戦闘中に、すごく/落ち着けるんだ。	When I'm with you, Leni... I feel incredibly calm in battle.
+EV19048:5	Ogami	dlg	だから、戦うとき/レニが、いつもそばに/いてほしいんだよ。	So whenever I fight, I always want you by my side, Leni.
+EV19048:7	Leni	dlg	ボクも、隊長と一緒にいると/自分の力が増すのが/わかるんだ。	When I'm with you, Captain, I can tell that my own strength increases, too.
+EV19048:8	Leni	dlg	それが、なぜなのか、/ボクにはわからないけど……	Why that is, I don't know...
+EV19048:9	Leni	dlg	……行こう、隊長。/考えてる時間はないよ。	...Let's go, Captain. There's no time to think.
+EV19048:10	Ogami	dlg	……ああ、/行こう、レニ！	...Right. Let's go, Leni!
+EV19048:11	Ogami	dlg	それは決まってるよ。/レニの戦闘能力が、他の/みんなに比べて高いからさ。	That's easy. Your combat ability is higher than the others', Leni.
+EV19048:12	Ogami	dlg	人数の少ないこちら側に/そのレニが来てくれると、/俺も安心なんだ。	We're short-handed on this side. With you here, I can put my mind at ease.
+EV19048:13	Leni	dlg	了解。/隊長の作戦目標を/満たせるように努力する。	Roger. I will endeavor to meet your mission objectives, Captain.
+EV19048:14	Ogami	dlg	ああ、/よろしくたのむよ、レニ。	Good. I'm counting on you, Leni.
+EV19048:15	Ogami	dlg	レニが必要だと思ったから/……と言うのは/理由にならないかな？	Because I thought I needed you, Leni... Or doesn't that count as a reason?
+EV19048:16	Leni	dlg	いや、隊長の意図は/理解した。正当な評価を/下せるのは良いリーダーだ。	No, I understand your intent, Captain. A good leader is one who judges people fairly.
+EV19048:17	Leni	dlg	戦闘態勢に移行。/隊長の作戦目標を/満たせるように努力する。	Going to combat readiness. I will endeavor to meet your mission objectives, Captain.
+== EV20001
+EV20001:0	Yuri	dlg	右舷より、降魔飛来！	Demons incoming from starboard!
+EV20001:1	Kasumi	dlg	数……測定不能！	Their numbers... are beyond measure!
+EV20001:2	Kaede	dlg	迎撃、用意！	Prepare to intercept!
+EV20001:3	Yoneda	dlg	すべて、撃ち落とせ！/全門、斉射！	Shoot 'em all down! All guns, fire!
+EV20001:4	Tsubaki	dlg	全門、斉射！	All guns, fire!
+EV20001:5	Tsubaki	dlg	ダメです！/数が多すぎて、すべてを/撃ち落とせません！	It's no use! There are too many! We can't shoot them all down!
+EV20001:6	Kasumi	dlg	甲板に飛来した降魔が/ミカサを攻撃しています！	Demons have landed on the deck! They're attacking the Mikasa!
+EV20001:7	Yoneda	dlg	くっ……/巨大兵器の弱みか。	Ngh... That's the trouble with a weapon this big.
+EV20001:8	Ogami	dlg	帝国華撃団、参上！	The Imperial Combat Revue has arrived!
+EV20001:9	Yoneda	dlg	大神、頼んだぞ！/ここでミカサを/落とされるわけにはいかん！	Ogami, it's up to you! We can't let 'em bring down the Mikasa here!
+EV20001:10	Ogami	dlg	はい！/甲板上の降魔は/まかせてください！	Yes, sir! Leave the demons on deck to us!
+EV20001:11	Ogami	dlg	よしっ、/行くぞ、みんな！	All right! Let's go, everyone!
+EV20001:13	Sumire	dlg	了解！	Understood!
+EV20001:15	Kanna	dlg	了解！	You got it!
+EV20001:16	Iris	dlg	了解！	Okay!
+EV20001:17	Kohran	dlg	了解！	Gotcha!
+EV20001:19	Leni	dlg	了解！	Roger!
+== EV20002
+EV20002:0	Ogami	dlg	こ、降魔が撤退してゆく……	Th-The demons are pulling back...
+EV20002:1	Kaede	dlg	やったわ、大神くん！/ここまで高度を上げれば/降魔も活動できないようね！	You did it, Ogami! Now that we've climbed this high, even the demons can't operate!
+EV20002:2	Kasumi	dlg	と、いうことは……	Which means...
+EV20002:3	Yuri	dlg	ミカサは……/助かったんだわ！	The Mikasa... is saved!
+EV20002:4	Tsubaki	dlg	やったーっ！/もう、降魔も/出てこないんですね！	Hooray! There won't be any more demons coming, then!
+EV20002:5	Ogami	dlg	ふう……何とか、/持ちこたえたようだな。	Phew... Looks like we held out somehow.
+== EV20003
+EV20003:0	Kasha	dlg	ハハハハハ！/この船も、これで終わりだ！	Ha ha ha ha ha! This ship is finished!
+EV20003:2	Kasumi	dlg	きゃあああっ！	Eeeeeek!
+EV20003:3	Kaede	dlg	ミカサ……出力を失います！/これ以上……航行不能です！	The Mikasa... is losing power! We can't... stay in flight!
+EV20003:4	Yoneda	dlg	くそおおっ！/ここまで来て、/ミカサは沈むのかあっ！！	Dammiiit! We come this far, and the Mikasa goes down here!?
+EV20003:5	Kasha	dlg	これで、帝都の人間どもも/おしまいさ。/ハハハハハハ！	And that's the end of all those humans in the capital, too. Ha ha ha ha ha ha!
+EV20003:6	Kasha	dlg	京極様！/帝都が死の都と化すのを/楽しみにしています！	Lord Kyogoku! I look forward to seeing the capital become a city of death!
+EV20003:7	Ogami	dlg	うわあああっ！	Uwaaaaah!
+== EV20020
+EV20020:0	Kaede	dlg	大神くん、これから/ミカサは最大加速で/武蔵に突入するわ！	Ogami, the Mikasa is about to charge the Musashi at full speed!
+EV20020:1	Kaede	dlg	武蔵に近づくにつれ、/降魔たちの攻撃は/激化するでしょう。	The closer we get to the Musashi, the fiercer the demons' attacks will become.
+EV20020:2	Kaede	dlg	でも、ミカサの高射砲だけでは/武蔵まで、この数の降魔を/防ぎきることができないわ。	But the Mikasa's flak guns alone can't hold off this many demons all the way there.
+EV20020:3	Kaede	dlg	ミカサの弱点である/中央通気口……/しっかり守ってね。	The central air vent is the Mikasa's weak point... Be sure to guard it.
+== EV20021
+EV20021:0	Yuri	dlg	降魔……また来ます！	The demons... Here they come again!
+EV20021:1	Kasumi	dlg	降魔の第二波、接近！	Second wave of demons approaching!
+EV20021:2	Tsubaki	dlg	ダメです！/甲板付近の砲台は、/破壊されています！	It's no use! The gun batteries near the deck have been destroyed!
+EV20021:4	Tsubaki	dlg	だ、ダメです！/やはり数が多すぎて、すべてを/撃ち落とせません！	I-It's no use! There are just too many! We can't shoot them all down!
+EV20021:5	Kaede	dlg	大神くん！/ミカサは徐々に高度を/上げているわ。	Ogami! The Mikasa is slowly gaining altitude.
+EV20021:6	Kaede	dlg	空気が薄くなれば、降魔も/活動できなくなるはずよ。/それまで、がんばって！	Once the air gets thin, even the demons shouldn't be able to operate. Hold on till then!
+== EV20022
+EV20022:0	Yuri	dlg	ま、また来ました！	Th-They're coming again!
+EV20022:1	Kasumi	dlg	降魔、第三波、接近！	Third wave of demons approaching!
+EV20022:4	Tsubaki	dlg	だ、ダメです！/きりがありません！	I-It's no use! There's no end to them!
+EV20022:5	Kaede	dlg	大神くん！/ここが正念場よ。/がんばって！	Ogami! This is the moment of truth. Hang in there!
+== EV20023
+EV20023:0	Kasumi	dlg	降魔……第四波、接近！	The demons... Fourth wave approaching!
+EV20023:1	Yuri	dlg	な、なんてこと……	Oh, n-no...
+EV20023:2	Tsubaki	dlg	もう、甲板付近の砲台は/迎撃不能です！	The gun batteries near the deck can't intercept any longer!
+EV20023:3	Tsubaki	dlg	ぜ……全門、斉射！	A... All guns, fire!
+EV20023:4	Tsubaki	dlg	もう、これが限界です！/これ以上は、迎撃できません！	This is our limit! We can't hold them off any longer!
+EV20023:5	Yuri	dlg	きゃあああっ！	Eeeeeek!
+EV20023:6	Kasumi	dlg	ミ……ミカサの被害レベル、/危険ラインを突破しました！	D... Damage to the Mikasa has passed the danger line!
+EV20023:7	Kaede	dlg	みんな、大神くんを信じて！/自分の持ち場を/しっかり守るのよ！	Everyone, believe in Ogami! Stand firm at your posts!
+EV20023:8	Kasumi	dlg	了解！	Roger!
+EV20023:9	Kaede	dlg	大神くん、あと少しよ！/がんばって！！	Ogami, just a little longer! Hang in there!!
+EV20023:10	Ogami	dlg	は……はい！	Y... Yes, ma'am!
+== EV20024
+EV20024:0	Kohran	dlg	大神はん、敵を倒すだけやなく/ミカサの高射砲も/守らないかんで……	Ogami, it ain't enough to beat the enemy. We gotta protect the Mikasa's flak guns, too...
+EV20024:1	Ogami	dlg	こうしゃほう……？	Flak guns...?
+EV20024:2	Kohran	dlg	そや。高射砲というのは/空から飛んでくる敵を/撃ち落とすための大砲や。	Yep. Flak guns are the big cannons that shoot down enemies flyin' in from the sky.
+EV20024:3	Kohran	dlg	高射砲がやられたら/ミカサに降魔がワンサカ/降りてきてしまうで。	If they get wrecked, we'll have demons comin' down on the Mikasa by the bucketful.
+EV20024:4	Ogami	dlg	ああ、わかった。/高射砲を守りながら/戦えばいいんだね。	All right, I see. We need to protect the flak guns while we fight.
+EV20024:5	Kohran	dlg	そういうこっちゃ！/気ぃ入れていこうで、/大神はん！	That's the ticket! Let's get fired up and do this, Ogami!
+== EV20030
+EV20030:0	Tsubaki	dlg	降魔、中央通気口に侵入！	Demons have entered the central air vent!
+EV20030:1	Yuri	dlg	通気口内の第１隔壁が、/破壊されました！	The first bulkhead in the vent has been destroyed!
+EV20030:2	Kasumi	dlg	残る隔壁は、/第２から第７まで、６つです！	Bulkheads two through seven are left. That's six!
+EV20030:3	Kaede	dlg	大神くん、聞いての通り/ミカサはまだ大丈夫よ。/がんばってね！	Ogami, as you just heard, the Mikasa's still all right. Keep it up!
+== EV20031
+EV20031:0	Yuri	dlg	降魔進入！/第４隔壁まで破壊！	Demons are inside! They've destroyed everything up to the fourth bulkhead!
+EV20031:1	Tsubaki	dlg	補助エンジンが「赤」！/出力半減です！	Auxiliary engine in the red! Output is down by half!
+EV20031:2	Kasumi	dlg	残る隔壁は３つ！/大神さんっ！	Three bulkheads left! Ogami!
+EV20031:3	Ogami	dlg	くっ……/こんなところでミカサを/落とさせるものか！	Ngh... I won't let them bring down the Mikasa in a place like this!
+== EV20032
+EV20032:0	Kasumi	dlg	第７隔壁まで/すべての隔壁が/破壊されました！	All seven bulkheads have been destroyed!
+EV20032:1	Yuri	dlg	ミカサが……/もう、もちません！	The Mikasa... can't take any more!
+EV20032:2	Tsubaki	dlg	大神さん！/これ以上はダメです！	Ogami! One more hit and we're done for!
+EV20032:3	Ogami	dlg	わかった！/二度と降魔を/近づけさせないぞ！	Understood! We won't let another demon get near it!
+== EV20041
+EV20041:1	Sakura	dlg	やりましたね！/さすが、大神さん！	We did it! You were wonderful, Ogami!
+EV20041:2	Ogami	dlg	まだまだ……/武蔵にはどんな強敵が/いるかわからないしね。	It's not over yet... Who knows what powerful foes are waiting on the Musashi?
+EV20041:3	Sakura	dlg	あたしも、大神さんに/負けないように/がんばらなきゃ！	Then I'd better work hard, too, so I don't fall behind you, Ogami!
+EV20041:4	Sakura	dlg	いつだって大神さんと/一緒にいたいから……	Because I want to be with you, always...
+EV20041:6	Sakura	dlg	さあ、もう一息です！/がんばりましょう、大神さん！	Come on, just a little further! Let's give it our all, Ogami!
+EV20041:7	Sumire	dlg	ほほほ、あいかわらず/お見事ですわね、少尉。	Hohoho, splendid as always, Ensign.
+EV20041:8	Ogami	dlg	いや、まだこれからだよ。/俺たちの不利な状況は/変わってないからね。	No, the real fight is still ahead. The odds against us haven't changed.
+EV20041:9	Sumire	dlg	ええ……不利だからこそ、/悔いが残る戦い方は/したくありませんわよね。	Yes... And with the odds against us, one hardly wants to fight in a way one will regret.
+EV20041:10	Sumire	dlg	でも……少尉と/ご一緒なら、どんな戦いも/恐るるに足りませんわ。	But... with you beside me, Ensign, there is no battle I need fear.
+EV20041:12	Sumire	dlg	さあ、あと一息ですわ！/まいりますわよ、少尉！	Now, just a little further! Let us be off, Ensign!
+== EV20041
+EV20041:14	Maria	dlg	やりましたね、隊長。/お見事です。	Well done, Captain. That was superb.
+EV20041:15	Ogami	dlg	いや、俺が戦いに/集中できたのも、マリアの/援護があったからだよ。	No, I could only focus on the fight because you were covering me, Maria.
+EV20041:16	Maria	dlg	私も……/隊長がいるから……/安心して戦えるんです。	And I... can fight without fear... because you're here, Captain...
+EV20041:18	Maria	dlg	さあ、隊長！　勝利まで/あと一歩です！　気を抜かず、/がんばりましょう！	Now, Captain! One more step to victory! Let's stay sharp and give it our all!
+EV20041:19	Ogami	dlg	ああ。	Right.
+EV20041:20	Kanna	dlg	さすがだねぇ、隊長！/また腕を上げたんじゃ/ねぇか？	You're somethin' else, Captain! You've gotten even better, haven't ya?
+EV20041:21	Ogami	dlg	はは、普段からカンナと/組み手をやってるせいかな？	Ha ha, maybe it's all that kumite I do with you, Kanna.
+EV20041:22	Kanna	dlg	へへへ……/やっぱ日々の努力だよな。	Heheheh... Yep, it's the daily grind that counts.
+EV20041:23	Kanna	dlg	でも、隊長……/普段よりカッコいいぜ！	But y'know, Captain... you're even cooler than usual!
+EV20041:24	Ogami	dlg	そ、そうかな……	Y-You think so...?
+EV20041:25	Kanna	dlg	さあ隊長、あと一息だ！/最後まで気合い入れて/がんばろうぜ！	C'mon, Captain, almost there! Let's keep our spirits up right to the end!
+EV20041:27	Iris	dlg	やったぁ、お兄ちゃん！/カッコいい～！	Hooray, Big Brother! You're so cooool!
+EV20041:28	Ogami	dlg	ありがとう、アイリス！/これもアイリスが応援して/くれたおかげさ！	Thanks, Iris! It's all because you were cheering me on!
+EV20041:29	Iris	dlg	うん！　だって、/アイリスは、お兄ちゃんの/恋人でしょ？	Uh-huh! 'Cause Iris is your sweetheart, right?
+EV20041:30	Iris	dlg	だから、どんなときも/アイリスは、お兄ちゃんと/いっしょだもんっ！	So no matter what happens, Iris is always, always with you, Big Brother!
+EV20041:31	Ogami	dlg	ああ、もちろんさ！/これからも一緒に/がんばろうな、アイリス！	Yes, of course! Let's keep doing our best together, Iris!
+EV20041:32	Iris	dlg	それじゃお兄ちゃん、/がんばろーねっ！	Okay, Big Brother, let's try super hard!
+EV20041:33	Ogami	dlg	うん、がんばろう！	Yes, let's!
+EV20041:34	Kohran	dlg	さすがやなぁ、大神はん！/絶好調やないの！	You're really somethin', Ogami! You're on a roll!
+EV20041:35	Ogami	dlg	いや、これも/紅蘭が整備してくれた/天武のおかげさ。	No, it's all thanks to the Tenbu you tuned up for me, Kohran.
+EV20041:36	Kohran	dlg	えへへっ、おおきに！	Heheh, thanks a bunch!
+EV20041:37	Kohran	dlg	大神はんの天武は/念入りに整備してあるさかい/思う存分戦えるはずや！	I tuned your Tenbu extra careful, Ogami, so you oughta be able to fight to your heart's content!
+EV20041:38	Kohran	dlg	それに、大神はんには/いつもウチがついてる！/安心してや。	And you always got me on your side, Ogami! So don't you worry.
+EV20041:40	Kohran	dlg	さあ、大神はん、/ここが正念場や！/気ぃ入れてがんばろ！	C'mon, Ogami, this is the moment of truth! Let's get fired up and give it our all!
+EV20041:41	Ogami	dlg	ああ！　いくぞ、紅蘭！！	Right! Here we go, Kohran!!
+EV20041:42	Orihime	dlg	少尉さん、なかなか/やりまーす！	Mister Ensign, you're not bad at all!
+EV20041:43	Ogami	dlg	ハハハ……/織姫くんに負けては/いられないからね。	Ha ha ha... Well, I can't let you outdo me, Orihime.
+EV20041:44	Orihime	dlg	あたりまえでーす！/星組の戦いは、華麗なソロが/モットーでーす！	But of course! The brilliant solo, that is the Star Division's motto!
+EV20041:45	Orihime	dlg	でも、少尉さんとなら/少しはマシなデュオが/組めそうでーす！	But with you, Mister Ensign, I might manage a halfway decent duet!
+EV20041:47	Orihime	dlg	それでは少尉さん、/この程度の敵、軽～く/フィニッシュでーす！	Now then, Mister Ensign, let's give these little enemies a niiice, easy finish!
+EV20041:48	Ogami	dlg	ああ、がんばろう、/織姫くん！	Right, let's give it our all, Orihime!
+EV20041:49	Leni	dlg	隊長……/いい動きをしている……	Captain... You're moving well...
+EV20041:50	Ogami	dlg	いや、まだこれからだよ。/武蔵にはどんな強敵が/いるかわからないしね。	No, the real fight is still ahead. Who knows what powerful foes are on the Musashi?
+EV20041:51	Ogami	dlg	それに、これは/花組全員の戦いだ。俺だけ/がんばっても意味がないよ。	And this battle belongs to all of the Flower Division. It means nothing if I fight alone.
+EV20041:52	Leni	dlg	そう、戦いは/先の先を読みながら/行うもの……	Yes. In battle, you must always read several moves ahead...
+EV20041:53	Leni	dlg	それに隊長は、みんなのことも/考えながら戦っている。/優秀なリーダーだ。	And you think of everyone as you fight, Captain. You are an excellent leader.
+EV20041:55	Leni	dlg	隊長……もう、ボクは/使い捨てのチェスの駒/なんかじゃないね？	Captain... I'm not a disposable chess piece anymore, am I?
+EV20041:56	Ogami	dlg	ああ、その通り。/レニは俺の大事な/仲間だよ。	No, you're not. You're my precious comrade, Leni.
+EV20041:57	Leni	dlg	うん……/一緒に戦おう、隊長。	Yes... Let's fight together, Captain.
+== EV21001
+EV21001:8	Sakura	dlg	これが……/武蔵の中なの……	So this... is the inside of the Musashi...
+EV21001:9	Sumire	dlg	まるで……/中は生き物のようですわ。	It's as if... we were inside a living creature.
+EV21001:10	Iris	dlg	何だか……/キモチ悪い。	It feels kinda... yucky.
+EV21001:11	Kanna	dlg	けど……/行くしかねえな。	Yeah, but... we got no choice but to go on.
+EV21001:12	Orihime	dlg	いよいよ、わたしの/光武のデビュー戦でーす！	At last, my Koubu makes its big debut!
+EV21001:13	Kohran	dlg	織姫はん、レニはん。/光武はええ霊子甲冑や。/心配はいらんで！	Orihime, Leni, the Koubu's a fine suit of spiricle armor. Don't you worry about a thing!
+EV21001:14	Leni	dlg	ああ。/ボクも、大丈夫だ。	Right. I'll be fine, too.
+EV21001:15	Maria	dlg	ついに……/武蔵の中での戦いですね。	At long last... we fight inside the Musashi itself.
+EV21001:16	Ogami	dlg	ああ。/いよいよだな。	Yes. This is it.
+EV21001:18	Sakura	dlg	必ず……/必ず、生きて帰りましょうね。	We will... We will make it home alive, all right?
+EV21001:20	Sumire	dlg	必ず……/必ず、生きて帰りましょう。	We shall... We shall return home alive.
+EV21001:22	Maria	dlg	必ず……/必ず、生きて帰りましょう。	We will... We will return home alive.
+EV21001:24	Kanna	dlg	必ず……/必ず、生きて帰ろうぜ。	We're gonna... We're gonna get home alive, you hear?
+EV21001:26	Iris	dlg	必ず……/必ず、いっしょに帰ろうね。	For sure... We're all going home together, for sure, okay?
+EV21001:28	Kohran	dlg	必ず……/必ず、生きて帰ろうな。	We're gonna... We're gonna get home alive, for sure.
+EV21001:30	Orihime	dlg	必ず……/必ず、生きて帰りましょー。	For sure... We are going home alive, for sure!
+EV21001:32	Leni	dlg	必ず……/必ず、生きて帰ろう。	We will... We will go home alive.
+== EV21002
+EV21002:0	Ogami	dlg	よしっ！！/さあ先に進むぞ！	All right!! Let's push on!
+== EV21020
+EV21020:0	Kohran	dlg	大神はん！/妙なもんも置かれとるし/気ぃひきしめて行かんと！	Ogami! There's some mighty odd stuff around here. We better watch our step!
+EV21020:1	Sumire	dlg	確かに要注意ですわね。/あれにはわたくしの攻撃も/届きそうにありませんし……	We must indeed be careful. I doubt even my attacks would reach that thing...
+EV21020:2	Leni	dlg	あの大きさからすると/かなりのエネルギーを/必要とするはず……	Judging by its size, it must require a great deal of energy...
+EV21020:3	Kohran	dlg	となると、怪しいんは/地面につながっとる/あの「管」やな。	Which means the fishy bit is that pipe runnin' into the ground.
+EV21020:4	Kanna	dlg	砲台を壊すのは大変だけど/管なら踏みつぶすだけ……/それなら簡単だぜ！	Bustin' a gun battery's tough, but stompin' a pipe flat... That's easy!
+EV21020:5	Ogami	dlg	ああ、そうだな！/砲台も含めて/この場の敵を全滅させるぞ！	Yes, you're right! Let's wipe out every enemy here, gun batteries and all!
+== EV21031
+EV21031:1	Ogami	dlg	どうしたんだい……/さくらくん。	What's the matter... Sakura?
+EV21031:2	Sakura	dlg	ありがとうございます。/大神さんのおかげで/あたし、がんばれてます。	Thank you. It's because of you that I can keep going, Ogami.
+EV21031:3	Sakura	dlg	でも、大神さんが/近くにいてくれたら……	But if you were near me, Ogami...
+EV21031:4	Sakura	dlg	もっと強い力が/出せると思います……	I think I could be even stronger...
+EV21031:5	Ogami	dlg	さくらくん……/俺も、そう思うよ……	Sakura... I think so, too...
+== EV21032
+EV21032:1	Ogami	dlg	どうしたんだい……/すみれくん。	What's the matter... Sumire?
+EV21032:2	Sumire	dlg	いえ、ここまでこられたのも/少尉のおかげだなと/思いまして……	Oh, I was only thinking that it's thanks to you we have come this far, Ensign...
+EV21032:3	Sumire	dlg	少尉が近くに/いてくれるだけで……	Simply having you near me, Ensign...
+EV21032:4	Sumire	dlg	もっと強い力が/出せるような/気がいたしますわ……	I feel as though I could be stronger still...
+EV21032:5	Ogami	dlg	すみれくん……/俺も、そう思うよ……	Sumire... I think so, too...
+== EV21033
+EV21033:2	Maria	dlg	いえ……なんでもありません。	No... It's nothing.
+EV21033:3	Maria	dlg	ただ……/隊長が近くにいてくれたら/強い力が出せると……	Only that... if you were near me, Captain, I could be stronger...
+EV21033:4	Maria	dlg	……そう思います。	...Or so I believe.
+EV21033:5	Ogami	dlg	マリア……/俺も、そう思うよ……	Maria... I think so, too...
+== EV21034
+EV21034:1	Ogami	dlg	カンナ。/どうしたんだい……	Kanna. What's the matter...?
+EV21034:2	Kanna	dlg	隊長……/いろいろとありがとな。/みんな隊長のおかげだよ。	Captain... Thanks for everything. We owe it all to you.
+EV21034:3	Kanna	dlg	でも、隊長が/いっしょにいてくれたら……	But if you were right there with me, Captain...
+EV21034:4	Kanna	dlg	もっともっと力が/出せると思うんだ……	I think I could get way, way stronger...
+EV21034:5	Ogami	dlg	カンナ……/俺も、そう思うよ……	Kanna... I think so, too...
+== EV21035
+EV21035:0	Iris	dlg	えへっ！/お兄ちゃ～ん！	Hee hee! Big Brotherrr!
+EV21035:1	Ogami	dlg	アイリス！/どうしたんだい？	Iris! What's the matter?
+EV21035:2	Iris	dlg	アイリス、/お兄ちゃんのために/がんばるね！	Iris is gonna try super hard for you, Big Brother!
+EV21035:3	Iris	dlg	でも、お兄ちゃんが/いっしょにいてくれたら……	But if you were right here with Iris, Big Brother...
+EV21035:4	Iris	dlg	もっとすごい力が/出せるような/気がするんだ！	Iris feels like she could be even more amazingly strong!
+EV21035:5	Ogami	dlg	アイリス……/俺も、そう思うよ。	Iris... I think so, too.
+== EV21036
+EV21036:0	Kohran	dlg	大神はん。	Ogami.
+EV21036:1	Ogami	dlg	紅蘭……/どうしたんだい？	Kohran... What's the matter?
+EV21036:2	Kohran	dlg	ありがとう、大神はん。/ウチ……/いっぱいがんばるからな！	Thank you, Ogami. I'm... I'm gonna try as hard as I can!
+EV21036:3	Kohran	dlg	でも、大神はんが/近くにいてくれたら……	But if you were near me, Ogami...
+EV21036:4	Kohran	dlg	もっと強い力が/出せるような気がするんや。	I got a feelin' I could be even stronger.
+EV21036:5	Ogami	dlg	紅蘭……/俺も、そう思うよ。	Kohran... I think so, too.
+== EV21037
+EV21037:0	Orihime	dlg	チャオ！/少尉さーん！	Ciao! Mister Ensign!
+EV21037:1	Ogami	dlg	ははは、織姫くん。/どうしたんだい？	Ha ha ha, Orihime. What's the matter?
+EV21037:2	Orihime	dlg	ふふっ！　少尉さん、/わたしに/いっぱい力をくれましたー！	Hee hee! Mister Ensign, you've given me sooo much strength!
+EV21037:3	Orihime	dlg	でも、少尉さんが/もっと近くに/いてくれたら……	But if you were even nearer to me, Mister Ensign...
+EV21037:4	Orihime	dlg	超すごい力が/出せると思いまーす！	I think I could be suuuper strong!
+EV21037:5	Ogami	dlg	ははは。　/織姫くん……/俺も、そう思うよ。	Ha ha ha. Orihime... I think so, too.
+== EV21038
+EV21038:2	Leni	dlg	ボクは、隊長のおかげで/みんなから……/強い力をもらった。	Thanks to you, Captain... everyone has given me strength.
+EV21038:3	Leni	dlg	でも、隊長が/近くにいてくれたら……	But if you were near me, Captain...
+EV21038:4	Leni	dlg	もっと強い力が/出せるような気がする……	I feel I could be even stronger...
+EV21038:5	Ogami	dlg	レニ……/俺も、そう思うよ……	Leni... I think so, too...
+== EV21050
+EV21050:0	Ogami	dlg	これならいける！/俺たちの力は光武でも/降魔に十分通用するぞ！	We can do this! Even in the Koubu, our power is more than a match for the demons!
+== EV21051
+EV21051:0	Sakura	dlg	信じられないくらい/身体が軽い……/これなら……いけるわ！	My body feels so light, I can't believe it... This will work... We can do it!
+== EV21052
+EV21052:0	Sumire	dlg	ほほほほほ……/素晴らしい使い心地ですわ。/さすが光武ですわね。	Hohohohoho... It handles simply marvelously. That's the Koubu for you.
+== EV21053
+EV21053:0	Maria	dlg	すごい……これが/本当にあの光武だというの？/全く違う機体のようだわ。	Incredible... Is this really that same Koubu? It feels like an entirely different machine.
+== EV21054
+EV21054:0	Kanna	dlg	……驚いたな。この光武、/ウソみたいに動きがキレるぜ！/こりゃあ、すげぇ！	...Whoa. This Koubu's so quick on its feet, it's unreal! This is amazing!
+== EV21055
+EV21055:0	Iris	dlg	キャハ、お兄ちゃん！/アイリスの「こうぶ」、/すっごくいい感じだよ！	Eee, Big Brother! Iris's Koubu feels sooo good!
+== EV21056
+EV21056:0	Kohran	dlg	これや、この乗り心地……/やっぱり光武こそが霊子甲冑の/あるべき姿なんやな……	This is it, this ride right here... The Koubu really is what spiricle armor oughta be...
+== EV21057
+EV21057:0	Orihime	dlg	この光武すごいでーす！/これなら、もう誰も/わたしを止められませーん！	This Koubu is amaaazing! Now no one can stop me!
+== EV21058
+EV21058:0	Leni	dlg	……不思議だ。/旧式の機体なのに、霊力の/変換効率が高い。	...Strange. It's an old model, yet it converts spirit power so efficiently.
+EV21058:1	Leni	dlg	光武・改……/この霊子甲冑は、使える。	The Koubu Kai... This spiricle armor will serve.
+== EV21060
+EV21060:0	Ogami	dlg	よし、わかったぞ！/ここの砲台は/根元が弱点なんだ！	All right, I've got it! The base is the weak point of these gun batteries!
+EV21060:1	Sakura	dlg	やりました！/どうやら、ここの砲台は/根元が弱点のようです！	I did it! It looks like the base is the weak point of these gun batteries!
+EV21060:2	Sumire	dlg	やりましたわ！/どうやら、ここの砲台は/根元が弱点のようですわね！	I've done it! It would seem the base is the weak point of these gun batteries!
+EV21060:3	Maria	dlg	やったわ！/どうやら、ここの砲台は/根元が弱点のようね！	Got it! It appears the base is the weak point of these gun batteries!
+EV21060:4	Kanna	dlg	やったぜ！/どうやら、ここの砲台は/根元が弱いようだな！	Hell yeah! Looks like these gun batteries are weak at the base!
+EV21060:5	Iris	dlg	……あれ？/ここをたたいたら/こわれちゃったよ。	...Huh? Iris hit it here, and it went and broke.
+EV21060:6	Kohran	dlg	よっしゃ！/やっぱり、ここの砲台は/根元が弱点なんや！	All righty! Just like I figured, the base is the weak point of these gun batteries!
+EV21060:7	Orihime	dlg	ビンゴ！　みなさ～ん！/ここがねらい目でーす！	Bingo! Everyooone! Here's the spot to aim for!
+EV21060:8	Leni	dlg	……正解だ。/みんな、ここの砲台は/根元が弱点だよ。	...Correct. Everyone, the base is the weak point of these gun batteries.
+== EV21061
+EV21061:0	Ogami	dlg	よし、２つ破壊したぞ！/あと１つだ！	Good, that's two destroyed! One to go!
+EV21061:1	Sakura	dlg	大神さん、/２つめを破壊しました！/あと、１つですね。	Ogami, I destroyed the second one! That leaves just one.
+EV21061:2	Sumire	dlg	ほほほ、もう２つも/壊してしまいましたわ。/あと１つでよろしいのね。	Hohoho, why, I've broken two already. Only one more to go, I believe?
+EV21061:3	Maria	dlg	……これで、２つめね！/残りは、あと１つ！	...That makes two! One left!
+EV21061:4	Kanna	dlg	これで２つめも壊したな。/へっ、ちょろいもんだぜ！/これで残りは１つか！	There goes number two. Heh, piece of cake! Just one left!
+EV21061:5	Iris	dlg	ふたーっつ！/あと１つだね！	Twooo! One more to go!
+EV21061:6	Kohran	dlg	よっしゃ！/２つめ破壊したで、/あと１つや！	All righty! That's number two busted, one more to go!
+EV21061:7	Orihime	dlg	は～い、/こちら片付きましたー！/あと１つですねー。	Okaaay, all done over here! Only one left!
+EV21061:8	Leni	dlg	……２基め、機能停止。/残数、１基。	...Second battery disabled. Remaining: one.
+== EV21062
+EV21062:0	Ogami	dlg	よし！/これで砲台は/すべて破壊したぞ！	All right! That's every gun battery destroyed!
+EV21062:1	Sakura	dlg	やりました！/砲台は全滅ですね！	We did it! The gun batteries are all gone!
+EV21062:2	Sumire	dlg	ふふっ、この程度の砲台など/このわたくしにとっては/敵ではなかったですわね。	Hee hee, gun batteries of this sort were simply no match for me.
+EV21062:3	Maria	dlg	全砲台、撃破！/これで後が楽になるわね。	All gun batteries destroyed! That will make things easier from here.
+EV21062:4	Kanna	dlg	よしゃあ、これで最後だ！/終わったぜ、隊長！	All riiight, that's the last of 'em! All done, Captain!
+EV21062:5	Iris	dlg	わ～い、やった～！/全部やっつけちゃったよ、/お兄ちゃん！	Yaaay, we did it! Iris beat them all up, Big Brother!
+EV21062:6	Kohran	dlg	よっしゃ！/これで、砲台は/全部破壊したわけやな！	All righty! That oughta be every last gun battery busted!
+EV21062:7	Orihime	dlg	これが最後でーす！/こんなチャチな砲台なんて/あっという間に全滅でーす！	And that's the laaast one! Cheap little guns like these are gone in no time at all!
+EV21062:8	Leni	dlg	……全砲台沈黙。/第一次攻撃、完了。	...All gun batteries silenced. First strike complete.
+== EV22001
+EV22001:0	Kyogoku	dlg	私の、/全ての限りを尽くして……	With everything... that I have...
+EV22001:1	Kyogoku	dlg	貴様らを……/殺す！	I shall... kill you!
+EV22001:2	Sakura	dlg	お父様……/あたしたちは……負けません。	Father... We will not... lose.
+EV22001:3	Sakura	dlg	お父様に、必ず勝ちます！	We will defeat you, Father, no matter what!
+== EV22002
+EV22002:0	Kyogoku	dlg	私は……	I am...
+EV22002:1	Kyogoku	dlg	私は……/真宮寺……一馬……	I am... Kazuma... Shinguji...
+EV22002:2	Ogami	dlg	…………！	...!
+EV22002:3	Sakura	dlg	お父様！	Father!
+== EV22020
+EV22020:0	Maria	dlg	隊長……/ここが武蔵の中心部……	Captain... So this is the heart of the Musashi...
+EV22020:1	Sumire	dlg	あの核を破壊すれば/魔を封じることができる/……はずですわね。	Destroy that core, and we can seal away the evil... or so it should be.
+EV22020:2	Orihime	dlg	しかし、相手は/カルニバルの仮面の男……/正面突破は危険すぎまーす！	But our opponent is the man in the carnival mask... Charging straight in is too dangerous!
+EV22020:3	Sakura	dlg	大神さん。　/鬼王が攻撃してくるときは/柱のかげに隠れてください。	Ogami. When Oni-Oh attacks, please hide behind the pillars.
+EV22020:4	Sakura	dlg	鬼王の攻撃が/あたしの知っている技なら/それで防げるはずです……	If his attack is the technique I know, that should protect you...
+EV22020:6	Ogami	dlg	……わかった！/柱を盾にして鬼王に接近/「闇神威」を撃破するぞ！	...Got it! We'll use the pillars as shields, close in on Oni-Oh, and destroy the Yami Kamui!
+== EV22021
+EV22021:0	Oni-O	dlg	ほう……/少しは成長したらしいな……	Hoh... You seem to have grown somewhat...
+EV22021:1	Oni-O	dlg	私は……京極様のため……/負けるわけには……	For Lord Kyogoku's sake... I cannot... be defeated...
+EV22021:2	Kyogoku	dlg	黒鬼会最強の五行衆よ……/私に力を貸せ……	Five Elements, mightiest of the Black Demon Society... Lend me your power...
+== EV22022
+EV22022:0	Kyogoku	dlg	水狐よ！！/お前の力を私に貸せ！	Suiko!! Lend me your power!
+== EV22023
+EV22023:0	Kyogoku	dlg	木喰よ！！/お前の力を私に貸せ！	Mokujiki!! Lend me your power!
+== EV22024
+EV22024:0	Kyogoku	dlg	土蜘蛛よ！！/お前の力を私に貸せ！	Tsuchigumo!! Lend me your power!
+== EV22025
+EV22025:0	Kyogoku	dlg	火車よ！！/お前の力を私に貸せ！	Kasha!! Lend me your power!
+== EV22026
+EV22026:0	Kyogoku	dlg	金剛よ！！/お前の力を私に貸せ！	Kongo!! Lend me your power!
+== EV22027
+EV22027:0	Kyogoku	dlg	さぁ……次は、/お前たちに私の本当の力を/見せてやろう……	Now... I shall show you my true power...
+== EV22030
+EV22030:0	Sakura	dlg	お父様！/あたしです、さくらです！！/話を聞いてください！	Father! It's me, it's Sakura!! Please, listen to me!
+EV22030:1	Kyogoku	dlg	お前と話すことなど……/何もない。	I have nothing... to say to you.
+EV22030:2	Ogami	dlg	真宮寺大佐！/話を聞いてください！	Colonel Shinguji! Please listen to her!
+== EV22031
+EV22031:0	Kyogoku	dlg	ぬう……くっ……	Nngh... Kuh...
+EV22031:1	Sakura	dlg	どんなに邪悪なものに/心を奪われても……/心の……どこかに……	No matter what evil has stolen your heart... somewhere... deep in that heart...
+== EV22031
+EV22031:2	Sakura	dlg	お父様、思い出して！/仙台のおばあさまやお母様を！/あなたは、あたしの父です！	Father, remember! Grandmother and Mother in Sendai! You are my father!
+EV22031:5	Ogami	dlg	真宮寺大佐！	Colonel Shinguji!
+EV22031:6	Ogami	dlg	あなたは、鬼王ではない！/さくらくんの父親……/真宮寺一馬大佐です！	You're not Oni-Oh! You're Sakura's father... Colonel Kazuma Shinguji!
+== EV22040
+EV22040:0	Ogami	dlg	さくらくん、/……大丈夫かい？	Sakura... are you all right?
+EV22040:1	Sakura	dlg	ええ……/あたし、もう迷いません。	Yes... I won't waver anymore.
+EV22040:2	Sakura	dlg	お父様の心と魂を/救うためにも……/必ず、「鬼王」を倒します！！	To save my father's heart and soul... I will defeat Oni-Oh, no matter what!!
+EV22040:3	Ogami	dlg	ああ……/そうだね……	Yes... You're right...
+EV22040:4	Ogami	dlg	真宮寺大佐のためにも……	For Colonel Shinguji's sake...
+EV22040:5	Ogami	dlg	さくらくんのためにも……	For your sake, Sakura...
+EV22040:6	Ogami	dlg	真宮寺大佐のためにも/俺たちは、絶対に/負けるわけにはいかないな。	For Colonel Shinguji's sake, too, we absolutely cannot lose.
+EV22040:7	Sakura	dlg	はい……！	Right...!
+EV22040:8	Ogami	dlg	さくらくんのためにも/俺たちは、絶対に/負けるわけにはいかないな。	For your sake, too, Sakura, we absolutely cannot lose.
+EV22040:9	Sakura	dlg	ありがとうございます、/大神さん……	Thank you, Ogami...
+EV22040:11	Ogami	dlg	……この戦い、/絶対に負けられないな。	...This is one battle we absolutely cannot lose.
+EV22040:13	Ogami	dlg	……さあ、行こう！/さくらくん！	...Now, let's go, Sakura!
+EV22040:14	Sakura	dlg	はい！！	Right!!
+== EV23001
+EV23001:8	Iris	dlg	うわあーっ……/柱が、いっぱいあるよ……	Wooow... There are so many pillars...
+EV23001:9	Sumire	dlg	……どうやら、ここが/御柱の間のようですわね。	...It would seem this is the Chamber of the Great Pillar.
+EV23001:10	Sakura	dlg	お父様は……/御柱を斬れ、と/言っていました。	My father told us... to cut down the Great Pillar.
+EV23001:11	Leni	dlg	きっと、この柱が/武蔵のエネルギーを/制御しているんだ。	These pillars must be what controls the Musashi's energy.
+EV23001:12	Orihime	dlg	なんか、イヤなカンジ……/さっさと片づけましょー！	I don't like the feel of this... Let's hurry up and get it over with!
+EV23001:13	Kyogoku	dlg	そうはいかんぞ、/虫けらどもっ！	That you will not do, you vermin!
+EV23001:15	Kyogoku	dlg	武蔵は、/抑圧されし帝都のエネルギーを/吸い取り……	The Musashi drinks in the capital's oppressed energy...
+EV23001:16	Kyogoku	dlg	今、まさに/偽りの帝都に鉄槌を下す！	Now, at last, it brings the hammer down on this false capital!
+EV23001:17	Kyogoku	dlg	貴様らに、邪魔はさせぬわっ！	And you shall not stand in its way!
+EV23001:18	Kyogoku	dlg	出でよ！/降魔！！	Come forth, demons!!
+EV23001:19	Kanna	dlg	降魔だって！？	Demons!?
+EV23001:20	Sakura	dlg	な、なぜ降魔が！？/二剣二刀の儀が/行われたのに！？	Wh-Why are there demons!? We performed the Rite of Two Swords, Two Blades!
+EV23001:21	Kyogoku	dlg	二剣二刀の霊力など、/武蔵の中では無に等しい。/あははははははっ！	The spirit power of that rite is as nothing inside the Musashi. Ahahahahaha!
+EV23001:22	Kyogoku	dlg	ここが……/貴様らの死に場所だ！	This... is where you die!
+EV23001:23	Maria	dlg	隊長！	Captain!
+EV23001:24	Ogami	dlg	ああ、わかってる！/今こそ、全員の力を/結集するんだ！	Yes, I know! Now's the time for us all to join our strength together!
+== EV23002
+EV23002:0	Ogami	dlg	これが……最後の柱だ。	This is... the last pillar.
+EV23002:1	Ogami	dlg	帝都を守るために……/この柱を、打ち砕く！	To protect the capital... we'll shatter this pillar!
+EV23002:2	Ogami	dlg	いくぞ、みんな！/それぞれの思いをぶつけろっ！	Let's go, everyone! Hit it with everything you feel!
+EV23002:3	Sakura	dlg	おーっ！	Yeah!
+EV23002:4	Sumire	dlg	おーっ！	Yes!
+EV23002:5	Maria	dlg	おーっ！	Yes!
+EV23002:6	Kanna	dlg	おーっ！	Yeah!
+EV23002:8	Kohran	dlg	おーっ！	Yeah!
+EV23002:9	Orihime	dlg	おーっ！	Yeah!
+EV23002:10	Leni	dlg	おーっ！	Yes!
+EV23002:12	Maria	dlg	人々の喜びを奪う物は/絶対に許さないっ！	I will never forgive anything that robs people of their joy!
+EV23002:13	Sumire	dlg	わたくしたちには……/待っている人たちがいます！	There are people... waiting for us to return!
+EV23002:14	Kanna	dlg	人間の幸せが、/街をつくるんだ！	It's people's happiness that makes a city!
+EV23002:15	Iris	dlg	アイリスは、/みんなを傷つけるものを/ゆるさない！	Iris won't forgive anything that hurts everybody!
+EV23002:16	Kohran	dlg	人を不幸にする道具は/いらんのや！！	We got no use for tools that make folks miserable!!
+EV23002:17	Orihime	dlg	愛をあざける者は/愛によって滅びまーす！	Those who mock love shall be destroyed by love!
+EV23002:18	Leni	dlg	信じあう仲間の力を/思い知れ！	Learn the strength of comrades who trust each other!
+EV23002:19	Ogami	dlg	柱よ……/砕けろおおっ！！	Pillar... Shatterrrr!!
+EV23002:20	Ogami	dlg	やった……のか？	Did we... do it?
+EV23002:21	Leni	dlg	エネルギーの流れは……/止まっているよ。	The flow of energy... has stopped.
+EV23002:22	Kohran	dlg	これで、武蔵の制御も/失われたはずや！	That oughta mean the Musashi's outta control, too!
+EV23002:23	Kanna	dlg	ひゃっほーっ！/やったぜー！	Yahoooo! We did it!
+EV23002:24	Orihime	dlg	な、なにか……/まだ、ヘンです……	S-Something is... still not right...
+EV23002:26	Sumire	dlg	邪悪なエネルギーを/感じますわ……	I sense an evil energy...
+EV23002:27	Maria	dlg	みんな、/油断しちゃダメよ！	Everyone, don't let your guard down!
+EV23002:29	Sakura	dlg	……前進しよう！	...Let's move on!
+EV23002:30	Ogami	dlg	俺も……/邪悪なエネルギーを感じる……	So do I... I sense an evil energy...
+EV23002:31	Ogami	dlg	戦いは、終わりじゃない。/前進しよう！	The battle isn't over. Let's move on!
+EV23002:40	Ogami	dlg	……どうやら、戦いは/まだ終わりじゃないようだ。	...It seems the battle isn't over yet.
+EV23002:41	Ogami	dlg	みんな……/前進しよう。	Everyone... Let's move on.
+== EV23003
+EV23003:0	Ogami	dlg	しまった！！/怨霊の力が……	Oh, no!! The power of the vengeful spirits...
+EV23003:1	Kyogoku	dlg	はははははははは……	Hahahahahaha...
+== EV23010
+EV23010:0	Kyogoku	dlg	いでよ、怨霊！	Come forth, vengeful spirits!
+EV23010:1	Kyogoku	dlg	おまえたちを虐げ/かりそめの繁栄をむさぼった/奴等を食らい殺せ！	They trampled you and gorged on their fleeting prosperity! Devour them all!
+EV23010:2	Kyogoku	dlg	あははははは！/どうした華撃団？	Ahahahahaha! What is the matter, Combat Revue?
+EV23010:3	Kyogoku	dlg	我らの力は、まだまだ/この程度ではないぞ！	Our power goes far, far beyond this!
+EV23010:4	Kyogoku	dlg	いでよ！	Come forth!
+== EV23020
+EV23020:0	Ogami	dlg	京極……/しかし、今は御柱を/破壊するほうが先だ！	Kyogoku... But for now, destroying the Great Pillar comes first!
+EV23020:1	Sakura	dlg	はい。　感じます、大神さん。/まわりの８本の柱から/御柱への悪しき力の流れを。	Yes. I can feel it, Ogami. Evil power is flowing into it from the eight pillars around it.
+EV23020:2	Maria	dlg	あの赤く光った柱……/あそこに力が/集中しているようですね。	Those pillars glowing red... That seems to be where the power is concentrating.
+EV23020:3	Kohran	dlg	力をためた状態っちゅうのは、/裏をかえせば、火薬の詰まった/爆弾みたいなもんや。	A thing that's all chock-full of power is just like a bomb packed with gunpowder.
+EV23020:4	Kohran	dlg	その瞬間を狙えば/かんたんに/破壊できそうやで！	Hit 'em right at that moment, and I bet they'll bust real easy!
+EV23020:5	Ogami	dlg	なるほど……/力のたまった柱の方が/早く壊せるかもしれないな。	I see... So we may be able to break the charged pillars faster.
+== EV23021
+EV23021:0	Kyogoku	dlg	ふふふ、見るがいい。/御柱に力が満ちていくぞ……/あははははは！！	Heh heh heh, behold. Power is filling the Great Pillar... Ahahahaha!!
+== EV23022
+EV23022:0	Kyogoku	dlg	どうした華撃団……/貴様らの悪あがきも/そこまでか……？	What is the matter, Combat Revue...? Is that the end of your pitiful struggles...?
+== EV23023
+EV23023:0	Kyogoku	dlg	あはははは！/さぁ、まもなくだ！/武蔵の聞くがいい！	Ahahahaha! It is almost time! Listen well to the Musashi!
+== EV23041
+EV23041:0	Ogami	dlg	よし、やったぞ！/あと７本だ！！	All right, got it! Seven to go!!
+EV23041:1	Sakura	dlg	やったわ！/あと７本ですね！！	I did it! Seven to go!!
+EV23041:2	Sumire	dlg	やりましたわ！/あと７本ですわね！	I've done it! Seven more to go!
+EV23041:3	Maria	dlg	１つ！/……あと７本ね。	One! ...Seven left.
+EV23041:4	Kanna	dlg	よしっ！/あと７つだぜ！！	All right! Seven to go!!
+EV23041:5	Iris	dlg	やった～！/これであと７本だねっ！	Hooray! Now there's only seven left!
+EV23041:6	Kohran	dlg	よっしゃ！/あと、７本やで～！	All righty! Seven more to go!
+EV23041:7	Orihime	dlg	うふふっ！/あと７本ですねー！	Hee hee! Seven more to gooo!
+EV23041:8	Leni	dlg	アインス……	Eins...
+== EV23042
+EV23042:0	Ogami	dlg	よし！/これで２本だ！！	Good! That makes two!!
+EV23042:1	Sakura	dlg	２本目！/あと６本ですね！！	Number two! Six to go!!
+EV23042:2	Sumire	dlg	まだ２本目ですの？/……先は長いですわね。	Only the second? ...We've a long way to go.
+EV23042:3	Maria	dlg	よしっ！/これであと６本ね！	Good! That leaves six!
+EV23042:4	Kanna	dlg	これで２本目だ！/まだまだいくぜ！	That's number two! I'm just gettin' started!
+EV23042:5	Iris	dlg	やったあ！/あと６本だよね～！	Hooray! Six more, right?
+EV23042:6	Kohran	dlg	よしっ２本目や！/いっくでー！	Yeah, number two! Here I gooo!
+EV23042:7	Orihime	dlg	これで２本……/あと６本でーす！	That's two... Six more to go!
+EV23042:8	Leni	dlg	ツヴァイ……	Zwei...
+== EV23043
+EV23043:0	Ogami	dlg	あと５本か。/時間を気にしないとな……	Five to go, huh? We'd better watch the time...
+EV23043:1	Sakura	dlg	あと５本です！/がんばりましょう！	Five to go! Let's keep at it!
+EV23043:2	Sumire	dlg	あと５本ですわよ。/気はぬけませんわね。	Five to go. We mustn't slacken now.
+EV23043:3	Maria	dlg	あと５つ！/がんばりましょう！	Five left! Let's keep at it!
+EV23043:4	Kanna	dlg	これで３本目！/まだまだ、だな。	That's number three! Still a ways to go.
+EV23043:5	Iris	dlg	キャハ！/これで残りは５本だね！	Eee! Now there's only five left!
+EV23043:6	Kohran	dlg	あと５本や！/まだまだいけるでー！	Five to go! I still got plenty left in me!
+EV23043:7	Orihime	dlg	３本目でーす！/まだまだですねー！	Number three! Still a looong way to go!
+EV23043:8	Leni	dlg	ドライ……	Drei...
+EV23043:9	Kyogoku	dlg	あはははは！/無駄な努力をしおって、/もうやめておくことだ。	Ahahahaha! Such wasted effort. You may as well give up.
+EV23043:10	Kyogoku	dlg	貴様たちの力はその程度か！/あははははははははは！	Is that all the strength you have!? Ahahahahahahaha!
+== EV23044
+EV23044:0	Ogami	dlg	４本！/よし、あと半分だ！	Four! Good, halfway there!
+EV23044:1	Sakura	dlg	やった！/あと半分です！	Yes! Only half left!
+EV23044:2	Sumire	dlg	４本！/これで半分ですわね。	Four! That makes half of them.
+EV23044:3	Maria	dlg	４本目！！/これで半分ですね。	Number four!! That makes half.
+EV23044:4	Kanna	dlg	４本目だぜ！！/これで半分だな！	Number four!! That's half of 'em!
+EV23044:5	Iris	dlg	わーい！/これで半分だねー！	Yaaay! That's half!
+EV23044:6	Kohran	dlg	よっしゃ！/これで半分や！	All righty! That's half of 'em!
+EV23044:7	Orihime	dlg	うふふっ……/あと半分ですねー！	Hee hee... Only half left to gooo!
+EV23044:8	Leni	dlg	フィーア……	Vier...
+== EV23045
+EV23045:0	Ogami	dlg	やったぞ！/あと３本だ！！	Got it! Three to go!!
+EV23045:1	Sakura	dlg	やりました！/あと３本ですね！！	I did it! Three to go!!
+EV23045:2	Sumire	dlg	やりましたわ！/５本目ですわね。	I've done it! That makes five.
+EV23045:3	Maria	dlg	５つ！！/あと３本ね。	Five!! Three left.
+EV23045:4	Kanna	dlg	チェストォ！/５本目だぜ！！	Hi-yaaah! Number five!!
+EV23045:5	Iris	dlg	やったあ！/これであと３本だね～。	Hooray! Now there's only three left!
+EV23045:6	Kohran	dlg	あと、３本！/えー感じやでー！	Three to go! We're lookin' good!
+EV23045:7	Orihime	dlg	グラッツェ！/あと３本でーす！	Grazie! Three more to go!
+EV23045:8	Leni	dlg	フュンフ……	Fuenf...
+== EV23046
+EV23046:0	Ogami	dlg	あと２本！/もう少しだ！！	Two to go! Almost there!!
+EV23046:1	Sakura	dlg	あと２本！/……もう少しだわ！	Two to go! ...Almost there!
+EV23046:2	Sumire	dlg	これで６本ですわ。/もう少しですわね。	That makes six. We are nearly there.
+EV23046:3	Maria	dlg	あと２本！/もう少しです！	Two left! Almost there!
+EV23046:4	Kanna	dlg	よっしゃあ！/あと２本だぜ！	All riiight! Two to go!
+EV23046:5	Iris	dlg	６本目！/もうちょっとで終わりだね！	Number six! We're almost done!
+EV23046:6	Kohran	dlg	あと２本！/もう少しでしまいや！	Two to go! We're just about finished here!
+EV23046:7	Orihime	dlg	残り２本でーす！/あと少しですねー！	Only two left! Almost there!
+EV23046:8	Leni	dlg	ゼクス……	Sechs...
+EV23046:9	Kyogoku	dlg	さすがは帝国華撃団……/しかし、この京極慶吾の力を/……あなどるなよ！	Impressive, Imperial Combat Revue... But do not underestimate the might of Keigo Kyogoku!
+EV23046:10	Kyogoku	dlg	そろそろ、考えろ……/自分たちの死に方をな！/あははははははははは！	It is time you considered... how you would like to die! Ahahahahahahaha!
+== EV23047
+EV23047:0	Ogami	dlg	よし、あと１本だ！/待っていろ、京極慶吾！	Good, one to go! Just you wait, Keigo Kyogoku!
+EV23047:1	Sakura	dlg	やったわ！/あと１本です！	I did it! One to go!
+EV23047:2	Sumire	dlg	最後の１本まで、/気がぬけませんわね。	We mustn't slacken until the very last one.
+EV23047:3	Maria	dlg	あと１本です！	One left!
+EV23047:4	Kanna	dlg	よっしゃ！/あと１本だ！	All right! One to go!
+EV23047:5	Iris	dlg	やったあ！/これであと１本だねっ！	Hooray! Now there's only one left!
+EV23047:6	Kohran	dlg	さぁて、これで/残りはあと１本やで！	Well now, that leaves just the one!
+EV23047:7	Orihime	dlg	７本目でーす！/これで残りは/あと、１本でーす！！	Number seven! That leaves only ooone!
+EV23047:8	Leni	dlg	ズィーベン……	Sieben...
+== EV23061
+EV23061:0	Kohran	dlg	なぁ、さくらはん……/ウチらが並んでると、/大神はんも不安やろな。	Y'know, Sakura... Seein' the two of us side by side must make Ogami awful nervous.
+EV23061:1	Sakura	dlg	……え、どうして？	...Huh? Why?
+EV23061:2	Kohran	dlg	あはは、そら決まってるわ。/ウチら二人には深川のことが/あるさかいな。	Ahaha, ain't it obvious? After what the pair of us got up to in Fukagawa!
+EV23061:3	Sakura	dlg	ふふふ！　そうだったわね。/芸者姿で深川の料亭に……	Hee hee! Oh, that's right. At that restaurant in Fukagawa, dressed as geisha...
+EV23061:4	Kohran	dlg	でも、あの時も今も/ウチらは間違ったことを/正そうと戦ってる……	But then and now, we're fightin' to put right what's wrong...
+EV23061:5	Kohran	dlg	今こそ、ウチらの力を/発揮するチャンスや！/がんばろうで、さくらはん！	This is our big chance to show what we can do! Let's give it our all, Sakura!
+EV23061:6	Sakura	dlg	そうね！/がんばりましょう、紅蘭。	You're right! Let's give it our all, Kohran.
+== EV23063
+EV23063:0	Kanna	dlg	なあ、マリア。こうして/ならんでいると、あの頃を/思い出すよな？	Hey, Maria. Us standin' side by side like this... Takes ya back, don't it?
+EV23063:1	Maria	dlg	ええ……帝撃ができてから、/間もない頃のことね。あの頃は/まだ人もいなかったし……	Yes... to when the Combat Revue had only just been formed. There were so few of us then...
+EV23063:2	Kanna	dlg	そうだな、それに/隊長もいなかったもんな。	Yeah, and we didn't even have the Captain yet.
+EV23063:3	Maria	dlg	最初は、カンナと私、/そしてアイリス……	At first it was you and me, Kanna. And Iris...
+EV23063:4	Kanna	dlg	それから、紅蘭、すみれ、/さくら……そして隊長、/織姫、レニ……	Then Kohran, Sumire, Sakura... and the Captain, Orihime, Leni...
+EV23063:5	Maria	dlg	思えば、花組も/いくつもの戦いを乗り越えて/よく、ここまで来たものね。	Looking back, the Flower Division has survived so many battles to get this far.
+EV23063:6	Kanna	dlg	……ああ、/そして、これも/負けられない戦いだ。	...Yeah. And this is another one we can't lose.
+EV23063:7	Kanna	dlg	……がんばろうぜ、/マリア！	...Let's give it all we got, Maria!
+EV23063:8	Maria	dlg	そうね！/がんばりましょう、カンナ！	Yes! Let's give it our all, Kanna!
+== EV23064
+EV23064:0	Sumire	dlg	ちょっと、カンナさん、/そこをおどきになって！	Excuse me, Kanna. Kindly get out of my way!
+EV23064:1	Kanna	dlg	なんだとォ！　てめえが/よけろよ、サボテン女！/トゲがいてぇぜ！	Whaaat!? You get out of mine, cactus lady! Those thorns of yours hurt!
+EV23064:2	Sumire	dlg	そちらこそ、そのデカい図体で/ぶつかられたら、わたくしの/光武にキズがつきますわ！	If a great lump like you bumps into me, my Koubu will be scratched!
+EV23064:3	Sumire	dlg	まったく、この非常時に……/足並みがそろわないこと/はなはだしいですわ！	Honestly, in the middle of a crisis... We could not be more out of step if we tried!
+EV23064:4	Kanna	dlg	へっ、わかってるじゃねぇか！/今はおめぇにじゃれあってる/ヒマはねぇんだよ！	Hah, so you do get it! I got no time to horse around with you right now!
+EV23064:5	Kanna	dlg	こう敵が手強いと/今はネコの手でも/かりたいところだからな……	With enemies this tough, I'd take a helping hand from a cat if I could get it...
+EV23064:6	Kanna	dlg	いくらおめえでも/ネコよりはましだろうからな。/……手、かせよ！	And I guess even you gotta be better than a cat. ...So lend me a hand!
+EV23064:7	Sumire	dlg	……ふっ、あなたこそ、/わたくしの足を引っ張ったら/承知いたしませんわよ。	...Heh. And you had better not drag me down, or I shall never forgive you.
+EV23064:8	Kanna	dlg	へっ、勝手に言ってろ！！	Hah, talk all you like!!
+== EV23065
+EV23065:0	Iris	dlg	レニっ！	Leni!
+EV23065:1	Leni	dlg	……なんだい、アイリス？	...What is it, Iris?
+EV23065:2	Iris	dlg	ねぇ、/調子いいみたいだねっ！/レニ！	Hey, you're doing really great today, Leni!
+EV23065:3	Leni	dlg	……うん。/今、気持ちが/すごく充実しているんだ。	...Yes. Right now, I feel incredibly fulfilled.
+EV23065:4	Leni	dlg	みんなや……アイリスと/一緒に戦っているから。/ボクたち自身のために……	Because I'm fighting with everyone... and with you, Iris. For our own sakes...
+EV23065:5	Iris	dlg	キャハ！/よかった、レニが/明るくなってくれて！	Eee! Iris is so glad you're more cheerful now, Leni!
+EV23065:6	Leni	dlg	……う、うん。/充実して戦う、というのも/変な状態だけどね。	...Y-Yes. Although it is odd to feel fulfilled by fighting.
+EV23065:7	Iris	dlg	ううん、全然変じゃないよ。/アイリスも、レニと戦うの/楽しいもん！	Nuh-uh, it's not odd at all. Iris has fun fighting with you, too, Leni!
+EV23065:8	Leni	dlg	……あ、ああ。それじゃ、/アイリス、そろそろ/戦いに復帰しようか。	...Oh. Y-Yes. Well then, Iris, let's get back to the battle.
+EV23065:9	Iris	dlg	うん、がんばろうね！/レニ！	Uh-huh, let's try super hard, Leni!
+== EV23067
+EV23067:0	Sakura	dlg	大丈夫ですか、/織姫さん！	Are you all right, Orihime!?
+EV23067:1	Orihime	dlg	さくら、わたしのこと、/心配してくれたのですねー。/ありがとうございまーす！	Sakura, you were worried about me! Thank you sooo much!
+EV23067:2	Orihime	dlg	そういえば、帝撃に来て/初めての戦いでも、さくらに/かばってもらいましたね……	Now that I think of it, you shielded me in my first battle with the Combat Revue, too...
+EV23067:3	Sakura	dlg	織姫さん……	Orihime...
+EV23067:4	Orihime	dlg	あの時、さくらに/言われた意味、/今ならよくわかりまーす！	What you told me back then, Sakura... Now I understand it perfectly!
+EV23067:5	Orihime	dlg	さくらが危なくなったら、/今度はわたしが、助けに/行きまーす！	If you are ever in danger, Sakura, this time I will come and save you!
+EV23067:7	Orihime	dlg	さぁ、さくら！/行くでーす！！	Now, Sakura! Here we go!!
+== EV23068
+EV23068:0	Leni	dlg	織姫……	Orihime...
+EV23068:1	Orihime	dlg	……レニ。/どうかしましたかー？	...Leni. Is something the matter?
+EV23068:2	Leni	dlg	花組も……やるね。/みんなの息があった/いい戦いをしている。	The Flower Division... is good. They fight well, all of them in step.
+EV23068:3	Orihime	dlg	ええ。くやしいですけどー、/わたしたち星組では/マネできないことでーす。	Yes. I hate to admit it, but we in the Star Division could never do that.
+EV23068:4	Leni	dlg	戦術や破壊効率は……/ボクたちのほうが/上なのにね。	Even though our tactics and destructive efficiency... are superior.
+EV23068:5	Orihime	dlg	ホント、不思議ですねー。/みんながまとまると、/こんな力が出せるなんてー。	It really is a mystery! Who knew that everyone pulling together could be so powerful?
+EV23068:6	Orihime	dlg	……でも、やっぱり/わたしたちがいないと、花組は/頼りないでーす！	...But even so, without us, the Flower Division just can't manage!
+EV23068:7	Orihime	dlg	さあ、わたしたちが/動かないと、みなさんが/困ってしまいまーす！	Come on, if we don't get moving, everyone will be in sooo much trouble!
+EV23068:8	Leni	dlg	……同感。/行こう、織姫。	...I agree. Let's go, Orihime.
+== EV24001
+EV24001:1	Ogami	dlg	京極……/お前だけは、絶対に許さない！	Kyogoku... You're the one man I will never forgive!
+EV24001:2	Kyogoku	dlg	ほざけっ！/理想なき虫けらどもに/何がわかるっ！	Spare me your prattle! What can vermin without ideals ever understand!?
+EV24001:3	Kyogoku	dlg	力こそ正義だ！/勝つことこそ正義だ！/血を流すことこそ正義だ！	Strength is justice! Victory is justice! The shedding of blood is justice!
+EV24001:4	Ogami	dlg	お前の負けだ、京極……	You've lost, Kyogoku...
+EV24001:5	Ogami	dlg	愛のないところに/正義はない！	Where there is no love, there is no justice!
+== EV24002
+EV24002:0	Ogami	dlg	京極……これまでだ。	Kyogoku... It's over.
+EV24002:1	Kanna	dlg	勝負あったようだな。	Looks like that settles it.
+EV24002:2	Kyogoku	dlg	うぐぐ……/くく……ふふふ……/わはははははは！	Urgh... Heh... Heh heh heh... Wahahahahaha!
+EV24002:3	Kyogoku	dlg	こ……これからが……/新皇の……本当の力……	N... Now you will see... Shinnou's... true power...
+EV24002:4	Kyogoku	dlg	うげげげげげ……	Urgegegegegeh...
+EV24002:5	Sumire	dlg	なっ……何事ですの！？	Wh... What is happening!?
+EV24002:6	Maria	dlg	こ……これは！？	Wh... What is this!?
+EV24002:7	Kyogoku	dlg	ぐわあああああ……	Graaaaaagh...
+EV24002:8	Leni	dlg	新皇が……京極を……	Shinnou is... Kyogoku is being...
+== EV24021
+EV24021:0	Ogami	dlg	いくぞ！　京極！！/帝都の未来のため、/俺たちの未来のため……	Here we come, Kyogoku!! For the capital's future, and for our own...
+EV24021:1	Ogami	dlg	そのために……	And for that...
+EV24021:2	Ogami	dlg	力を貸してくれ……/さくらくん！	Lend me your strength... Sakura!
+EV24021:3	Sakura	dlg	はい、もちろんです！/あたしたちの手で、必ず/京極を倒しましょう！	Yes, of course! Let's defeat Kyogoku with our own hands, no matter what!
+EV24021:4	Sakura	dlg	そして、京極に/あたしたち帝撃花組の正義を/見せてやりましょう！！	And let's show Kyogoku the justice of the Flower Division!!
+EV24021:5	Ogami	dlg	ああ……/よしっ、いくぞ！	Yes... All right, here we go!
+EV24021:6	Ogami	dlg	力を貸してくれ……/すみれくん！	Lend me your strength... Sumire!
+EV24021:7	Sumire	dlg	ほほほ、もちろんですわ。	Hohoho, but of course.
+EV24021:8	Sumire	dlg	今こそ、わたくしたちの/正義を示すときですわ！/さぁ、参りますわよ、少尉！	Now is the time to show what our justice means! Come, let us be off, Ensign!
+EV24021:9	Ogami	dlg	ああ、いくぞ！/すみれくん！	Yes, let's go, Sumire!
+EV24021:10	Ogami	dlg	力を貸してくれ……/マリア！	Lend me your strength... Maria!
+EV24021:11	Maria	dlg	もちろん、/お手伝いします、隊長。	Of course I'll help you, Captain.
+EV24021:12	Maria	dlg	さあ、行きましょう、/隊長！　私たちの正義を/示すために！	Now, let's go, Captain! To show him our justice!
+EV24021:13	Ogami	dlg	ああ、いくぞ！/マリア！	Yes, let's go, Maria!
+EV24021:14	Ogami	dlg	力を貸してくれ……/カンナ！	Lend me your strength... Kanna!
+EV24021:15	Kanna	dlg	ああ、もちろんだぜ。/ここがあたいらの正念場/だからな！	Yeah, you bet. This is the moment of truth for us!
+EV24021:16	Kanna	dlg	さあ、隊長、あたいらが/正しいってことを、あの野郎に/見せてやろうぜ！	C'mon, Captain, let's show that creep that we're the ones in the right!
+EV24021:17	Ogami	dlg	ああ、いくぞ！/カンナ！	Yes, let's go, Kanna!
+EV24021:18	Ogami	dlg	力を貸してくれ……/アイリス！	Lend me your strength... Iris!
+EV24021:19	Iris	dlg	うん！　アイリスは/いつでも、お兄ちゃんと/一緒だよ。	Uh-huh! Iris is always with you, Big Brother.
+EV24021:20	Iris	dlg	いこっ！　お兄ちゃん！/悪いヤツをコテンパンに/やっつけちゃお！	Let's go, Big Brother! Let's beat that bad guy to a pulp!
+EV24021:21	Ogami	dlg	ああ、いこう！/アイリス！	Yes, let's go, Iris!
+EV24021:22	Ogami	dlg	力を貸してくれ……/紅蘭！	Lend me your strength... Kohran!
+EV24021:23	Kohran	dlg	よっしゃ、/まかしとき！	All righty, leave it to me!
+EV24021:24	Kohran	dlg	行くで、大神はん！/京極の考えが「正義」やない/ことを証明してみせるんや！	Let's go, Ogami! We're gonna prove that what Kyogoku's got in his head ain't justice!
+EV24021:25	Ogami	dlg	ああ、いこう！/紅蘭！	Yes, let's go, Kohran!
+EV24021:26	Ogami	dlg	力を貸してくれ……/織姫くん！	Lend me your strength... Orihime!
+EV24021:27	Orihime	dlg	もちろんでーす！/京極とかいう、あの男/とてもムカつきまーす！	But of course! That Kyogoku or whatever he's called makes me sooo angry!
+EV24021:28	Orihime	dlg	行きましょう、少尉さん！/正義はわたしたちと共にある/ことを教えてやるのでーす！	Let's go, Mister Ensign! We'll teach him that justice is on our side!
+EV24021:29	Ogami	dlg	ああ、いこう！/織姫くん！	Yes, let's go, Orihime!
+EV24021:30	Ogami	dlg	力を貸してくれ……/レニ！	Lend me your strength... Leni!
+EV24021:31	Leni	dlg	……了解。/ボクで良ければ/全力で援護するよ。	...Roger. If I will do, I'll support you with all my strength.
+EV24021:32	Leni	dlg	帝都はボクとみんなが/出会った大切な街だ。だから、/絶対に守ってみせる！	The capital is precious: it's where I met everyone. So I will protect it, no matter what!
+EV24021:33	Ogami	dlg	ああ、いくぞ！/レニ！	Yes, let's go, Leni!
+EV24021:34	Sakura	dlg	帝都のために、/みんなのために、そして……/お父様のために！	For the capital, for everyone, and... for my father!
+EV24021:35	Sumire	dlg	少尉のおそばには、/常にこのわたくしが/ついておりますもの。	After all, Ensign, I am forever at your side.
+EV24021:36	Maria	dlg	帝撃花組の名にかけて/京極の思うようには/させません！	In the name of the Flower Division, we will not let Kyogoku have his way!
+EV24021:37	Kanna	dlg	あたいらがいる限り、/京極の野郎が考えてる/ようにはさせないぜ！	Long as we're around, nothin's gonna go the way that creep Kyogoku wants!
+EV24021:38	Iris	dlg	それに、アイリス、/悪いヤツは/ぜったい許さないもん！	And Iris is never, ever gonna forgive bad guys!
+EV24021:39	Kohran	dlg	自分の野望のために、帝都を/破壊しようとするようなヤツは/絶対に許せへんで！	Anybody who'd wreck the capital for his own ambition, I ain't ever gonna forgive!
+EV24021:40	Orihime	dlg	……それに、せっかく/気に入ってきた帝都を/壊されてはたまりませーん！	...Besides, I was just starting to like this city! I won't have it smashed to bits!
+EV24021:41	Leni	dlg	京極のいう正義には/ボクは共感できないから。/それに……	Because I can't agree with what Kyogoku calls justice. And besides...
+EV24021:42	Ogami	dlg	……必ず、貴様を/倒してみせる！！	...We will defeat you, no matter what!!
+== EV24040
+EV24040:0	Ogami	dlg	くっ……/攻撃がきかないのか！？	Ngh... Aren't our attacks working!?
+EV24040:1	Kyogoku	dlg	愚か者め……/そんな攻撃など効きはしない！	Fools... Attacks like those will never work!
+EV24040:2	Ogami	dlg	くそ、あの腕がジャマをして/攻撃を防がれている……/機会を待つしかないのか……	Damn, those arms get in the way and block our attacks... Do we just have to wait for a chance?
+EV24040:3	Sakura	dlg	わたしの剣が……/……きかない！？	My sword... does nothing!?
+EV24040:5	Sakura	dlg	何も……できないなんて。/でも、必ず隙ができるはず/そこをつけば……	There's nothing... I can do. But he's bound to leave an opening. If I strike then...
+EV24040:6	Sumire	dlg	神崎風塵流・免許皆伝の/わたくしのナギナタが……/……きかない！？	I am a full master of the Kanzaki Wind-and-Dust Style, and my naginata... does nothing!?
+EV24040:8	Sumire	dlg	ふん、次にその腕がどいた時。/わたくしが、引導を……/渡してさしあげますわ！	Hmph. The next time those arms move aside, I shall see that you... meet your end!
+EV24040:9	Maria	dlg	私の攻撃が……/……通じない！？	My attacks... aren't getting through!?
+EV24040:11	Maria	dlg	やはり、あの腕が問題ですね。/機会をみて、攻撃するしか/なさそうですね……	So those arms are the problem. It seems we must wait for the right moment to attack...
+EV24040:12	Kanna	dlg	あたいの拳が……/……きいてねえのか！？	My fists... ain't doin' a thing!?
+EV24040:14	Kanna	dlg	あの腕さえなければ……/あたいの空手で/ぶっ壊してやるのに！	If it weren't for those arms... I'd smash that thing to bits with my karate!
+EV24040:15	Iris	dlg	あれ？　/アイリスのこうげきが/……きいてないの！？	Huh? Iris's attacks... aren't working!?
+EV24040:17	Iris	dlg	どうしよう……/あの手がどかないと。/こわすのたいへんだよ……	What do we do...? If those arms don't move, it's gonna be super hard to break...
+EV24040:18	Kohran	dlg	なんちゅう、防御力や！？/ウチの攻撃が/まったく効かへんのか！？	What kinda armor is that!? My attacks ain't even makin' a dent!?
+EV24040:20	Kohran	dlg	どうやら、あの腕が問題やな。/あれが、どかんことには……/はなしにならんなー。	Looks like those arms are the trouble. Till they move... we ain't gettin' anywhere.
+EV24040:21	Orihime	dlg	わたしの攻撃がきかないなんて/アンビリーバブルでーす！	My attack didn't work!? That's unbelievable!
+EV24040:23	Orihime	dlg	あの、じゃまな腕がどかないと/あれを倒すのはかなり、/大変そうですねー。	Unless those pesky arms move, taking that thing down will be awfully hard!
+EV24040:24	Leni	dlg	攻撃命中……/敵への損害……軽微！？	Attack on target... Damage to enemy... negligible!?
+EV24040:26	Leni	dlg	あの腕の防御力……/このままでは破壊は難しい……/しかし、機会は必ずくる……	The defense of those arms... Hard to destroy as things stand... But a chance will come...
+== EV25001
+EV25001:0	Kyogoku	dlg	我は……/我は……新皇。	I am... I am... Shinnou.
+EV25001:1	Sakura	dlg	な……なんてことなの……	H... How horrible...
+EV25001:2	Sumire	dlg	みにくい……	How hideous...
+EV25001:3	Kanna	dlg	くそっ……/信じられねえもんが/出てきやがったぜ……	Dammit... Now there's somethin' I can't believe I'm seein'...
+EV25001:4	Kyogoku	dlg	力なき者は……/死ね。	Those without power... shall die.
+EV25001:5	Sakura	dlg	そうはいかないわ！/花組は、あなたなんかに/絶対に負けない！	We won't let you! The Flower Division will never lose to the likes of you!
+EV25001:6	Sakura	dlg	さあ、大神さん！	Come on, Ogami!
+EV25001:7	Sumire	dlg	そうはいきませんことよ。/花組は、あなたなどに/絶対に負けませんわ！	I think not. The Flower Division shall never lose to the likes of you!
+EV25001:8	Sumire	dlg	さあ、少尉！	Come, Ensign!
+EV25001:9	Maria	dlg	そうはいかないわ！/花組は、おまえなんかに/絶対に負けないわよ！	We won't let you! The Flower Division will never be beaten by the likes of you!
+EV25001:10	Maria	dlg	さあ、隊長！	Now, Captain!
+EV25001:11	Kanna	dlg	そうはいかねえぜ。/花組は、お前なんかに/絶対に負けやしねえよ！	Not a chance. The Flower Division's never gonna lose to the likes of you!
+EV25001:12	Kanna	dlg	さあ、隊長！	C'mon, Captain!
+EV25001:13	Iris	dlg	そうはいかないよー！/花組は、ぜーったいに/負けないもん！	No way! The Flower Division is never, ever, EVER gonna lose!
+EV25001:14	Iris	dlg	お兄ちゃん！	Big Brother!
+EV25001:15	Kohran	dlg	そうはいかんでー。/花組は、お前なんかに/絶対負けへんからな！	Nothin' doin'! The Flower Division ain't ever gonna lose to the likes of you!
+EV25001:16	Kohran	dlg	さあ、大神はん！	C'mon, Ogami!
+EV25001:17	Orihime	dlg	そうはいかないで～す！/花組は、あなたなんかに/絶対に負けませ～ん！	Oh nooo, you don't! The Flower Division will never, ever lose to the likes of you!
+EV25001:18	Orihime	dlg	さあ、少尉さ～ん！	Come on, Mister Ensign!
+EV25001:19	Leni	dlg	そうはいかない。/花組は、お前なんかに/絶対に負けない。	No. The Flower Division will never lose to the likes of you.
+EV25001:20	Leni	dlg	さあ、隊長。	Now, Captain.
+EV25001:24	Kanna	dlg	隊長！	Captain!
+EV25001:26	Kohran	dlg	大神はん！	Ogami!
+EV25001:27	Orihime	dlg	少尉さ～ん！	Mister Ensign!
+EV25001:28	Leni	dlg	隊長！	Captain!
+EV25001:29	Ogami	dlg	悪を蹴散らし、/正義を示す……/それが、帝国華撃団だ！	To scatter evil and show the way of justice... That is the Imperial Combat Revue!
+EV25001:30	Ogami	dlg	みんな、必ず勝とう！/そして、必ず生きて帰ろう！	Everyone, we're going to win! And we're going to make it home alive!
+EV25001:31	Ogami	dlg	あっ、あれは！？	Ah! What's that!?
+== EV25002
+EV25002:0	Kyogoku	dlg	わ……私の理想が……/こんな……ところで……	M... My ideals... In a place... like this...
+EV25002:1	Ogami	dlg	今を生きる人々の/すべて滅ぼすことなど……/間違っている。	To destroy everyone living in the here and now... is wrong.
+EV25002:2	Ogami	dlg	みんなの未来を守る……/それが、俺たちの正義だ！	To protect everyone's future... That is our justice!
+EV25002:3	Kyogoku	dlg	お前たちは、/何もわかってはいない！	You understand nothing!
+EV25002:4	Kyogoku	dlg	私を倒したとしても、/何の解決にもなりはしない！	Even if you strike me down, it will solve nothing!
+EV25002:5	Kyogoku	dlg	この帝都は、一度すべて/破壊されるべきなのだ。/浄化されるべきなのだ。	This capital should be destroyed, every stone of it. It should be purified.
+EV25002:6	Kyogoku	dlg	わが理想を受け継ぐものは……/必ず、現れる。	One who inherits my ideals... is certain to appear.
+EV25002:7	Kyogoku	dlg	その日のために……/貴様らを、地獄の/道連れにしてやる！	And for the sake of that day... I shall drag you all down to hell with me!
+EV25002:8	Ogami	dlg	京極……/これで、終わりだ！	Kyogoku... This is the end!
+== EV25003
+EV25003:0	Kyogoku	dlg	ふふっ……いいぞ。/貴様ら、もっと/その力を我に示せ……	Heh heh... Good. Show me... more of that power of yours...
+EV25003:1	Sakura	dlg	なぜ？/効いていないというの……	Why? Is it having no effect...?
+EV25003:2	Sumire	dlg	いったい……/どういうことですの？	Whatever... does this mean?
+EV25003:3	Maria	dlg	なに？/効いてないというの？	What? Is it having no effect?
+EV25003:4	Kanna	dlg	なんなんだよ。/こいつはいったい……	What the heck? What is this thing...?
+EV25003:5	Iris	dlg	ぜーんぜん、ヘイキなの？	It didn't hurt him one bit?
+EV25003:6	Kohran	dlg	な、なんや？/……なんなんやこいつ。	Wh-What? ...What in blazes is this thing?
+EV25003:7	Orihime	dlg	なんですかー！/ふざけたヤツですねー！	What is this!? He's making fun of us!
+EV25003:8	Leni	dlg	効いて……ない？	No... effect?
+== EV25004
+EV25004:0	Kyogoku	dlg	女……/お前を認めよう……	Woman... I acknowledge you...
+EV25004:1	Kyogoku	dlg	力こそが、すべて……/お前の力こそ、/求めしもの……	Power is everything... Your power is the very thing I have sought...
+EV25004:2	Kyogoku	dlg	来い、女……/この新皇のもとへ……	Come, woman... Come to Shinnou...
+EV25004:3	Sakura	dlg	お前は、わかっていない。/みんながいるから……/あたしは戦える。	You don't understand. It's because everyone is with me... that I can fight.
+EV25004:4	Sakura	dlg	愛する人がいるから/あたしは/戦うことができる！	It's because there is someone I love... that I'm able to fight!
+EV25004:5	Sakura	dlg	いきましょう、大神さん！/あたしたちの力を……/今こそ、見せるときです！	Let's go, Ogami! Now is the time to show him... what our strength is!
+EV25004:6	Sumire	dlg	わたくしは……/誰にも、屈しません。	I... bow to no one.
+EV25004:7	Sumire	dlg	愛する人とともに……/自分の信じた道を行きます！	Together with the one I love... I shall walk the path I believe in!
+EV25004:8	Sumire	dlg	少尉……/二人で、必ず舞いましょう。/勝利の……舞いを！	Ensign... The two of us shall dance. The dance... of victory!
+EV25004:9	Maria	dlg	私は……迷わない。/私には、花組がいる。	I... will not waver. I have the Flower Division.
+EV25004:10	Maria	dlg	私のそばに/いつもいてくれる……/大事な人がいる。	And I have someone precious... who is always by my side.
+EV25004:11	Maria	dlg	隊長……信じています。	Captain... I believe in you.
+EV25004:12	Kanna	dlg	お前……誰かのために/戦ったことがあるのかい？	You... Have you ever once fought for somebody else?
+EV25004:13	Kanna	dlg	大事な人が/そばにいるだけで……/無限大の力が出せるんだぜ！	Just havin' someone who matters right there with you... makes your strength limitless!
+EV25004:14	Kanna	dlg	今のあたいには……/隊長がついている！/お前なんかに負けやしねえ！！	And right now... I got the Captain with me! No way I'm losin' to the likes of you!!
+EV25004:15	Iris	dlg	アイリスは……/パパが好き！/ママが好き！	Iris... loves Papa! Iris loves Mama!
+EV25004:16	Iris	dlg	花組のみんなが好き！/街のみんなが好き！/ジャンポールが好き！	Iris loves everyone in the Flower Division! And everyone in the city! And Jean-Paul!
+EV25004:17	Iris	dlg	そして、お兄ちゃんが大好き！/アイリスは……/みんなといっしょに戦う！	And Iris loves Big Brother most of all! Iris... is gonna fight together with everybody!
+EV25004:18	Kohran	dlg	アンタは、わかってへん。/みんながおるから……/ウチは戦える。	You just don't get it. It's 'cause everybody's with me... that I can fight.
+EV25004:19	Kohran	dlg	大事な人がおるから……/その人の笑顔があるから……/ウチは戦えるんや！	It's 'cause there's someone who matters to me... 'cause of that smile... that I can fight!
+EV25004:20	Kohran	dlg	いこう、大神はん！/二人で、でっかい花火/打ち上げよ！	Let's go, Ogami! You and me, we're gonna set off one whopper of a firework!
+EV25004:21	Orihime	dlg	残念ですけどー、/あなたごときじゃ、わたしに/つりあいませーん！	I'm sooo sorry, but the likes of you are no match for me!
+EV25004:22	Orihime	dlg	わたしにつりあう/ジェントルマンは、/たった一人だけ……	There is only one gentleman in all the world who is a match for me...
+EV25004:23	Orihime	dlg	少尉さん。/わたしのこと、しっかり/エスコートしてくださーい！	Mister Ensign. Be sure to escort me properly, pleeease!
+EV25004:24	Leni	dlg	ボクも、力だけを/信じていた時があった。	There was a time when I, too, believed only in power.
+EV25004:25	Leni	dlg	だけど、そんなボクを……/命がけで/救ってくれた人がいた。	But there was someone who risked his life... to save me from that.
+EV25004:26	Leni	dlg	その人のために……/そして、みんなのために……/ボクは、戦う！	For his sake... and for everyone's sake... I will fight!
+EV25004:27	Kyogoku	dlg	ここまでやるとはな……/だがこれで/お前も終わりだ……	I did not think you would come this far... But this is the end for you...
+EV25004:28	Ogami	dlg	そうはいくか！	Oh, no, it isn't!
+== EV25006
+EV25006:1	Kyogoku	dlg	力こそが、すべて……/お前の力こそ、/我が求めしもの……	Power is everything... Your power is the very thing I have sought...
+EV25006:18	Kohran	dlg	アンタ、わかってへん。/みんながおるから……/ウチは戦える。	You just don't get it. It's 'cause everybody's with me... that I can fight.
+== EV25021
+EV25021:0	Sakura	dlg	お父様……/見ていてください。	Father... Please watch over me.
+EV25021:1	Sakura	dlg	この戦い……/必ず、勝ってみせます！	I will win... this battle, no matter what!
+== EV25022
+EV25022:0	Sumire	dlg	この神崎すみれ/一世一代の晴れ舞台！	Behold Sumire Kanzaki, upon the grandest stage of her life!
+EV25022:1	Sumire	dlg	さあ、とくと/ご覧あそばせ！	Now, feast your eyes to your heart's content!
+== EV25023
+EV25023:0	Maria	dlg	戦いがあれば、/その数だけ悲しみがある……	For every battle, there is a sorrow...
+EV25023:1	Maria	dlg	その悲しみを、これ以上/繰り返さないためにも……/これが、最後の戦いよ！	So that those sorrows are never repeated... let this battle be the last!
+== EV25024
+EV25024:0	Kanna	dlg	これ以上、帝都には/指一本ふれさせねえ！	You're not layin' one more finger on the capital!
+EV25024:1	Kanna	dlg	あたいの拳は、/帝都の人たちの怒りだぜ！	My fists carry the anger of everybody who lives there!
+== EV25025
+EV25025:0	Iris	dlg	パパ……ママ……/アイリス、がんばるよ！	Papa... Mama... Iris is gonna do her best!
+EV25025:1	Iris	dlg	アイリスの力を/みんなのために/いーっぱい使うんだ！	Iris is gonna use lots and lots of her power, for everybody!
+== EV25026
+EV25026:0	Kohran	dlg	今のウチがあるのは……/帝国華撃団があったからや。	I'm only who I am today... 'cause there was an Imperial Combat Revue.
+EV25026:1	Kohran	dlg	米田はんたちのぶんまで……/ウチ、がんばるで！	For old Yoneda and all the rest of 'em... I'm gonna give it my all!
+== EV25027
+EV25027:0	Orihime	dlg	ソレッタ・織姫、/今日だけは本気を/出させてもらいまーす！	Today, and today only, Orihime Soletta is going to get serious!
+EV25027:1	Orihime	dlg	いきます！/地中海の赤い風！	Here I come! The red wind of the Mediterranean!
+== EV25028
+EV25028:0	Leni	dlg	ボクは……/もう一人じゃない。	I am... no longer alone.
+EV25028:1	Leni	dlg	自分のため……/みんなのため……/ボクは、戦う！	For myself... and for everyone... I will fight!
+== EV25030
+EV25030:0	Kyogoku	dlg	ふふふ……/貴様らの力……/見せてもらおう。	Heh heh heh... Let us see... this power of yours.
+EV25030:1	Sakura	dlg	くっ……/見てなさい！	Ngh... Just you watch!
+EV25030:2	Sumire	dlg	ふんっ！/後悔させてあげますわ、/三下！	Hmph! I shall make you regret that, you third-rate nobody!
+EV25030:3	Maria	dlg	ええ……/見せてあげるわ。	Very well... I'll show you.
+EV25030:4	Kanna	dlg	見せてやるぜ！/あたいの力！	I'll show you, all right! This is my power!
+EV25030:5	Iris	dlg	アイリス、負けないもん！	Iris isn't gonna lose!
+== EV25030
+EV25030:6	Kohran	dlg	ウチらをなめとると/後悔するで！	Sell us short and you're gonna be sorry!
+EV25030:7	Orihime	dlg	言われなくても/そうするつもりでーす！	I was going to do that whether you asked or not!
+EV25030:8	Leni	dlg	…………いくよ。	...Here I come.
+== EV26001
+EV26001:0	Ogami	dlg	ふう……/終わったな。	Phew... It's over.
+EV26001:1	Sakura	dlg	はいっ！/久しぶりの戦闘で/緊張してしまいました。	Yes! It's been so long since my last battle, I was all nerves.
+EV26001:2	Iris	dlg	えへっ！/アイリスもがんばったよ！	Hee hee! Iris did her best, too!
+EV26001:3	Orihime	dlg	あーあ！　早くもどって/シャワーでも浴びたいでーす！	Ahhh! I just want to hurry back and take a nice shower!
+EV26001:4	Orihime	dlg	フフフ……	Heh heh heh...
+EV26001:5	Sakura	dlg	……こ、この異常な妖力は！？	...Wh-What is this monstrous evil energy!?
+EV26001:6	Iris	dlg	ああっ！/あれ……何！？	Aah! What's... that!?
+EV26001:7	Ogami	dlg	な……何者だっ！？	Wh... Who's there!?
+EV26001:8	other40	dlg	ひさしぶりだな……/帝国華撃団。	It has been a long time... Imperial Combat Revue.
+EV26001:9	Sakura	dlg	お、おまえは！！/ま、まさか……/葵叉丹！？	Y-You're...!! It c-can't be... Satan Aoi!?
+EV26001:10	Orihime	dlg	あおい……さたん？/誰ですか、それー？	Satan... Aoi? And who is that?
+EV26001:11	Sakura	dlg	一年前……魔の力を利用して/この帝都を滅ぼそうとした/恐ろしい男です。	A terrible man... A year ago, he used the power of evil to try to destroy the capital.
+EV26001:12	Sakura	dlg	でも、叉丹は/滅んだはずなのに……/なぜ……？	But Satan was destroyed... So how...?
+EV26001:13	other40	dlg	葵……叉丹……？/それは偽りの名……/偽りの生……	Satan... Aoi...? That is a false name... a false life...
+EV26001:14	other40	dlg	反魂の術によって/我はふたたびよみがえった！	By the Art of Soul Recall, I live once more!
+EV26001:15	Sakura	dlg	……は、反魂の術！？	...Th-The Art of Soul Recall!?
+EV26001:16	Ogami	dlg	誰がお前を/よみがえらせたんだ？/一体、何のために！？	Who brought you back to life? What on earth for!?
+EV26001:17	other40	dlg	お前たちが/それを知る必要は……ない。	There is no need... for you to know that.
+EV26001:18	Orihime	dlg	もー！　何やってんですかー？/昔の敵だかなんだか/知りませんけどー……	Oh, what are you all dooooing? Some old enemy or other, I don't know and I don't care, but...
+EV26001:19	Orihime	dlg	あの人が敵のリーダーなら、/わたしがさっさと、/やっつけちゃいまーす！！	If that man is the enemy leader, then I'll just finish him off right now!!
+EV26001:20	other40	dlg	きさまらごときが/勝てるものか……	As if the likes of you could win...
+EV26001:21	other40	dlg	この帝都の怨念の/加護を得た、この……私に！！	Against me... I, who have the blessing of this capital's grudges!!
+EV26001:22	other40	dlg	私の前から……消えろ！！	Out of... my sight!!
+EV26001:23	Orihime	dlg	きゃあああ！！	Kyaaaah!!
+EV26001:24	Sakura	dlg	織姫さーん！！	Orihime!!
+EV26001:25	Iris	dlg	織姫ー！！	Orihimeee!!
+EV26001:26	other40	dlg	お前は目ざわりだ……/消えろ、小娘……	You are an eyesore... Vanish, little girl...
+EV26001:27	Ogami	dlg	織姫くん！！	Orihime!!
+EV26001:28	Ogami	dlg	織姫をかばう。	Shield Orihime.
+EV26001:29	Ogami	dlg	織姫くん、危ないっ！！	Orihime, look out!!
+EV26001:30	other40	dlg	うぬっ！　邪魔だてするか/大神一郎！！	Grr! You would stand in my way, Ichiro Ogami!?
+EV26001:31	Ogami	dlg	貴様にやらせるわけには/……いかない。織姫くんは/俺の大事な仲間なんだ。	I won't let you... touch her. Orihime is my precious comrade.
+EV26001:32	Orihime	dlg	……しょ、少尉さん！？	...M-Mister Ensign!?
+EV26001:33	Ogami	dlg	だ、大丈夫か……？/織姫くん……	A-Are you all right...? Orihime...
+EV26001:34	Orihime	dlg	……なぜ、/かばってくれたのですか？	...Why did you shield me?
+EV26001:35	Ogami	dlg	……あ、あたりまえだろ？/君は花組の隊員で、そして/俺たちの仲間だ……	...I-Isn't it obvious? You're a member of the Flower Division... and our comrade...
+EV26001:36	Orihime	dlg	仲……間……？	Com... rade...?
+EV26001:37	Ogami	dlg	織姫くん。君が俺のことを、/どう思っているかは/知っているつもりだ。	Orihime. I think I know what your opinion of me is.
+EV26001:38	Ogami	dlg	だが、/これだけは覚えておいてくれ。	But there's one thing I want you to remember.
+EV26001:39	Ogami	dlg	俺は、花組の隊長だ。/花組の隊員は、必ず/守って見せる！	I'm captain of the Flower Division. I will protect its members, no matter what!
+EV26001:40	Ogami	dlg	信頼しあい、助け合い、/共に戦う……/それが、仲間じゃないか！	We trust each other, help each other, and fight side by side... That's what comrades are!
+EV26001:41	Orihime	dlg	少尉……さん……	Mister... Ensign...
+EV26001:42	Ogami	dlg	……お、織姫くんっ！！	...O-Orihime!!
+EV26001:43	other40	dlg	うぬっ！　邪魔だてするか/真宮寺さくら！！	Grr! You would stand in my way, Sakura Shinguji!?
+EV26001:44	Sakura	dlg	やらせるわけにはいかないわ！/織姫さんは……あたしたちの/大切な仲間なんです。	I won't let you touch her! Orihime is... our precious comrade.
+EV26001:45	Orihime	dlg	……さ、さくら！？	...S-Sakura!?
+EV26001:46	Sakura	dlg	大丈夫？/織姫さん……	Are you all right? Orihime...
+EV26001:47	Orihime	dlg	……なぜ、/かばったのです？	...Why did you shield me?
+EV26001:48	Sakura	dlg	仲間だからです！	Because we're comrades!
+EV26001:49	Sakura	dlg	あたしが倒れた時は、/大神さんが助けてくれます。	When I fall, Ogami will be there to save me.
+EV26001:50	Sakura	dlg	大神さんが倒れたときは、/アイリスが……	When Ogami falls, Iris will...
+EV26001:51	Sakura	dlg	アイリスが倒れた時は、/花組の仲間が……/必ず助けに来てくれます！	And when Iris falls, her comrades in the Flower Division... will always come to save her!
+EV26001:52	Orihime	dlg	仲間……	Comrades...
+EV26001:53	Sakura	dlg	そう、あたしたちは、/お互い信じあい、協力しあう/大切な仲間なんです！	Yes. We're precious comrades, who believe in each other and help each other!
+EV26001:54	Orihime	dlg	さくら。	Sakura.
+EV26001:56	Orihime	dlg	あーあ。本当に/おせっかいが好きな人たち……	Oh, honestly. You people really do love to meddle...
+EV26001:57	Orihime	dlg	でも、このムカつく/敵を倒さないと、/気分悪いです。	But if we don't beat this infuriating enemy, I won't feel right.
+EV26001:58	Orihime	dlg	それじゃ、みなさん。/がんばって、わたしに/協力してくださーい！	All right then, everyone. Work hard and give me your support, pleeease!
+EV26001:60	Iris	dlg	アイリスもがんばるよーっ！	Iris is gonna do her best, too!
+EV26001:61	Ogami	dlg	よーし、みんな！/勝負はこれからだ！！	All right, everyone! The real fight starts now!!
+EV26001:62	other40	dlg	……ふっ、ほざけ！	...Heh. Prattle on!
+EV26001:63	other40	dlg	我が愛刀・光刀無形が/貴様ら全員、/骨まで消しさってくれるわ！	My beloved blade, Koutou Mukei, shall erase every one of you, down to the bone!
+EV26001:64	Ogami	dlg	くっ……あの恐るべき敵が/また俺たちの前に/あらわれるとは……	Ngh... To think that terrible foe would appear before us again...
+== EV26002
+EV26002:0	other40	dlg	バ……バカなっ！？/呪われし帝都の力を得た/この私が……なぜ……	Im... Impossible!? I have the power of the accursed capital... So why...?
+EV26002:1	Ogami	dlg	……終わった、のか？	...Is it... over?
+EV26002:2	Sakura	dlg	はい！/あたしたち勝ったんです！/大神さん。	Yes! We won, Ogami!
+EV26002:3	Iris	dlg	アイリスも、/がんばったも～ん！	Iris did her best, toooo!
+EV26002:4	Sakura	dlg	一年ぶりの戦いなのに、/さすがは大神さんですね！	Your first battle in a year, and you were still wonderful, Ogami!
+EV26002:5	Ogami	dlg	ありがとう。でも、/この勝利は、みんなで/勝ち取ったものだよ。	Thank you. But this was a victory we all won together.
+EV26002:6	Ogami	dlg	……織姫くん。/これが、帝国華撃団・花組の/戦いかただ。	...Orihime. This is how the Flower Division of the Imperial Combat Revue fights.
+EV26002:7	Ogami	dlg	みんなで力をあわせ、/信じあう心こそが、/花組の強さなんだ。	We join our strength and believe in each other. That's what makes the Flower Division strong.
+EV26002:8	Ogami	dlg	改めて、お願いするよ。/俺たち、帝国華撃団・花組の/仲間になってほしい。	Let me ask you once more. Please, become our comrade in the Flower Division.
+EV26002:10	Orihime	dlg	……まあ、そこまで言うなら/ちょっとは考えてあげなくも/ないですけど～。	...Well, if you're going to go that far, I might be willing to give it a liiittle thought...
+EV26002:11	Ogami	dlg	ありがとう……織姫くん。	Thank you... Orihime.
+EV26002:12	Sakura	dlg	それじゃ、久しぶりに/いつものアレ/いきましょうか！	Well then, it's been a while, but let's do our usual thing!
+EV26002:13	Orihime	dlg	……いつものアレ？	...Your usual thing?
+EV26002:14	Sakura	dlg	戦いが終わった後は、/みんなで勝利のポーズを/決めるんですよ。	After a battle is over, we all strike a victory pose together.
+EV26002:15	Orihime	dlg	え～、本気ですか～？/そんなバカなこと/やってられませ～ん！	Whaaat, are you serious? I can't do anything so ridiculous!
+EV26002:16	Iris	dlg	いいからいいから。/それじゃ、いくよ～。	Never mind, never mind. Okay, here we gooo!
+EV26002:17	Orihime	dlg	勝利のポーズ　決めっ！！	Victory pose!!
+== EV26020
+EV26020:0	Ogami	dlg	葵叉丹！！/おまえは一体、/何のために戦っているんだ！？	Satan Aoi!! What on earth are you fighting for!?
+EV26020:1	other40	dlg	この帝都は呪われている……/愚かな人間どものせいで。	This capital is cursed... because of foolish mankind.
+EV26020:2	other40	dlg	呪われし帝都を救うためには、/このまやかしの平和を……/滅ぼすしかないのだ！！	To save the accursed capital, this sham of a peace... must be destroyed!!
+EV26020:3	Ogami	dlg	帝都が……呪われている？/どういうことだ？	The capital is... cursed? What do you mean?
+EV26020:4	other40	dlg	ふっ、知りたければ/我が愛刀・光刀無形をもって/知るがいい。	Heh. If you wish to know, learn it from my beloved blade, Koutou Mukei.
+== EV26021
+EV26021:0	other40	dlg	……ごうまんなる人間どもよ！/この手で滅ぼしてくれるわ！	...Arrogant humans! I shall destroy you with my own hands!
+EV26021:1	Ogami	dlg	そんなことはさせない！/絶対にっ！！	I won't let you do that! Never!!
+EV26021:2	other40	dlg	人間を守る……か。/笑止！	Protect humans... will you? Laughable!
+EV26021:3	Ogami	dlg	叉丹……貴様……！	Satan... You monster...!
+== EV27001
+EV27001:0	Oni-O	dlg	がはははははは！/いいぞ、いいぞ、いいぞ！/ゾクゾクしやがるぜ！	Gahahahahaha! Good, good, GOOD! This gives me the shivers!
+EV27001:1	Orihime	dlg	わたし、下品なオトコ/嫌いで～す！	I hate vulgar men!
+EV27001:2	Leni	dlg	この目標……/今までのヤツと違う。	This target... is different from the previous ones.
+EV27001:3	Oni-O	dlg	さあ、遊びは終わりだ！/おっぱじめるか！/どっからでもかかって来い！！	All right, playtime's over! Let's get this brawl started! Come at me any way you like!!
+== EV27002
+EV27002:0	Oni-O	dlg	はっはっは……！/やるじゃねぇか！	Hah hah hah...! Not half bad!
+EV27002:1	Oni-O	dlg	帝国華撃団、/今日の所は、このくらいに/しておいてやるぜ！	Imperial Combat Revue, that's all you're gettin' from me today!
+EV27002:2	Oni-O	dlg	……おい、てめえ！/頭らしいな。/名を聞いておこうか。	...Hey, you! You look like the boss. Let's hear your name.
+EV27002:3	Ogami	dlg	帝国華撃団・花組隊長、/大神一郎だ！！	Ichiro Ogami, captain of the Flower Division, Imperial Combat Revue!!
+EV27002:4	Oni-O	dlg	ふふ……大神一郎か……/覚えておいてやろう。	Heh heh... Ichiro Ogami, huh...? I'll remember that.
+EV27002:5	Oni-O	dlg	次に会ったとき、/墓石に名を刻んでやるぜ。/がはははは……	Next time we meet, I'll carve it on your tombstone. Gahahahaha...
+EV27002:6	Sakura	dlg	逃がしてしまいましたね……	He got away from us...
+EV27002:7	Orihime	dlg	あー、まったく下品な戦闘って/カンジでーす！　もう帰って/シャワーあびまーす！	Ugh, what a completely vulgar battle! I'm going home to take a shower!
+EV27002:8	Leni	dlg	……追跡は？	...Pursue?
+EV27002:9	Ogami	dlg	いや、やめておこう。/深追いは禁物だ。	No, let's not. It's dangerous to chase them too far.
+EV27002:11	Iris	dlg	そうだよ！/アイリスもそう思うよ！	Yeah! Iris thinks so, too!
+EV27002:12	Iris	dlg	あっ……！	Ah...!
+EV27002:13	Sakura	dlg	よかった……/子供たちにケガがなくって……	Thank goodness... None of the children are hurt...
+EV27002:14	Ogami	dlg	……そうだね。	...Yes.
+EV27002:15	Ogami	dlg	帝都を守るっていうのは/母と子の小さな幸せを/守るって事なんだね。	Protecting the capital means protecting the small happiness of a mother and her child.
+EV27002:17	Ogami	dlg	ん……？/どうした、アイリス？	Hm...? What's wrong, Iris?
+EV27002:18	Iris	dlg	ううん、何でもない……/……アイリス、先に帰るね。	Nuh-uh, it's nothing... ...Iris is going home first, okay?
+EV27002:19	Sakura	dlg	……どうしたんでしょう？/アイリス、何だか急に/元気なくなっちゃって……	...What could it be? Iris seemed to lose all her energy just now...
+EV27002:20	Ogami	dlg	確かに……/気になるな。	You're right... It worries me.
+== EV28001
+EV28001:1	Leni	dlg	情報通り、/戦略拠点増設のための/資材が運ばれているね……	As reported, they're moving in materials to build an additional strategic base...
+EV28001:2	Sakura	dlg	月組からの情報では、/「青い印」のついた資材を/破壊すればいいんですよね。	According to the Moon Division, we should destroy the materials with blue marks, right?
+EV28001:3	Orihime	dlg	「赤い印」のついているのは/危険だといってたでーす。	And they said the ones with red marks are dangerous!
+EV28001:4	Iris	dlg	「白いしるし」のは/かいふくができるんだよね。	And the ones with white marks can heal you, right?
+EV28001:5	Ogami	dlg	よしみんな、/青い資材をねらっていくぞ。	All right, everyone, let's go for the blue materials.
+== EV28025
+EV28025:0	Ogami	dlg	敵の数が多いな……/少し遅かったか。	There are a lot of enemies... Were we a little too late?
+EV28025:1	Leni	dlg	だいじょうぶ……/目印がついてる。/調査した結果だ……	It's all right... They're marked. The results of the investigation...
+EV28025:2	Ogami	dlg	レニの言うとおりだ。/よしやるぞ！　レニ！	Leni's right. Okay, let's do it, Leni!
+EV28025:3	Leni	dlg	了解……	Roger...
+== EV28050
+EV28050:1	Ogami	dlg	赤い資材に注意するんだ！/全ての資材を/破壊する必要はない！	Watch out for the red materials! We don't need to destroy everything here!
+== EV28051
+EV28051:0	Ogami	dlg	回復する資材もあるみたいだ。/敵も用意がいいな……	It looks like some of the materials heal, too. The enemy came prepared...
+== EV29001
+EV29001:0	Tsuchigumo	dlg	ふぉっほっほっ……/帝国華撃団め、なかなか/やりおるわい。	Fwoh hoh hoh... You put up quite a fight, Imperial Combat Revue.
+EV29001:1	Ogami	dlg	おまえは……	You're...
+EV29001:2	Tsuchigumo	dlg	ふぉーっほっほっ、そうじゃ、/黒鬼会五行衆、木喰！/我々にも計画があってのう。	Fwohhh hoh hoh, indeed! Mokujiki of the Five Elements, Black Demon Society! We have our plans, you see.
+EV29001:3	Tsuchigumo	dlg	お前たちをこのままにして/おくわけにはいかんのじゃ。/死んでもらうぞ……	And I can't very well leave you lot as you are. You'll have to die, I'm afraid...
+EV29001:4	Leni	dlg	目標……/戦闘態勢に移行。	Target... shifting to combat readiness.
+EV29001:5	Iris	dlg	この前みたいに、/やっつけちゃうもんね！	We're gonna beat you up, just like last time!
+EV29001:6	Tsuchigumo	dlg	ふぉっほっほ……/ワシの計算は完璧じゃ。/すべてはわが手の内……	Fwoh hoh hoh... My calculations are flawless. It's all in the palm of my hand...
+EV29001:7	Ogami	dlg	……くるぞ！	...Here he comes!
+== EV29002
+EV29002:0	Tsuchigumo	dlg	うぬうっ、ワシの計算の/上をゆくとは……さすが、/米田の集めた精鋭たち……	Grrr, to surpass my calculations... So these are the elite that Yoneda gathered...
+EV29002:1	Tsuchigumo	dlg	くぅぅぅ……/まあよい、ここまで/時をかせげば十分じゃ……	Nnngh... No matter. I've bought quite enough time...
+EV29002:2	Tsuchigumo	dlg	運命の歯車は、回った……	The wheels of fate... have turned...
+EV29002:3	Sakura	dlg	木喰……/今回は何とか/撃退できたけど……	Mokujiki... We did manage to drive him off this time, but...
+EV29002:4	Iris	dlg	勝てたんだからいーじゃない！/それよりねえ、/いつものやろーよ！！	We won, so who cares? Hey, hey, let's do the usual thing!!
+EV29002:5	Sakura	dlg	そうね！/やりましょう！！	You're right! Let's do it!!
+EV29002:7	Orihime	dlg	レニは知らないから/教えてあげますけど～！	Leni, you don't know about this, so I'll tell you!
+EV29002:8	Orihime	dlg	この人たちは勝った後に/必ず決めポーズを/するんで～す。	Whenever these people win, they always, always strike a pose!
+EV29002:9	Leni	dlg	……帰投する。	...Returning to base.
+EV29002:10	Iris	dlg	ダ～メ！/レニもいっしょにやるの！/じゃあ、いくよぉ！！	Nooope! You're doing it with us, Leni! Okay, here we gooo!!
+EV29002:11	Iris	dlg	勝利のポーズ、決めっ！！	Victory pose!!
+== EV29050
+EV29050:0	Ogami	dlg	緑色の資材は/敵の回復資材みたいだ。	The green materials seem to be healing supplies for the enemy.
+EV29050:1	Tsuchigumo	dlg	ふぉほっほっ……/計算は完了じゃ……	Fwoh hoh hoh... My calculations are complete...
+EV29050:2	Ogami	dlg	なんだと！　いったいなにが！？	What!? What calculations!?
+EV29050:3	Tsuchigumo	dlg	おぬしらのすべてじゃよ。/攻撃力、防御力、戦術……/戦闘に関する全ての計算が！	Everything about you! Attack power, defense, tactics... All there is to know of how you fight!
+EV29050:4	Tsuchigumo	dlg	これでワシの勝ちじゃ！/ゆくぞ華撃団！	And with that, victory is mine! Have at you, Combat Revue!
+== EV30003
+EV30003:0	Ogami	dlg	しまった！/敵がすみれくんの家に！	Oh, no! The enemy's reached Sumire's house!
+EV30003:1	Kasha	dlg	ハーッハッハ！/もう少し、抵抗してくれないと/楽しみがへっちまうね……	Hahhh hah hah! Do put up a bit more of a fight, or you'll spoil my fun...
+EV30003:2	Sumire	dlg	お、おじいさま！！	G-Grandfather!!
+EV30003:3	Ogami	dlg	くっ……/中にいる人たちは/大丈夫なのか！？	Ngh... Are the people inside all right!?
+EV30003:4	Kaede	dlg	……みんな安心して。/神崎邸にいた人たちは/なんとか脱出できたわ。	...Rest easy, everyone. The people in the Kanzaki mansion managed to escape.
+EV30003:5	Ogami	dlg	かえでさん！	Kaede!
+EV30003:6	Kaede	dlg	それよりまだ/敵の幹部が残っているわ！/気を抜かないでね！！	Never mind that, one of the enemy's officers is still here! Don't let up!!
+EV30003:7	Kanna	dlg	すみれ……/よかったな、/みんな、無事だとさ。	Sumire... Ain't that great? They're all safe.
+EV30003:8	Sumire	dlg	黒鬼会だか……/何だか、知りませんが……/許しませんわ！	Black Demon Society... or whatever you call yourselves... I shall not forgive this!
+EV30003:9	Sumire	dlg	少尉！/さあ、いきますわよ！	Ensign! Come, let us go!
+EV30003:10	Ogami	dlg	よし！/みんな、いくぞ！	Right! Let's go, everyone!
+== EV30020
+EV30020:0	Kaede	dlg	大神くん、聞こえてる？/敵の狙いは、この神崎邸よ。	Ogami, can you hear me? The enemy's target is the Kanzaki mansion.
+EV30020:1	Kaede	dlg	避難が終わるまでは/神崎邸の建物に/敵を近づけないで！	Until the evacuation is over, don't let the enemy near the building!
+== EV30026
+EV30026:0	Kaede	dlg	大神くん、神崎邸からの避難は/まだ時間がかかりそうだわ。	Ogami, it looks like evacuating the mansion will take some time yet.
+EV30026:1	Ogami	dlg	了解です、かえでさん！	Understood, Kaede!
+== EV30027
+EV30027:0	Kaede	dlg	大神くん、神崎邸からの/避難はもうすぐ終わるわ。/がんばって！	Ogami, the evacuation of the mansion is almost over. Hang in there!
+EV30027:1	Ogami	dlg	わかりました。/もう少しもちこたえれば/いいんですね！	Got it. We just have to hold out a little longer!
+== EV31001
+EV31001:0	Sumire	dlg	さぁ、/後がなくなりましたわよ！	Well now, you've nowhere left to run!
+EV31001:1	Kanna	dlg	覚悟しろぃ！	Get ready for a poundin'!
+EV31001:2	Kasha	dlg	ハハハッ、楽しい、楽しいね！！/くだらない人間どもが、/ここまでやれるとはね！！	Hahaha, what fun, what fun!! Who knew worthless humans could do this much!!
+EV31001:3	Kasha	dlg	だが、言っただろう……/キサマらは、/ワタシが狩るとなっ！！	But I told you, didn't I...? You lot are mine to hunt!!
+EV31001:4	Kanna	dlg	おもしれぇ。/望むところだぜ！	Sounds good. Bring it on!
+EV31001:5	Sumire	dlg	返り討ちに/してさしあげますわ！	We shall see that you get what's coming to you!
+EV31001:6	Kasha	dlg	フフフッ……/ワタシは、/金剛や木喰とは違うぞ……	Heh heh heh... I'm nothing like Kongo and Mokujiki...
+EV31001:7	Kasha	dlg	キサマらを逃しはせん！/一人残らず、/ひねり殺してくれるわ。	You won't get away! I'll wring the life out of every last one of you!
+== EV31002
+EV31002:0	Kasha	dlg	ぬぅ……華撃団……/人間ごときが……/うう……いまいましい……	Grrr... Combat Revue... Mere humans... Urgh... Curse you...
+EV31002:1	Sumire	dlg	ふん、しょせんあなたの力は/この程度のものですわ。	Hmph, so this is all your power amounts to in the end.
+EV31002:2	Kanna	dlg	帝都にあたいらがいる限り、/お前たちの好きには/させないぜ！	Long as we're here in the capital, you ain't gettin' your way!
+EV31002:3	Kasha	dlg	待っていろ！/次は……次こそは、/キサマらをしとめてやる！！	Just you wait! Next time... Next time for sure, I'll finish you off!!
+EV31002:4	Sumire	dlg	ふう、かたづきましたわね。	Whew. That takes care of that.
+== EV31002
+EV31002:5	Kanna	dlg	ああ……なんとかな。	Yeah... Just about.
+EV31002:6	Kanna	dlg	でもよかったな、すみれ。/縁談も壊れたし、/帝撃にも戻ってこれるし……	But hey, lucky you, Sumire. The match fell through, and you get to come back to us...
+EV31002:7	Sumire	dlg	そうですわね……/今日のところは、お礼を/言わせていただきますわ。	You're right... For today, at least, allow me to say thank you.
+EV31002:8	Kanna	dlg	しかし、/最後の機会を/逃しちまったなあ。	Too bad, though. You just let your last chance get away.
+EV31002:9	Sumire	dlg	なんですの？	Whatever do you mean?
+EV31002:10	Kanna	dlg	婚期だよ。お前みたいな/ヘビ女と結婚するなんて男は、/もういないんじゃねぇのか？	To get hitched! What man's ever gonna marry a snake woman like you now?
+EV31002:11	Sumire	dlg	もっ……もともと婚期のない/誰かさんには言われたく/ありませんわねぇ。	I... I will not be told that by a certain someone who never had a chance to begin with.
+EV31002:12	Kanna	dlg	んだとぉー？	Say whaaat!?
+EV31002:13	Sumire	dlg	あーら、/反論の余地がありまして？	Ohhh? Have you anything to say in your defense?
+EV31002:14	Iris	dlg	キャハハ！　ひさしぶりだね。/すみれとカンナのケンカ。	Eee hee hee! It's been so long since Sumire and Kanna had a fight.
+EV31002:15	Orihime	dlg	あの二人……/コメディアンですか？/おもしろすぎま～す。	Those two... Are they comedians? They're sooo funny!
+EV31002:16	Sakura	dlg	えっ？/ち、違いますよ。	Huh? N-No, they're not.
+EV31002:17	Ogami	dlg	……ほらほら/二人とも、最後くらいは/仲よく決めよう。	...Come on, you two. Let's at least finish on a friendly note.
+EV31002:18	Sumire	dlg	仲よくというわけには/参りませんが……/例のアレですわね？	I can't promise friendly... but you mean our little ritual, I take it?
+EV31002:19	Kanna	dlg	おう、アレかい！/よぉし、じゃあ行くぜ！！/……せーの！	Oh, that! All riiight, here we go!! ...Ready, and...!
+EV31002:20	Sumire	dlg	勝利のポーズ、決めっ！！	Victory pose!!
+EV31002:21	Kanna	dlg	勝利のポーズ、決めっ！！	Victory pose!!
+== EV32001
+EV32001:13	Ogami	dlg	俺がおとりになります。/その間に、車で安全な所まで/逃げてください！	I'll act as a decoy. While they're busy with me, take the car and get somewhere safe!
+== EV32002
+EV32002:0	Ogami	dlg	よし、山口さんは無事に/脱出できたようだな。/あとは敵を排除するだけだ！	Good, it looks like Minister Yamaguchi got away safely. Now to clear out the enemy!
+== EV32020
+EV32020:0	Kaede	dlg	大神くん、どうやら敵は/あなたを攻撃目標に/えらんだみたいね。	Ogami, it looks like the enemy has picked you as their target.
+EV32020:1	Kaede	dlg	車が安全な場所に/たどり着くまで/敵をひきつけてちょうだい！	Keep them drawn to you until the car reaches safety!
+== EV32055
+EV32055:0	Kanna	dlg	隊長、ここらへんで/気分転換に作戦を/かえてみねえか？	Hey, Captain, how about we switch tactics around here for a change of pace?
+EV32055:1	Kanna	dlg	あたいはとにかく敵を/ばったばったと倒していける/作戦もいいなあ。	I'd like some tactics where I can just mow 'em down, one after another.
+EV32055:2	Kanna	dlg	どっしりと腰を構えて/戦うことができる/作戦もいいなあ。	Or some where I can plant my feet and fight good and solid.
+EV32055:3	Kanna	dlg	どうする、隊長？	What'll it be, Captain?
+EV32055:4	Kanna	dlg	よし、火作戦で行こう！	All right, let's go with Fire Tactics!
+EV32055:5	Kanna	dlg	よし、山作戦で行こう！	All right, Mountain Tactics it is!
+EV32055:6	Kanna	dlg	このままでいいよ。	We're fine as we are.
+EV32055:8	Kanna	dlg	よおーっし！/敵をなぎ倒していってやるぜ！！	All riiight! I'm gonna flatten every last one of 'em!!
+EV32055:10	Kanna	dlg	おう！/これでじっくりと戦いを/することができるぜ！！	You got it! Now I can dig in and take my time with this fight!!
+EV32055:12	Kanna	dlg	ああ、隊長がそう思うなら/この作戦が一番だろうな。/よし、がんばるぜ！！	Yeah, if you say so, Captain, then these gotta be the best tactics. All right, I'm on it!!
+EV32055:14	Kanna	dlg	そうか、/じゃあこの作戦で/がんばってみるぜ！！	Yeah? Then I'll give it my best with these tactics!!
+== EV33001
+EV33001:0	Kongo	dlg	紅蓮の炎……やはり美しい。/この私の炎で焼かれるとは、/運のいいゴミどもですね。	Crimson flames... Beautiful, as ever. What lucky trash you are, to be burned by my fire.
+EV33001:1	Kohran	dlg	お、お前は……/黒鬼会……火車！！	Y-You're... Kasha of the Black Demon Society!!
+EV33001:2	Ogami	dlg	お前が……お前が/街に火を放ったのか……？	Was it you... Were you the one who set the city on fire...?
+EV33001:3	Kongo	dlg	ええ、そうですよ。/汚らわしいゴミは/燃やすに限りますからねぇ。	Why, yes, indeed. The only thing to do with filthy trash is burn it, after all.
+EV33001:4	Kohran	dlg	……ゴ、ゴミやてぇ！？	...T-Trash!?
+EV33001:5	Kohran	dlg	罪もない人を苦しめるて/何、考えとんねん！/ウチがとっちめたる！！	What's goin' on in that head of yours, hurtin' innocent folks!? I'm gonna fix your wagon!!
+EV33001:6	Kongo	dlg	ク、ククク……	Heh, heh heh heh...
+EV33001:7	Kohran	dlg	な、なにがおかしいねん！	Wh-What's so darn funny!?
+EV33001:8	Kongo	dlg	おまえたちが、/ここの人間どもを/避難させた場所……	The place to which you evacuated the people here...
+EV33001:9	Kongo	dlg	あそこには、あらかじめ/爆弾が仕掛けられて/いましてねぇ……	You see, I took the trouble of planting bombs there beforehand...
+EV33001:10	Kongo	dlg	ククククク……/私がもっている起爆装置を/作動させれば、どうなるか？	Heh heh heh heh... I have the detonator. And if I were to press it, what then?
+EV33001:11	Sakura	dlg	……な、なんて/卑怯な奴なの！	...Y-You coward! That's despicable!
+EV33001:12	Orihime	dlg	サイテー！/人の命を、何だと/思ってるんですかー！？	You're the lowest! What do you think people's lives are!?
+EV33001:13	Kongo	dlg	ゴミを燃やして/帝都をきれいに/しているんです。	I am merely burning the trash to keep the capital nice and clean.
+EV33001:14	Kanna	dlg	こ……このヤロー！	Y... You bastard!
+EV33001:15	Iris	dlg	アイリス……/こいつ、大っキライ！	Iris... HATES this guy!
+EV33001:16	Sumire	dlg	この男……/本物のゲス、ですわね。	This man... is scum of the purest sort.
+EV33001:18	Kohran	dlg	お前に……/お前なんかに、ウチは/絶対に負けたりせぇへんで！！	To you... I ain't ever gonna lose to the likes of you!!
+EV33001:19	Kohran	dlg	ウチは……/ウチの大事な人たちのためにも/負けるわけにはいかんのや！！	I... I can't lose here! Not when there's folks who matter to me!!
+EV33001:20	Kongo	dlg	ククク……/いつまで、その強がりが/続きますかねぇ……	Heh heh heh... And how long will that brave front of yours last, I wonder...?
+EV33001:21	Orihime	dlg	……そこまでよ！	...That's far enough!
+EV33001:22	Kongo	dlg	むうっ！　起爆装置が……/……何者！？	Urgh! My detonator...! ...Who is there!?
+EV33001:23	Ogami	dlg	あれは！	That's...!
+EV33001:24	Maria	dlg	……間に合ったようね。	...It seems I made it in time.
+EV33001:25	Ogami	dlg	……マリア！/マリアじゃないか！	...Maria! It's you, Maria!
+EV33001:26	Iris	dlg	マリアだぁ！/マリアがきてくれたぁ！！	It's Maria! Maria came for us!!
+EV33001:27	Maria	dlg	隊長、遅くなりました。/マリア・タチバナ、ただ今より/花組に復帰します。	Sorry I'm late, Captain. Maria Tachibana, returning to the Flower Division as of now.
+EV33001:28	Ogami	dlg	ああ、マリアが来てくれれば/百人力だよ。	Good. Having you here is worth a hundred fighters, Maria.
+EV33001:29	Kongo	dlg	ゴ、ゴミどもがぁ！！/許さんぞぉ！！	Y-You traaaash!! I'll never forgive this!!
+EV33001:30	Kongo	dlg	燃やしてやる、/燃やし尽くしてやるわぁ！！	Burn... I'll burn you all to cinders!!
+EV33001:31	Kongo	dlg	ハーッハッハッハ、/お前たちも、この街も……/すべて灰にしてくれるわぁ！！	Haaah hah hah hah! You, and this city... I'll turn it all to ash!!
+== EV33002
+EV33002:0	Kongo	dlg	な、なぜだ……/なぜ、この私が勝てぬ！/こんなゴミどもに！！	Wh-Why...? Why can I not win!? Against trash like this!!
+EV33002:1	Kongo	dlg	覚えておれよ、ゴミども。/燃やしてやる、燃やしてやる。/燃やしてくれる！	I won't forget this, trash. I'll burn you... I'll burn you... I'll BURN you!
+EV33002:2	Kongo	dlg	華撃団も……/この帝都も……/ゴミは全て燃やしてやるっ！！	The Combat Revue... and this capital... I'll burn all of the trash!!
+EV33002:3	Kohran	dlg	……へへっ！/どんなもんや！！	...Heheh! How d'ya like that!?
+EV33002:4	Maria	dlg	逃げられてしまいましたね。/ですが、市民に/被害がなくて幸いでした。	He got away from us. But it's fortunate that no citizens were harmed.
+EV33002:5	Ogami	dlg	いや、本当に危ない所だった。/マリアが来てくれて/助かったよ。	No, it really was a close call. You saved us by coming, Maria.
+EV33002:6	Maria	dlg	遅くなって、/申し訳ありません。/隊長……	I'm sorry it took me so long, Captain...
+EV33002:7	Kanna	dlg	おかえり、マリア。	Welcome home, Maria.
+EV33002:8	Maria	dlg	みんな元気そうでよかった……/で……米田支配人は/どうなの？	I'm glad to see you're all well... And... how is Manager Yoneda?
+EV33002:9	Kohran	dlg	米田はん、/もうピンピンしてはる。病室で/宴会をやっとるらしいで……	Old Yoneda's already fit as a fiddle. Word is he's throwin' parties in his sickroom...
+EV33002:10	Kohran	dlg	そうや！　こっちも宴会や！！/ウチの「えんかいくん大王」で/パーッと盛り上げたるわ！	That's it! We oughta party, too!! My Party Pal King's gonna have this place jumpin'!
+EV33002:11	Maria	dlg	あいかわらずね、紅蘭。/でも、大事なことを/忘れてるんじゃない？	You never change, Kohran. But aren't you forgetting something important?
+EV33002:12	Kohran	dlg	……あぁ、せやな！/いつものアレ、やらんと。	...Oh, right! Gotta do our usual thing.
+EV33002:13	Ogami	dlg	ああ、これで華撃団も全員/勢ぞろいしたことだしな。/……よし、やるか！	Yes, now the whole Combat Revue is together at last. ...All right, let's do it!
+EV33002:14	Kohran	dlg	ほな、いくで！/せーの……	Okay, here goes! Ready, and...
+EV33002:15	Kohran	dlg	勝利のポーズ、決めっ！！	Victory pose!!
+== EV33054
+EV33054:0	Maria	dlg	隊長、遅くなりました。/私が最後に/なってしまって……	Sorry I'm late, Captain. It seems I'm the last to arrive...
+EV33054:2	Ogami	dlg	相変わらず強いな	As strong as ever.
+EV33054:3	Ogami	dlg	相変わらずきれいだね	As beautiful as ever.
+EV33054:4	Ogami	dlg	……おかえり	...Welcome home.
+EV33054:5	Ogami	dlg	相変わらず強いね。/さすがマリアだ。	You're as strong as ever. That's our Maria.
+EV33054:6	Maria	dlg	ふふふ……/隊長も相変わらずですね。	Hee hee... And you haven't changed either, Captain.
+EV33054:7	Ogami	dlg	マリア、これからも/よろしくたのむよ。	Maria, I'll be counting on you from here on, too.
+EV33054:8	Maria	dlg	ええ、がんばりましょう。/……隊長。	Yes, let's do our best. ...Captain.
+EV33054:9	Ogami	dlg	相変わらずきれいだね。/マリア……	You're as beautiful as ever, Maria...
+EV33054:10	Maria	dlg	何を言ってるんですか、隊長！/敵は目の前ですよ！	What are you saying, Captain!? The enemy is right in front of us!
+EV33054:11	Ogami	dlg	そ、そうだね。/ゴメンよ、マリア……	Y-You're right. Sorry, Maria...
+EV33054:12	Maria	dlg	ふふふ……/隊長がおかわりないので/安心しました。	Hee hee... I'm relieved to see you haven't changed, Captain.
+EV33054:13	Maria	dlg	これからもよろしく/お願いしますね。	I look forward to fighting with you again.
+EV33054:14	Ogami	dlg	……おかえり。	...Welcome home.
+EV33054:16	Ogami	dlg	ごめん……/久しぶりで/言葉が出てこなかったんだ。	Sorry... It's been so long, I couldn't find the words.
+EV33054:17	Maria	dlg	いいえ、隊長……/その言葉だけで十分です。	No, Captain... Those words are all I need.
+EV33054:18	Maria	dlg	敵は目の前です。/さ、いきましょう、隊長！	The enemy is right in front of us. Now, let's go, Captain!
+EV33054:19	Ogami	dlg	ああ……/待ってくれ、マリア。	Right... Wait for me, Maria.
+== EV34001
+EV34001:0	Ogami	dlg	水狐！/お前の部隊はすべて倒したぞ！	Suiko! Your whole unit has been defeated!
+EV34001:1	Maria	dlg	ここまでね……/あなたに勝ち目はないわ！！	It's over for you... You have no hope of winning!!
+EV34001:2	Mokujiki	dlg	フフフ……/それはどうかしらね？	Heh heh heh... Oh, I wonder about that.
+EV34001:3	Mokujiki	dlg	ボウヤ。私が遊んであげるわ。/どこからでも/かかってらっしゃい……	I'll play with you, little boy. Come at me any way you like...
+EV34001:4	Ogami	dlg	みんな、気をつけろ！！	Everyone, be careful!!
+== EV34002
+EV34002:0	Mokujiki	dlg	ううっ……/そんな……バカな！	Ugh... This... can't be!
+EV34002:1	Oni-O	dlg	おい、水狐！！/大丈夫か！？	Hey, Suiko!! You all right!?
+EV34002:2	Mokujiki	dlg	こんなちっぽけな人間に、/この私が負けるなんて……	For me to lose... to such puny little humans...
+EV34002:3	Ogami	dlg	俺たち一人一人の力は/確かに小さなものかも/知れないが……	Each one of us alone may well be small and weak...
+EV34002:4	Ogami	dlg	俺たちには仲間がいる。/協力すればどんな敵にだって、/絶対に負けはしない！	But we have comrades. When we work together, there's no enemy we'll ever lose to!
+EV34002:5	Mokujiki	dlg	フッ……/笑わせないで、ボウヤ。	Heh... Don't make me laugh, little boy.
+EV34002:6	Mokujiki	dlg	仲間なんて、/信用するものじゃない……/利用するものよ。	Comrades aren't there to be trusted... They're there to be used.
+EV34002:8	Mokujiki	dlg	フフフ、信頼や愛情なんて/しょせん幻に過ぎない。/そのことがすぐにわかるわ。	Heh heh heh, trust and love are only illusions in the end. You'll see that soon enough.
+EV34002:9	Mokujiki	dlg	その時のあなたの顔が楽しみ。/ウフフ……それじゃ/また会いましょうね。	I can't wait to see your face when you do. Hee hee hee... Well, until we meet again.
+EV34002:10	Oni-O	dlg	お、おい、水狐！！/ちょっと待て！	H-Hey, Suiko!! Wait up!
+EV34002:11	Oni-O	dlg	……くそっ、華撃団！/今日はこれで退いてやる！/覚えてろよ！	...Dammit! Combat Revue, I'm pullin' out for today! But I won't forget this!
+EV34002:12	Leni	dlg	……敵機、撤退。/隊長、追撃する？	...Enemy units withdrawing. Captain, do we pursue?
+EV34002:13	Ogami	dlg	いや……今回は/不意をつかれたこともあるし/深追いは避けた方がいいな。	No... They took us by surprise this time. We'd better not chase them too far.
+EV34002:14	Sumire	dlg	それにしても、黒鬼会が/こんな所にまで現われるとは/思いませんでしたわ。	Still, I never dreamed the Black Demon Society would show up even in a place like this.
+EV34002:15	Iris	dlg	帝劇に残っている/米田のおじちゃんたち……/大丈夫かな？	Uncle Yoneda and the others back at the Theater... Do you think they're okay?
+EV34002:16	Kohran	dlg	まあ、ウチらも/明日には帝劇に帰るんやし/心配ないやろ。	Well, we're headin' back to the Theater ourselves tomorrow, so I wouldn't fret.
+EV34002:17	Orihime	dlg	それにしても、黒鬼会も/バカンスのときくらいは/お休みしてほしいでーす！	Even so, I do wish the Black Demon Society would take a break when it's vacation time!
+EV34002:18	Sakura	dlg	うふふっ、そうですね。/夏休みくらい、ゆっくりと/休みたいですよね。	Hee hee, you're right. We'd all like to relax for our summer vacation, at least.
+EV34002:19	Maria	dlg	みんな、休みが終わったら/気持ちをちゃんと/切り替えないとダメよ。	Everyone, once the vacation is over, you'll need to get back into the right frame of mind.
+EV34002:20	Kanna	dlg	へいへい、わかってますって。/それよりマリア。/いつものやつ、頼むよ。	Yeah, yeah, we know. More important, Maria, how about our usual thing?
+EV34002:21	Maria	dlg	フフフ……そうね。/それじゃ、いくわよ。/せーの……	Hee hee... You're right. Well then, here we go. Ready, and...
+EV34002:22	Maria	dlg	勝利のポーズ、決めっ！！	Victory pose!!
+== EV34004
+EV34004:0	Oni-O	dlg	畜生！　畜生！　畜生ーッ！/お前ぇら、絶対に/ゆるさねえぞ！	Damn you! Damn you! Damn youuu! I'll never let you get away with this!
+EV34004:1	Mokujiki	dlg	あいつらの力を侮った/お前も悪いのよ。/いい薬になったでしょう？	It's your own fault, too, for looking down on them. A good lesson for you, wasn't it?
+EV34004:2	Oni-O	dlg	くそっ、この次だ！/この次こそケリをつけてやる！/覚えてろよ、華撃団！	Dammit, next time! Next time, I'm finishin' this! You remember that, Combat Revue!
+EV34004:3	Mokujiki	dlg	ウフフ、さすがは華撃団……/でも、私は金剛のように/楽には倒せないわよ。	Hee hee, so this is the Combat Revue... But I won't go down as easily as Kongo did.
+EV34004:4	Mokujiki	dlg	この水狐の本当の恐ろしさ……/たっぷりと味あわせて/あげるわ！	I'll give you a good, long taste... of the true terror of Suiko!
+== EV34006
+EV34006:0	Oni-O	dlg	がはははははは！！	Gahahahahahaha!!
+EV34006:1	Ogami	dlg	この声は！？	That voice!
+EV34006:2	Oni-O	dlg	帝国華撃団！/今日こそケリをつけてやるぜ！	Imperial Combat Revue! Today I'm finishin' this!
+EV34006:3	Oni-O	dlg	待たせたな、水狐。	Sorry to keep ya waitin', Suiko.
+EV34006:4	Mokujiki	dlg	金剛……/私は、まだ指示を/出していないわよ！？	Kongo... I haven't given you any orders yet!
+EV34006:5	Oni-O	dlg	何だって？/お前、さっき通信で/指示を出したじゃねえか。	What're you talkin' about? You just gave me the order over the radio.
+EV34006:6	Mokujiki	dlg	……通信？	...The radio?
+EV34006:7	Mokujiki	dlg	……なるほど。/さすがは帝国華撃団だわ。/ニセの通信を発信したのね。	...I see. Clever, Imperial Combat Revue. You sent out a fake transmission.
+EV34006:8	Oni-O	dlg	……？/何だよ水狐、/どういうことだ？	...? What is it, Suiko? What's goin' on?
+EV34006:9	Mokujiki	dlg	金剛。おまえはニセの通信で、/小娘たちに躍らされたのよ。/フフフ……バカねぇ。	Those little girls had you dancing to a fake message, Kongo. Heh heh heh... Silly fool.
+EV34006:10	Oni-O	dlg	な、何だと！？/くそっ、だましやがったな！/汚ねえぞ、華撃団！	Wh-What!? Dammit, you tricked me! That's dirty, Combat Revue!
+EV34006:11	Mokujiki	dlg	お待ち、金剛！	Wait, Kongo!
+EV34006:12	Oni-O	dlg	勝負だ、華撃団！/てめえら全員、今すぐ/ぶった斬ってやらあ！！	Let's do this, Combat Revue! I'm gonna cut down every damn one of ya, right now!!
+== EV34007
+EV34007:0	Mokujiki	dlg	ウフフフ、援軍もろとも/全滅させるなんて/たいしたものね。	Hee hee hee. Wiping out the lot, reinforcements and all... I'm impressed.
+EV34007:3	Mokujiki	dlg	ボウヤ。私が遊んであげるわ。/どこからでもかかって/らっしゃい……	I'll play with you, little boy. Come at me any way you like...
+== EV34008
+EV34008:3	Oni-O	dlg	水狐、力を貸すぜ！/この俺が来たからには、/百人力よ！	Suiko, I'm here to lend a hand! Now that I've come, it's like havin' a hundred men!
+EV34008:4	Mokujiki	dlg	……フン。/相変わらず暑苦しい男ね。	...Hmph. As insufferably hot-blooded as ever.
+EV34008:5	Oni-O	dlg	へへっ、そう言うなって。/頼りになるぜ、/この俺はよ！	Heheh, don't be like that. You can count on me!
+EV34008:6	Oni-O	dlg	行くぜ、華撃団！	Here I come, Combat Revue!
+== EV34040
+EV34040:0	Oni-O	dlg	また会えたな、大神一郎！/今日はこの間のようには/いかねぇぜ！！	We meet again, Ichiro Ogami! Today ain't gonna go like last time!!
+EV34040:1	Oni-O	dlg	何度戦っても同じことだ！	It'll end the same every time!
+EV34040:2	Oni-O	dlg	大変なことになった……	This is bad...
+EV34040:3	Ogami	dlg	金剛、おまえとは/何度戦っても同じことだ！　/俺たちは絶対に負けない！！	Kongo, it'll end the same every time we fight! We will never lose!!
+EV34040:4	Oni-O	dlg	へっ、あいかわらず/言ってくれるじゃねぇか！/面白くなりそうだぜ！！	Hah, still got a mouth on ya, huh? This is gonna be fun!!
+EV34040:5	Ogami	dlg	大変なことになった……/よりによって一番厄介な/相手が援軍だとは……	This is bad... Of all the reinforcements to get, it had to be the most troublesome one...
+EV34040:6	Oni-O	dlg	へっ、何だぁ？/ずいぶん弱気じゃねぇか、/やる気なくなっちまうぜ。	Hah, what's this? Gone all meek, have ya? You're killin' my mood here.
+EV34040:8	Oni-O	dlg	どうした？　/びびって声もでねぇか！/さぁ、いくぜ！	What's wrong? Too scared to even talk!? All right, here I come!
+== EV34041
+EV34041:0	Oni-O	dlg	おい！　そこの女ぁ！！/お前だ、お前！　一丁前に/剣なんか振り回しやがって！	Hey! You there, woman!! Yeah, you! Swingin' that sword around like you're somebody!
+EV34041:1	Oni-O	dlg	今度は本気で行くぜ！/てめえなんざ、剣ごと/叩き斬ってやる！！	This time I'm goin' all out! I'll chop you in half, sword and all!!
+EV34041:2	Sakura	dlg	できるものなら/やってみなさい！！	Try it if you can!!
+EV34041:3	Oni-O	dlg	へっ、いい返事だ！！/遠慮なくやらせてもらうぜ！！	Hah, good answer!! Then I won't hold back!!
+== EV34042
+EV34042:0	Oni-O	dlg	おい！！/そこのチョコマカ動く/黄色いの！！	Hey!! You there, the little yellow one scurryin' around!!
+EV34042:1	Iris	dlg	……？/黄色いのって、/アイリスのこと？	...? The yellow one? Do you mean Iris?
+EV34042:2	Oni-O	dlg	こ、こいつ……ガキか？	Th-This one's... a kid?
+== EV34042
+EV34042:3	Iris	dlg	フン、だ！/アイリス、もう１２だもん！/子供じゃないもん！！	Hmph! Iris is twelve already! Iris isn't a kid!!
+EV34042:4	Oni-O	dlg	ち、ちくしょう、俺が/こんなガキに負けたなんて/言われたら一生の恥だぜ。	D-Dammit, if word gets out I lost to a brat like this, I'll never live it down.
+EV34042:5	Oni-O	dlg	もう子供だからって/手加減はしねぇ！/……行くぞ！！	I ain't goin' easy on ya just 'cause you're a kid! ...Here I come!!
+== EV34043
+EV34043:0	Oni-O	dlg	おい、そこの妙な光線野郎！/面白ぇオモチャだが、/もう俺には通用しないぜ！！	Hey, you with the weird rays! Cute toy ya got there, but it won't work on me anymore!!
+EV34043:1	Orihime	dlg	フフン！/日本の男にふさわしい/負けおしみでーす！	Heh heh! Such a sore loser. How very like a Japanese man!
+EV34043:2	Orihime	dlg	そのオモチャにやられたのは/どこの誰だったですか～？	And just who was it that got beaten by this toy, hmmm?
+EV34043:3	Oni-O	dlg	……こ、こいつ、最高に/ムカつく小娘だぜ！/……殺ってやる！！	...Y-You are the most infuriatin' little brat I ever met! ...I'll kill ya!!
+== EV34044
+EV34044:0	Oni-O	dlg	おい、そこの青い奴！/俺はテメェと白黒つけたくて/うずうずしてたんだ！	Hey, you there, the blue one! I've been itchin' to settle things with you!
+EV34044:1	Leni	dlg	……何のこと？	...What do you mean?
+EV34044:2	Oni-O	dlg	俺は強いヤツと戦うのが/生きがいなのさ。だから、/お前とも戦い、そして倒す！！	Fightin' strong guys is what I live for. So I'm gonna fight you, and beat you, too!!
+EV34044:3	Leni	dlg	戦いに感情をまじえて/楽しんでいる……/……変わった敵だ。	Bringing emotion into battle, and enjoying it... ...A strange enemy.
+== EV35001
+EV35001:3	Iris	dlg	レニーっ！！	Leniii!!
+EV35001:7	Iris	dlg	お兄ちゃん、お願い！/レニを……/レニを助けて！！	Big Brother, please! Save Leni... Save Leni!!
+EV35001:8	Iris	dlg	レニを助けられるのは/お兄ちゃんしかいないよ！	You're the only one who can save Leni, Big Brother!
+EV35001:9	Ogami	dlg	……ああ。/アイリス、まかせておけ。	...I know. Leave it to me, Iris.
+== EV35003
+EV35003:1	Maria	dlg	……隊長、/遅くなりました！	...Captain, sorry we're late!
+EV35003:2	Kohran	dlg	……ああっ！　あれは/レニやないか！　な、なんや、/様子がおかしいで！？	...Aah! Ain't that Leni!? Wh-What's goin' on? She's actin' all strange!
+EV35003:3	Ogami	dlg	敵に……操られている。/その敵は……/……サキくんだ！	Leni's being controlled... by the enemy. And that enemy is... ...Saki!
+EV35003:4	Kanna	dlg	なんて卑怯なヤツだ！/……隊長、早くレニを/助けにいこうぜ！！	What a dirty, rotten trick! ...Captain, let's hurry up and go save Leni!!
+EV35003:11	Orihime	dlg	レニを失うのは、/世界の演劇界にとって/超大ダメージでーす！	Losing Leni would be a suuuper terrible blow to theater all over the world!
+EV35003:12	Orihime	dlg	少尉さん、しっかりやって/くださいねー。	Mister Ensign, you had better do this right, okay?
+== EV35021
+EV35021:0	Ogami	dlg	風がひどく強いな……/光武でも、木を支えにしないと	The wind is terribly strong... Even in a Koubu, unless we use the trees for support...
+EV35021:1	Ogami	dlg	危ないかもしれない。	...it could be dangerous.
+EV35021:2	Iris	dlg	お兄ちゃん……/はやくレニを助けないと！	Big Brother... We have to save Leni, quick!
+EV35021:3	Ogami	dlg	ああ……とにかく/レニの所まで行こう……	Right... First, let's get over to where she is...
+EV35021:4	Ogami	dlg	話をしてみないことには/何も始まらないからな。	Nothing's going to happen until we try talking to her.
+== EV36001
+EV36001:0	Kongo	dlg	……ゴミが！/あくまで私に刃向かうと/言うのですね……	...You trash! So you mean to defy me to the very end...
+EV36001:1	Kohran	dlg	火車……あなたはわたしの/大切なものを傷つけたわ。/絶対に、許しませーん！！	Kasha... You hurt something precious to me. I will never, ever forgive you!!
+EV36001:2	Kohran	dlg	地中海の赤い風！！	The red wind of the Mediterranean!!
+EV36001:3	Orihime	dlg	みなさん、お待たせしました！/さあ、行きましょう！	Sorry to keep you waiting, everyone! Now, let's go!
+EV36001:4	Sakura	dlg	ええ、織姫さん！	Yes, Orihime!
+EV36001:5	Kanna	dlg	おっ！/織姫が本気に/なったみたいだな。	Whoa! Looks like Orihime's gettin' serious!
+EV36001:6	Ogami	dlg	よし、行くぞみんな！	All right, let's go, everyone!
+EV36001:7	Orihime	dlg	おーっ！！	Yeah!!
+== EV36002
+EV36002:0	Kongo	dlg	ク、ククク……まさか、/これくらいで勝ったなんて/思ってないでしょうねえ……	Heh, heh heh heh... Surely you don't think you have won with this...
+EV36002:1	Kongo	dlg	私には、まだ……/奥の手が/残っているんですよ。	You see, I still have... one last trick up my sleeve.
+EV36002:2	Kohran	dlg	なんや！/まだ、あの爆弾/生きとんのか！？	What!? Ya mean that bomb's still live!?
+EV36002:3	Kongo	dlg	クーックックックックック！/ゴミども、今度こそ/全て焼きつくしてやる！	Heeeh heh heh heh heh heh! Trash! This time I'll burn every last one of you to ash!
+EV36002:4	Sakura	dlg	……あっ！/大神さん、あれを！	...Ah! Ogami, look at that!
+EV36002:5	Ogami	dlg	あれは、さっきの……/まだ、残っていたのか！？	That's the one from before... There was still one left!?
+EV36002:6	Kongo	dlg	さあ、来い！/お前の火種で、華撃団を/燃やしつくすのだ！！	Now, come! With your spark, burn the Combat Revue to nothing!!
+EV36002:7	Orihime	dlg	そうはさせませーん！！	Oh nooo, you don't!!
+EV36002:8	Kongo	dlg	な、何っ！？/よ、寄るなっ！/寄るんじゃないっ！！	Wh-What!? S-Stay back! Don't come any closer!!
+EV36002:9	Kongo	dlg	や、やめろおっ！/うわあああああああっ！！	S-Stop iiit! Uwaaaaaaaaah!!
+EV36002:10	Kongo	dlg	ぎゃあぁぁぁぁ！！/炎が……炎が……/私の身体を……熱い！！	Gyaaaaaah!! The flames... the flames... My body... It burns!!
+EV36002:11	Kongo	dlg	熱い熱い熱い熱い熱いーっ！！/誰かこの炎を消してくれぇ！/死ぬのはいやだぁぁぁぁっ！！	It burns, it burns, it buuurns!! Somebody put out these flames! I don't want to diiie!!
+EV36002:13	Kongo	dlg	ハ、ハハハハハ！/私の……私の体が……/燃えているぅ！	H-Hahahahaha! My... my body is... on fire!
+EV36002:14	Kongo	dlg	私の体が……/灰になっていくぅ……/ヒャハ、ヒャハハハハハ！	My body is... turning to ash... Hyaha, hyahahahaha!
+EV36002:17	Orihime	dlg	わたし、今まで……/誤解してたみたいです。	All this time, I... I think I had it all wrong.
+EV36002:18	Orihime	dlg	仲間だとか、協力だとか……/そんなこと、/くだらないと思ってました。	Comrades, working together... I used to think all that was silly.
+EV36002:19	Orihime	dlg	でも……/少し、わかったような/気がします……	But... I feel like I understand it now, just a little...
+EV36002:20	Orihime	dlg	花組のみなさん……/そして、少尉さん……/ありがとう。	Everyone in the Flower Division... And you, Mister Ensign... Thank you.
+EV36002:21	Sakura	dlg	織姫さん！	Orihime!
+EV36002:22	Sumire	dlg	あらあら……/また、ずいぶんとかわいらしく/なってしまいましたわねぇ。	My, my... What a sweet little thing you've turned into.
+EV36002:23	Maria	dlg	どうやらこれで/花組も一つに/まとまったようね。	It seems the Flower Division has finally become one.
+EV36002:24	Ogami	dlg	……織姫くん。/これからも……/一緒にがんばろう。	...Orihime. From here on, too... let's do our best together.
+EV36002:25	Orihime	dlg	は～い、少尉さん。/まかせてくださ～い。	Okaaay, Mister Ensign. Leave it to me!
+EV36002:26	Orihime	dlg	でも、これだけ急に/わたしの心を変えた責任……/取ってもらいますからね～！	But you changed my heart sooo suddenly... You'll have to take responsibility for that!
+EV36002:27	Ogami	dlg	責任って……/何の責任だい？	Responsibility...? What kind of responsibility?
+EV36002:28	Orihime	dlg	うふふふふっ！/……さあ、みなさん！/いつものアレ、やりまーす！！	Hee hee hee! ...Now, everyone! It's time for our usual thing!!
+EV36002:29	Kohran	dlg	よっしゃ！/織姫はん、景気よう/頼んまっせー！	All righty! Make it a good one, Orihime!
+EV36002:30	Orihime	dlg	それじゃ、行きまーす。/せーの……	Okay, here we gooo! Ready, and...
+EV36002:31	Orihime	dlg	勝利のポーズ、決めっ！！	Victory pose!!
+== EV36020
+EV36020:0	Kongo	dlg	私の演出を台無しにしてくれた/お礼です。/これを差し上げましょう。	A token of my thanks for ruining my little production. Please, do take this.
+EV36020:1	Ogami	dlg	なっ……/なんだあれは！？	Wh... What is that!?
+EV36020:2	Kohran	dlg	アイツの出すもんや……/どうせまた、ロクでも/ないもんにきまってるで！	Comin' from him... You can bet it ain't anythin' good!
+EV36020:3	Kongo	dlg	そう言わずに/どうぞ受け取ってください。/素敵な贈り物ですから。	Now, don't be that way. Please accept it. It's such a lovely gift.
+== EV36026
+EV36026:0	Orihime	dlg	少尉さーん！？/わたし少尉さんにいわなきゃ/いけないことがありまーす！！	Mister Ensign!? There's something I have to tell you!!
+EV36026:1	Ogami	dlg	な、何だい。織姫くん。	Wh-What is it, Orihime?
+EV36026:2	Orihime	dlg	今までゴメンなさーい！！	I'm sorry for everythiiing!!
+EV36026:3	Orihime	dlg	わたし少尉さんにさんざん/ひどいこと/いっちゃいましたー！！	I've said sooo many awful things to you, Mister Ensign!!
+EV36026:4	Ogami	dlg	あ、なんだ……/そんなことか……	Oh... Is that all...?
+EV36026:5	Ogami	dlg	全然気にしてないよ。	It doesn't bother me at all.
+EV36026:6	Ogami	dlg	俺の心はずたずただよ。	My heart's been torn to shreds.
+EV36026:7	Ogami	dlg	いや、快感だったよ。	Actually, it was kind of a thrill.
+EV36026:9	Orihime	dlg	ホントですかー？/少尉さんやさしいですねー。/見直しちゃいましたー。	Really and truly? You're so kind, Mister Ensign! I think much better of you now!
+EV36026:10	Ogami	dlg	あははは。/調子いいねえ。	Ahahaha. You're quite the charmer.
+EV36026:11	Ogami	dlg	俺の心はずたずただよ。/織姫くんのひどい言葉で……	My heart's been torn to shreds by those awful words of yours, Orihime...
+EV36026:12	Orihime	dlg	少尉さん……/ゴメンなさーい……	Mister Ensign... I'm sooorry...
+EV36026:13	Orihime	dlg	じゃあ、わたしの思いやりの/ある言葉で、少尉さんの心を/直していってあげまーす。	Then I will mend your heart, Mister Ensign, with my kind and caring words!
+EV36026:14	Ogami	dlg	い、いや結構……/余計にずたずたになりそうだ。	N-No, that's fine... I have a feeling it'd end up in even smaller shreds.
+EV36026:15	Ogami	dlg	いや、快感だったよ。/織姫くんに意地悪な言葉を/言われると、こう背中が……	Actually, it was kind of a thrill. Hearing you say mean things sends this shiver up my spine...
+EV36026:16	Orihime	dlg	わたしに気を使わせまいと/冗談を言ってくれるなんて……/もう最高でーす。	You're making jokes so that I won't feel bad... You are just the best!
+EV36026:17	Ogami	dlg	事実だったんだけど……	It was the truth, though...
+EV36026:18	Ogami	dlg	…………く、くくっ。	...Heh, heh heh.
+EV36026:19	Orihime	dlg	突然笑い出して/どうしたんですかー？	Why are you laughing all of a sudden?
+EV36026:20	Orihime	dlg	もしかして笑って/許してくれるんですかー？/さすが少尉さんですねー。	Could it be that you're laughing it off and forgiving me? How big-hearted, Mister Ensign!
+EV36026:21	Ogami	dlg	いや、今まで言われた事を/思い出したら涙が……	No, I just remembered everything you've said to me, and the tears started coming...
+EV36026:22	Orihime	dlg	でもホントにゴメンなさーい！！/もう少尉さんにひどい事を/言わないようにしまーす。	But I really am sooorry!! I won't say awful things to you anymore, Mister Ensign!
+EV36026:23	Ogami	dlg	それはうれしいけど/織姫くんは/今のままでいいよ。	I'm glad to hear that, but you can stay just the way you are, Orihime.
+EV36026:24	Orihime	dlg	えっ？/なぜなんですかー！？	Huh? But whyyy!?
+EV36026:25	Ogami	dlg	俺は織姫くんの良さは/その太陽のような明るさと/奔放さだと思うんだ。	I think what's good about you is how free you are, and how bright, just like the sun.
+EV36026:26	Ogami	dlg	俺に気を使うあまり、/その良さが無くなって/しまうかも知れないからね。	If you worry too much about my feelings, you might lose what makes you so special.
+EV36026:27	Orihime	dlg	少尉さん……/本当にうれしいでーす。/感激したってカンジ！	Mister Ensign... That makes me so happy. I'm deeply, deeply touched!
+EV36026:28	Orihime	dlg	それじゃ少尉さんには/これからも、くだけた言葉を/使わせてもらいまーす。	All right, then I will go right on speaking freely with you, Mister Ensign!
+EV36026:29	Ogami	dlg	ははは……/あまり/くだけすぎないようにね。	Ha ha ha... Just try not to speak TOO freely.
+== EV36028
+EV36028:0	Orihime	dlg	うふふっ！　みなさーん！/こんな敵に、/なに苦戦してたですかー？	Hee hee! Everyooone! How could you have trouble with an enemy like this?
+EV36028:1	Ogami	dlg	すごいね……	That was amazing...
+EV36028:2	Ogami	dlg	さすが、ソレッタ・織姫だ！	That's Orihime Soletta for you!
+EV36028:3	Ogami	dlg	さすが、花組の一員だ！	That's our Flower Division!
+EV36028:5	Ogami	dlg	さすが、ソレッタ・織姫だ！/星組のエリートだけあるな。	That's Orihime Soletta for you! An elite of the Star Division, all right.
+EV36028:6	Orihime	dlg	ふふーん！/少尉さん……/もうそれは違いまーす！	Hmm-hmm! Mister Ensign... That isn't true anymore!
+EV36028:7	Orihime	dlg	わたしは/「花組」のエリート……/ソレッタ・織姫でーす！	I am an elite of the FLOWER Division... Orihime Soletta!
+EV36028:9	Ogami	dlg	さすが、花組の一員だ！/そうだろ！　織姫くん！	That's our Flower Division! Isn't that right, Orihime?
+EV36028:10	Orihime	dlg	ふふっ！　そうですねー。/服装はまだ、/星組の制服ですけどー……	Hee hee! Yes, it is! Although I'm still wearing my Star Division uniform...
+EV36028:11	Orihime	dlg	わたしの気持ちは/みんなといっしょでーす！	...my heart is with all of you!
+EV36028:13	Ogami	dlg	……う～む、突入の時期、/スキのない部隊行動……/さすが俺の指揮だ！	...Hmm, the timing of the charge, the flawless teamwork... My command was superb!
+EV36028:14	Orihime	dlg	……少尉さーん。/やっぱりアナタ、とても/おめでたい人でーす……	...Mister Ensign. You really are a hopelessly happy fool...
+EV36028:15	Orihime	dlg	でも……/とても、ステキな人です……	But... a very, very wonderful one...
+EV36028:16	Ogami	dlg	え……？　何？	Huh...? What was that?
+EV36028:17	Orihime	dlg	いいえー。/なんでもありませーん！	Oh, nooothing. Nothing at all!
+EV36028:18	Ogami	dlg	ははは……/織姫くんは、/かわらないなぁ。	Ha ha ha... You never change, Orihime.
+EV36028:19	Orihime	dlg	そうですかー？/わたしはずいぶんと/かわったつもりですけどー。	You think so? I thought I'd changed quite a lot!
+EV36028:20	Ogami	dlg	織姫くんが言うなら/そうかもしれないな。	If you say so, Orihime, then maybe you have.
+EV36028:22	Orihime	dlg	はーい！/少尉さんも/がんばってくださいねー！	Okaaay! You do your best, too, Mister Ensign!
+== EV37001
+EV37001:0	Sumire	dlg	ふう……/とりあえず一安心ですわね。	Whew... We can breathe easy for the moment.
+EV37001:1	Leni	dlg	安心するのは/まだ早いよ……たぶん。	It's too early to breathe easy... Probably.
+EV37001:2	Oni-O	dlg	どりゃあああっ！	Hrraaaaaah!
+EV37001:3	Iris	dlg	きゃあああっ！/な、なに！？	Eeeeek! Wh-What!?
+EV37001:4	Ogami	dlg	くっ……/あいつは……金剛！？	Ngh... It's him... Kongo!?
+EV37001:5	Oni-O	dlg	来やがったな、華撃団。/今日こそ、てめえらとの/ケリをつけてやるぜ。	So ya showed up, Combat Revue. Today I'm finishin' this with you once and for all.
+EV37001:6	Orihime	dlg	相変わらず、/下品なヤツです！	You are as vulgar as ever!
+EV37001:7	Oni-O	dlg	てめえらのことは/いいケンカ相手だと/思っていたが……	I used to think you lot were good for a brawl, but...
+EV37001:8	Oni-O	dlg	俺の間違いだったぜ！/てめえら全員ぶった斬って/あいつの仇をとってやる！	I was dead wrong! I'll cut down every one of ya and avenge her!
+== EV37002
+EV37002:0	Oni-O	dlg	ぐううっ……な、なんだと！	Grrraah... Wh-What!?
+EV37002:1	Ogami	dlg	勝負あったな、金剛！！	It's over, Kongo!!
+== EV45001
+EV45001:0	Ogami	dlg	土蜘蛛……/ここまでだ。	Tsuchigumo... This is the end.
+EV45001:1	Kasha	dlg	フッ……/勝負はまだ、/決まっちゃいないよ。	Heh... This fight isn't decided yet.
+EV45001:2	Sakura	dlg	もう、覚悟をきめなさい！	Give up, it's over!
+EV45001:3	Sumire	dlg	負け惜しみは/およしなさい！	Do stop being such a sore loser!
+EV45001:4	Maria	dlg	もう観念しなさい！	It's time you gave up!
+EV45001:5	Kanna	dlg	いいかげん、/往生際が悪いぜ！	Quit draggin' it out, will ya!?
+EV45001:6	Iris	dlg	負けおしみを言っても/ダメだよ！	It's no good being a sore loser!
+EV45001:7	Kohran	dlg	あきらめの悪いやっちゃなー！	You just don't know when to quit, do ya!?
+EV45001:8	Orihime	dlg	この人、/往生際が悪いでーす！	This woman just doesn't know when she's beaten!
+EV45001:10	Kasha	dlg	お前たち……/すっかりワタシに気をとられて/いるようだねえ。	Look at you all... You've got eyes for nothing but me.
+EV45001:11	Kasha	dlg	降魔！/出ておいで！！	Demons! Come out!!
+EV45001:12	Ogami	dlg	し……しまった！/機関部が！！	Oh... Oh, no! The engine section!!
+EV45001:13	Kasha	dlg	安心しな。/お前たちは、このワタシが/ちゃんと狩りとってやるよ。	Don't you worry. I'll be sure to hunt you lot down myself.
+EV45001:14	Kasha	dlg	さあ、降魔！/このミカサの息の根を/止めるのだ！！	Now, demons! Choke the life out of this Mikasa!!
+EV45001:31	Ogami	dlg	み、みんな！	E-Everyone!
+EV45001:32	Sakura	dlg	大神さん、安心してください！/下の降魔は、あたしたちが/倒します！	Don't worry, Ogami! We'll take care of the demons down here!
+EV45001:33	Sumire	dlg	少尉、お待たせしました。/わたくしが来れば/百人力ですわ！	Sorry to have kept you waiting, Ensign. Having me here is worth a hundred fighters!
+EV45001:34	Maria	dlg	降魔は、私たちに/まかせてください。/隊長は、土蜘蛛を！	Leave the demons to us. Captain, you take Tsuchigumo!
+EV45001:35	Kanna	dlg	待たせたな、隊長！/こいつらは、あたいたちに/まかせときな！	Sorry for the wait, Captain! Leave these guys to us!
+EV45001:36	Iris	dlg	こっちはアイリスたちが/がんばるから、お兄ちゃんも/がんばってね！	Iris and everybody will do our best over here, so you do your best too, Big Brother!
+EV45001:37	Kohran	dlg	こっちはまかしとき！/ミカサを沈ませるわけには/いかんからな！	Leave this side to us! We can't have the Mikasa goin' down!
+EV45001:38	Orihime	dlg	少尉さん、心配いりませーん。/これくらいの降魔、/お茶の子サイサイでーす！	Don't you worry, Mister Ensign! Demons like these are a piece of cake!
+EV45001:39	Leni	dlg	隊長は、そっちを頼む。/機関部は、/ボクたちが守る。	Captain, take care of things up there. We will protect the engine section.
+EV45001:40	Kasha	dlg	フン！/こいつらの後で、/お前たちもみな殺しさ！	Hmph! Once I'm done with this lot, I'll slaughter the rest of you, too!
+EV45001:41	Kasha	dlg	今ごろ出てきても遅いよ。/このデカブツは、もう少しで/落ちるんだからね。	You're too late. It won't be long now before this great hulk drops.
+EV45001:42	Ogami	dlg	そうはさせるか！/行くぞ、土蜘蛛！！	Not if we can help it! Here we come, Tsuchigumo!!
+EV45001:43	Kasha	dlg	かかっておいで！/一人残らず/狩りとってやる！！	Come and get me! I'll hunt down every last one of you!!
+== EV45002
+EV45002:0	Kasha	dlg	ええい……/おのれ、華撃団！！	Grrr... Curse you, Combat Revue!!
+EV45002:1	Kasha	dlg	この船だけは、/必ず、落としてやる！！	This ship, at least... I will bring down, no matter what!!
+EV45002:2	Kasha	dlg	それが……/それが、京極様の/ご意志なのだ！！	For that... For that is Lord Kyogoku's will!!
+EV45002:3	Ogami	dlg	ま、待てっ！！	W-Wait!!
+EV45002:4	Ogami	dlg	くそっ……/逃げられたか。	Damn... She got away.
+EV45002:5	Ogami	dlg	しかたない、/いったん艦橋へ戻ろう。/全機、帰投！	Nothing for it. Let's head back to the bridge. All units, return!
+== EV45033
+EV45033:0	Kasha	dlg	ハハハハ！/キサマらを巣ごと/叩き落としてくれる！	Hahahaha! I'll knock you out of the sky, nest and all!
+EV45033:1	Ogami	dlg	くっ、そうはさせないぞ！	Ngh, I won't let you!
+EV45033:2	Ogami	dlg	必ず武蔵を……/京極を止めてみせる。	We will stop the Musashi... and Kyogoku, no matter what.
+EV45033:3	Kasha	dlg	ハッ、ほざけ！！/キサマらはここで/死ぬのだ！	Hah, talk all you like!! You lot are going to die here!
+EV45033:4	Kasha	dlg	京極様のところになど/このワタシが/行かせないよ！！	There's no way I'm letting you get to Lord Kyogoku!!
+== EV45041
+EV45041:0	Sakura	dlg	大丈夫ですか？　大神さん……	Are you all right, Ogami...?
+EV45041:1	Sakura	dlg	こんなに大変なことになるなら/あたしも連れて行ってくれれば/よかったのに……	If I'd known it would get this bad, I would have wanted you to take me along, too...
+== EV45041
+EV45041:2	Sakura	dlg	どうしてあたしを/一緒につれていって/くれなかったんですか？	Why didn't you take me with you?
+EV45041:4	Ogami	dlg	さくらくんが大切だから……	Because you're precious to me...
+EV45041:5	Ogami	dlg	別働隊を任せたかったから……	I needed you on the other team...
+EV45041:6	Ogami	dlg	それは、さくらくんが/大切だからだよ……	Because you're precious to me, Sakura...
+EV45041:7	Ogami	dlg	……さくらくんを、/危険な目には、/あわせたくなかったんだ。	...I didn't want to put you in danger, Sakura.
+EV45041:9	Sakura	dlg	すいません、大神さん。/てっきり、足手まといだと/思われたかと……	I'm sorry, Ogami. I was sure you thought I'd only drag you down...
+EV45041:10	Ogami	dlg	そんなことないよ。/それよりも別働隊のほうを/よろしく頼む。	Not at all. Now, take good care of the other team for me.
+EV45041:11	Sakura	dlg	はいっ。	I will.
+EV45041:12	Ogami	dlg	それは、さくらくんに/別働隊を任せたいと/思ったからだよ。	Because I wanted to leave the other team in your hands, Sakura.
+EV45041:13	Ogami	dlg	……別働隊を、しっかり/みてくれる人がいないと、/安心して戦えないからね。	...Unless someone reliable is looking after them, I can't fight with an easy mind.
+EV45041:14	Sakura	dlg	そ、そうなんですか。/ごめんなさい、/どちらも重要な任務なのに。	O-Oh, is that why? I'm sorry. Both jobs are just as important...
+EV45041:15	Ogami	dlg	さくらくん。/そっちの敵は/頼んだよ！	Sakura. The enemies over there are yours!
+EV45041:16	Sakura	dlg	はいっ！/任せてください！	Yes! Leave them to me!
+EV45041:17	Ogami	dlg	いや、特に意味は/なかったんだけど……	Well, there wasn't really any special reason...
+EV45041:18	Sakura	dlg	え、そうなんですか？	Oh... There wasn't?
+EV45041:19	Ogami	dlg	ごめん、さくらくん。/不愉快な思いをさせて/しまったみたいで……	Sorry, Sakura. I seem to have upset you...
+EV45041:20	Sakura	dlg	い、いえ、そんなこと/ありません。こちらこそ、/すみませんでした。	N-No, not at all. I'm the one who should apologize.
+EV45041:21	Ogami	dlg	じゃあ、さくらくん/そっちの敵は任せたよ。	Then I'll leave the enemies over there to you, Sakura.
+== EV45042
+EV45042:0	Sumire	dlg	少尉！！　どうして/わたくしを連れて行って/くれませんでしたの！？	Ensign!! Why didn't you take me along with you!?
+EV45042:2	Ogami	dlg	すみれくんが大切だから……	Because you're precious to me...
+EV45042:4	Ogami	dlg	それは、すみれくんが/大切だからだよ……	Because you're precious to me, Sumire...
+EV45042:5	Ogami	dlg	……すみれくんを、/危険な目には、/あわせたくなかったんだ。	...I didn't want to put you in danger, Sumire.
+EV45042:7	Sumire	dlg	……それにいたしましても、/今さら、そんな水くさいこと、/おっしゃるなんて……	...Even so, to be so very distant with me, after all this time...
+EV45042:8	Sumire	dlg	……少尉、わたくしは/そんじょそこらのお嬢様とは/ワケが違いますのよ。	...Ensign, I am not at all like your common, everyday sheltered young lady.
+EV45042:9	Ogami	dlg	ははは、そうだね。/じゃあ、別働隊のほうは/よろしく頼むよ。	Ha ha ha, that's true. Then take good care of the other team for me.
+EV45042:10	Sumire	dlg	ええ、お任せになって！	Yes, you may leave it to me!
+EV45042:11	Ogami	dlg	それは、すみれくんなら/別働隊を任せられると/思ったからだよ。	Because I thought I could trust you with the other team, Sumire.
+EV45042:12	Sumire	dlg	……えっ！？/あ、あら、そういうおつもり/だったんですの？	...Wha!? O-Oh, is that what you had in mind?
+EV45042:13	Sumire	dlg	少尉、それならそうと/言ってくださらないと……	Ensign, if that was the case, you really ought to have said so...
+EV45042:15	Sumire	dlg	まあ、よろしいですわ。/こちらは、わたくしに/お任せくださいな！	Well, very good. Do leave matters here to me!
+EV45042:16	Ogami	dlg	ああ、よろしく頼むよ、/すみれくん。	Good. I'm counting on you, Sumire.
+EV45042:18	Sumire	dlg	……えっ？/そうだったんですの？	...Pardon? There wasn't?
+EV45042:19	Ogami	dlg	ごめん、すみれくん。/不愉快な思いをさせて/しまったみたいで……	Sorry, Sumire. I seem to have upset you...
+EV45042:20	Sumire	dlg	い、いえ、/そんなことはありませんけど。	N-No, not in the least.
+EV45042:21	Ogami	dlg	じゃあ、すみれくん/そっちの敵は任せたよ。	Then I'll leave the enemies over there to you, Sumire.
+== EV45043
+EV45043:0	Maria	dlg	隊長！　なぜ、私をそちらに/選んでいただけ/なかったんですか？	Captain! Why didn't you choose me to go with you?
+EV45043:2	Ogami	dlg	マリアが大切だから……	Because you're precious to me...
+EV45043:4	Ogami	dlg	それは、マリアのことが/大切だからだよ……	Because you're precious to me, Maria...
+EV45043:5	Ogami	dlg	……マリアを、/危険な目には、/あわせたくなかったんだ。	...I didn't want to put you in danger, Maria.
+EV45043:7	Maria	dlg	隊長、お気づかいいただいて/ありがとうございます。	Captain, thank you for your concern.
+EV45043:8	Maria	dlg	……でも、私にそんな心配が/不要なことくらい、隊長には/わかっているでしょう？	...But surely you know there's no need to worry about me like that, Captain?
+EV45043:9	Ogami	dlg	……あ、ああ、/でも、マリア……	...Y-Yes, but, Maria...
+EV45043:10	Maria	dlg	フフ、いいんですよ、隊長。/お気持ちは十分、/いただきましたから。	Hee hee, it's all right, Captain. I appreciate the thought more than enough.
+EV45043:11	Maria	dlg	では、こちらのことは私たちに/任せて、隊長のほうも/がんばってください。	Now, leave things here to us, Captain, and do your best over there, too.
+EV45043:12	Ogami	dlg	……ああ、/ありがとう、マリア。	...I will. Thank you, Maria.
+EV45043:13	Ogami	dlg	それは、マリアなら、/別働隊を安心して/任せられると思ったからさ。	Because I thought I could leave the other team to you and not worry, Maria.
+EV45043:15	Maria	dlg	わかりました。/ありがとうございます。/私を信じていただいて……	I understand. Thank you... for believing in me.
+EV45043:16	Maria	dlg	こちらのことは、私たちに/任せて、隊長のほうも/がんばってください。	Leave things here to us, Captain, and do your best over there, too.
+EV45043:19	Maria	dlg	そうなのですか？/もっと深い理由が/おありなのかと……	Is that so? I thought perhaps you had some deeper reason...
+EV45043:20	Ogami	dlg	ごめんよ、何だか/がっかりさせてしまった/みたいだね。	I'm sorry. It seems I've let you down.
+EV45043:21	Maria	dlg	いえ、いいんです。/それより、今は戦いに/集中しなければ……	No, it's all right. Right now, we need to focus on the battle...
+== EV45044
+EV45044:0	Kanna	dlg	隊長！　こんなことなら/何であたいを、そっちに/入れてくんなかったんだよ！	Captain! If it was gonna be like this, why didn't you put me on your side!?
+EV45044:2	Ogami	dlg	カンナが大切だから……	Because you're precious to me...
+EV45044:4	Ogami	dlg	カンナのことが大切だから……/……カンナを危険な目には、/あわせたくなかったんだ。	Because you're precious to me, Kanna... ...I didn't want to put you in danger.
+EV45044:5	Kanna	dlg	なっ……/バ、バカ言ってんじゃねえよ！	Wha...? D-Don't talk crazy!
+EV45044:6	Kanna	dlg	……ったくさぁ、/どうして隊長は、そんなとこに/気使うんだよ。	...Sheesh. How come you go worryin' about stuff like that, Captain?
+EV45044:7	Kanna	dlg	あたいは、そんなに/ヤワな女じゃねぇことぐらい/よくわかってんだろ？	You know darn well I ain't that delicate a gal, don'tcha?
+EV45044:8	Ogami	dlg	……あ、ああ、/でも、カンナ……	...Y-Yes, but, Kanna...
+EV45044:9	Kanna	dlg	わかってるよ、隊長。/あたいも別に気を悪くした/わけじゃないからさ。	I know, Captain. It's not like I'm sore at ya or anything.
+EV45044:10	Kanna	dlg	とにかく、こっちは/あたいたちに任せて、/隊長もがんばりなよ！	Anyway, leave this side to us, Captain, and give 'em hell over there!
+EV45044:11	Ogami	dlg	……ああ、/ありがとう、カンナ。	...I will. Thank you, Kanna.
+EV45044:12	Ogami	dlg	それは、カンナなら、/別働隊を安心して/任せられると思ったからさ。	Because I thought I could leave the other team to you and not worry, Kanna.
+EV45044:13	Kanna	dlg	おっ！　さすがに/わかってるねぇ、隊長は！	Oh yeah! You sure know what's what, Captain!
+EV45044:14	Kanna	dlg	それじゃ、こっちは/あたいたちに任せて、/隊長もがんばりなよ！	All right, leave this side to us, Captain, and give 'em hell over there!
+EV45044:17	Kanna	dlg	ああ？/何だ、そうなのか？	Huh? What, really?
+EV45044:18	Ogami	dlg	ごめんな、カンナ、/不愉快な思いをさせて/しまったみたいで……	Sorry, Kanna. I seem to have upset you...
+EV45044:19	Kanna	dlg	いや、/そういうわけじゃ/ないけどさ……	Nah, it's not like that or anything...
+EV45044:20	Ogami	dlg	……とにかく、/俺たちもがんばるから、/そっちは頼んだぞ！	...Anyway, we'll do our best here, so I'm counting on you over there!
+EV45044:21	Kanna	dlg	ああ、/任せておいてくれよ！	Yeah, leave it to us!
+== EV45045
+EV45045:0	Iris	dlg	お兄ちゃん！/アイリスもそっちに/行きたかったよ～。	Big Brother! Iris wanted to go with you, tooo!
+EV45045:1	Iris	dlg	ねぇ、お兄ちゃん！/どうしてアイリスを/えらんでくれなかったの？	Hey, Big Brother! Why didn't you pick Iris?
+EV45045:3	Ogami	dlg	アイリスが大切だから……	Because you're precious to me...
+EV45045:4	Ogami	dlg	そっちを任せたいから……	I need you over there...
+EV45045:5	Ogami	dlg	それは、アイリスのことが/大切だからだよ……	Because you're precious to me, Iris...
+EV45045:6	Ogami	dlg	……アイリスを、/危険な目には、/あわせたくなかったんだ。	...I didn't want to put you in danger, Iris.
+EV45045:7	Iris	dlg	お、お兄ちゃん……	B-Big Brother...
+EV45045:8	Iris	dlg	ごめんね、お兄ちゃん。/お兄ちゃんはアイリスのこと/心配してくれてたんだね。	Sorry, Big Brother. You were worried about Iris, weren't you?
+EV45045:9	Iris	dlg	アイリス、がんばるよ！/だから、お兄ちゃんも/がんばってね！	Iris is gonna try super hard! So you try super hard too, okay, Big Brother?
+EV45045:10	Ogami	dlg	それは、アイリスなら/そっちを任せられると/思ったからさ。	Because I thought I could leave that side to you, Iris.
+EV45045:12	Ogami	dlg	そっちの敵は任せたよ、/アイリス。	I'll leave the enemies over there to you, Iris.
+EV45045:13	Iris	dlg	うん！　アイリス、/悪いやつ、みーんな/やっつけちゃうんだから！	Uh-huh! Iris is gonna beat up aaall the bad guys!
+EV45045:15	Iris	dlg	……えぇっ！/そうなの～！？	...Whaaat? Reallyyy!?
+EV45045:16	Ogami	dlg	……ごめん、俺、/何かヘンなこと/言っちゃったみたいだね。	...Sorry. I guess I said something strange.
+EV45045:17	Iris	dlg	ううん。/そんなことないよ。	Nuh-uh. You didn't.
+EV45045:18	Ogami	dlg	それじゃ、/そっちの敵は任せたよ、/アイリス。	Then I'll leave the enemies over there to you, Iris.
+EV45045:19	Iris	dlg	うん！　アイリスに/まっかせておいてー！	Uh-huh! You just leave it to Iris!
+== EV45046
+EV45046:0	Kohran	dlg	なあ、大神はん、/何でウチをそっちに/入れてくれなかったん？	Say, Ogami, how come ya didn't put me on your side?
+EV45046:2	Ogami	dlg	紅蘭が大切だから……	Because you're precious to me...
+EV45046:4	Ogami	dlg	それは、紅蘭が大切だから/危険な目には、/あわせたくなかったんだ。	Because you're precious to me, Kohran. I didn't want to put you in danger.
+EV45046:5	Kohran	dlg	……お、大神はん、/いきなり/何を言いだすんや？	...O-Ogami, where'd that come from all of a sudden?
+EV45046:6	Kohran	dlg	ウチは、花組の一員で、/一緒に戦う仲間やないか！/ヘンな気使わんといてや！	I'm in the Flower Division, a comrade fightin' right alongside ya! Don't go fussin' over me!
+EV45046:7	Ogami	dlg	ご、ごめん、紅蘭。/俺が悪かったよ。	S-Sorry, Kohran. I was wrong.
+EV45046:8	Kohran	dlg	……ううん、ええんや。/大神はんのそのキモチ、/うれしいで。	...Nah, it's okay. It makes me happy, you feelin' like that, Ogami.
+EV45046:9	Kohran	dlg	ほな、こっちのことは/ウチにまかせて、大神はんも/がんばってや！	Well then, leave this side to me, Ogami, and go give it your all over there!
+EV45046:10	Ogami	dlg	……ああ、/まかせてくれよ、紅蘭。	...Right. You can count on me, Kohran.
+EV45046:11	Ogami	dlg	紅蘭になら安心して/別働隊を任せられるから/なんだけど……	It's because I can leave the other team to you and not worry, Kohran...
+EV45046:12	Kohran	dlg	え！？　大神はん、/そういうつもりやったんか？	Huh!? Is that what ya had in mind, Ogami?
+EV45046:13	Kohran	dlg	すんまへん、ウチ、/早トチリしてしもうた/みたいやな。	Sorry 'bout that. Looks like I went and jumped the gun.
+EV45046:14	Ogami	dlg	いや、いいんだよ。/それより、紅蘭、/そっちの敵は任せたよ。	No, it's fine. More important, Kohran, I'll leave the enemies over there to you.
+EV45046:15	Kohran	dlg	よっしゃ、任しとき！！	All righty, leave 'em to me!!
+EV45046:17	Kohran	dlg	え、そうなん？	Huh, really?
+EV45046:18	Ogami	dlg	ごめんな、紅蘭。/不愉快な思いをさせて/しまったみたいで……	Sorry, Kohran. I seem to have upset you...
+EV45046:19	Kohran	dlg	いや、そんなこと/あらへんけど……/まあ、ええわ。	Nah, it ain't that... Well, never mind.
+EV45046:20	Kohran	dlg	こっちのことは、ウチらで/何とかするさかい……/大神はんもがんばってや！	We'll manage this side one way or another... So you give it your all, too, Ogami!
+EV45046:21	Ogami	dlg	……ああ、/ありがとう、紅蘭。	...I will. Thank you, Kohran.
+== EV45047
+EV45047:0	Orihime	dlg	少尉さん！/何でわたしをそっちに/連れてかなかったですか？	Mister Ensign! Why didn't you take me over there with you?
+EV45047:2	Ogami	dlg	織姫くんが大切だから……	Because you're precious to me...
+EV45047:4	Ogami	dlg	それは、織姫くんが、/大切だからだよ……	Because you're precious to me, Orihime...
+EV45047:5	Ogami	dlg	……織姫くんを、/危険な目には、/あわせたくなかったんだ。	...I didn't want to put you in danger, Orihime.
+EV45047:6	Orihime	dlg	しょ、少尉さーん！/何を言ってるですか～！	M-Mister Ensign! What are you saaaying!
+EV45047:7	Orihime	dlg	このわたしが、/危険な目にあうわけ/ないじゃありませんかー！	As if I, of all people, could ever be in danger!
+EV45047:8	Ogami	dlg	そうだね、やっぱり/余計な心配だったかな？	You're right. I guess I didn't need to worry after all.
+EV45047:9	Orihime	dlg	うふふっ！/でも、心配されるのも/悪い気がしないでーす！	Hee hee! But being worried about doesn't feel so bad!
+EV45047:10	Orihime	dlg	こっちのことは、/わたしに、まかせて/くださーい！	Leave things here to me, pleeease!
+EV45047:11	Ogami	dlg	ああ、よろしく頼むよ、/織姫くん。	Good. I'm counting on you, Orihime.
+EV45047:12	Ogami	dlg	織姫くんになら/別働隊を任せられると/思ったからなんだけど……	It's because I thought I could trust you with the other team, Orihime...
+EV45047:13	Orihime	dlg	な～んだ、/そうだったですかー！	Oh, is thaaat all it was!
+EV45047:14	Orihime	dlg	少尉さん、そういうことは/早めに言ってくれないと/困りまーす！	Mister Ensign, you have to tell me these things sooner!
+EV45047:15	Ogami	dlg	ハハハ、/ごめんよ、織姫くん。	Ha ha ha, sorry, Orihime.
+EV45047:16	Orihime	dlg	それじゃ、こっちのことは、/わたしにまかせて、少尉さんも/がんばってくださーい！	Then leave things here to me, Mister Ensign, and do your best over there, too!
+EV45047:19	Orihime	dlg	はぁ？　少尉さん、/なに考えてるですかー！？	Whaaat? Mister Ensign, what are you thinking!?
+EV45047:20	Orihime	dlg	何か理由があって、/わたし別働隊にしたのでは/なかったのですかー？	You mean you didn't have a reason for putting me on the other team?
+EV45047:21	Ogami	dlg	ち、違うんだよ。/ごめん、織姫くん。	I-It's not like that. I'm sorry, Orihime.
+EV45047:22	Orihime	dlg	……まあ、いいでーす。/許してあげまーす！	...Well, all right. I forgive you!
+EV45047:23	Orihime	dlg	こっちのことは、/わたしにまかせて、少尉さんも/がんばってくださーい！	Leave things here to me, Mister Ensign, and do your best over there, too!
+== EV45048
+EV45048:0	Leni	dlg	隊長、どうしてボクを/別働隊に入れたの？	Captain, why did you put me on the other team?
+EV45048:1	Leni	dlg	隊長と行動したほうが/効率のいい戦い方が/できたと思うけど……	I think I could have fought more efficiently if I had been with you...
+EV45048:3	Ogami	dlg	レニが大切だから……	Because you're precious to me...
+EV45048:5	Ogami	dlg	それは、レニのことが/大切だからだよ。	Because you're precious to me, Leni.
+EV45048:6	Ogami	dlg	……レニを危険な目には、/あわせたくなかったんだ。	...I didn't want to put you in danger, Leni.
+EV45048:7	Leni	dlg	……それは/間違いだよ、隊長。	...That is a mistake, Captain.
+EV45048:8	Leni	dlg	隊長といる時、ボクは/一番安心できること……/知ってるだろう。	I feel safest of all when I'm with you, Captain... You know that.
+EV45048:9	Leni	dlg	……でも、/心配してくれて……/ありがとう……	...But thank you... for worrying about me...
+EV45048:11	Leni	dlg	……こっちは/ボクにまかせて。/安心してていいよ。	...Leave this side to me. You don't have to worry.
+EV45048:12	Ogami	dlg	ああ、よろしく頼むよ、/レニ。	Good. I'm counting on you, Leni.
+EV45048:13	Ogami	dlg	それは、レニになら/別働隊を安心して/任せられると思ったからさ。	Because I thought I could leave the other team to you and not worry, Leni.
+EV45048:14	Leni	dlg	それが……/公正な戦力配分/だったことは認める。	I admit that it was... a fair allocation of our forces.
+EV45048:15	Leni	dlg	でも、ボクの予想より/そちらの作戦効率は/悪いね。	But your side's operational efficiency is worse than I predicted.
+EV45048:16	Leni	dlg	もっと努力しなきゃ/ダメだ……	You need to try harder...
+EV45048:17	Ogami	dlg	ああ、わかった！/そっちは、レニに任せるから/よろしく頼むよ。	All right, I will! I'll leave that side to you, Leni. I'm counting on you.
+EV45048:18	Leni	dlg	了解！！	Roger!!
+EV45048:21	Ogami	dlg	ごめん、レニ。/不愉快な思いをさせて/しまったみたいだね……	Sorry, Leni. I seem to have upset you...
+EV45048:22	Leni	dlg	いや、そんなことはない。	No, you haven't.
+EV45048:23	Leni	dlg	でも、リーダーは/ウソでも作戦意図を/説明できないと困るよ。	But a leader must be able to explain the intent of an operation, even if it's a lie.
+EV45048:24	Ogami	dlg	そうだね、/すまなかった……	You're right. I'm sorry...
+EV45048:25	Leni	dlg	隊長の指示通り……/こっちはボクがひきうける。/安心していいよ。	As you instructed, Captain... I will take care of this side. You don't have to worry.
+EV45048:26	Ogami	dlg	ありがとう。/よろしく頼むよ、レニ。	Thank you. I'm counting on you, Leni.
+== EV45099
+EV45099:0	Ogami	dlg	な、なんだ！？/「八葉」の体の色が……	Wh-What!? The color of the Hachiyou's body...!
+EV45099:1	Kasha	dlg	さあ、かかっておいで！/キサマらの言う、正義の力で/アタシを切り裂くがいいさ！	Come on, then! Cut me to ribbons with that power of justice you lot talk about!
+EV45099:2	Kasha	dlg	その痛みが/アタシに新たな力を/与えてくれるからねぇ！	Because that pain is what gives me new power!
+EV45099:3	Ogami	dlg	痛みが……/新たな力に……/うかつに攻撃できないな。	Pain gives her... new power...? Then we can't just attack carelessly.
+EV45099:4	Ogami	dlg	しかしそれでも/隙はあるはず……/とにかく注意しよう。	Even so, there must be an opening... Anyway, let's be careful.
+== EV46001
+EV46001:0	Ogami	dlg	みんな、作戦終了だ。/ミカサは助かったぞ。	Everyone, mission complete. The Mikasa is safe.
+EV46001:1	Iris	dlg	うん！/よかったね、お兄ちゃん！	Uh-huh! Isn't that great, Big Brother?
+EV46001:2	Leni	dlg	ミカサも、何とか/持ちこたえたようだ。	The Mikasa seems to have held out, too.
+== EV46001
+EV46001:3	Maria	dlg	これなら、航行に/問題はなさそうです。	At this rate, we shouldn't have any trouble staying on course.
+EV46001:4	Kanna	dlg	あとは……/武蔵へ一直線だな！	So all that's left... is a straight shot to the Musashi!
+EV46001:5	Orihime	dlg	そうはさせないよ。	Oh, no, you don't.
+EV46001:6	Sakura	dlg	お前は……土蜘蛛！？	You're... Tsuchigumo!?
+EV46001:7	Orihime	dlg	また出てきたですかー！？/しつこいでーす！！	You came out agaaain!? You just never give up!!
+EV46001:8	Kasha	dlg	この船を落とすことは/京極様のご命令……	Bringing down this ship is Lord Kyogoku's command...
+EV46001:9	Kasha	dlg	お前たちと/刺し違えてでも……/必ず、この船を落とす！	Even if I have to die along with you... I'll bring this ship down, no matter what!
+EV46001:10	Kohran	dlg	な……何やて！？	Wh... What!?
+EV46001:11	Sumire	dlg	おやめなさい。/あなたは、京極に/利用されているのですよ。	Stop this. Kyogoku is only using you.
+EV46001:12	Kasha	dlg	自分が捨て駒だと/いうことくらい……/ワタシはわかってるよ。	That I'm just a pawn to be thrown away... I know that much.
+EV46001:13	Kasha	dlg	だが……憎い人間どもを/みな殺しにできるのなら/それでもかまわないのさ！	But... if I get to slaughter the humans I hate so much, that's fine by me!
+EV46001:14	Kasha	dlg	京極様がつくる/真の帝都のためにも……/この船を、落としてやる！	For the sake of the true capital Lord Kyogoku will build... I'll bring this ship down!
+== EV46002
+EV46002:0	Kasha	dlg	くっ……がっ……	Kuh... Gah...
+EV46002:1	Ogami	dlg	ここまでだ……土蜘蛛。	It's over... Tsuchigumo.
+EV46002:2	Kasha	dlg	まさか……このワタシが……/こんな人間どもに……	It can't be... Me, beaten... by humans like these...
+EV46002:3	Sakura	dlg	あなたは……/なぜ、そんなに/人間を憎むの？	Why do you... hate humans so much?
+EV46002:4	Kasha	dlg	フフッ……/こんな姿はしているが、/ワタシだって人間さ。	Heh heh... I may look like this, but I'm human, too.
+EV46002:5	Kasha	dlg	この異形の体ゆえに……/ワタシは、ずっと/忌み嫌われつづけてきた。	Because of this freakish body... I've been loathed and shunned all my life.
+EV46002:6	Kasha	dlg	そんなワタシに、/力を与えてくださったのが……/京極様さ。	And the one who gave power to a thing like me... was Lord Kyogoku.
+EV46002:7	Kasha	dlg	人間どもに復讐できるのなら/ワタシは、/命だって惜しくないのさ！	If I can have my revenge on you humans, I'd gladly give up my life for it!
+EV46002:8	Kasha	dlg	ワタシは、お前たち/人間の手にかかって/死ぬわけではない。	I am not dying at the hands of you humans.
+EV46002:9	Kasha	dlg	自らの意志で……/京極様のために、死ぬのだ！	By my own will... I die for Lord Kyogoku!
+EV46002:10	Kasha	dlg	この帝都が、京極様の手で/死の都と化すのを……/地獄でながめるのさ。	I'll be watching from hell... as Lord Kyogoku turns this capital into a city of death.
+EV46002:11	Ogami	dlg	土蜘蛛……	Tsuchigumo...
+EV46002:12	Kanna	dlg	くそっ、京極の野郎！	Dammit! That bastard Kyogoku!
+EV46002:13	Sumire	dlg	どうやら、京極と/決着をつけないわけには/まいりませんわね。	It would seem we have no choice but to settle things with Kyogoku.
+EV46002:15	Orihime	dlg	それにしても……/天武、いったい/どうしたんでしょー？	But still... What in the world is wrong with the Tenbu?
+EV46002:16	Iris	dlg	アイリス……/何だか、頭がいたい。	Iris's... head kinda hurts.
+EV46002:17	Leni	dlg	もしかしたら……	Could it be...
+EV46002:18	Kohran	dlg	……考えられる原因はある。/けど、その説明は/艦橋にもどってからや。	...I got a notion what the cause might be. But I'll explain once we're back on the bridge.
+EV46002:19	Ogami	dlg	……よし。/全機、帰投する！	...All right. All units, return!
+== EV46020
+EV46020:0	Ogami	dlg	……いよいよ来るぞ、/五行衆・土蜘蛛が！	...Here she comes at last. Tsuchigumo of the Five Elements!
+EV46020:1	Ogami	dlg	ヤツには俺たちの機体を/すり抜ける力がある。/みんな、注意してくれ！	She has the power to slip right past our machines. Everyone, be on your guard!
+EV46020:2	Ogami	dlg	絶対に食い止めて/俺たち自身の力でミカサを、/そして帝都を守るんだ！	We have to stop her! With our own strength, we'll protect the Mikasa, and the capital!
+== EV46021
+EV46021:0	Kasha	dlg	おのれ……/「人間」ども……/「偽善者」ども……	Curse you... "humans"... you "hypocrites"...
+EV46021:1	Kasha	dlg	こんな虫けらのごとき分際で/京極さまにたてつこうなど……/絶対に……絶対に許さん！	Mere insects, daring to raise a hand against Lord Kyogoku... I'll never... NEVER forgive you!
+EV46021:2	Kasha	dlg	……必ず！/必ず、キサマらを、/この船ごと葬ってくれる！！	...I will! I WILL bury you all, and this ship with you!!
+EV46021:3	Ogami	dlg	土蜘蛛……/なんという執念だ……	Tsuchigumo... What terrible determination...
+== EV46030
+EV46030:0	Ogami	dlg	……な、なんだ！？/体がしめつけられるように/……苦しい……	...Wh-What!? It's like my body's being squeezed... ...It hurts...
+EV46030:1	Sakura	dlg	な、なに？　この感じ……	Wh-What is it? This feeling...
+EV46030:2	Maria	dlg	天武が……/暴走している！？	The Tenbu... is out of control!?
+EV46030:3	Sumire	dlg	い……いったい/どうしたというんですの？/このイヤな感覚は……	Wh... Whatever is going on? This horrid sensation...
+EV46030:4	Kanna	dlg	……な、なんか変な力が/流れ込んでくるみたいだぜ？	...W-Why's it feel like there's some weird power pourin' into me?
+EV46030:5	Iris	dlg	お、お兄ちゃん、/キモチ悪いよお～！！	B-Big Brother, Iris feels siiick!!
+EV46030:6	Kohran	dlg	な、なんや/この異常な数値は……！？	Wh-What's with these crazy readings...!?
+EV46030:7	Orihime	dlg	計器類も、頭の中も/クルクル回ってまーす！	My gauges and my head are both going round and round!
+EV46030:9	Ogami	dlg	……だ、大丈夫か、/みんな？	...A-Are you all right, everyone?
+EV46030:10	Sakura	dlg	は、はい、何とか……	Y-Yes, just about...
+EV46030:11	Ogami	dlg	……よし、今はとにかく、/土蜘蛛を倒すことに/集中しよう！	...Okay. For now, let's just concentrate on beating Tsuchigumo!
+EV46030:13	Ogami	dlg	しかし、この天武に……/いったい何が/起こったというんだ！？	But what on earth... is happening to the Tenbu!?
+EV46030:14	Ogami	dlg	土蜘蛛の攻撃か？/……いや、これは……/天武の……内側から……	Is this Tsuchigumo's attack? ...No, this is... coming from inside... the Tenbu...
+== EV47001
+EV47001:0	Maria	dlg	隊長、先を急ぎましょう。	Captain, let's hurry onward.
+EV47001:1	Ogami	dlg	ああ、そうだな。/いよいよ、武蔵の深部に/進入するぞ。	Yes, you're right. At last, we enter the depths of the Musashi.
+EV47001:2	Oni-O	dlg	がはははは！　そう簡単に/テメエらを先に行かせる/わけにはいかねえ！	Gahahahaha! I ain't lettin' you lot stroll through here that easy!
+EV47001:4	Oni-O	dlg	黒鬼会五行衆筆頭、/金剛だ！！	First among the Five Elements of the Black Demon Society: Kongo!!
+EV47001:5	Orihime	dlg	下品なオトコが/また出てきたでーす。	That vulgar man is back agaaain.
+EV47001:6	Oni-O	dlg	華撃団……/この日を、待っていたぜ。	Combat Revue... I've been waitin' for this day.
+EV47001:7	Oni-O	dlg	水狐……	Suiko...
+EV47001:8	Oni-O	dlg	木喰……/火車……/土蜘蛛……	Mokujiki... Kasha... Tsuchigumo...
+EV47001:9	Oni-O	dlg	五行衆も、とうとう/俺が最後になっちまった。	So now I'm the last one left of the Five Elements.
+EV47001:10	Oni-O	dlg	華撃団……/今日こそ、オトシマエを/つけさせてもらうぜ！	Combat Revue... Today you're gonna pay what you owe!
+EV47001:11	Oni-O	dlg	野郎ども、出入りだ！！	Boys, it's a rumble!!
+EV47001:12	Oni-O	dlg	けっ！　おらおらおら！/俺は本気だぞ！！	Hah! C'mon, c'mon, c'mon! I ain't foolin' around!!
+EV47001:13	Oni-O	dlg	いくぞ、華撃団！/テメエらの命もここまでだ！！	Here I come, Combat Revue! This is where your lives end!!
+EV47001:14	Ogami	dlg	いくぞ！　みんな！	Let's go, everyone!
+== EV47002
+EV47002:0	Oni-O	dlg	ぐっ……/がはっ……	Guh... Gahah...
+EV47002:1	Oni-O	dlg	な、なぜだ……/なぜ……おめえらは……/こんなに強えんだ……	Wh-Why...? Why the hell... are you people... so strong...?
+EV47002:2	Oni-O	dlg	本気で戦ったのによ……/この俺が負けるのか……	I fought with everything I had... and I still lose...?
+EV47002:5	Oni-O	dlg	水狐……/俺は……くやしい……/負けるのがくやしいっ！！	Suiko... I... I can't stand it... I can't stand losin'!!
+EV47002:7	Oni-O	dlg	はははは……/だが華撃団……/これでいい気になるなよ。	Hahahaha... But Combat Revue... Don't let this go to your heads.
+EV47002:8	Oni-O	dlg	京極様は……/とてつもなく強えぞ！	Lord Kyogoku is... strong like you wouldn't believe!
+EV47002:9	Oni-O	dlg	ははは、俺は地獄で/見物させてもらうぜ！	Hahaha, I'll be enjoyin' the show from hell!
+EV47002:10	Oni-O	dlg	うおおおおおおーっ！	Uwoooooooooh!
+EV47002:11	Ogami	dlg	金剛……	Kongo...
+EV47002:12	Kanna	dlg	……行こうぜ、隊長。	...Let's go, Captain.
+EV47002:14	Ogami	dlg	行くぞ、みんな！/これより、武蔵の中枢に/進入する！	Let's go, everyone! We're now entering the heart of the Musashi!
+EV47002:15	Sakura	dlg	おーっ！！	Yeah!!
+EV47002:16	Sumire	dlg	おーっ！！	Yes!!
+EV47002:17	Maria	dlg	おーっ！！	Yes!!
+EV47002:18	Kanna	dlg	おーっ！！	Yeah!!
+EV47002:19	Iris	dlg	おーっ！！	Yeah!!
+EV47002:20	Kohran	dlg	おーっ！！	Yeah!!
+EV47002:22	Leni	dlg	おーっ！！	Yes!!
+EV47002:23	Oni-O	dlg	俺に勝ったぐれぇで……/夢見るんじゃねえ……	Just 'cause you beat me... don't go dreamin' too big...
+== EV47020
+EV47020:0	Ogami	dlg	くっ、何だこれは……？/光武が思うように/動かないぞ……	Ngh, what is this...? The Koubu won't move the way I want it to...
+EV47020:1	Ogami	dlg	金剛の発した/「気」のせいか……？	Is it that fighting aura Kongo's giving off...?
+== EV47021
+EV47021:0	Oni-O	dlg	……くっ！/さすがに、ちょいと/くたびれちまったぜ。	...Khh! Gotta admit, I'm gettin' a little winded.
+EV47021:1	Oni-O	dlg	へっ！　だがよ……/これからが本番だぜ……	Hah! But y'know what...? The real fight starts now...
+EV47021:2	Oni-O	dlg	おらぁ、いくぜ！/帝国華撃団！！	Raaah, here I come! Imperial Combat Revue!!
+== EV47031
+EV47031:0	Oni-O	dlg	どうしたぁ、大神一郎！！/そんなところで/何してやがる！	What's wrong, Ichiro Ogami!? What the hell are you doin' way over there!?
+EV47031:1	Oni-O	dlg	まさか、/ビビってんじゃねぇだろうな？/がははははは！	Don't tell me you're scared stiff! Gahahahaha!
+EV47031:2	Oni-O	dlg	てめえは、女に戦わせて/自分は後ろで見てるような/ヤツだったのか？	You the kinda guy who makes the women fight while he hangs back and watches?
+EV47031:3	Oni-O	dlg	前に出て戦いやがれ！/大神一郎！！	Get up front and fight! Ichiro Ogami!!
+EV47031:4	Oni-O	dlg	がははははは！！/てめえの力はその程度か？！	Gahahahaha!! Is that all you got!?
+EV47031:5	Oni-O	dlg	この勝負の結果は/もう見えたな、大神一郎！	I can already see how this one ends, Ichiro Ogami!
+EV47031:6	Oni-O	dlg	……へへっ、/それでこそ、帝国華撃団！/それでこそ、大神一郎だ！！	...Heheh, now that's the Imperial Combat Revue! That's Ichiro Ogami!!
+EV47031:7	Oni-O	dlg	おもしれぇじゃねえか！/これで、ますます気合いが/入るってもんだぜ！！	Now we're havin' fun! This gets me even more fired up!!
+EV47031:8	Oni-O	dlg	いくぜ、大神一郎！/今日こそ、俺とてめえの/決着をつけてやる！	Here I come, Ichiro Ogami! Today, you and me are settlin' this for good!
+== EV49001
+EV49001:0	Kanna	dlg	へっ、やっぱり/いやがったぜ！！	Hah, knew they'd be here!!
+EV49001:1	Maria	dlg	立ち止まらないで！/敵が態勢を整える前に/一気に突破するわよ！	Don't stop! We'll break through in one rush, before the enemy can regroup!
+EV49001:2	Leni	dlg	突破口を開いた！/さあ、今のうちに！！	I've opened a breach! Now, while there's a chance!!
+EV49001:3	Iris	dlg	うん！！/ありがとう、レニ。	Uh-huh!! Thank you, Leni.
+EV49001:4	Sumire	dlg	わたくしの花道を/ジャマする者は/容赦しませんことよ！	I shall show no mercy to anyone who blocks my grand entrance!
+EV49001:5	Kohran	dlg	よっしゃ！/ほとんど、片づけたで。/残るはあいつらだけや！！	All righty! We've cleaned up most of 'em. That bunch there's all that's left!!
+EV49001:6	Orihime	dlg	わたしにまかせてくださ～い！/いきま～す！！	Leave it to meee! Here I gooo!!
+EV49001:7	Sakura	dlg	さすがですね、/織姫さん！	That was wonderful, Orihime!
+EV49001:8	Orihime	dlg	フフン。/これくらい当然で～す。	Hmm-hmm. But of course it was!
+EV49001:9	Ogami	dlg	よし！/このまま突入するぞ！！	All right! We're charging straight in!!
+EV49001:10	Sakura	dlg	了解！！	Roger!!
+== EV50002
+EV50002:0	Oni-O	dlg	クッ……/やってくれるじゃねえか、/てめえら……	Khh... You lot sure did a number on me...
+EV50002:1	Maria	dlg	もうあなたは戦えないはずよ。/あきらめなさい。	You can't possibly fight anymore. Give up.
+EV50002:2	Oni-O	dlg	うるせぇ！/ンなこたぁ関係ぇねぇ！/俺はまだ負けられねぇんだ！	Shut up! That don't mean a damn thing! I can't lose yet!
+EV50002:3	Oni-O	dlg	クソッたれ……/身体が……動けってんだよ！/動けよ、オラっ！	Dammit all... My body... I said MOVE! Move, damn you!
+EV50002:5	Oni-O	dlg	畜生、畜生、畜生！/す、すまねぇ……/す……水狐……	Damn it, damn it, damn it! S-Sorry... S... Suiko...
+EV50002:6	Kohran	dlg	……大神はん。/着いたみたいやで。	...Ogami. Looks like we're here.
+EV50002:7	Ogami	dlg	……よし、行こう。/いよいよ、最終決戦だ。/気合を入れていくぞ！！	...All right, let's go. This is it, the final battle. Give it everything you've got!!

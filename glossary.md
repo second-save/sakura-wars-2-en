@@ -211,7 +211,7 @@
 | 野々村つぼみ / つぼみ | Tsubomi Nonomura | trainee of the Maiden Academy (乙女学園); gushing schoolgirl |
 | 清流院琴音 / 琴音 (琴介) | Kotone Seiryuin / Kotone | Rose Division leader, army major; he lives as a lady: florid, vain, "beauty" on every breath; Yoneda says 琴介 = "Kotosuke" |
 | 太田斧彦 / 斧彦 | Onohiko Ota | Rose Division; huge, burly, sweet as sugar |
-| 丸山菊之丞 / 菊之丞 / 菊ちゃん | Kikunojo Maruyama / Kikunojo / Kiku | Rose Division; shy, demure |
+| 丘菊之丞 / 菊之丞 / 菊ちゃん | Kikunojo Oka / Kikunojo / Kiku | Rose Division; shy, demure |
 | 神崎重樹 / 雛子 / 忠義 | Shigeki / Hinako / Tadayoshi Kanzaki | Sumire's father, mother, grandfather (御前 = "my lord") |
 | 宮田 (恭青) | Miyata | the Kanzakis' butler |
 | 巻菱 (洋一郎) | Yoichiro Makibishi | Sumire's suitor |
@@ -291,3 +291,32 @@
 | スペシャルブロマイド | special bromide | |
 | 中尉 | Lieutenant | Ogami's rank at the end; Sumire then says "Lieutenant" |
 | 帝劇前 | the front of the Theater | |
+
+### Sakura Wars 2: settled after the first pass
+| Japanese | English | Note |
+|---|---|---|
+| 帝鉄 | the Imperial Railway | the company, as in Sakura Wars 1; "streetcar" where people simply ride it |
+| ロン / トルテ / アルタイル | Long / Torte / Altair | dog names |
+| レッド号 | the Red Racer | Kid Red's scooter |
+| 連続ラジヲドラマ | Radio Drama Serial | |
+| 少年レッド７つの秘密 | The Seven Secrets of Kid Red | |
+| 恐怖のミイラ男編 | The Terror of the Mummy | |
+| 霊子力レーダー | spiricle radar | |
+| 帝防 | Shield Wall | short for Theater Shield Wall |
+| 権爺 | old Gon | |
+| 宮田恭青 | Kyosei Miyata | butler of the Kanzaki family |
+| 御柱 / 御柱の間 | Great Pillar / Chamber of the Great Pillar | |
+| 怨霊 | vengeful spirit | |
+| 暴走列車・豪快号 | Runaway Train Thunderbolt | |
+| 春公演「夢のつづき」 | the spring show "The Dream Goes On" | |
+| 帝劇の長い一日 | A Long Day at the Theater | bonus mode |
+| 大帝国ホテル | Grand Imperial Hotel | |
+| 帝都日報 / 帝都新聞 | Imperial Capital Daily / Imperial Capital Times | |
+| 蒸気庁 | Steam Agency | |
+| 中庭 / 集中治療室 / 隊長室 | Courtyard / Intensive Care Room / Captain's Room | |
+| くす玉 | party ball | |
+| 剣緑園 | Kenrokuen | inn at Atami |
+| ウナイ神 | Unai goddess | |
+| 天笠 | Amagasa | |
+| 行動 / 移動 / 攻撃 / 必殺 / 防御 / 回復 / ため / もどる | Action / Move / Attack / Special / Defend / Heal / Charge / Undo | battle commands |
+| 通信 | Call | Kinematron button |
