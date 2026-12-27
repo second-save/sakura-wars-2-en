@@ -1,25 +1,24 @@
 """Sakura 2 text. The game draws a 32x32 cell per 16-bit unit and advances by the cell's ink width + 2, so a unit can be two English letters:
-Pairs gives every letter pair in use the code of a kanji and paint() draws the pair into that kanji's cell. No code changes; a line holds as many units as
-in Japanese (18 per line, 3 lines).
+Pairs gives every letter pair in use the code of a kanji and paint() draws the pair into that kanji's cell. A line holds 20 units (sw2_exe) and 3 lines fit.
 script(d, f) -> SK*.CMP content with every line replaced by f(index, Japanese) (None = keep)."""
 import os, struct, sys
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import s8c, sw1_font
+import s8c, sw1_font, sw2_exe
 W = sw1_font.widths()
 G = {}
 NL, END = 0xfffe, 0xffff
 
 
 def kanji():
-    """(Shift-JIS code, cell) of the 2965 level-1 kanji, last first"""
+    """(Shift-JIS code, cell) of the level-1 kanji, last first; the last cells of the sheet are used by sw2_exe"""
     out = []
     for j in range(0x3021, 0x4f54):
         r, c = j >> 8, j & 255
         if 0x21 <= c <= 0x7e:
             code = bytes((r | 0x80, c | 0x80)).decode('euc_jp').encode('cp932')
             out.append((code[0] << 8 | code[1], CELL0 + (r - 0x30) * 94 + c - 0x21))
-    return out[::-1]
+    return [x for x in out if x[1] < sw2_exe.FREE_CELL][::-1]
 
 
 CELL0 = 0x3021 - 0x2e35         # cell of the first kanji (constants at 0x12e4a of 1_SK2.BIN)
@@ -31,14 +30,11 @@ class Pairs:
 
     def units(self, line):
         """codes of one line of English"""
-        out, i = [], 0
-        while i < len(line):
-            p = line[i:i + 2]
-            if len(p) == 2 and W[p[0]] + W[p[1]] > 33:
-                p = p[0]
+        out = []
+        for p in split(line):
             if p not in self.code:
                 self.code[p] = self.free.pop(0)
-            out.append(self.code[p][0]); i += len(p)
+            out.append(self.code[p][0])
         return out
 
     def text(self, t):
@@ -62,12 +58,38 @@ def cell_image(p):
         if ch not in G:
             G[ch] = 15 - sw1_font.glyph(ch) if ch != ' ' else np.zeros((32, 32), np.uint8)
         w = min(32 - x, W[ch]); a[:, x:x + w] = np.maximum(a[:, x:x + w], G[ch][:, :w]); x += W[ch]
-    # the game trims to the ink: a dot of 1/15 opacity marks the edge of a blank
+    # the game trims a cell to its ink: a dot of the lightest shade marks the edge of a blank
     if p[0] == ' ':
         a[31, 0] = max(a[31, 0], 1)
     if p[-1] == ' ':
         a[31, x - 3] = max(a[31, x - 3], 1)
-    return a
+    return SHADE[a]
+
+
+# pixel value for a coverage of 0..15 (FNT4B.TPL): 0 blank, 15 black, 1..14 dark to light
+SHADE = np.array([0] + list(range(14, 0, -1)) + [15], np.uint8)
+
+
+def advance(p, _c={}):
+    if p not in _c:
+        x = np.flatnonzero(cell_image(p).any(0)); _c[p] = int(min(32, x[-1] - max(x[0] - 1, 0) + 2))
+    return _c[p]
+
+
+def split(line):
+    """letters of each unit"""
+    out, i = [], 0
+    while i < len(line):
+        p = line[i:i + 2]
+        if len(p) == 2 and W[p[0]] + W[p[1]] > 33:
+            p = p[0]
+        out.append(p); i += len(p)
+    return out
+
+
+def width(line):
+    """pixels on screen"""
+    return sum(map(advance, split(line)))
 
 
 def parse(d):
