@@ -268,7 +268,7 @@ LOB_G2	13.0	16.0	Pericoloso Gioco!
 KF1C	0.3	2.0	Come on out, everybody!
 KF1C	2.0	5.4	Magique Bonbon!
 KF1E	0.3	1.9	May my heart reach you...
-KF1E	1.9	5.0	Croix de Lumière!
+KF1E	1.9	5.0	Sacré des Lumières!
 KF1G	0.3	1.6	Into my hands...
 KF1G	1.6	5.0	Grosse Vague!
 KF1H	0.3	1.7	Here I go...
@@ -286,9 +286,9 @@ KF2C	8.4	10.4	Magique Petit Chat!
 KF2E	4.2	5.6	Let there be light!
 KF2E	5.7	9.8	Grâce au Ciel!
 KF2G	3.4	6.6	Awake, now is the time!
-KF2G	7.0	10.4	Furie de Neptune!
+KF2G	7.0	10.4	Furie Neptune!
 KF2H	3.2	5.4	Prepare yourself!
-KF2H	5.5	9.6	Petals Adrift!
+KF2H	5.5	9.6	Falling Blossoms, Crying Birds!
 KF2L	3.4	6.2	Rot away!
 KF2L	7.8	10.4	Demone Falce!
 KF2O_B	3.8	5.4	Take this!
@@ -331,3 +331,6 @@ H152	60.0	66.4	To think the enemy had|a weapon like that...
 H153	11.4	15.2	Stop it! Stop!
 H154	26.6	31.2	Even the police squads|seem to be no match for it.
 H154	33.0	38.4	An emergency evacuation order has been|issued for the whole of Paris.
+IKA	0.3	2.8	Kneel before me!
+KAR	0.3	2.0	O darkness of night!
+HEB	0.3	2.2	Sleep for all eternity...

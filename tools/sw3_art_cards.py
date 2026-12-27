@@ -56,7 +56,7 @@ for disc, g, L in (
     ('s3d2', 8, {'8f9fc#0': card('Blanche II', 'Pawn II'), '97a44#0': card('Jaune II', 'Pawn II')}),
     ('s3d2', 9, {'5e50#0': ogami(KF2), '5e50#1': moves('Lightning', 'Peerless', 'Ironclad', 'Earthshaker'),
         '15ed0#0': card('Erica', KF2, 'Grâce au Ciel'), '25f50#0': card('Glycine', KF2, 'Furie Neptune'), '35fd0#0': card('Coquelicot', KF2, 'Magique Petit Chat'),
-        '46050#0': card('Lobelia', KF2, 'Demon Falce'), '560d0#0': card('Hanabi', KF2, 'Falling Blossoms, Crying Birds'),
+        '46050#0': card('Lobelia', KF2, 'Demone Falce'), '560d0#0': card('Hanabi', KF2, 'Falling Blossoms, Crying Birds'),
         '90d48#0': card('Grise II', 'Pawn II'), '98d90#0': card('Bleu II', 'Pawn II'), 'a0dd8#0': card('Rouge II', 'Pawn II')}),
     ('s3d2', 10, {'758b4#0': card('Orange II', 'Pawn II'), '85944#0': card('Verte II', 'Pawn II')}),
     ('s3d2', 11, {'654a0#0': card('Calmare', 'Symphonie', 'Châtiment de Dieu')}),
