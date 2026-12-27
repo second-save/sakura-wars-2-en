@@ -1,0 +1,50 @@
+"""Text of Sakura 3: sw3_text.py units -> text/sw3/units.json (every Japanese string of the scripts, in the order the script uses them; 'same' = the id whose English is reused)"""
+import glob, json, os, re, struct, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sw3_db
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+WHO = {1: 'Ogami', 2: 'Erica', 3: 'Glycine', 4: 'Coquelicot', 5: 'Lobelia', 6: 'Hanabi', 7: 'Grand Mere', 8: 'Mell', 9: 'Cie', 10: 'Sakomizu', 11: 'Jean', 21: 'Evian', 24: 'Tarebou', 31: 'Catherine', 32: 'Paul', 57: 'Lucrezia'}
+JP = re.compile('[ぁ-んァ-ヶ一-龠０-９！？…]')
+
+
+def files():
+    """{name: path}: scripts of the three discs, each once (asserts that copies are the same)"""
+    out = {}
+    for p in sorted(glob.glob(ROOT + '/work/s3d?/**/*.SB[XN]', recursive=True)):
+        n = os.path.basename(p)
+        if n in out: n = p.split('work/s3d')[1].replace('/', '_') if open(out[n], 'rb').read() != open(p, 'rb').read() else None
+        if n: out[n] = p
+    return out
+
+
+def strings(raw):
+    """[(index, speaker, command, text)] in script order, unused ones at the end"""
+    d, S = sw3_db.load(raw)
+    if not S: return []
+    at, n, _, fn = struct.unpack_from('<4I', d, 4); w = struct.unpack_from('<%dH' % (at // 2), d); st = (24 + 16 * fn) // 2; who, seen, out = '', set(), []
+    J = {i: t for i, t in enumerate(s.decode('cp932') for s in S) if JP.search(t) and t[0] != '◆'}
+    i, c = st, []                       # c = (pushed number or None, word) of the command being read
+    while i < len(w):
+        x = w[i]; i += 1
+        if x == 0x10: c.append((w[i] | w[i + 1] << 16, x)); i += 2; continue
+        if x != 1: c.append((x & 0x7fff if x >> 15 else None, x)); continue
+        op = c[-1][1] if c else 0
+        if op == 0x1000 and len(c) >= 5 and c[-5][0] is not None: who = c[-5][0]
+        for j, (k, _) in enumerate(c):
+            # small numbers are strings only as the text of a message
+            if k in J and k not in seen and (k > 40 or j == len(c) - (3 if op == 0x1200 else 4 if op == 0x430c else 2 if op == 0x440a else 0)): seen.add(k); out.append((k, WHO.get(who, '#%s' % who if who != '' else '') if op == 0x1200 else '', op, J[k]))
+        c = []
+    return out + [(k, '', 0, t) for k, t in J.items() if k not in seen]
+
+
+if __name__ == '__main__':
+    first, U = {}, []
+    for f, p in files().items():
+        for k, who, op, t in strings(open(p, 'rb').read()):
+            u = {'id': '%s:%d' % (f.replace('.SBX', '').replace('.SBN', ''), k), 'spk': who, 'op': op, 'jp': t}
+            if (who, t) in first: u['same'] = first[who, t]
+            else: first[who, t] = u['id']
+            U.append(u)
+    assert len({u['id'] for u in U}) == len(U)
+    os.makedirs(ROOT + '/text/sw3', exist_ok=True); json.dump(U, open(ROOT + '/text/sw3/units.json', 'w'), ensure_ascii=False, indent=0)
+    N = [u for u in U if 'same' not in u]; print(len(U), 'strings,', len(N), 'different,', sum(len(u['jp']) for u in N), 'characters; same text whoever speaks:', len({u['jp'] for u in N}), sum(map(len, {u['jp'] for u in N})))

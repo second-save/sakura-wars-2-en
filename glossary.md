@@ -325,3 +325,80 @@
 | 太正桜に浪漫の嵐！ | Taisho's cherry blossoms, a storm of romance! | end of every episode preview |
 | 追加公演予定表 / 圏外秘 | Additional Performances / CONFIDENTIAL | program book page |
 | Minigames of Sakura 2 | Capital Holiday, Climber vs. Climber, The Birds!, The Piano Lesson?, Lady Jaws!, Runnin' in the Rain, My Dancing Girl, Slash Toward Tomorrow! | |
+
+## Sakura Wars 3: people
+French names keep their accents (the game font has é è ê ë à â ç ô î ï û ù É À Ç).
+| JP | EN | Notes |
+|---|---|---|
+| エリカ・フォンティーヌ | Erica Fontaine | she; novice nun, dancer Blue Eye; sunny, clumsy, non sequiturs, very polite, "Mr. Ogami" never: plain "Ogami" |
+| グリシーヌ・ブルーメール | Glycine Bleumer | she; Norman noble, duchess's pride; knightly, formal, imperious ("I shall", "you will"); 貴公 = "you"; "Captain" (隊長) |
+| コクリコ | Coquelicot | she, child (about 11), circus magician; says ボク: brisk, streetwise kid; イチロー = "Ichiro" |
+| ロベリア・カルリーニ | Lobelia Carlini | she; thief, sentence of 1000 years; sarcastic, rough, low voice; アンタ/隊長さん = "Captain" with a sneer |
+| 北大路花火 | Hanabi Kitaoji | she; Japanese baron's daughter raised in France, in mourning black; soft, old-fashioned, 「ぽっ」 = "*blush*" |
+| グラン・マ / イザベル・ライラック / ライラック伯爵夫人 | Grand Mère / Isabelle Lilac / Countess Lilac | she; owner of the Chat Noir, commander; worldly, amused; calls him "Monsieur"; オーナー = "Owner" -> "Madame" when addressed |
+| メル・レゾン | Mell Raison | she; secretary, precise and shy |
+| シー・カプリス | Cie Caprice | she; shop girl and cook, drawls ～ですぅ = bubbly, stretched words now and then ("sooo") |
+| 迫水典通 | Norimichi Sakomizu | he; Japanese ambassador, dapper, easy-going; 迫水大使 = Ambassador Sakomizu |
+| ジャン・レオ / 班長 | Jean Leo / Chief | he; head mechanic, blunt |
+| ジム・エビヤン / エビヤン警部 | Jim Evian / Inspector Evian | he; Paris police, pompous, warm-hearted; "Monsieur Ogami" |
+| レノ神父 / ルネ・レノ | Father Renault / René Renault | he; nervous over-polite priest (～でございますです) |
+| タレブー | Tarebou | she; Bleumer head maid, ～ざます = prim and scolding ("if you please!") |
+| ナポレオン | Napoléon | the cat |
+| ドミニク / ジュルジュ | Dominique / Georges | Chat Noir ushers |
+| ダニエル | Daniel | he; vain young nobleman |
+| リッシュ伯爵 / リッシュ伯 | Count Riche | Glycine's suitor |
+| フィリップ・ド・ブルジュレー | Philippe de Bourgeley | Hanabi's late fiancé |
+| ロラン・ロランス / ロランス卿 | Laurent Laurence / Lord Laurence | jeweler |
+| レイモン卿 | Lord Raymond | |
+| コレット | Colette | girl of the flower shop |
+| カルチェラ | Cartella | head of the Cirque de Euro (団長 = Ringmaster) |
+| カトリーヌ・ド・エーディン | Catherine de Hedin | radio fortune-teller |
+| ポール / ルクレツィア | Paul / Lucrezia | radio hosts: "Paris Wide", "Paris News" |
+| ハーラル | Harald | brave Norman king; ハーラルの記念日 = Harald's Day |
+| アグリコル・カルメット他 | | keep one spelling, report it |
+
+## Sakura Wars 3: enemies
+| JP | EN | Notes |
+|---|---|---|
+| パリシィ | the Parisii | ancient Gauls of Paris; パリシィの怪人 = Parisii fiends |
+| 怪人 | fiend | half man, half beast |
+| 蒸気獣 | steam beast | |
+| ポーン | Pawn | foot soldiers |
+| シゾー | Ciseaux | he; rabbit with scissors; ～ピョン = "hop!", "hippity" |
+| ピトン | Python | she; snake woman; "Eeh hee hee!" |
+| マスク・ド・コルボー / コルボー | Masque de Corbeau / Corbeau | he; crow, theatrical, 我が君 = "my lady" |
+| ナーデル | Nadel | scorpion; camp, vain artist of needles |
+| 獅子男レオン / レオン | Léon | he; lion marquis, courtly |
+| カルマール / カルマール公爵 | Calmare / Duke Calmare | he; squid, 「ふぉふぉふぉ」= "Ho ho ho..." |
+| サリュ | Salut | he, boyish, "messenger of the ancient will" |
+| オーク巨樹 / デルニエ | the Great Oak / Dernier | |
+| 空中砲台オプスキュール | aerial battery Obscur | |
+
+## Sakura Wars 3: organisation, machines, places, things
+| JP | EN | Notes |
+|---|---|---|
+| 巴里華撃団 花組 | Paris Combat Revue, Flower Division | 参上∈ = "has arrived!!" as in Teito |
+| 帝都 / 帝国華撃団 | the Imperial Capital / Imperial Combat Revue | トーキョー (Parisians) = Tokyo; ニッポン = "Nippon", ニッポン人 = "Nipponese" only when the speaker stresses it, else Japanese |
+| 総司令 / 副隊長 | Supreme Commander / vice captain | |
+| テアトル・シャノワール / シャノワール | Théâtre Chat Noir / the Chat Noir | the theater front, black cat motif |
+| モギリ | ticket taker | as in 1 and 2 |
+| 光武Ｆ / 光武Ｆ２ | Kobu-F / Kobu-F2 | |
+| 蒸気演算機 | steam computer | as in 1 |
+| エクレール / エクレール・フォルト | Éclair / Éclair Forte | launch train |
+| リボルバーカノン | Revolver Cannon | |
+| 霊力計測器 | spirit power gauge | |
+| 携帯キネマトロン | portable Kinematron | |
+| ブルーアイ / サフィール / タタミゼ・ジュンヌ | Blue Eye / Saphir / Tatamisée Jeune | stage names of Erica / Lobelia / Hanabi |
+| 赤い少女の涙 | Tears of the Red Maiden | ruby |
+| ブロマイド | bromide | as in 2 |
+| 欧州博覧会 | the European Exposition | |
+| シルク・ド・ユーロ | Cirque de Euro | |
+| 凱旋門 / 凱旋門支部 | the Arc de Triomphe / Arc de Triomphe Branch | |
+| オランジュリー / ルーブル | the Orangerie / the Louvre | |
+| ノートルダム, テルトル広場, シテ島, バスティーユ, カルチェラタン, コンコルド広場 | Notre-Dame, Place du Tertre, Île -> Ile de la Cité, Bastille, Latin Quarter, Place de la Concorde | |
+| サンテ刑務所 / 特別牢獄 | Santé Prison / special cell block | |
+| 巴里市警 | the Paris police | |
+| 虚無僧 | komuso monk (straw hood, flute) | |
+| 巴里は燃えているか | "Is Paris Burning?" | subtitle of the game |
+| モザ・リナ | the Mosa Lina | |
+| 行動値 / 必殺攻撃 / ため / 防御 / 回復 | Action / Special Attack / Charge / Defend / Heal | ARMS battle system |
