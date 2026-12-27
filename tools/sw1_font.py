@@ -50,8 +50,8 @@ def glyph(ch):
     return a
 
 
-def patch(d, wide=False):
-    """wide: draw the full-width ASCII codes with the same narrow glyphs too (staff roll: its parser reads plain ASCII as layout codes)"""
+def patch(d, keep=''):
+    """Draw the full-width ASCII codes with the same narrow glyphs too, but not those in `keep` (staff roll: its parser reads plain ASCII as layout codes)"""
     n = struct.unpack_from('>I', d, 16)[0]
     idx = 24
     img = d.find(b'FIMG', idx + 4 * n)
@@ -61,7 +61,7 @@ def patch(d, wide=False):
         assert struct.unpack_from('>H', d, idx + 4 * ord(ch))[0] == 0xffff
         struct.pack_into('>HBB', out, idx + 4 * ord(ch), cells + k, 0, 32)
         out += encode(glyph(ch))
-        if wide and ch != ' ':
+        if ch != ' ' and ch not in keep:
             c = struct.unpack('>H', full(ch))[0] & 0x3fff
             struct.pack_into('>HBB', out, idx + 4 * c, cells + k, 0, 32)
     struct.pack_into('>II', out, img + 4, size + 512 * len(CHARS), cells + len(CHARS))

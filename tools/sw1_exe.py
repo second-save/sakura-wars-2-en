@@ -68,6 +68,27 @@ def strings(d):
     return out
 
 
+def staff_overflow(px=616):
+    """Staff roll lines that run past the screen: columns are 32 px"""
+    W = sw1_font.widths(); bad = []
+    for a, t in rows('staff'):
+        x0 = tab = mark = 0; x = 0
+        for part in re.split(r'(\{[^}]*\}|\\n)', t):
+            if part == '\\n':
+                x = x0
+            elif part[:1] == '{':
+                for n, c in re.findall(r'(\d*)([yxt+-])', part):
+                    if c == 'x': x = x0 = int(n) * 32
+                    elif c == 't' and n: tab = int(n) * 32
+                    elif c == 't': x += tab
+                    elif c == '+': mark = x
+                    elif c == '-': x = mark
+            else:
+                x += sum(29 if c == '/' else 17 if c == '-' else W[c] for c in part)
+                if x > px: bad.append((hex(a), x, part))
+    return bad
+
+
 def patch(d):
     refs = {}
     for o in range(0, len(d) - 3, 4):
@@ -75,6 +96,7 @@ def patch(d):
     x = bytearray(d)
     # strings: every translated string's old bytes form one pool, each English string takes the best-fitting hole
     S = strings(d)
+    assert not staff_overflow(), staff_overflow()
     holes = []
     for a in sorted(S):
         assert refs.get(BASE + a), 'no pointer to %x' % a

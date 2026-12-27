@@ -1,6 +1,7 @@
 # Executable strings: file offset<TAB>English. \n forced break; long text is wrapped by the build. Staff names romanized.
+1046f8	Disc 1
 104704	Disc 2
-10473c	Press the Open Button, open the disc door and change discs.\nAfter swapping Sakura Wars %s with %s, close the disc door.
+10473c	Press the Open Button, open the disc door and change discs.\nSwap Sakura Wars %s for %s, then close the disc door.
 1047d0	Insert Sakura Wars %s, then close the disc door.
 10480c	Checking...
 104820	This is not Sakura Wars %s.\nPress the Open Button, open the disc door and change discs.\nInsert Sakura Wars %s, then close the disc door.
@@ -67,6 +68,7 @@
 105194	SAKURA1 SAVE
 1051b0	Sakura Wars save file
 1051cc	Sakura Wars system data
+10530c	\nNo Record
 105318	Episode 1\nUeno Park
 105328	Episode 2\nShiba Park
 105338	Episode 3\nTsukiji: Day
@@ -268,3 +270,4 @@
 10fcec	DEF
 10fcf0	MOV
 111ba4	Load
+105ed0	The settings needed to connect have not been made.\n\nPlease register as a user with\nDream Passport.

@@ -1,9 +1,9 @@
 # Staff roll: file offset<TAB>English with the game's own layout codes in {}. ({1y} row, {2x} column, {1t} tab size, {+}/{-} set/return column)
-10d590	{9y7x7t}Executive Producer\n{t}Shoichiro Irimajiri
-10d5b0	{9y7x7t}General Producer\n{t}Oji Hiroi
-10d5d4	{9y7x7t}Original Character Design\n{t}Kosuke Fujishima
-10d5f8	{9y7x7t}Music Composed and Directed by\n{t}Kohei Tanaka
-10d618	{9y7x7t}Story and Screenplay\n{t}Satoru Akahori
+10d590	{9y7x5t}Executive Producer\n{t}Shoichiro Irimajiri
+10d5b0	{9y7x5t}General Producer\n{t}Oji Hiroi
+10d5d4	{9y7x5t}Original Character Design\n{t}Kosuke Fujishima
+10d5f8	{9y7x5t}Music Composed and Directed by\n{t}Kohei Tanaka
+10d618	{9y7x5t}Story and Screenplay\n{t}Satoru Akahori
 10d63c	{1y2x}- Cast -\n\nSakura Shinguji / Chisa Yokoyama\nSumire Kanzaki / Michie Tomizawa\nMaria Tachibana / Urara Takano\nIris / Kumiko Nishihara\nKohran Li / Yuriko Fuchizaki\nKanna Kirishima / Mayumi Tanaka
 10d6e0	{2y2x}Ichiro Ogami / Akio Suyama\n\nIkki Yoneda / Masaru Ikeda\nAyame Fujieda / Ai Orikasa\n\nCount Hanakoji / Koichi Kitamura
 10d73c	{4y2x}Tsubaki Takamura / Kyoko Hikami\nKasumi Fujii / Akemi Okamura\nYuri Sakakibara / Yuki Masuda

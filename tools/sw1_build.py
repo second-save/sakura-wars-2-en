@@ -69,8 +69,8 @@ def movie(job):
 def build(key, pool):
     D = Disc(key, '%s/build/sw1/%s' % (ROOT, key))
     D.replace('1ST_READ.BIN', sw1_exe.patch(D.read('1ST_READ.BIN')))
-    D.replace('SAKURA0/FONT/FONTALL.FNT', sw1_font.patch(D.read('SAKURA0/FONT/FONTALL.FNT')))
-    D.replace('SAKURA0/FONT/ENDING.FNT', sw1_font.patch(D.read('SAKURA0/FONT/ENDING.FNT'), wide=True))
+    D.replace('SAKURA0/FONT/FONTALL.FNT', sw1_font.patch(D.read('SAKURA0/FONT/FONTALL.FNT'), keep='0123456789:/.%-'))
+    D.replace('SAKURA0/FONT/ENDING.FNT', sw1_font.patch(D.read('SAKURA0/FONT/ENDING.FNT')))
     d = D.read('SAKURA1/ADVMACRO.PFS'); m = pfs.members(d)
     D.replace('SAKURA1/ADVMACRO.PFS', pfs.rebuild(d, {n: table(b, m[n.replace('tbl', '')]) for n, b in m.items() if n.endswith('tbl.bin')}))
     new = {}                                    # archive -> {member: data}
