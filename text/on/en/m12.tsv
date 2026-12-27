@@ -1,7 +1,7 @@
 D_WINDOW:005100.313	31303211000000To enjoy Sakura Wars Online,|you must register a character.| |Even if you play offline, please|register a character and create|a System File.| |To register a character, you need|a Memory Card with|34 free blocks.
 D_WINDOW:005100.314	31400100000000Your character was registered.|The network will be cut.
 D_WINDOW:005100.321	32103312000070The "Atsumare! Guruguru Onsen" save file|will be converted to a System File and Card|File for "Guruguru Onsen 2".|For details, please see the manual.| |(People whose Cards you have may have|changed their names on the open dice server,|but you can find their new names|by searching from the Card)| |You need 128 free blocks|to convert.|Convert?
-D_WINDOW:005100.322	32200312000070In "Trial" you can't|connect to Onsen Netland.|Is that OK?
+D_WINDOW:005100.322	32200312000070In "Trial" you|can't connect to|Onsen Netland.|Is that OK?
 D_WINDOW:005100.323	32303312000070The System File will be recovered by connecting|to the open dice server.|You can't do this if the usage fee isn't paid.| |Only the System File, with your name and|password, can be recovered.|Game records, face data, Parts you have won,|ADV files and so on can't be recovered.|For details, please see the manual.| |You need 34 free blocks|for File Recovery.|Recover the file?
 D_WINDOW:005100.324	32403111000070Chat messages sent on the network, your profile|and any other information you enter are all|stored on the open dice server.| |Please note that this information may be handed|over to public authorities at their request,|without notice to the sender.| |However, it will never be given to other|companies for commercial purposes.
 D_WINDOW:005100.325	32504111000070In "Trial" you can't|connect to the network.
@@ -34,12 +34,12 @@ D_WINDOW:005100.354	35402110000270There isn't enough free|space on the Memory Ca
 D_WINDOW:005100.355	35501310000270"Card Swapper" will be saved to the Memory Card.|Is that OK?
 D_WINDOW:005100.356	35601110000270"VM Card Swapper" has|different profile data.
 D_WINDOW:005100.357	35701110000270There is no "VM Card Swapper"|on the Memory Card.
-D_WINDOW:005100.358	35800310000270The exchange data will|be read.|Is that OK?
+D_WINDOW:005100.358	35800310000270Read the|exchange data?
 D_WINDOW:005100.359	35900000000270Reading the|exchange data...
 D_WINDOW:005100.360	36005110000271Failed to read|the exchange data.
-D_WINDOW:005100.361	36100110000270The Card File has no room|for %s more people.|Reading was stopped.
+D_WINDOW:005100.361	36100110000270The Card File has no|room for %s more people.|Reading was stopped.
 D_WINDOW:005100.362	36201110000270There is no exchange data.
-D_WINDOW:005100.363	36300110000270The exchange data was read.|It will be converted|to the Card File.
+D_WINDOW:005100.363	36300110000270The exchange data was|read. It will be changed|to the Card File.
 D_WINDOW:005100.364	36400000000270Converting to|the Card File...
 D_WINDOW:005100.365	36501110000270Failed to convert|to the Card File.
 D_WINDOW:005100.366	36601310000270The Card File conversion is finished.|Save the Card File?

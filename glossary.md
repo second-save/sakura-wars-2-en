@@ -590,3 +590,32 @@ Prefix 狼虎滅却 = Wolf-Tiger Strike. 大神＆さくら = Ogami & Sakura, �
 | 明智小次郎 / 髑髏X / マサエ | Kojiro Akechi / Skull X / Masae |
 | 太正浪漫倶楽部 / 太正浪漫堂 | Taisho Roman Club / Taisho Romando |
 | 炎のビラ配り / 休憩時間ショウ | The Blazing Flyer Handout / Intermission Show |
+| 今日の予定 / おまけ / ムービー・スチル / 紅蜥蜴グッズ / 色紙集 | Today's Plans / Extras / Movies, Stills / Scarlet Lizard Goods / Autograph Boards | menus |
+| 見習い / 親分 / 少佐 / 将軍 / 仙人 (モギリ) | Trainee / Boss / Major / General / Sage | ticket ranks |
+| スピード: 山札 / 台札 / 勝ち抜き戦 / お好み対戦 / カード裏 | draw pile / center card / Gauntlet Match / Speed with Your Favorite / Card Backs | card game |
+| 浴場の決闘 / 光武点検異常なし / 頭上注意 / 今夜もありがとうモギリさん / 花札大戦スピード編 | Showdown in the Bath / Koubu Inspection: All Clear / Clear and Overhead Danger / Thank You Again Tonight, Ticket Taker / Card Wars: Speed | minigame titles |
+| ダンディ / 金田金四郎 / 湯川博士 / 夢野ひなこ | Dandy (Kosuke Dan) / Kinshiro Kaneda / Dr. Yukawa / Hinako Yumeno | |
+| 七転び八起き pun | "Fall down seven times, draw your sword eight" | |
+
+## Kinematron Flower Division Mail (キネマトロン花組メール)
+| Japanese | English | Note |
+|---|---|---|
+| サクラ大戦　キネマトロン　花組メール | Sakura Wars: Kinematron Flower Division Mail | title |
+| グループマーク / 名前マーク / 便箋集 / スタンプ集 / メール一覧 | Group Mark / Name Mark / Letter Paper Collection / Stamp Collection / mail index | |
+| 課金情報 / メールアカウント / ログインＩＤ | Billing Information / Mail Account / Login ID | |
+| 新着・書きかけ・保存メール / 普通メール / あとで送る | Newly Arrived, Unfinished, Saved Mail / Normal Mail / Send Later | |
+| 絵文字 / 消去 (files, mail) / 消去 (text while writing) | pictograms / Delete / Erase | |
+
+## Sakura Wars Online (サクラ大戦オンライン)
+| Japanese | English | Note |
+|---|---|---|
+| ～帝都の長い日々～ / ～巴里の優雅な日々～ | ~Long Days in the Imperial Capital~ / ~Elegant Days in Paris~ | subtitles |
+| 名刺 / 名刺ファイル / 電報 / 伝言 / 手帳 / 日記帳 | Card / Card File / Telegram / Note / Notebook / Diary | |
+| 大富豪: 革命 / 革命返し / 8切り / 8切り返し / Jokerキラー / 大富豪・富豪・平民・貧民・大貧民 | Daifugo: Revolution! / Reversal! / 8-stop / Counter 8-stop / Jo-Killer / Tycoon, Rich, Commoner, Poor, Beggar | |
+| こいこい: 五光 / 赤短・青短 / カス | Five Brights / Red, Blue Ribbons / Chaff | |
+| 国士無双 / 一発 / ツミコミ / 安牌 / われめ | Thirteen Orphans / Ippatsu / stack the wall / safe tile / Wareme | |
+| 新聞紙 / キツツキ / トマト | 'kayak' / 'noon' / 'eve' | palindromes for mirrored tiles |
+| 必殺麻雀 / ペアこいこい / 捜査課 | Special Mahjong (Sp.Mahjong) / Pair Koi-koi / Detectives | games |
+| 黒子 / 看板 / 親友 / 大親友 | Stagehand (computer player) / sign / Best Pal / Big Best Pal | |
+| 温泉ネットランド / ばりばりタワー / わいわいパーク / ぐるぐるスタジアム / 大浴場 / 大広間 | Onsen Netland / Bari-Bari Tower / Wai-Wai Park / Guruguru Stadium / Grand Bath / Great Hall | |
+| 怪盗ぐるぐる仮面 / 花魁 (costume) | Phantom Swirly Mask / Kimono Guest | |

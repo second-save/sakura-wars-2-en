@@ -13,16 +13,16 @@ D_WINDOW:005100.383	38307111000270No Memory Card was found.||To save a System Fi
 D_WINDOW:005100.384	38403110000200"VM Card Pal" can't be saved.|The Memory Card doesn't have enough|free space, or it already holds|another application.||To create "VM Card Pal",|you need 68 free blocks.
 D_WINDOW:005100.401	40100111010270Please swap Cards|before you start|trading bromides.
 D_WINDOW:005100.402	40200000000270Checking your|bromide data.
-D_WINDOW:005100.403	40300000000270Waiting for the other|player's answer.
+D_WINDOW:005100.403	40300000000270Waiting for the|other player's|answer.
 D_WINDOW:005100.404	40407422000270Part of your bromide data|may be damaged.|With this data you can neither trade bromides|nor buy them at the Shop.|To trade and buy bromides, you have to|initialize the bromide data.||For details on initializing bromide data,|please see the open dice website.||Initialize the bromide data?|(All your bromides will be lost.)
 D_WINDOW:005100.405	40504111010270The other player ended|the bromide trade.
 D_WINDOW:005100.406	40600000000270Initializing your|bromide data.
 D_WINDOW:005100.407	40700111010270Your bromide data|has been initialized.
 D_WINDOW:005100.408	40801312010270The bromide data could|not be initialized.|Try again?
 D_WINDOW:005100.409	40902111010270No Memory Card is|inserted.|To trade bromides, you|need a Memory Card with|a System File.
-D_WINDOW:005100.410	41000312010270Show the other player|the bromide you want|to trade.
-D_WINDOW:005100.411	41100000000070Waiting for the other|player's trade offer.
-D_WINDOW:005100.412	41200000000270Waiting for the other|player's answer.
+D_WINDOW:005100.410	41000312010270Show the other|player the bromide|you want to trade.
+D_WINDOW:005100.411	41100000000070Waiting for the|other player's|trade offer.
+D_WINDOW:005100.412	41200000000270Waiting for the|other player's|answer.
 D_WINDOW:005100.413	41300111010270The other player did|not respond.|Going back for now.
 D_WINDOW:005100.414	41400111010270The other player's bromide|has been withdrawn.
 D_WINDOW:005100.415	41502000000270The bromide trade is settled.|Updating the bromide data and|saving it to the Memory Card|and the server.|(Please do not remove|the Memory Card.)
@@ -38,11 +38,11 @@ D_WINDOW:005100.424	42401111010270The other player canceled.
 D_WINDOW:005100.425	42506111010270An error was found in the|other player's bromide data.|The bromide trade is canceled.
 D_WINDOW:005100.426	42606111010270An error was found|in your bromide data.|The trade is canceled.
 D_WINDOW:005100.450	45002111010270The hall is full right now,|so you can't enter. Sorry!|Please look forward to|the next Talk Show.
-D_WINDOW:005100.451	45101311010271You are leaving|the Talk Show hall.
+D_WINDOW:005100.451	45101311010271You are leaving|the Talk Show.
 D_WINDOW:005100.452	45202111010270The Talk Show is over.|Thank you very much.|Look forward to the next one!||It is closing time,|so the hall will now close.
 D_WINDOW:005100.453	45300111000241In the Talk Show hall,|you currently can't send|messages less than|%s seconds apart.
 D_WINDOW:005100.459	45906422010270Could not get the|server information.|Keep trying?
-D_WINDOW:005100.460	46004000010270Disconnecting and going|back to My Room.
+D_WINDOW:005100.460	46004000010270Disconnecting. Back to|My Room.
 D_WINDOW:005100.461	46110111010370"Sakura Wars Online" can't be|played properly if the clock|of your Dreamcast differs from|the time online.||Please make sure that the|Dreamcast clock is right|before you play.
 D_WINDOW:005100.462	46200111010370Your character has|been registered.|Disconnecting now.
 D_WINDOW:005100.463	45904111010271|Could not get the|server information.

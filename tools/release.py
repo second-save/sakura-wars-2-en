@@ -25,9 +25,11 @@ for n, k in enumerate(discs, 1):
         ha, hb = sha(a[t]), sha(b[t])
         if ha == hb:
             continue
-        x = '%s/disc%d-track%02d.xdelta' % (out, n, int(t)); tmp = out + '/check.tmp'
+        x = '%s/disc%d-track%02d.xdelta' % (out, n, int(t))
         subprocess.check_call(['xdelta3', '-e', '-9', '-S', 'lzma', '-f', '-A', '-s', a[t], b[t], x])      # -A: no local file names inside
-        subprocess.check_call(['xdelta3', '-d', '-f', '-s', a[t], x, tmp]); assert sha(tmp) == hb, x; os.remove(tmp)
+        q = subprocess.Popen(['xdelta3', '-d', '-c', '-s', a[t], x], stdout=subprocess.PIPE); h = hashlib.sha1()             # not written: the disk is small
+        while c := q.stdout.read(1 << 22): h.update(c)
+        assert q.wait() == 0 and h.hexdigest() == hb, x
         files.append(x); table.append('| %d | %s | `%s` | `%s` |' % (n, os.path.basename(a[t]), ha, hb)); print(x, os.path.getsize(x) >> 20, 'MB')
 open('%s/%s-sha1.md' % (out, game), 'w').write('\n'.join(table) + '\n')
 z = '%s/%s-en-v%s.zip' % (out, name, ver)

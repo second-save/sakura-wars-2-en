@@ -1,6 +1,6 @@
 D_WINDOW:005100.239	23906111000270There isn't enough free|space on the Memory Card.|You need 94 free blocks to|create a Card File.
 D_WINDOW:005100.240	24000322000270A Card File will|be created.|Is that OK?
-D_WINDOW:005100.241	24104322000270A file already exists.|Is it OK to overwrite it?
+D_WINDOW:005100.241	24104322000270A file already exists.|Overwrite it?
 D_WINDOW:005100.242	24202000000270Saving...|Please don't remove the Memory|Card or turn off the power.
 D_WINDOW:005100.243	24300111000270Saved.
 D_WINDOW:005100.244	24404111000270Failed to save.
@@ -10,11 +10,11 @@ D_WINDOW:005100.247	24704111000270Failed to save.
 D_WINDOW:005100.248	24804422000270%s has|no Card File.|Save a new one?
 D_WINDOW:005100.249	24906111000270There isn't enough free|space on the Memory Card.|You need 94 free blocks to|create a Card File.
 D_WINDOW:005100.250	25000322000270A Card File will|be created.|Is that OK?
-D_WINDOW:005100.251	25104322000270A file already exists.|Is it OK to overwrite it?
+D_WINDOW:005100.251	25104322000270A file already exists.|Overwrite it?
 D_WINDOW:005100.252	25202000000270Saving...|Please don't remove the Memory|Card or turn off the power.
 D_WINDOW:005100.253	25300111000270Saved.
 D_WINDOW:005100.254	25404111000270Failed to save.
-D_WINDOW:005100.255	25504322000270Any Cards you haven't saved|will be lost.|Is that OK?
+D_WINDOW:005100.255	25504322000270Any unsaved Cards|will be lost.|Is that OK?
 D_WINDOW:005100.256	25600322000270The Card File will|be loaded.|Is that OK?
 D_WINDOW:005100.257	25700000000270Loading the|Card File...
 D_WINDOW:005100.258	25800111000270"%s"|was loaded.
@@ -24,7 +24,7 @@ D_WINDOW:005100.261	26102000000270Saving...|Please don't remove the Memory|Card 
 D_WINDOW:005100.262	26200111000270Saved.
 D_WINDOW:005100.263	26304111000270Failed to save.
 D_WINDOW:005100.264	26406322000270There isn't enough free space|on the Memory Card.|You need 2 free blocks to|save the mail address.
-D_WINDOW:005100.265	26504422000270Any Cards you haven't saved|will be lost.|Is it OK to quit now?
+D_WINDOW:005100.265	26504422000270Any unsaved Cards|will be lost.|Quit now?
 D_WINDOW:005100.266	26606422000270The Card File couldn't|be saved.|Please check that the Memory|Card with your last saved Card|File is inserted in|%s.| |Is it OK to quit now?
 D_WINDOW:005100.267	26706111000270Returning to My Room.
 D_WINDOW:005100.268	26800111000270The System File was|recovered. However, face|Parts and game records|are not kept.
@@ -35,7 +35,7 @@ D_WINDOW:005100.272	27201410000270Save the System File again as a new file?|It w
 D_WINDOW:005100.273	27306410000270The System File couldn't be|saved to|%s.|Any data you haven't saved|will be lost.|Try to save again?
 D_WINDOW:005100.274	27406410000270%s has|no Memory Card, or there|isn't enough free space|to save.|Please insert a Memory Card|with 34 free blocks.| |Try to save again?
 D_WINDOW:005100.275	27507420000270To avoid losing your data, an|emergency save will be made.| |If the Memory Card in %s|has a System File, that file will|be overwritten in any case.| |If it has no System File but has|34 free blocks, a new System File|will be created.| |Is that OK?
-D_WINDOW:005100.276	27606420000270If you quit now, the System|File won't be saved.|Any data you haven't saved|will be lost.|Is that OK?
+D_WINDOW:005100.276	27606420000270If you quit now, the|System File won't be|saved. Any unsaved data|will be lost.|Is that OK?
 D_WINDOW:005100.277	27706111010270There is no Memory Card,|or there isn't enough|free space to save.|Please insert a Memory Card|with 94 free blocks.
 D_WINDOW:005100.281	28107111015170Not enough free space on the Memory Card.| |You need 34 free blocks to save the|System File.| |To save the Card File, you need|another 94 free blocks.
 D_WINDOW:005100.282	28207111015170Not enough free space on the Memory Card.| |The System File can be saved, but to save|the Card File you need|another 94 free blocks.
@@ -47,14 +47,14 @@ D_WINDOW:005100.292	29201111000270Some letters can't be entered here.|Please cor
 D_WINDOW:005100.293	29306110000270Some letters can't be entered|here. Please correct them and|enter it again.| |Blanks, half-width kana,|custom characters and these|signs can't be used in a name:| " & ' , < > \
 D_WINDOW:005100.294	29406110000270Some letters can't be entered|here. Please correct them and|enter it again.| |Blanks and these signs|can't be used in|a password:| " & ' , < > \
 D_WINDOW:005100.301	30100111000070Some items haven't|been filled in yet.
-D_WINDOW:005100.302	30202200000000The name you entered contains unsuitable language. Please change the name.
+D_WINDOW:005100.302	30202200000000The name contains unsuitable language. Please change the name.
 D_WINDOW:005100.303	30303200000070Please enter your profile.| |This information is attached to your|Card, and you can exchange it with|others online.| |You can change your profile later.
 D_WINDOW:005100.304	30402311000070Go on to enter your profile?|You can also change your profile|in the Status Menu.
 D_WINDOW:005100.305	30500322000070Return to the player|information screen?
-D_WINDOW:005100.306	30600322000070Return to the style you had|when you entered the room?
+D_WINDOW:005100.306	30600322000070Return to the style from|when you came in?
 D_WINDOW:005100.307	30700511000000Keep this style?
 D_WINDOW:005100.308	30800511000000Return to the style you kept?
 D_WINDOW:005100.309	30900200000000The selected Parts can't be used.
 D_WINDOW:005100.310	31000200000000The selected color can't be used.
-D_WINDOW:005100.311	31100311000070You will use this style.|Is that OK?
+D_WINDOW:005100.311	31100311000070Use this style?
 D_WINDOW:005100.312	31201111000000Please enter your "Name", "Birth Date"|and "Sex".| |This information is registered on the|open dice server and can't be changed|later. However, if the name is taken,|you will have to change the "Name" only.| |To register a character again, you need|another access pass.| |For details, please see the manual|or the open dice homepage.

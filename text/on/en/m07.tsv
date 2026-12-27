@@ -54,7 +54,7 @@
 1ST_READ:184034	event items yet
 1ST_READ:18465c	Poker
 1ST_READ:184668	Mahjong
-1ST_READ:184670	Onsen Police
+1ST_READ:184670	Detectives
 1ST_READ:18467c	2P Hanafuda
 1ST_READ:184688	4P Hanafuda
 1ST_READ:184694	Daifugo
@@ -273,7 +273,7 @@ D_WINDOW:005100.30	03001111010141The game has begun: you|didn't let in %s.
 D_WINDOW:005100.31	03101111000141%s|stopped knocking.
 D_WINDOW:005100.32	03201111010141You didn't let in|%s.
 D_WINDOW:005100.33	03301211010131%s wants to come|in. Waiting for the leader.
-D_WINDOW:005100.36	03600312000070You will leave the room.|Is that OK?
+D_WINDOW:005100.36	03600312000070You will leave|the room. OK?
 D_WINDOW:005100.37	03700111002300|The rules were changed.
 D_WINDOW:005100.38	03800111000070In random matching you|can't take back your OK.
 D_WINDOW:005100.39	03900111000070In random matching you|can't swap cards.
