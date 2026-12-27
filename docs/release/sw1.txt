@@ -1,0 +1,32 @@
+SAKURA WARS (Dreamcast) - ENGLISH TRANSLATION v1.0
+==================================================
+A fan translation of Sakura Taisen (Sega / Red, Dreamcast, 2000), both discs.
+
+You need your own copy of the Japanese game as GDI images (disc 1 and disc 2).
+On each disc only the last track (track03.bin) changes.
+
+HOW TO PATCH
+1. Keep a copy of the original track03.bin of each disc.
+2. Apply the patches with xdelta3 or Delta Patcher:
+     xdelta3 -d -s track03.bin disc1-track03.xdelta track03.en.bin     (disc 1)
+     xdelta3 -d -s track03.bin disc2-track03.xdelta track03.en.bin     (disc 2)
+3. Put each new file in place of track03.bin, under the same name.
+   The .gdi file and the other tracks stay as they are.
+
+If the patcher reports a checksum error, your image is a different dump.
+The SHA-1 of every track is on the project page.
+
+Do both discs before you start. Saves from the Japanese version were not
+tested with the patch; start a new game.
+
+WHAT IS TRANSLATED
+The whole script, menus, battles, minigames, VMU screens, movies (subtitles
+and title cards) and the staff roll. The Dream Passport web browser on disc 1
+(its service closed long ago) is still in Japanese, and so are signs, letters
+and logos that belong to the artwork.
+
+Unofficial fan work, not affiliated with Sega or Red. No game data is included.
+Translated with AI assistance (Claude) and checked in the Flycast emulator;
+not tested on a real console.
+
+ko-fi.com/second_save

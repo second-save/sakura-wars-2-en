@@ -1,0 +1,37 @@
+"""Patches of a finished game: release.py sw1 1.0 -> dist/sakura-wars-1-en-vX.zip (xdelta + README) and dist/sw1-sha1.md
+Every patch is applied again and compared with the build."""
+import hashlib, os, subprocess, sys, zipfile
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ex
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+GAMES = {'sw1': ('sakura-wars-1', ('s1d1', 's1d2'))}
+
+
+def tracks(gdi):
+    return {l.split()[0]: os.path.join(os.path.dirname(gdi), l.split()[4]) for l in open(gdi).read().splitlines()[1:] if l.strip()}
+
+
+def sha(p):
+    return hashlib.file_digest(open(p, 'rb'), 'sha1').hexdigest()
+
+
+game, ver = sys.argv[1:3]; name, discs = GAMES[game]
+out = ROOT + '/dist'; os.makedirs(out, exist_ok=True); files, table = [], ['| disc | track | Japanese SHA-1 | patched SHA-1 |', '|---|---|---|---|']
+for n, k in enumerate(discs, 1):
+    a, b = tracks(ex.disc(k)), tracks('%s/build/%s/%s/disc.gdi' % (ROOT, game, k))
+    assert a.keys() == b.keys()
+    for t in a:
+        ha, hb = sha(a[t]), sha(b[t])
+        if ha == hb:
+            continue
+        x = '%s/disc%d-track%02d.xdelta' % (out, n, int(t)); tmp = out + '/check.tmp'
+        subprocess.check_call(['xdelta3', '-e', '-9', '-S', 'lzma', '-f', '-A', '-s', a[t], b[t], x])      # -A: no local file names inside
+        subprocess.check_call(['xdelta3', '-d', '-f', '-s', a[t], x, tmp]); assert sha(tmp) == hb, x; os.remove(tmp)
+        files.append(x); table.append('| %d | %s | `%s` | `%s` |' % (n, os.path.basename(a[t]), ha, hb)); print(x, os.path.getsize(x) >> 20, 'MB')
+open('%s/%s-sha1.md' % (out, game), 'w').write('\n'.join(table) + '\n')
+z = '%s/%s-en-v%s.zip' % (out, name, ver)
+with zipfile.ZipFile(z, 'w', zipfile.ZIP_STORED) as f:
+    for x in files:
+        f.write(x, os.path.basename(x))
+    f.write('%s/docs/release/%s.txt' % (ROOT, game), 'README.txt')
+print(z, os.path.getsize(z) >> 20, 'MB')
