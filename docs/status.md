@@ -13,10 +13,10 @@ Everything is translated and built: script, battle messages, exe strings, menus,
 Seen in game (disc 1): boot, openings, title, menus, load, scene SK0403, battle 4 (attack, special, cover, call, orders, info, talks, defeat, game over screen, retry), all 9 minigames: start screens and first moments, card game completely (menus, tutorial, a match, scores).
 Jump to a minigame: `tools/sw2_warp.py s2d1 code c000 c00N c001 840 1 7ffe`, New Game (N: 1 Sakura, 2 Sumire, 3 Maria, 4 Kanna, 5 Iris, 6 Kohran, 7 Orihime, 8 Leni, 9 cards).
 Seen in the emulator: battles 6 to 20 start in English (`work/sc.sh`). To see: saving, end of battle, staff roll, title cards, movies in the game, name insertion (`docs/notes-sw2.md`), minigame results. Then the release zip.
-## Oogami (og1, og2): all translated and built, in test
+## Oogami (og1, og2): done, v1.0 packaged in dist/ (not published)
 Build: `tools/og_build.py og1 og2` -> `build/og/KEY`; text `text/og/en/*.tsv`, credits `text/og/credits.tsv`, printed play script `text/og/playscript.txt`, films `text/og/movies.tsv` (`tools/og_movie.py`); pictures `tools/og_art_*.py`. Formats: `docs/formats-og.md`.
 Test: `SAVE=saveog tools/fc.sh $PWD/build/og/og1/disc.gdi` (delete `work/fc/saveog` after a run stopped while saving).
-Seen: warnings, title, main menu, demo, first scenes, films with subtitles, theater map, flyer minigame and its result, saving. Also seen with `tools/og_extras.py og1 [end|end2]` (test disc `build/warpog`, everything in Extras open, credits on Edit Movies): options, extras, film menus, goods, bromides, album, autographs, script reader, all 6 minigames. To see: choices, credits, disc 2.
+Seen: warnings, title, main menu, demo, first scenes, films with subtitles, theater map, flyer minigame and its result, saving. Also seen with `tools/og_extras.py og1 [end|end2]` (test disc `build/warpog`, everything in Extras open, credits on Edit Movies): options, extras, film menus, goods, bromides, album, autographs, script reader, all 6 minigames, both credit rolls, timed choices, disc 2's boot.
 
 ## Kinematron (kn): done, v1.0 packaged in dist/ (not published)
 Build: `tools/kn_build.py` -> `build/kn/kn`. Texts `text/kn/`, pictures `tools/kn_art_*.py`. Leftovers of other mailers (Hello Kitty, Love Hina) stay.

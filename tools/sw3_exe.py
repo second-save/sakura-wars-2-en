@@ -280,6 +280,19 @@ def pack(d, base, T, spare=0, extra=()):
     return hold + free
 
 
+def options(d):
+    """Sakura 4, options page: records of 16 bytes (text, x, y, flag "x is the middle", colour) in place of the Japanese padding with blanks; no frames, values in columns"""
+    R = 0x8c22a048 - BASE; get = lambda r: struct.unpack_from('<I', d, R + 16 * r)[0]; on, off = get(25), get(24)
+    void = d.index(b'\0', on - BASE) + BASE
+    def put(r, t, x): assert struct.unpack_from('<h', d, R + 16 * r + 4)[0] in (310, 320), r; struct.pack_into('<Ih', d, R + 16 * r, t, x)
+    for r in (0, 2): put(r, get(r), 245)
+    for r in (1, 3): put(r, get(r), 395)
+    for r in (6, 11, 15, 19, 23, 27, 31, 35, 39): put(r, void, 320)
+    for r in (16, 20, 24, 28, 32): put(r, off, 400)
+    for r in (17, 21, 25, 29, 33): put(r, on, 320)
+    for r, x in ((7, 320), (8, 400), (9, 480), (12, 320), (13, 400), (36, 320), (37, 400)): put(r, get(r), x)
+
+
 def program(d, game, widths, sjis, code):
     """Menu, place and memory card texts of exe.tsv, packed into the room of the Japanese ones; every pointer to a text follows it. Then the patches of the code. Returns the room left"""
     old, T, A = bytes(d), {}, AT[game]
@@ -298,6 +311,7 @@ def program(d, game, widths, sjis, code):
         d[m.start():m.end()] = re.sub(rb'(@[a-z]+[\d,]*) ', rb'\1', m[0]).ljust(len(m[0]), b'\0')
     need = 191 + ROOM + 3 + (0 if A['table'] else COUNT); free = pack(d, BASE, T, need, A.get('spare', ())); f = next(f for f in free if f[1] - f[0] >= need); at = f[0] + 3 & ~3
     table = A['table'] or at + ROOM + 190
+    if game == 'sw4': options(d)
     text(d, A, widths, table); answers(d, A, at, table); ascii(d, A, at + ROOM, code)
     return sum(e - a for a, e in free) - need
 
