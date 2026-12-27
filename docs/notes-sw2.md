@@ -1,6 +1,7 @@
 # Sakura 2: translators' notes (terms to align, doubts to check in game)
 ## Tell the user
 - Iris (a child): a few of Ogami's joke answers in SK0202 that sexualise Iris (927, 930, 939-942) are replaced by harmless ones (summer outfit, "Jean-Paul's the better dresser"); SK0202:117/127 neutral. Later mentions of the "swimsuit promise" = summer outfit.
+- Same for Iris's bath gag (SK0702:977-1140, SK0102:477-478, EV05051:1) and Ogami's remarks on Leni's body before the reveal (SK0402:1206-1213): the story beats stay, the suggestive wording is gone.
 ## Terms to align
 レッド号: Red Racer (b036) / the Red (b080, b084) / b096. くす玉 party ball / paper party ball. 中庭 Courtyard. 集中治療室 Intensive Care Room. 御柱 Great Pillar. 硬派/軟派: school of hard knocks/flirting (Renoir joke), manly man/flirt (Tsubaki).
 Iris's rabbit: Marie, Pierre, Foofoo, Ichiro. 連続ラジヲドラマ radio drama serial. 帝鉄 streetcar. 蒸気タクシー steam taxi. チキンスキン chicken skin. ゴールデンドロップ golden drop. ロン Long. 警視庁 Metropolitan Police.

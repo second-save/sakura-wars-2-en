@@ -15,7 +15,7 @@ SYS47:14	Kongo, last of the Five Elements... The time has come to settle this on
 SYS47:15	Let's destroy Kongo's demon automaton, the Dainichi Sword!
 SYS47:32	Demon weapon made only for close combat. Based on "Rolling Thunder," with improved fighting power.
 SYS47:33	Demon automaton Dainichi Sword. Piloted by Kongo of the Five Elements. A superb brawler.
-SYS47:38	Heavy bombing demon weapon. Its womb is loaded with scattershot, fired from the mouth.
+SYS47:38	Heavy bombing demon weapon. Its belly is loaded with scattershot, fired from the mouth.
 SYS47:39	Demon weapon "Flash." Designed to damage several enemies at once.
 EV00001:0	Hee hee! If this is all they've got, it's easy peasy!
 EV00001:1	Such a fuss over enemies like these! You Flower Division girls aren't much, are you?
@@ -73,7 +73,7 @@ EV00020:32	And you, Sakura, stop attacking all the time and Defend yourself prop
 EV00020:33	If you Defend, you take less damage until your next turn comes around.
 EV00020:34	Y-Yes! I'll be careful...
 EV00020:35	But Defend and Heal, which we just saw, can't both be done in the same turn.
-EV00020:36	You see, you can only do one action of the same kind per turn.
+EV00020:36	You see, you can only do one action of each kind per turn.
 EV00020:37	For example, Attack and Special are the same kind, so you can only choose one of them.
 EV00020:38	And Heal, Defend and Charge are the same kind too, so you can only do one of those.
 EV00020:39	...Um, so, do you remember how to pilot a Koubu now?
@@ -111,7 +111,7 @@ EV00052:2	...Orihime. I understand that you don't like Japanese men...
 EV00052:3	But we're in the middle of a battle. I can't fight well if I have to keep my distance...
 EV00052:4	Could you put up with it just for a little while?
 EV00052:5	*Sigh*... Oh, very well. It's only for now, anyway.
-EV00052:6	If it's just for a teeny while, I'll let it be okay.
+EV00052:6	If it's just for a teeny while, I suppose I can allow iiit.
 EV00052:7	Th-Thank you, Orihime.
 EV00054:0	You know, Big Brother... Iris is really happy you came back.
 EV00054:1	Can you tell, Big Brother? Iris grew in all kinds of ways!
@@ -127,12 +127,12 @@ EV00054:10	You're silly, Big Brother...
 EV00054:11	...I know, Iris! The Koubu Kai has been growing too!
 EV00054:12	Big Brother, you're changing the subject!
 EV00055:0	So this is the Theater Shield Wall... When did they build something like this...?
-EV00055:1	How's that, Ogami! With the Theater Shield Wall, this place won't fall so easy!
+EV00055:1	How's that, Ogami! With this Theater Shield Wall, "Shield Wall" for short, we won't fall so easy!
 EV00055:2	After all, the whole thing's made of Silsus steel.
 EV00055:3	Then the Combat Revue's headquarters is perfectly protected, sir!
 EV00055:4	That's about the size of it. The rest I'm leaving to you lot!
 EV00060:0	Hee hee! I knew it, enemies like these are easy peasy!
-EV00060:2	That's an ex-Star for you!
+EV00060:2	That's Star Division for you!
 EV00060:3	That's the Eisenkleid for you!
 EV00060:4	That's my command for you!
 EV00060:6	Exaaactly! Behold the elite of the elite! That's the Star Division's true ability!
@@ -141,8 +141,8 @@ EV00060:8	...Excuse me? Mister Ensign, where in the world were you looking!?
 EV00060:9	You can't even see my true ability? Mister Ensign, your eyes are just for shooow!
 EV00060:10	Ha ha ha...
 EV00060:11	...Hmm, swift deployment, clean shifts from attack to defense... That's my command for you!
-EV00060:12	...Mister Ensiiign. You really are a very happy sort of person...
-EV00060:13	Oh, well... It was nothing, really...
+EV00060:12	...Mister Ensiiign. You really are in a class of your own...
+EV00060:13	Oh, well... I wouldn't go that far...
 EV00060:14	...
 EV00060:15	Hee hee, Mister Ensign, you're simply speeechless!
 EV00060:16	...Y-Yes, you really are amazing. To be honest, I'm surprised...
