@@ -524,6 +524,9 @@ Accented letters as in Sakura Wars 3 (é è ê ë à â ç ô î ï û ù É À 
 | 国外追放 / 解散記念ツアー | deportation / farewell tour | Rose Division |
 | 丘菊之丞 | Kikunojo Oka | "Tsubomi" in speaker names is Kikunojo of the Rose Division (he, lives as a girl: dainty, gushing) |
 | サクラ大戦ジャン | Sakura Wars Jan | the tile game |
+| 大型魔操機兵 | giant demon automaton / automata | |
+| ミカサ強襲部隊 / 地上部隊 | Mikasa assault team / ground team | |
+| 失敗作 | a failure | Nagayasu on the city |
 
 ### Sakura Wars 4: the tile game (Sakura Wars Jan)
 | JP | EN |

@@ -1,9 +1,14 @@
-"""Program changes of Sakura 3 (1ST_READ.BIN at 8c010000): letters placed by their width, wider text grids."""
+"""Program changes of Sakura 3 and 4 (1ST_READ.BIN at 8c010000): letters placed by their width, wider text grids. program() does all; AT = where the same routines are in each game"""
 import os, re, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sw2_exe import sh4
 BASE = 0x8c010000
-TABLE, ROOM = 0x8c22d574, 96            # table of the widths; room for the routine WIDTH
+ROOM = 96                               # room for the routine WIDTH
+AT = {'sw3': dict(put=(0x8c0f2f44, 0x8c0f300c), mod=0x8c0db8bc, line=0x8c0f2e10, grid=0x8c0f2556, ascii=0x8c0f28ac, asciiend=0x8c0f28fc, skip=0x8c0f291a, next=0x8c0f2bf6,
+                  strlen=(0x8c117ef0, 0x8c0d56b0), centre=0x8c117e40, table=0x8c22d574),   # table of the widths: over the texts of the developers' battle map selector
+      'sw4': dict(put=(0x8c14de90, 0x8c14df50), mod=0x8c0dd160, line=0x8c14dd68, grid=0x8c14d4be, ascii=0x8c14d808, asciiend=0x8c14d858, skip=0x8c14d876, next=0x8c14db52,
+                  strlen=(0x8c10bfc8, 0x8c0d6dfc), centre=0x8c10bf18, table=None,                 # None: in the room the English menu texts leave
+                  spare=[[0x8c220b1d, 0x8c220c2b], [0x8c220d88, 0x8c220f34], [0x8c2269ac, 0x8c226a84]])}         # developers' error texts, dialog test, battle map names
 FIRST, COUNT = 0x8140, 0x313            # codes with a width: 8140 (space, signs) .. 829a (letters) .. 8452 (accents, see sw3_font); 0 = keep the advance of the text
 CELL = 26                               # widths are for letters of this size; other sizes are scaled
 
@@ -26,13 +31,11 @@ mov #36,r0
 mov.w.x @r13,r4
 mov #40,r0
 mov.w.x @r13,r0
+mov.l mod,r1
+jsr @r1
 add r0,r4
-mov.l mod,r0
-jsr @r0
-nop
-mov #32,r3
 mov r0,r1
-mov r3,r0
+mov #32,r0
 mov.w.x @r13,r3         ; columns
 mul.l r1,r3
 sts.macl r3
@@ -66,7 +69,7 @@ mov #46,r0
 mov.w.x @r13,r6
 mov.l first,r0
 sub r0,r14
-mov.l count,r0
+mov.w count,r0
 cmp/hs r0,r14
 bt old
 mov.l table,r0
@@ -76,7 +79,7 @@ tst r2,r2
 bt old
 mul.l r2,r1
 sts.macl r6
-mov.l scale,r0
+mov.w scale,r0
 mul.l r0,r6
 sts.macl r6
 shlr16 r6
@@ -102,17 +105,17 @@ mov.l @r15+,r14
 """
 LIT = """
 mod:
-.long 0x8c0db8bc
+.long 0x%%x
 line:
-.long 0x8c0f2e10
+.long 0x%%x
 first:
-.long 0x%x
-count:
 .long 0x%x
 table:
 .long 0x%%x
+count:
+.word 0x%x
 scale:
-.long 0x%x
+.word 0x%x
 """ % (FIRST, COUNT, 65536 // CELL + 1)
 # 8c0f2556: grid of r5 columns, r13 rows -> three times the columns
 GRID = """
@@ -168,7 +171,7 @@ none:
 bra next
 nop
 cell:
-.long 0x8c0f2f44
+.long %d
 codes:
 .long %d
 """
@@ -219,44 +222,43 @@ table:
 """
 
 
-def answers(d, at):
+def answers(d, A, at, table):
     """lists of answers centred by their real width; at = free room for the routine"""
-    code = sh4(WIDTH % (FIRST, COUNT, TABLE)); assert len(code) <= ROOM; d[at - BASE:at - BASE + len(code)] = code
-    put(d, 0x8c117ef0, struct.pack('<I', at), 0x8c117ef4, struct.pack('<I', 0x8c0d56b0))
-    for a, old in (0x8c117e40, 0x4001), (0x8c117e4e, 0x00c7), (0x8c117e50, 0x001a): put(d, a, struct.pack('<H', 9), a + 2, struct.pack('<H', old))
+    code = sh4(WIDTH % (FIRST, COUNT, table)); assert len(code) <= ROOM; d[at - BASE:at - BASE + len(code)] = code
+    a, old = A['strlen']; put(d, a, struct.pack('<I', at), a + 4, struct.pack('<I', old))
+    for o, old in (0, 0x4001), (14, 0x00c7), (16, 0x001a): a = A['centre'] + o; put(d, a, struct.pack('<H', 9), a + 2, struct.pack('<H', old))
 
 
 def put(d, a, new, end, old):
     o = a - BASE; assert len(new) <= end - a, 'too long: %d of %d' % (len(new), end - a); assert d[o:o + len(old)] == old, hex(a); d[o:o + len(new)] = new
 
 
-def text(d, widths):
-    """d = bytearray of the program; widths = {code: advance at size 26}. The table replaces the texts of the developers' battle map selector"""
-    o = d.index('No.01 : シャンゼリゼ(昼)'.encode('cp932')); end = d.index(b'Map Selector', o); assert end - o >= COUNT
-    table = BASE + o; assert table == TABLE; d[o:end] = bytes(int(widths.get(FIRST + i, 0)) for i in range(COUNT)).ljust(end - o, b'\0')
+def text(d, A, widths, table):
+    """d = bytearray of the program; widths = {code: advance at size 26}"""
+    d[table - BASE:table - BASE + COUNT] = bytes(int(widths.get(FIRST + i, 0)) for i in range(COUNT))
     src = PUT + 'nop\n' * (words(PUT) % 2)      # literals on a multiple of 4
-    put(d, 0x8c0f2f44, sh4(src + LIT % table), 0x8c0f300c, bytes.fromhex('e62fd62f224f436d536e'))
-    put(d, 0x8c0f2556, sh4(GRID, {'none': 0x8c0f2592 - 0x8c0f2556}), 0x8c0f2574, bytes.fromhex('15451b8b154d198b20e0'))
+    a, e = A['put']; put(d, a, sh4(src + LIT % (A['mod'], A['line'], table)), e, bytes.fromhex('e62fd62f224f436d536e'))
+    put(d, A['grid'], sh4(GRID, {'none': 60}), A['grid'] + 30, bytes.fromhex('15451b8b154d198b20e0'))
 
 
 def short(s, sjis):
     """English of a program text -> bytes: one per letter, full-width where the parser or printf would take the sign for a command (windows are split at plain spaces: 8c1dfbb0)"""
     out = b''
-    for k, p in enumerate(re.split(r'(@[A-Za-z]{1,2}-?\d+(?:,-?\d+)*|%-?\d*[a-z])', s)):
+    for k, p in enumerate(re.split(r'(@x|@[A-Za-z]{1,2}-?\d+(?:,-?\d+)*|%-?\d*[a-z])', s)):
         if k % 2: out += p.encode(); continue
         for i, c in enumerate(p): out += c.encode() if c == '\n' or '!' <= c <= '~' and c not in '@/*&%' and not (i == 0 and k and c in '0123456789,') else sjis(c)
     return out
 
 
-def ascii(d, table, code):
+def ascii(d, A, table, code):
     """the parser knows single-byte letters; table = address of 95 free words"""
-    struct.pack_into('<95H', d, table - BASE, *[code(chr(c)) for c in range(32, 127)])
-    new = sh4(ASCII % (table - 64), {'signs': 0x50, 'next': 0x8c0f2bf6 - 0x8c0f28ac}); put(d, 0x8c0f28ac, new, 0x8c0f28fc, bytes.fromhex('3c61'))
-    put(d, 0x8c0f291a, struct.pack('<H', 0xa000 | (0x8c0f28ac + new.index(bytes.fromhex('20e0')) - 0x8c0f291a - 4) // 2 & 4095), 0x8c0f291c, bytes.fromhex('6ca1'))
+    struct.pack_into('<95H', d, table - BASE, *[code(chr(c)) for c in range(32, 127)]); a, e, k = A['ascii'], A['asciiend'], A['skip']
+    new = sh4(ASCII % (A['put'][0], table - 64), {'signs': e - a, 'next': A['next'] - a}); put(d, a, new, e, d[a - BASE:a - BASE + 2])
+    put(d, k, struct.pack('<H', 0xa000 | (a + new.index(bytes.fromhex('20e0')) - k - 4) // 2 & 4095), k + 2, bytes.fromhex('6ca1'))
 
 
-def pack(d, base, T, spare=0):
-    """T = {address: (new bytes, offsets of its pointers)}: put the new texts into the room of the old ones. Returns the free areas"""
+def pack(d, base, T, spare=0, extra=()):
+    """T = {address: (new bytes, offsets of its pointers)}: put the new texts into the room of the old ones. extra = more room [start, end]. Returns the free areas"""
     old, free = bytes(d), []
     for a in sorted(T):
         e = old.index(b'\0', a - base) + 1
@@ -265,20 +267,23 @@ def pack(d, base, T, spare=0):
         if free and free[-1][1] >= a: free[-1][1] = e
         else: free.append([a, e])
         d[a - base:e - base] = bytes(e - a)
+    for a, e in extra: free.append([a, e]); d[a - base:e - base] = bytes(e - a)
     N = {t for t, _ in T.values()}; need, room = sum(map(len, N)) + spare, sum(e - a for a, e in free); assert need <= room, 'texts: %d bytes, room for %d' % (need, room)
+    hold = []
+    if extra: big = max(free, key=lambda f: f[1] - f[0]); big[1] -= spare; hold = [[big[1], big[1] + spare]]       # the spare room in one piece
     for t in sorted(N, key=lambda t: (-len(t), t)):       # equal texts are stored once
         f = next(f for f in free if f[1] - f[0] >= len(t)); d[f[0] - base:f[0] - base + len(t)] = t
         for n, P in T.values():
             if n == t:
                 for o in P: struct.pack_into('<I', d, o, f[0])
         f[0] += len(t)
-    return free
+    return hold + free
 
 
-def messages(d, path, sjis, code):
-    """Menu, place and memory card texts of exe.tsv, packed into the room of the Japanese ones; every pointer to a text follows it"""
-    old, T = bytes(d), {}
-    for l in open(path, encoding='utf-8'):
+def program(d, game, widths, sjis, code):
+    """Menu, place and memory card texts of exe.tsv, packed into the room of the Japanese ones; every pointer to a text follows it. Then the patches of the code. Returns the room left"""
+    old, T, A = bytes(d), {}, AT[game]
+    for l in open(os.path.join(os.path.dirname(__file__), '../text/%s/exe.tsv' % game), encoding='utf-8'):
         if l[0] == '#': continue
         a, t = l.rstrip('\n').split('\t'); a = int(a, 16)
         m = re.match(rb'(@fs22,22@fm24,0)?', old[a - BASE:]); c = re.match(r'(@t\d+,\d+)?', t)
@@ -287,8 +292,13 @@ def messages(d, path, sjis, code):
         v = struct.unpack_from('<I', old, o)[0]
         if v in T: T[v][1].append(o)
     assert all(P for _, P in T.values()), 'no pointer: ' + ' '.join('%x' % a for a in T if not T[a][1])
-    need = 191 + ROOM + 3; free = pack(d, BASE, T, need); f = next(f for f in free if f[1] - f[0] >= need); at = f[0] + 3 & ~3
-    answers(d, at); ascii(d, at + ROOM, code)
+    if A['table']:
+        o = A['table'] - BASE; e = d.index(b'Map Selector', o); assert d[o:o + 5] == b'No.01' and e - o >= COUNT; d[o:e] = bytes(e - o)
+    for m in re.finditer(rb'(?<=\0)@x @[^\0]*\0', bytes(d)):      # Sakura 4 has blanks between the codes of its lists: they would be drawn now
+        d[m.start():m.end()] = re.sub(rb'(@[a-z]+[\d,]*) ', rb'\1', m[0]).ljust(len(m[0]), b'\0')
+    need = 191 + ROOM + 3 + (0 if A['table'] else COUNT); free = pack(d, BASE, T, need, A.get('spare', ())); f = next(f for f in free if f[1] - f[0] >= need); at = f[0] + 3 & ~3
+    table = A['table'] or at + ROOM + 190
+    text(d, A, widths, table); answers(d, A, at, table); ascii(d, A, at + ROOM, code)
     return sum(e - a for a, e in free) - need
 
 

@@ -92,6 +92,7 @@ def sh4(src, labels=None):
             assert -128 <= d < 128 or op in ('bra', 'bsr'); w = {'bt': 0x8900 | d & 255, 'bf': 0x8b00 | d & 255, 'bra': 0xa000 | d & 4095, 'bsr': 0xb000 | d & 4095}[op]
         elif op == 'mov.l' and a[0] in at:
             assert at[a[0]] % 4 == 0; d = (at[a[0]] - (pc & ~3) - 4) // 4; assert 0 <= d < 256; w = 0xd000 | R(a[1]) << 8 | d
+        elif op == 'mov.w' and a[0] in at: d = (at[a[0]] - pc - 4) // 2; assert 0 <= d < 256; w = 0x9000 | R(a[1]) << 8 | d
         elif op == 'jsr': w = 0x400b | R(a[0]) << 8
         elif op == 'shll2': w = 0x4008 | R(a[0]) << 8
         elif op == 'shll': w = 0x4000 | R(a[0]) << 8

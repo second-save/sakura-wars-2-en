@@ -55,7 +55,7 @@ if __name__ == '__main__':
     if g == 'sw4': WHO.update(WHO4)
     for f, p in files(g).items():
         for k, who, op, t in strings(open(p, 'rb').read()):
-            if g == 'sw4' and op == 0x1200 and len(t) == 1: continue        # films played with voice and no box: only the first character of the line was kept
+            if g == 'sw4' and f.startswith('EV') and len(t) == 1: continue        # films played with voice and no box: only the first character of the line was kept
             u = {'id': '%s:%d' % (f.replace('.SBX', '').replace('.SBN', ''), k), 'spk': who, 'op': op, 'jp': t, **form(op, t)}
             if op in STAFF: u['staff'] = 1
             if f.startswith('S1106') and 'px' in u: u['px'] = 420       # letters and staff roll: the whole screen is free

@@ -1,0 +1,181 @@
+# Player-visible texts of 1ST_READ.BIN of Sakura 4: address, English. / = new line.
+8c21d35c	Items
+8c21d365	Options
+8c21d370	      Back
+8c227e98	There is no memory card with an LCD/in expansion socket 1 of the/controller in Port A.//If you go on like this, some effects/that use the LCD will be left out.
+8c227f49	There is no memory card/in the controller.//Without a memory card with/at least 9 free blocks,/game data cannot be saved.
+8c227fd8	Your memory card does not have/enough free space/to save the game data.//Saving needs at least/9 free blocks.
+8c228063	Start the game without/a system file?//(Some features that use/the system file will not/be available.)
+8c2280ea	A memory card was/removed or inserted./Checking./Please wait.
+8c228141	Checking./Please wait.
+8c22816c	There is no memory card./Please insert a memory card/into the controller./Saving a system file/needs 3 blocks.
+8c2281ef	There is no memory card./Stop selecting a system file/and start without one?
+8c22825c	There is no system file./Create a system file/on this memory card?
+8c2282c5	Saving the system file./Do not turn off the power/or touch the memory card.
+8c22832a	The system file/could not be saved.
+8c22835b	The system file/was created.
+8c22838a	Choose "Merge Data" from the menu/to merge data from Sakura Wars,/Sakura Wars 2/and Sakura Wars 3.
+8c22840b	Play the game/with this system file?
+8c22843c	Loading the system file./Do not turn off the power/or touch the memory card.
+8c2284a3	Copy the system file/to this memory card?
+8c2284e0	The system file/cannot be created./3 free blocks/are needed.
+8c228529	There is another system file/on the memory card to copy to./Overwrite it?
+8c228588	Copying the system file./Do not turn off the power/or touch the memory card.
+8c2285f1	The system file/could not be copied.
+8c228624	The system file/was copied.
+8c228655	Delete this system file?
+8c228688	Deleting the system file./Do not turn off the power/or touch the memory card.
+8c2286ed	The system file/could not be deleted.
+8c228716	The system file/was deleted.
+8c228745	Merge this data into the/Sakura Wars 4 system file/you selected?
+8c228792	Merging the system files./Do not turn off the power/or touch the memory card.
+8c2287f9	The data could not be merged/with Sakura Wars 4.
+8c228828	The data was merged.
+8c22884d	Delete this save file?
+8c22887e	Deleting the save file./Do not turn off the power/or touch the memory card.
+8c2288e1	The save file/could not be deleted.
+8c228908	The save file/was deleted.
+8c228935	Continue the game/from this save file?
+8c22896c	Loading the save file./Do not turn off the power/or touch the memory card.
+8c2289d1	The save file/could not be loaded.
+8c228a00	Resume the game from this/suspended battle file?/(The file will be erased/when you resume.)
+8c228a67	The suspended battle file/could not be loaded.
+8c228a98	There is no system file,/so the clear data/cannot be saved./Select a system file/and save the clear data?
+8c228b25	The clear data/was not saved.
+8c228b52	The clear data will be saved/to the memory card.//Is that all right?
+8c228b9b	No system file is selected./Please create/a system file.
+8c228bec	Please put back the memory card/that holds the system file/you selected.
+8c228c3b	Reading the memory card./Do not turn off the power/or touch the memory card.
+8c228c9e	No system file is selected,/so the suspended battle file/cannot be saved.
+8c228cef	The save file/was saved.
+8c228d1a	Saving the save file./Do not turn off the power/or touch the memory card.
+8c228d7d	The save file/could not be saved.
+8c228dac	The suspended battle file/cannot be saved./70 free blocks/are needed.
+8c228df7	Return to the title screen?
+8c228e22	Save the system file?
+8c228e45	Your record in "A Long Day/at the Theater" will be saved/to the system file.//Is that all right?
+8c228e9a	A system file will be/overwritten or created./Please select a memory card.
+8c228eed	There is already another system file/on this memory card./Overwrite it?
+8c228f54	Save to this save file?
+8c228f83	Overwrite this save file?
+8c228fba	Suspend the battle/and save your progress?/(You will return to/the title screen.)
+8c229011	Overwrite this/suspended battle file?/(You will return to/the title screen.)
+8c22906e	A new system file/will be loaded./Please select a memory card.
+8c2290bd	Delete this/suspended battle file?
+8c2290f0	Deleting the/suspended battle file./Do not turn off the power/or touch the memory card.
+8c229155	The suspended battle file/could not be deleted.
+8c22917e	The suspended battle file/was deleted.
+8c2291ad	Loading the/suspended battle file./Do not turn off the power/or touch the memory card.
+8c229214	The system file/could not be loaded.
+8c229247	The save file/was copied.
+8c229276	Copying the save file./Do not turn off the power/or touch the memory card.
+8c2292dd	The save file/could not be copied.
+8c22930e	There is another save file/on the memory card to copy to./Overwrite it?
+8c22936b	Copy the save file/to this memory card?
+8c2293a6	The save file/cannot be saved./6 free blocks/are needed.
+8c2293ed	The game data has not been saved./Go on with the game anyway?
+8c229440	The suspended battle file/was saved.
+8c22946d	Saving the/suspended battle file./Do not turn off the power/or touch the memory card.
+8c2294d2	The suspended battle file/could not be saved.
+8c229503	Your memory card does not have/enough free space/to save a save file.//Saving needs at least/6 free blocks.
+8c229588	Your memory card does not have/enough free space/to save a system file.//Saving needs at least/3 free blocks.
+8c22960f	This memory card/is not formatted./Please format it/in the file menu.
+8c22966a	The memory card with an LCD/was removed from the/controller in use./If you go on like this,/effects that use the LCD/will be left out.
+8c2296fb	Your record in "A Long Day/at the Theater"/was not saved.//It will have no effect/in the game.
+8c229786	This system file is in use,/so it cannot be deleted.
+8c2297c3	This system file is in use,/so it cannot be overwritten.
+8c229802	There is no memory card./Stop selecting a system file/and go on without saving one?
+8c22986f	No system file is selected./Create a new system file?
+8c2298c2	There is no memory card./End the game without/saving to the system file?
+8c229921	End the game without/saving to the system file?
+8c229962	This system file is damaged./It cannot be loaded.
+8c2299ad	This save file is damaged./It cannot be loaded.
+8c2299f6	This suspended battle file/is damaged./It cannot be loaded.
+8c229a41	There is no system file,/so the suspended battle file/cannot be saved./(To save one,/you need a system file.)
+8c229ace	Please put back the memory card/that holds the system file/you selected into A-1.
+8c229b21	Please put back the memory card/that holds the system file/you selected into A-2.
+8c229b74	Please put back the memory card/that holds the system file/you selected into B-1.
+8c229bc7	Please put back the memory card/that holds the system file/you selected into B-2.
+8c229c1a	Please put back the memory card/that holds the system file/you selected into C-1.
+8c229c6d	Please put back the memory card/that holds the system file/you selected into C-2.
+8c229cc0	Please put back the memory card/that holds the system file/you selected into D-1.
+8c229d13	Please put back the memory card/that holds the system file/you selected into D-2.
+8c229d66	There is a damaged system file/on this memory card./Create a new system file/and overwrite it?
+8c229de5	There is a damaged system file/on this memory card./Overwrite it?
+8c229e42	Overwrite this/damaged save file?
+8c229e81	Overwrite this damaged/suspended battle file?/(You will return to/the title screen.)
+8c229ee6	   Yes
+8c229f04	                  No
+8c22a547	 Settings
+8c22a56c	                    Preferences
+8c22a591	                                                  System
+8c22a5b6	 Settings
+8c22a5cd	                    Preferences
+8c22a5e4	                        System
+8c22a5fb	Settings
+8c22a604	Cursor Speed
+8c22a626	    Slow
+8c22a63b	             Normal
+8c22a650	                          Fast
+8c22a665	Sound
+8c22a685	      Stereo
+8c22a69c	                         Mono
+8c22a6b3	VM Beep
+8c22a6f5	Voices
+8c22a6fa	Vibration
+8c22a718	                Off
+8c22a727	     On
+8c22a736	Trust Sound
+8c22a741	Page Sound
+8c22a74e	Text Display
+8c22a75d	  Typed
+8c22a76c	             Instant
+8c22a77b	Change Poster
+8c22a7aa	Ogami
+8c22a7b3	Sakura
+8c22a7be	Sumire
+8c22a7c9	Maria
+8c22a7d4	Kanna
+8c22a7df	Iris
+8c22a7ec	Kohran
+8c22a7f5	Orihime
+8c22a7fe	Leni
+8c22a807	Erica
+8c22a812	Glycine
+8c22a821	Coquelicot
+8c22a82e	Lobelia
+8c22a83b	Hanabi
+8c22a844	Choose a System File
+8c22a85b	Back
+8c22a9c2	Select the memory card/that holds the system file/you want to use.
+8c22aa0d	Continue the game/with this system file.
+8c22aa42	Copy this system file/to another memory card.
+8c22aa7f	Delete this system file/from the memory card.
+8c22aab8	Import the system file/of "Sakura Wars"/for Dreamcast.
+8c22aafd	Import the system file/of "Sakura Wars 2"/for Dreamcast.
+8c22ab44	Import the system file/of "Sakura Wars 3"/for Dreamcast.
+8c22ab8b	Return to memory card selection.
+8c22abb0	Select the memory card/to save the system file to.
+8c22abf1	There is no system file/to import/on this memory card.
+8c22aded	@fs18,18@fm18,0: No Data
+8c22ae13	@fs18,18@fm18,0: Act 
+8c22ae29	@fs12,18@fm12,0 @fs18,18@fm18,0
+8c22ae53	@fs18,18@fm18,0: Final Act@fs12,18@fm12,0 @fs18,18@fm18,0
+8c22aeb8	@x@c0@fs20,20@fm20,0@lm0,20Suspended: Battle 
+8c22aee4	 
+8c22af0a	@fs24,24@fm24,0"@fs24,24@fm24,0Asakusa@fs24,24@fm24,0"
+8c22af47	@fs24,24@fm24,0"@fs24,24@fm24,0Ginza@fs24,24@fm24,0"
+8c22af84	@fs24,24@fm24,0"@fs24,24@fm24,0The Mikasa@fs24,24@fm24,0"
+8c22afc3	@fs24,24@fm24,0"@fs24,24@fm24,0Shintai@fs24,24@fm24,0"
+8c22b020	Play Time
+8c22b04c	Continue
+8c22b059	Delete
+8c22b062	Cancel
+8c22b06d	Copy
+8c22b078	       Save
+8c22b085	@x@c0@fs20,20@fm20,0@lm0,20No Data
+8c22b0c8	@fs11,22@fm11,0 @fs22,22@fm22,0 Act 
+8c22b0ee	 
+8c22b0f1	@fs11,22@fm11,0 @fs22,22@fm24,0 Final Act
+8c22b11b	@fs18,18@fm18,0: Damaged
+8c22b13d	@x@c0@fs20,20@fm20,0@lm0,20Damaged

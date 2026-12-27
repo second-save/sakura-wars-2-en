@@ -31,3 +31,9 @@ Final message (short): number of fixes by kind, new recurring decisions other re
 - Straight quotes `"` and `'`, three dots `...`, accents as in the glossary.
 - Settled: 支配人 = "Manager" when Ogami speaks to Grand Mère, "the Manager" about her; オーナー = "Madame" (Mell and Cie, also about her). Father Renault and Evian say "Monsieur Ogami"; Renault says plain "Erica". Jean is "Chief Jean" / "Chief". モギリさん from the dancers = "Mr. Ticket Taker". サルくん from Daniel = "Monkey boy".
 - Settled: Lobelia's バカだからか = "Is it 'cause you're stupid?"; オペラ座 = the Opera House; 貴賓室 = VIP Room; 司会 = MC (verb: host); café, consommé with accents; Kayama's 古人日く = "As the ancients put it..."; Nadel is "she"; plural of Koubu = Koubu; shower scenes: "barge in on X in the shower room".
+
+## Sakura Wars 4 differences
+- Everything under "Sakura Wars 3 differences" applies (width 420 px, codes, speaker column, children and teenagers). Sheets are `work/rev4/bNNN.tsv`; your fix file is `text/sw4/review/rNNN.tsv` (number of your first batch), check it with `batches.py fixes sw4 FILE`.
+- Seven translators worked at the same time: look above all for the same question, item note, quoted play line or repeated line worded differently (grep `text/sw4/en`, one scene comes once per heroine).
+- Settled: 図書室 = the Archive; 金座 = Kinza; "The Sea God's Villa"; 想像におまかせするよ = "Think what you like."; 結婚観 = how she feels about marriage; 勝ち抜き戦 = tournament; 粉骨砕身 = work my/our fingers to the bone; 絵合わせ = picture-matching game; Leni/Maria sleepwear gag = they "sleep in uniform"; クレモンティーヌ = Clement; 決め！！ after 勝利のポーズ…… = "Victory..." + "Pose!!"; Ogami's いいっ！？ = "Whaaat!?" -> use "Whaaa!?" (docs/decisions.md).
+- Bath, collar, negligee and "bride" scenes were made innocent on purpose: see that question, answer and reaction lines still fit each other.

@@ -1,17 +1,17 @@
-"""Sakura 3 English build: sw3_build.py s3d1 [s3d2 s3d3] [--marker] -> build/sw3/DISC/disc.gdi. --marker: every message shows its id instead of the text"""
+"""English build of Sakura 3 and 4: sw3_build.py s3d1 [s3d2 s3d3 s4] [--marker] -> build/sw3/DISC/disc.gdi, build/sw4/s4/disc.gdi. --marker: every message shows its id instead of the text"""
 import concurrent.futures, glob, hashlib, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import batches, disc, sw3_db, sw3_exe, sw3_font, sw3_gfx, sw3_lip, sw3_mod, sw3_movie, sw3_sys, sw3_text
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
-def english():
+def english(g='sw3'):
     """{id: English}, following 'same'"""
     E = {}
-    for p in glob.glob(ROOT + '/text/sw3/en/*.tsv'):
+    for p in glob.glob('%s/text/%s/en/*.tsv' % (ROOT, g)):
         for r in batches.rows(p): E[r[0]] = r[1]
-    batches.GAME = 'sw3'
-    return {u['id']: batches.lines('sw3', u, E[u.get('same', u['id'])]) for u in batches.units('sw3') if u.get('same', u['id']) in E}
+    batches.GAME = g
+    return {u['id']: batches.lines(g, u, E[u.get('same', u['id'])]) for u in batches.units(g) if u.get('same', u['id']) in E}
 
 
 def overlays():
@@ -45,9 +45,13 @@ def movie(name, d):
 
 
 def build(key, marker):
-    E = {} if marker else english(); D = disc.Disc(key, '%s/build/sw3/%s' % (ROOT, key))
-    b = bytearray(D.read('1ST_READ.BIN')); sw3_exe.text(b, sw3_font.widths()); print(key, 'bytes left for program texts', sw3_exe.messages(b, ROOT + '/text/sw3/exe.tsv', sw3_font.sjis, sw3_font.code)); D.replace('1ST_READ.BIN', bytes(b))
+    g = 'sw' + key[1]; E = {} if marker else english(g); D = disc.Disc(key, '%s/build/%s/%s' % (ROOT, g, key))
+    b = bytearray(D.read('1ST_READ.BIN')); print(key, 'bytes left for program texts', sw3_exe.program(b, g, sw3_font.widths(), sw3_font.sjis, sw3_font.code)); D.replace('1ST_READ.BIN', bytes(b))
     for f, n in sw3_font.SIZES.items(): D.replace(f, sw3_font.paint(D.read(f), n))
+    if g == 'sw4':
+        for f in list(D.g.files):
+            if f[-4:] in ('.SBX', '.SBN'): D.replace(f, script(D.read(f), os.path.basename(f)[:-4], E, marker))
+        print(key, 'done, moved', len(D.moved), 'free sectors', D.gap_n); return
     O = overlays()
     for f in sw3_mod.FILES:
         if f in D.g.files: b = bytearray(D.read(f)); sw3_mod.put(b, f, O); D.replace(f, bytes(b))
