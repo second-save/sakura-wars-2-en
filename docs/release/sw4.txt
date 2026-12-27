@@ -1,0 +1,37 @@
+SAKURA WARS 4 (Dreamcast) - ENGLISH TRANSLATION v1.0
+====================================================
+A fan translation of Sakura Taisen 4: Koi Seyo Otome ("Fall in Love,
+Maiden", Sega / Red / Overworks, Dreamcast, 2002).
+
+You need your own copy of the Japanese game as GDI image.
+Only the last track (track03.bin) changes.
+
+HOW TO PATCH
+1. Keep a copy of the original track03.bin.
+2. Apply the patch with xdelta3 or Delta Patcher:
+     xdelta3 -d -s track03.bin disc1-track03.xdelta track03.en.bin
+3. Put the new file in place of track03.bin, under the same name.
+   The .gdi file and the other tracks stay as they are.
+
+If the patcher reports a checksum error, your image is a different dump.
+The SHA-1 of every track is on the project page.
+
+Saves from the Japanese version were not tested with the patch; start a
+new game.
+
+EMULATORS
+Flycast: use a real Dreamcast BIOS (dc_boot.bin).
+
+WHAT IS TRANSLATED
+The whole script, menus, battles, the tile game, movies (subtitles and title
+cards), the chronology and the staff roll. Songs in movies have no subtitles.
+The Dream Passport web browser, where the disc has one, is still in Japanese,
+and so are signs, signatures and emblems that belong to the artwork.
+A few suggestive lines about underage characters were reworded; no story
+content was removed.
+
+Unofficial fan work, not affiliated with Sega or Red. No game data is included.
+Translated with AI assistance (Claude) and checked in the Flycast emulator;
+not tested on a real console.
+
+ko-fi.com/second_save

@@ -1,0 +1,30 @@
+SAKURA WARS: KINEMATRON FLOWER DIVISION MAIL (Dreamcast) - ENGLISH v1.0
+=======================================================================
+A fan translation of Sakura Taisen Kinematron Hanagumi Mail (Sega / Red,
+Dreamcast).
+
+You need your own copy of the Japanese game as GDI image.
+Only the last track (track3.bin) changes.
+
+HOW TO PATCH
+1. Keep a copy of the original track3.bin.
+2. Apply the patch with xdelta3 or Delta Patcher:
+     xdelta3 -d -s track3.bin disc1-track03.xdelta track3.en.bin
+3. Put the new file in place of track3.bin, under the same name.
+   The .gdi file and the other tracks stay as they are.
+
+If the patcher reports a checksum error, your image is a different dump.
+The SHA-1 of every track is on the project page.
+
+WHAT IS TRANSLATED
+All menus, messages, help, stamps and letter tools. The on-screen kana
+keyboard still types Japanese. The mail service closed long ago, so the
+online parts can no longer be used and could not be tested.
+The Dream Passport web browser, where the disc has one, is still in Japanese,
+and so are signs, signatures and emblems that belong to the artwork.
+
+Unofficial fan work, not affiliated with Sega or Red. No game data is included.
+Translated with AI assistance (Claude) and checked in the Flycast emulator;
+not tested on a real console.
+
+ko-fi.com/second_save

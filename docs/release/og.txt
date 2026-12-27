@@ -1,0 +1,35 @@
+THE STRUGGLES OF ICHIRO OGAMI (Dreamcast) - ENGLISH TRANSLATION v1.0
+====================================================================
+A fan translation of Oogami Ichirou Funtou-ki (Sega / Red, Dreamcast, 2000),
+both discs.
+
+You need your own copy of the Japanese game as GDI images (both discs).
+On each disc only the last track (track3.bin) changes.
+
+HOW TO PATCH
+1. Keep a copy of the original track3.bin of each disc.
+2. Apply the patches with xdelta3 or Delta Patcher:
+     xdelta3 -d -s track3.bin disc1-track03.xdelta track3.en.bin     (disc 1)
+     xdelta3 -d -s track3.bin disc2-track03.xdelta track3.en.bin     (disc 2)
+3. Put each new file in place of track3.bin, under the same name.
+   The .gdi file and the other tracks stay as they are.
+
+If the patcher reports a checksum error, your image is a different dump.
+The SHA-1 of every track is on the project page.
+
+Saves from the Japanese version were not tested with the patch; start a
+new game.
+
+WHAT IS TRANSLATED
+The whole script, menus, theater map, minigames, album, the stage show films
+(subtitles, songs included) and the credits.
+The Dream Passport web browser, where the disc has one, is still in Japanese,
+and so are signs, signatures and emblems that belong to the artwork.
+A few suggestive lines about underage characters were reworded; no story
+content was removed.
+
+Unofficial fan work, not affiliated with Sega or Red. No game data is included.
+Translated with AI assistance (Claude) and checked in the Flycast emulator;
+not tested on a real console.
+
+ko-fi.com/second_save

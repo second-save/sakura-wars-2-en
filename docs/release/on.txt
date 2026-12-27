@@ -1,0 +1,35 @@
+SAKURA WARS ONLINE (Dreamcast) - ENGLISH TRANSLATION v1.0
+=========================================================
+A fan translation of Sakura Taisen Online: Teito no Nagai Hibi ("Long Days
+in the Imperial Capital", disc 1 here) and Paris no Yuuga na Hibi ("Elegant
+Days in Paris", disc 2 here) (Sega / Red, Dreamcast, 2001).
+
+You need your own copy of the Japanese game as GDI images (both discs).
+On each disc only the last track (track03.bin) changes.
+
+HOW TO PATCH
+1. Keep a copy of the original track03.bin of each disc.
+2. Apply the patches with xdelta3 or Delta Patcher:
+     xdelta3 -d -s track03.bin disc1-track03.xdelta track03.en.bin     (disc 1)
+     xdelta3 -d -s track03.bin disc2-track03.xdelta track03.en.bin     (disc 2)
+3. Put each new file in place of track03.bin, under the same name.
+   The .gdi file and the other tracks stay as they are.
+
+If the patcher reports a checksum error, your image is a different dump.
+The SHA-1 of every track is on the project page.
+
+Saves from the Japanese version were not tested with the patch; start anew.
+
+WHAT IS TRANSLATED
+All menus, card games and mahjong, the characters' lines, the notebook, the
+character editor and the staff roll. The servers closed long ago, so the
+online parts could not be tested. The on-screen kana keyboard still types
+Japanese. Posters, playing cards and tiles keep their artwork.
+The Dream Passport web browser, where the disc has one, is still in Japanese,
+and so are signs, signatures and emblems that belong to the artwork.
+
+Unofficial fan work, not affiliated with Sega or Red. No game data is included.
+Translated with AI assistance (Claude) and checked in the Flycast emulator;
+not tested on a real console.
+
+ko-fi.com/second_save
