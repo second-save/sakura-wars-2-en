@@ -708,12 +708,6 @@
 "form": "dlg"
 },
 {
-"id": "MGBJ:3d498",
-"spk": "",
-"jp": "H.g傾.g茎ound_v.cbd",
-"form": "dlg"
-},
-{
 "id": "MGERK:3f720",
 "spk": "",
 "jp": "　　書いてある数字の|　　順番に駒を取り、|　　全てのパネルを|　　通過しよう！",
@@ -3947,12 +3941,6 @@
 "form": "dlg"
 },
 {
-"id": "MGKT:291d0",
-"spk": "",
-"jp": "0柬訓柬敬柬劇柬倹柬権柬顕柬限柬茎ound_v.cbd",
-"form": "dlg"
-},
-{
 "id": "MGPOK:2ba30",
 "spk": "",
 "jp": "ノー・ペア",
@@ -5520,12 +5508,6 @@
 "id": "MGRU:31090",
 "spk": "",
 "jp": "あらぁ……|いつもの普通のルールに|なっちゃいましたねぇ。",
-"form": "dlg"
-},
-{
-"id": "MGRU:347c8",
-"spk": "",
-"jp": "pXf劇Xf茎ound_v.cbd",
 "form": "dlg"
 },
 {
@@ -8433,12 +8415,6 @@
 "id": "APPEND:28264",
 "spk": "",
 "jp": "ル・クレピュスキュル・デ・ディウー",
-"form": "dlg"
-},
-{
-"id": "EYECATCH:10cf8",
-"spk": "",
-"jp": "p拇軽拇撃拇結拇券拇拳拇絹拇険拇圭ADVDATA\\APPEND",
 "form": "dlg"
 },
 {

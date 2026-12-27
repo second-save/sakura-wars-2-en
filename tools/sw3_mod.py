@@ -7,6 +7,7 @@ ROOT = ex.ROOT
 MG = 'BJ ERK GRI HAN KOK KT POK ROB RU SLOT'.split()
 FILES = {**{'MINIGAME/MG%s.BIN' % m: 0x8c6886c0 if m == 'KT' else 0x8c6386c0 for m in MG}, 'ADVDATA/APPEND/APPEND.BIN': 0x8c6386c0, 'ADVDATA/EYECATCH/EYECATCH.BIN': 0x8c6386c0, 'SLG/GKK/KKNUCKLE.BIN': 0x8cb5b6c0}
 OK = re.compile(r'[\n -~　-〿ぁ-んァ-ヶー一-龠！-～…‘’“”・☆★♪○◎●×△□■▲▼▽→←↑↓〓∀∈∋⊆￠￡‰∩∪§Α-ωА-я]+')
+DATA = {'MGBJ:3d498', 'MGKT:291d0', 'MGRU:347c8', 'EYECATCH:10cf8'}         # program data that looks like text
 DEV = re.compile(r'^[A-Za-z_\[]+ ?: |エラー|メモリ不足|失敗|不正|ワーク|スクリプト|モジュール|無効|範囲外|みつかりません|てすてす|せっかくだから|メッセージ(テキスト|総合|表示)|選択$|\.$')
 
 
@@ -34,7 +35,7 @@ def put(d, f, E):
     T = {}
     for a, (b, P) in texts(bytes(d), FILES[f]).items():
         t = E.get('%s:%x' % (name(f), a))
-        if t: T[a] = sw3_exe.short(t.replace('|', '\n'), sw3_font.sjis) + b'\0', P
+        if t: T[a + FILES[f]] = sw3_exe.short(t.replace('|', '\n'), sw3_font.sjis) + b'\0', P
     return sw3_exe.pack(d, FILES[f], T) if T else 0
 
 
@@ -44,7 +45,7 @@ def units():
     for f, base in FILES.items():
         for a, (b, _) in sorted(texts(g.read(f), base).items()):
             s = b.decode('cp932')
-            if DEV.search(s): continue
+            if DEV.search(s) or '%s:%x' % (name(f), a) in DATA: continue
             s = s.replace('//', '|').replace('\n', '|'); u = {'id': '%s:%x' % (name(f), a), 'spk': '', 'jp': s, 'form': 'dlg'}
             if s in first: u['same'] = first[s]
             first.setdefault(s, u['id']); U.append(u)

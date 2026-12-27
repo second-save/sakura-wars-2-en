@@ -481,3 +481,13 @@ French names keep their accents (the game font has é è ê ë à â ç ô î ï
 | 射出カプセル / 蒸気ユニット / 防御シャッター | launch capsule / steam unit / defense shutter | |
 | 支配人 / オーナー (Grand Mère) | Manager (Ogami) / Madame (Mell, Cie) | the Manager when he talks about her |
 | 古人日く / 司会 / サルくん / モギリさん | "As the ancients put it..." / MC / Monkey boy / Mr. Ticket Taker | |
+
+### Sakura Wars 3: minigames and extras
+| Japanese | English |
+|---|---|
+| 必殺攻撃ビューワー / 合体攻撃ビューワー / モデルビューワー | Special Move Viewer / Team Attack Viewer / Model Viewer |
+| 規範 (archery) | Trial |
+| グリーズ / ヴェール / アバランシュ | Grise / Verte / Avalanche |
+| 刀光剣影 疾風迅雷 金甌無欠 紫電一閃 古今無双 金城鉄壁 震天動地 | Bladeflash, Whirlwind, Flawless, Lightning, Peerless, Ironclad, Earthshaker |
+| 金枝玉葉 / 落花流水 | Golden Boughs, Jade Leaves / Petals Adrift |
+| 御旗のもとに / 花の巴里 / 未来（ボヤージュ） / 檄！帝国華撃団 | 'Neath the Flag / Paris Abloom / Future (Voyage) / To Arms! Imperial Combat Revue |

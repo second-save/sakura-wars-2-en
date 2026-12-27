@@ -17,27 +17,27 @@ MGBJ:3d18d	@LI4,0Back to Game
 MGBJ:3d1a0	@LI42,0Retry
 MGBJ:3d1ae	@LI17,0Erase Scores
 MGBJ:3d1c0	@LI17,0Erase Data
-MGHAN:2b278	@FS26,26@FM28,0|@FS32,32@FM34,0@LI115,0    Trial 1|@FS26,26@FM28,0|@LI144,0<Beginner>||@LI8,0In@C2 5@C0 shots, score@C2 300@C0 or more!
-MGHAN:2b300	@FS26,26@FM28,0|@FS32,32@FM34,0@LI115,0    Trial 2|@FS26,26@FM28,0|@LI144,0<Medium>||@LI8,0In@C2 5@C0 shots, score@C2 400@C0 or more!
-MGHAN:2b388	@FS26,26@FM28,0|@FS32,32@FM34,0@LI115,0    Trial 3|@FS26,26@FM28,0|@LI144,0<Advanced>||@LI8,0In@C2 5@C0 shots, score@C2 600@C0 or more!
-MGHAN:2b410	@FS26,26@FM28,0|@FS32,32@FM34,0@LI115,0    Trial 4|@FS26,26@FM28,0|@LI130,0  <Expert>|@FS26,26@FM28,0|@LI8,0In@C2 5@C0 shots, score@C2 800@C0 or more!
-MGHAN:2b4a8	@FS26,26@FM28,0|@FS32,32@FM34,0@LI132,0No Trial|@FS26,26@FM28,0|@LI88,0  <Special Bonus>|@FS26,26@FM28,0|@LI18,0Score points with@C2 10@C0 arrows!!
-MGHAN:2b670	@FS46,46@FM48,0@LI152,16@C2Failed@C0|||@FS32,32@FM34,0@LI81,0    Too bad...|@FS26,26@FM28,0|@LI18,0You did not pass the trial.|@LI18,0We await your next attempt!
-MGHAN:2b718	@FS46,46@FM48,0@LI152,8@C2Passed@C0||@FS32,32@FM34,0@LI115,8All trials over!!|@FS26,26@FM28,0@LI102,22 Splendid skill!|@LI32,28You passed every trial.|@LI18,34We await your next attempt.
-MGHAN:2b7d0	|@FS46,46@FM48,0@LI104,0@C2Trial Over@C0||@FS26,26@FM28,0|@LI74,0Wonderful shooting!|@LI18,0Well done on your high score.
-MGHAN:2b848	|@FS46,46@FM48,0@LI104,0@C2Trial Over@C0||@FS26,26@FM28,0|@LI74,0Very good shooting!|@LI60,0So close to a high score.
-MGHAN:2b8c0	|@FS46,46@FM48,0@LI104,0@C2Trial Over@C0||@FS26,26@FM28,0|@LI88,0Not quite there...|@LI46,0Let's practice a little more.
+MGHAN:2b278	@FS26,26@FM28,0|@FS32,32@FM34,0@LI115,0  Trial 1|@FS26,26@FM28,0|@LI144,0<Beginner>||@LI8,0@C2 5@C0 shots for@C2 300@C0+ points!
+MGHAN:2b300	@FS26,26@FM28,0|@FS32,32@FM34,0@LI115,0  Trial 2|@FS26,26@FM28,0|@LI144,0<Medium>||@LI8,0@C2 5@C0 shots for@C2 400@C0+ points!
+MGHAN:2b388	@FS26,26@FM28,0|@FS32,32@FM34,0@LI115,0  Trial 3|@FS26,26@FM28,0|@LI144,0<Advanced>||@LI8,0@C2 5@C0 shots for@C2 600@C0+ points!
+MGHAN:2b410	@FS26,26@FM28,0|@FS32,32@FM34,0@LI115,0  Trial 4|@FS26,26@FM28,0|@LI130,0<Expert>|@FS26,26@FM28,0|@LI8,0@C2 5@C0 shots for@C2 800@C0+ points!
+MGHAN:2b4a8	@FS26,26@FM28,0|@FS32,32@FM34,0@LI132,0No Trial|@FS26,26@FM28,0|@LI88,0<Special Bonus>|@FS26,26@FM28,0|@LI18,0Score with@C2 10@C0 arrows!!
+MGHAN:2b670	@FS46,46@FM48,0@LI152,16@C2Failed@C0|||@FS32,32@FM34,0@LI81,0    Too bad...|@FS26,26@FM28,0|@LI18,0You did not pass the trial.|@LI18,0Please try again!
+MGHAN:2b718	@FS46,46@FM48,0@LI152,8@C2Passed@C0||@FS32,32@FM34,0@LI115,8All trials over!!|@FS26,26@FM28,0@LI102,22Splendid skill!|@LI32,28You passed every trial.|@LI18,34Do come again.
+MGHAN:2b7d0	|@FS46,46@FM48,0@LI104,0@C2Trial Over@C0||@FS26,26@FM28,0|@LI74,0Wonderful shooting!|@LI18,0Well done: a high score!
+MGHAN:2b848	|@FS46,46@FM48,0@LI104,0@C2Trial Over@C0||@FS26,26@FM28,0|@LI74,0Very good shooting!|@LI60,0Just shy of a high score.
+MGHAN:2b8c0	|@FS46,46@FM48,0@LI104,0@C2Trial Over@C0||@FS26,26@FM28,0|@LI88,0Not quite there...|@LI46,0Practice a little more.
 MGHAN:2b930	@LI172,0Score|
-MGHAN:2cf60	Arrow 1
-MGHAN:2cf67	Arrow 2
-MGHAN:2cf6e	Arrow 3
-MGHAN:2cf75	Arrow 4
-MGHAN:2cf7c	Arrow 5
-MGHAN:2cf83	Arrow 6
-MGHAN:2cf8a	Arrow 7
-MGHAN:2cf91	Arrow 8
-MGHAN:2cf98	Arrow 9
-MGHAN:2cf9f	Arrow 10
+MGHAN:2cf60	1st
+MGHAN:2cf67	2nd
+MGHAN:2cf6e	3rd
+MGHAN:2cf75	4th
+MGHAN:2cf7c	5th
+MGHAN:2cf83	6th
+MGHAN:2cf8a	7th
+MGHAN:2cf91	8th
+MGHAN:2cf98	9th
+MGHAN:2cf9f	10th
 MGKT:21770	  @fm13,0 @fm26,0Poker
 MGKT:21790	Blackjack
 MGKT:217a8	Slot Machines

@@ -18,7 +18,6 @@ MGBJ:3d18d		dlg	@LI4,0ゲームに戻る
 MGBJ:3d1a0		dlg	@LI42,0再挑戦
 MGBJ:3d1ae		dlg	@LI17,0スコア消去
 MGBJ:3d1c0		dlg	@LI17,0データ消去
-MGBJ:3d498		dlg	H.g傾.g茎ound_v.cbd
 == MGHAN
 MGHAN:2b278		dlg	@FS26,26@FM28,0|@FS32,32@FM34,0@LI115,0規範その１|@FS26,26@FM28,0|@LI144,0＜初級＞||@LI8,0@C2５@C0回で@C2３００@C0点以上達成せよ！
 MGHAN:2b300		dlg	@FS26,26@FM28,0|@FS32,32@FM34,0@LI115,0規範その２|@FS26,26@FM28,0|@LI144,0＜中級＞||@LI8,0@C2５@C0回で@C2４００@C0点以上達成せよ！
