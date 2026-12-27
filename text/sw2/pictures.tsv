@@ -177,6 +177,16 @@
 22	Eyecatch>
 62	Save Game
 @ PBOOK_EC2.CMP SK2_ADV.BIN 0x6cc6e rot
+0	Sakura Shinguji\nBorn: July 28, 1905\nHeight: 155 cm\nWeight: 44 kg\nBlood type: A\nFrom Miyagi\nMaster of the\nHokushin Itto school
+1	Sumire Kanzaki\nBorn: January 8, 1907\nHeight: 161 cm\nWeight: 50 kg\nBlood type: B\nFrom Kanagawa\nMaster of the Kanzaki\nWind-and-Dust Style
+2	Maria Tachibana\nBorn: June 19, 1903\nHeight: 186 cm\nWeight: 65 kg\nBlood type: O\nFrom Kiev, Ukraine,\nRussia
+3	Kanna Kirishima\nBorn: September 7, 1903\nHeight: 197 cm\nWeight: 78 kg\nBlood type: B\nFrom Okinawa\nHeir to Kirishima Style\nRyukyu karate
+4	Iris\nBorn: July 5, 1912\nHeight: 115 cm\nWeight: 20 kg\nBlood type: AB\nFull name:\nIris Chateaubriand\nFrom Champagne, France
+5	Kohran Li\nBorn: March 3, 1903\nHeight: 156 cm\nWeight: 42 kg\nBlood type: B\nFrom Beijing, China\nHates lies and natto
+6	Orihime Soletta\nBorn: July 7, 1907\nHeight: 158 cm\nWeight: 47 kg\nBlood type: B\nFrom Italy\nOnly daughter of the\nnoble Soletta family
+7	Leni Milchstrasse\nBorn: December 24, 1909\nHeight: 147 cm\nWeight: 38 kg\nBlood type: O\nFrom Germany\nPast history\nunknown
+8	Records 9-16>
+9	Records 1-8>
 @ PBOOK_AD.CMP SK2_ADV.BIN 0x51514
 11	Settings
 12	Cursor Speed
@@ -382,3 +392,13 @@
 0	Ogami's Traits Gauge
 1	Back
 3	Jump Pack
+@ LIPS_N.CMP SK2_ADV.BIN 0x483dc dial
+0	TIME|LIMIT
+@ LIPS_T2.CMP SK2_ADV.BIN 0x484cc dial
+0	TIME|LIMIT
+@ SAKUSENW.CMP SK2_ADV.BIN 0x4a5e4 piece
+7	TAC
+11	TICS
+@ SAKUSENW.CMP SK2_ADV.BIN 0x4a78c piece
+47	SE
+48	T!

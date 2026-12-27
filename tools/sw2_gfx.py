@@ -85,6 +85,41 @@ def plate(a, t, same=()):
     return grey(im)
 
 
+def dial(a, t):
+    """two words on the machinery at the sides of a clock"""
+    im = rgba(a); light = a[40, 40] > 100 if a.shape[0] == 80 else False
+    for x, l in zip((20, 109) if not light else (22, 110), t.split('|')):
+        r = (x, 24, x + 31, 56)
+        if light: G.blank(im, r, (153,) * 3 + (255,))
+        else: G.inpaint(im, r, lambda p: p.mean(-1) > 95, 1)
+        write(im, r, l, 34 if light else 221, 18, G.C, 'c')
+    return grey(im)
+
+
+def piece(a, t):
+    """big letters of the Tactics sign, one half of the word in each 48 x 48 piece"""
+    b = a.copy(); lit = a.max() > 240; b[3:33] = 0; b[(a > 150) if lit else (a > 0) & (a < 60)] = 0; im = rgba(b)
+    G.text(im, (0, 4, 48, 34), t, (255,) * 3 if lit else (51,) * 3, (170,) * 3, 1.6, G.C, 'c', 30, hard=False); return grey(im)
+
+
+def profile(a, t):
+    """character page: white facts at the left (first line = name), a line portrait in a ring at the right, the name again along the ring"""
+    b = a.copy(); h, w = a.shape; yy, xx = np.mgrid[:h, :w]; R = 58.5
+    ring = lambda cy, cx: np.abs(np.hypot(yy - cy, xx - cx) - R + 2.5) < 2
+    cy, cx = max(((cy, cx) for cy in range(55, 86) for cx in range(160, 180)), key=lambda c: np.minimum(a[ring(*c)], 221).mean()); r = np.hypot(yy - cy, xx - cx)
+    white = np.array(Image.fromarray(((a > 246) & (xx < 185)).astype(np.uint8) * 255).filter(G.ImageFilter.MaxFilter(3))) > 0
+    halo = np.array(Image.fromarray(white.astype(np.uint8) * 255).filter(G.ImageFilter.MaxFilter(5))) > 0; b[white | (r > R - 5.5) | halo & (a < 150)] = 0; edge = np.clip(np.minimum(R - r, r - R + 5) + .5, 0, 1); b = np.maximum(b, (edge * 221).astype(int)); im = rgba(b); D = ImageDraw.Draw(im); L = t.split('\n')
+    y = (h - 15 * len(L)) / 2 + 12
+    for l in L:
+        room = cx - np.sqrt(max(0, R ** 2 - max(0, abs(y - 5 - cy) - 5) ** 2)) - 6; z = next(z for z in range(60, 30, -1) if G.ImageFont.truetype(G.C, z).getlength(l) / 4 <= room)
+        m = Image.new('L', (w * 4, 72)); ImageDraw.Draw(m).text((16, 56), l, 255, font=G.ImageFont.truetype(G.C, z), anchor='ls'); m = m.resize((w, 18), Image.LANCZOS); im.paste((255, 255, 255), (0, round(y) - 14), m); y += 15
+    f = G.ImageFont.truetype(G.S, 44); n = L[0]; rr = R + 10.5; ang = np.pi / 2 + f.getlength(n) / 4 / rr / 2
+    for c in n:
+        u = f.getlength(c) / 4 / rr; ang -= u / 2; g = Image.new('L', (96, 96)); ImageDraw.Draw(g).text((48, 56), c, 255, font=f, anchor='ms'); g = g.rotate(np.degrees(np.pi / 2 - ang), Image.BICUBIC).resize((24, 24), Image.LANCZOS)
+        im.paste((200, 200, 200), (round(cx + rr * np.cos(ang) - 12), round(cy + rr * np.sin(ang) - 12 - 1)), g); ang -= u / 2
+    return grey(im)
+
+
 @functools.lru_cache(None)
 def pictures(only=()):
     out = []
@@ -96,7 +131,7 @@ def pictures(only=()):
             w, h, o = t[k]
             a = T.pixels(u, w, h, o, 4).astype(int) * 17
             if 'rot' in opt: a = np.rot90(a)
-            b = plate(a, txt, [T.pixels(u, w, h, p[2], 4).astype(int) * 17 for p in t if p[:2] == (w, h) and p[2] != o]) if 'plate' in opt else arrow(a, txt) if 'arrow' in opt else tab(a, txt) if 'tab' in opt else words(a, txt, 'c' if 'center' in opt else 'l')
+            b = plate(a, txt, [T.pixels(u, w, h, p[2], 4).astype(int) * 17 for p in t if p[:2] == (w, h) and p[2] != o]) if 'plate' in opt else profile(a, txt) if w == 144 and h == 240 else dial(a, txt) if 'dial' in opt else piece(a, txt) if 'piece' in opt else arrow(a, txt) if 'arrow' in opt else tab(a, txt) if 'tab' in opt else words(a, txt, 'c' if 'center' in opt else 'l')
             q = np.clip((b + 8) // 17, 0, 15).astype(np.uint8)
             if 'rot' in opt: q = np.rot90(q, -1)
             q = q.reshape(-1); new = bytes(q[::2] << 4 | q[1::2]); out.append((u[o:o + len(new)], new, (f, place, k), a, b))
