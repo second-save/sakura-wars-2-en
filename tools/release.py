@@ -4,7 +4,7 @@ import hashlib, os, subprocess, sys, zipfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ex
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-GAMES = {'sw1': ('sakura-wars-1', ('s1d1', 's1d2'))}
+GAMES = {'sw1': ('sakura-wars-1', ('s1d1', 's1d2')), 'sw2': ('sakura-wars-2', ('s2d1', 's2d2', 's2d3'))}
 
 
 def tracks(gdi):
