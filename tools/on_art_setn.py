@@ -1,5 +1,5 @@
 """Sakura Wars Online: title pictures, offline start screens, reports, shop, cards, buttons, bromides (files N to W and PAK).
-pictures(read) -> {file name: new bytes}; run it: check sheets work/ons/setn-*.png and check that nothing outside the text places changed"""
+pictures(read) -> {file name: new bytes}; run it: check sheets work/ons/setn-*.png (Japanese left, English right)"""
 import functools, os, re, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
@@ -217,14 +217,19 @@ T['PKDATA_PARI.CNK:0#8'] = lambda im: M.T['DFGDATA_PARI:2#8'](im)
 T['PKDATA_PARI.CNK:0#9'] = lambda im: M.T['DFGDATA_PARI:2#10'](im)
 
 
-def rounds(*L):
+def rounds(*plates):
     """poker in Paris: plates with the round, on a grey cloth"""
     def op(im):
-        for y, t in L:
+        arc = im.crop((182, 142, 226, 163))          # the lettering of the upper plate lies on its frame, that of the lower one does not
+        for y, t in plates:
             r = (0, y, 256, y + 128); a = np.array(im); q = a[r[1]:r[3], r[0]:r[2]]; F = Image.fromarray((q[..., 3] > 200).astype(np.uint8)).copy()
             for p in [(i, j) for i in (*range(14), *range(242, 256)) for j in range(128)] + [(i, j) for i in range(20, 236) for j in range(10)]:
                 if F.getpixel(p) == 1: ImageDraw.floodfill(F, p, 2)          # the frame
-            hit = wider(np.asarray(F) == 1, 2) & (q[..., 3] > 172) & (np.asarray(F) < 2); hit[27:118, 48:208] |= q[27:118, 48:208, 3] > 172; hit[66:118, 18:238] |= q[66:118, 18:238, 3] > 172; q[hit] = 0, 0, 0, 170; im.paste(Image.fromarray(a)); quilt(im, r, dark(9), r, 1, 9)          # the cloth is half transparent, the letters are not
+            bad = wider((q[..., 3] != 170) | (q[..., :3].min(-1) < 172), 1); hit = bad & (wider(np.asarray(F) == 1, 3)) & (np.asarray(F) < 2)
+            for X, Y, X1 in (18, 66, 238), (34, 42, 222), (48, 30, 208), (62, 24, 196), (84, 19, 180), (178, 21, 186), (190, 23, 210): hit[Y:118, X:X1] |= bad[Y:118, X:X1]
+            off = bad & ~hit; off[:42, :52] = off[:42, 204:] = True; off &= ~hit; q[hit] = 0, 0, 0, 170; L = Image.fromarray(np.dstack([q[..., :3], np.where(off, 0, 170).astype(np.uint8)]))
+            quilt(L, (0, 0, *L.size), dark(9), (0, 0, *L.size), 0, 9); q[hit] = np.asarray(L)[hit]; im.paste(Image.fromarray(a))          # the cloth is half transparent, the letters are not
+            if t == 'Change': im.paste(arc, (182, 14))
             k = dict(font=B, shadow=(2, 3, (105, 105, 100)))
             put(im, (38, y + 21, 218, y + 68), t, [(80, 150, 0), (80, 150, 0), (125, 175, 80)], 56, rings=[(WHITE, 3.4)], **k); put(im, (38, y + 74, 218, y + 116), 'Round', (140, 100, 68), 46, rings=[(WHITE, 3)], **k)
     return op
@@ -329,9 +334,12 @@ T['W_POPUP.CSD:2#1'] = places([(128 * r, y, 128, L, r) for r in (0, 1) for y, L 
 
 # reports and orders, shop
 RANKS = ['Novice', 'Easy', 'Medium', 'Hard', 'Expert']
-def ranks(im):
-    for i, t in enumerate(RANKS): r = (107, 32 * i + 4, 157, 32 * i + 28); quilt(im, r, lambda a: a[..., 0] - a[..., 1] > 22, (106, 3, 158, 157), 1, 5); put(im, r, t, (136, 17, 0), 18, D)
-T['T_GIRUDH.CSX:3#0'] = T['T_GIRUDS.CSX:3#0'] = ranks
+def ranks(im, x=104):
+    a = np.array(im); p = a[2:158, x + 2:x + 54].reshape(-1, 4); p = p[(p[:, 0].astype(int) - p[:, 2] < 60) & (p[:, 1] > 195) & (p[:, 3] == 255)]; rnd = np.random.default_rng(1)          # speckled paper
+    for i in range(5): y = 32 * i; h = a[y + 3:y + 29, x + 1:x + 55]; h[:] = p[rnd.integers(len(p), size=h.shape[:2])]
+    im.paste(Image.fromarray(a))
+    for i, t in enumerate(RANKS): put(im, (x + 3, 32 * i + 4, x + 53, 32 * i + 28), t, (136, 17, 0), 18, D)
+T['T_GIRUDH.CSX:3#0'], T['T_GIRUDS.CSX:3#0'] = ranks, lambda im: ranks(im, 96)
 
 
 def wipe(im, box, hit, src, grow=1, n=9):
@@ -411,9 +419,9 @@ for e, m, y in (0, 'Contents', (68, 88)), (1, 'Menu', (68, 88)):
 
 
 # photos of the characters: number: (left edge of the name, English), a second line above = \\n; the crest left of the name stays
-PHOTO = {0: (75, 'Sakura Shinguji'), 1: (84, 'Sakura Shinguji'), 4: (87, 'Kazuma Shinguji'), 5: (86, 'Wakana Shinguji'), 6: (88, 'T. Matsumoto'), 7: (126, 'Tsubaki'), 8: (123, 'Tsubaki'), 10: (84, 'Sumire Kanzaki'), 11: (88, 'Sumire Kanzaki'), 14: (104, 'Tadayoshi'), 15: (105, 'Shigeki'), 16: (104, 'Hinako'), 17: (91, 'Kasumi Fujii'), 18: (86, 'Kasumi Fujii'), 20: (140, 'Ayame'), 21: (47, 'Maria Tachibana'), 22: (51, 'Maria Tachibana'), 25: (140, 'Oni-Oh'), 26: (144, 'Oni-Oh'), 27: (87, 'Hanakoji'), 28: (105, 'Yamaguchi'),
-         29: (60, 'Robert\nChateaubriand'), 30: (109, 'Yuri Sakakibara'), 31: (104, 'Yuri Sakakibara'), 33: (127, 'Miroku'), 34: (88, 'Kanna Kirishima'), 35: (93, 'Kanna Kirishima'), 38: (89, 'S. Yamazaki'), 39: (87, 'Kotone Seiryuin'), 40: (103, 'Onohiko Ota'), 41: (104, 'Kikunojo Oka'), 42: (140, 'Setsuna'), 43: (140, 'Rasetsu'), 44: (61, 'Marguerite\nChateaubriand'), 45: (111, 'Iris'), 46: (113, 'Iris'), 49: (42, 'Percy Howard'), 50: (158, 'Boar'), 51: (158, 'Deer'), 52: (150, 'Butterfly'), 53: (105, 'Ikki Yoneda'), 54: (109, 'Ikki Yoneda'), 55: (114, 'Kohran Li'), 56: (118, 'Kohran Li'), 59: (106, 'Miyata'),
-         60: (104, 'Takuma'), 61: (122, 'Satan Aoi'), 62: (129, 'Satan Aoi'), 63: (85, 'Kaede Fujieda'), 64: (89, 'Kaede Fujieda'), 65: (69, 'Orihime Soletta'), 66: (71, 'Orihime Soletta'), 69: (103, 'Seiya Ogata'), 70: (42, 'Carino Soletta'), 71: (104, 'S. Amagasa'), 72: (104, 'Keigo Kyogoku'), 73: (109, 'Keigo Kyogoku'), 74: (67, 'Tsubomi Nonomura'), 75: (104, 'Saki Kageyama'), 76: (109, 'Saki Kageyama'), 77: (42, 'Leni\nMilchstrasse'), 78: (42, 'Leni\nMilchstrasse'), 81: (104, 'Makibishis'), 82: (42, 'Pompadour Chikamatsu'), 83: (140, 'Puppy'), 84: (122, 'Chibasuke'), 86: (104, 'Yuichi Kayama'), 87: (109, 'Yuichi Kayama'),
+PHOTO = {0: (75, 'Sakura Shinguji'), 1: (81, 'Sakura Shinguji'), 4: (87, 'Kazuma Shinguji'), 5: (86, 'Wakana Shinguji'), 6: (88, 'T. Matsumoto'), 7: (126, 'Tsubaki'), 8: (123, 'Tsubaki'), 10: (84, 'Sumire Kanzaki'), 11: (88, 'Sumire Kanzaki'), 14: (104, 'Tadayoshi'), 15: (105, 'Shigeki'), 16: (104, 'Hinako'), 17: (91, 'Kasumi Fujii'), 18: (86, 'Kasumi Fujii'), 20: (140, 'Ayame'), 21: (47, 'Maria Tachibana'), 22: (51, 'Maria Tachibana'), 25: (140, 'Oni-Oh'), 26: (144, 'Oni-Oh'), 27: (87, 'Hanakoji'), 28: (105, 'Yamaguchi'),
+         29: (60, 'Robert\nChateaubriand'), 30: (109, 'Yuri Sakakibara'), 31: (104, 'Yuri Sakakibara'), 33: (127, 'Miroku'), 34: (88, 'Kanna Kirishima'), 35: (93, 'Kanna Kirishima'), 38: (89, 'S. Yamazaki'), 39: (87, 'Kotone Seiryuin'), 40: (103, 'Onohiko Ota'), 41: (104, 'Kikunojo Oka'), 42: (140, 'Setsuna'), 43: (140, 'Rasetsu'), 44: (61, 'Marguerite\nChateaubriand'), 45: (111, 'Iris'), 46: (113, 'Iris'), 49: (42, 'Percy Howard'), 50: (158, 'Boar'), 51: (158, 'Deer'), 52: (156, 'Butterfly'), 53: (105, 'Ikki Yoneda'), 54: (109, 'Ikki Yoneda'), 55: (114, 'Kohran Li'), 56: (118, 'Kohran Li'), 59: (106, 'Miyata'),
+         60: (104, 'Takuma'), 61: (122, 'Satan Aoi'), 62: (126, 'Satan Aoi'), 63: (85, 'Kaede Fujieda'), 64: (89, 'Kaede Fujieda'), 65: (69, 'Orihime Soletta'), 66: (71, 'Orihime Soletta'), 69: (103, 'Seiya Ogata'), 70: (42, 'Carino Soletta'), 71: (104, 'S. Amagasa'), 72: (104, 'Keigo Kyogoku'), 73: (109, 'Keigo Kyogoku'), 74: (67, 'Tsubomi Nonomura'), 75: (104, 'Saki Kageyama'), 76: (109, 'Saki Kageyama'), 77: (40, 'Leni\nMilchstrasse'), 78: (39, 'Leni\nMilchstrasse'), 81: (104, 'Makibishis'), 82: (42, 'Pompadour Chikamatsu'), 83: (140, 'Puppy'), 84: (122, 'Chibasuke'), 86: (104, 'Yuichi Kayama'), 87: (109, 'Yuichi Kayama'),
          90: (141, 'Kongo'), 91: (141, 'Suiko'), 92: (141, 'Kasha'), 93: (140, 'Mokujiki'), 94: (122, 'Tsuchigumo'), 95: (65, 'Erica\nFontaine'), 96: (69, 'Erica\nFontaine'), 99: (124, 'Ciseaux'), 100: (44, 'Cartella Tarn'), 101: (80, 'Count Riche'), 102: (91, 'Napoleon'), 103: (84, 'Mell Raison'), 104: (88, 'Mell Raison'), 106: (43, 'Jacques Donicourt'), 107: (63, 'Jim Evian'), 108: (73, 'Glycine\nBleumer'), 109: (75, 'Glycine\nBleumer'), 112: (49, 'Maurice Blanc'), 113: (49, 'Philippe de\nMalebranche'), 114: (42, 'Claude Garros'), 115: (58, 'Paul Moreau'), 116: (68, 'Cie Caprice'), 117: (72, 'Cie Caprice'), 119: (125, 'Leon'),
          120: (74, 'Miss Tarebou'), 121: (112, 'Coquelicot'), 122: (119, 'Coquelicot'), 125: (125, 'Laura'), 126: (96, 'Georges'), 127: (114, 'Dominique'), 128: (126, 'Eva'), 129: (100, 'Grand Mère'), 130: (102, 'Grand Mère'), 131: (129, 'Python'), 132: (100, 'Rene Renault'), 133: (91, 'Lobelia\nCarlini'), 134: (42, 'Lobelia Carlini'), 137: (123, 'Marc'), 138: (111, 'Leonard'), 139: (116, 'Colette'), 140: (110, 'Robert'), 141: (104, 'Sakomizu'), 142: (104, 'Nadel'), 143: (50, 'Laurent Laurence'), 144: (88, 'Hanabi Kitaoji'), 145: (93, 'Hanabi Kitaoji'), 148: (126, 'Henri'), 149: (109, 'Jules'),
          150: (44, 'Catherine Rosa'), 151: (79, 'Lucrezia'), 152: (82, 'Jean Leo'), 153: (42, 'Masque de Corbeau'), 154: (93, 'Daniel\nBelmondo'), 155: (105, 'Ichiro Ogami'), 156: (109, 'Ichiro Ogami'), 159: (140, 'Tenkai'), 160: (144, 'Tenkai'), 161: (88, 'Calmare'), 162: (93, 'Calmare'), 163: (130, 'Salut'), 164: (135, 'Salut'), 165: (87, 'Ayame Fujieda'), 166: (91, 'Ayame Fujieda')}
@@ -426,12 +434,12 @@ def photo(im, n):
     v, c = np.unique(p.reshape(-1, 3), axis=0, return_counts=True); far = lambda a, b: np.abs(a - b).max(-1); best = 0; over_ = np.asarray(im.crop((x, y - 8, X, y - 3)))[..., :3].astype(int)
     for i in np.argsort(-c)[:24]:          # letters and outline: the two even colours that lie most often side by side
         a = far(p, v[i]) < 20; near = wider(a, 1) & ~a
-        if (far(over_, v[i]) < 28).mean() > .06: continue          # ground
+        ground = 1 - min(.85, 2 * (far(over_, v[i]) < 14).mean())
         for j in np.argsort(-c)[:24]:
-            b = far(p, v[j]) < 20; e = v[j].sum() - v[i].sum(); k = (near & b).sum() * e * (e > 150)
+            b = far(p, v[j]) < 20; e = v[j].sum() - v[i].sum(); k = (near & b).sum() * e * (e > 150) * ground
             if k > best: best, ink, rim = k, v[i], v[j]
-    g = 4; q = np.asarray(im.crop((x, y, X + 2, Y + 1)))[..., :3].astype(int); m = np.zeros((Y - y + 2 * g, X - x + 2 * g), bool); m[g:-g + 1, g:-g + 2] = far(q, ink) < 45; m = wider(m, 4); m[:, :2] = m[:, -2:] = m[:1] = m[-1:] = False
-    u = (x - g, y - g, X + g, Y + g); a = np.asarray(im.crop(u)).copy(); a[m] = 1, 0, 1, 255; c = Image.fromarray(a); inside(c, (0, 0, *c.size), lambda q: (q == (1, 0, 1)).all(-1), 0); im.paste(c, u[:2])
+    g = 4; q = np.asarray(im.crop((x, y, X + 2, Y + 1)))[..., :3].astype(int); m = np.zeros((Y - y + 2 * g, X - x + 2 * g), bool); m[g:-g + 1, g:-g + 2] = far(q, ink) < 45; m = wider(m, 4); m[:, :2] = m[:, -2:] = m[:1] = False; m[-1:] &= d > 0
+    h = 1 if d else g; m = m[:m.shape[0] - g + h]; u = (x - g, y - g, X + g, Y + h); a = np.asarray(im.crop(u)).copy(); a[m] = 1, 0, 1, 255; c = Image.fromarray(a); inside(c, (0, 0, *c.size), lambda q: (q == (1, 0, 1)).all(-1), 0); im.paste(c, u[:2])
     ink, rim = tuple(int(q) for q in ink), tuple(int(q) for q in rim); w = X - x
     for i, l in enumerate(L):
         f = B if ImageFont.truetype(B, 170).getlength(l) / 10 + 4 < w / .8 else A
@@ -442,7 +450,7 @@ def photos(P, first={}):
     for n in PHOTO:
         a = P.S['#%d' % n]
         if P.name == 'BROMIDE.PAK': im = Image.fromarray(a.copy()); photo(im, n); first[n] = np.asarray(im); a[:] = first[n]
-        else: a[190:250, 39:185] = first[n][190:250, 39:185]
+        else: a[190:250, 34:188] = first[n][190:250, 34:188]
 
 
 # --- files ---
