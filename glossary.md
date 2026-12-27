@@ -456,3 +456,14 @@ French names keep their accents (the game font has é è ê ë à â ç ô î ï
 | 春風の 音の調べに 誘われて | "Beckoned onward by the melody that rides on the breeze of spring..." | |
 | 光武ナックル / イサオネット / ドリームパスポート | Koubu Knuckle / Isao Net / Dream Passport | |
 | 巴里の優雅な一日 / 戦闘中断ファイル / ＶＭ実行ファイル | An Elegant Day in Paris / suspended battle file / VM program file | system messages |
+| 大いなる荒波の力を（我が手に） | "Might of the great raging waves... (come to my hand!)" | Glycine; also in the quiz |
+| 数多なる、奇跡の光よ / 炎を見るたび思い出せ | "O countless lights of miracle..." / "Remember me in every flame!" | |
+| 黒き衣のマドモワゼル | Mademoiselle in robes of black | Corbeau to Hanabi |
+| プレリュード, ノクテュルヌ, サンフォニー, セレナード, ベルスーズ, オバド, マルシュ | Prélude, Nocturne, Symphonie, Sérénade, Berceuse, Aubade, Marche | steam beasts |
+| ブラウ / ブランシェ / ジョルヌ / ルージュ | Bleu / Blanche / Jaune / Rouge | Pawns |
+| カラミテ・オランジュ / トール / ティフォーン | Calamité Orange / Thor / Typhon | |
+| 上巻 / 中巻 / 下巻 | the first / middle / second volume | Bleumer history |
+| 水辺の橋 / 景品交換所 / 発動 / 解除 | the waterside bridge / Prize Exchange / Activate / Cancel | |
+| 神崎風塵流 奥義・不死鳥の舞 | Kanzaki Wind-and-Dust Style, Secret Art: Dance of the Undying Bird | |
+| 成り金 / 天使の口止め / 愛の花の日 | upstart / the Angel's Hush / "Flowers of Love Day" | |
+| ブローニュの森 / 天使の分け前 | Bois de Boulogne / the angels' share | |
