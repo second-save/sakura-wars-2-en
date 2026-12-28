@@ -23,7 +23,7 @@ else: frm = '%s/build/sw%s/%s' % (ROOT, src[1], src)
 for f in glob.glob(glob.escape(frm) + '/*'): subprocess.check_call(['cp', '-c', f, out + ('/disc.gdi' if f.endswith('.gdi') else '')]); os.chmod(out + '/' + ('disc.gdi' if f.endswith('.gdi') else os.path.basename(f)), 0o644)
 g = Gdi(out + '/disc.gdi')
 if what[0] == 'G' or what[0] == '#':     # a battle, or a number in the table of modes: see hook()
-    b = bytearray(g.read('1ST_READ.BIN')); hook(b, what); g.write_at(g.files['1ST_READ.BIN'][0], bytes(b)); print('New Game on', src, 'starts', what); sys.exit()
+    b = bytearray(g.read('1ST_READ.BIN')); hook(b, what, 1 if src in ('s3d2', 's3d3') else None); g.write_at(g.files['1ST_READ.BIN'][0], bytes(b)); print('New Game on', src, 'starts', what); sys.exit()
 what, _, func = what.partition(':')
 if func:                                # main of the script becomes that function
     import prs, sw3_db, sw3_func
