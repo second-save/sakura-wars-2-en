@@ -86,6 +86,29 @@ def fonts(d, small):
     assert n == len(small), (n, len(small))
 
 
+
+def fonts3(d, S):
+    """Sakura 3, script S1106: names beside a picture have 305 px; a group with a wider line gets small letters"""
+    size, L = {1: 22, 14: 22}, []
+    for o in range(6, struct.unpack_from('<I', d, 4)[0] - 1, 2):
+        t, f, gap, op = struct.unpack_from('<4H', d, o - 6)
+        if op == 0x2603 and 0x8000 | 799 <= t < 0x8000 | 1236 and f >> 12 == 8: L.append((o, t & 0x7ff, f & 0x7ff, gap))
+    def wide(t, z):
+        b, i, w = S[t], 0, 0
+        while i < len(b): k = 2 if b[i] > 128 else 1; w += int(W[b[i] << 8 | b[i + 1] if k == 2 else sw3_font.code(chr(b[i]).replace('`', ' '))]); i += k
+        return w * z / 26
+    n = i = 0
+    while i < len(L):
+        j = i
+        while j < len(L) and L[j][2] in size and L[j][2] == L[i][2]: j += 1
+        if any(wide(t, size[f]) > 305 for _, t, f, _ in L[i:j]):
+            for o, t, f, gap in L[i:j]:
+                assert wide(t, 18) <= 305 and gap >> 12 == 8, S[t]; struct.pack_into('<2H', d, o - 4, 0x8000 | SMALL, gap + HIGH[f] - 21); n += 1
+        i = max(j, i + 1)
+    for _, t, f, _ in L: assert f in size or wide(t, 18) <= 305, S[t]
+    print('staff roll of Sakura 3: %d of %d lines in small letters' % (n, len(L)))
+
+
 if __name__ == '__main__':
     a, x = pictures(disc('s4').read(DAT), disc('s4').read(IDX)); module(disc('s4').read(BIN)); Sh = Image.new('RGB', (1930, 2 * 484 + 480))
     for k, g in enumerate([(0, 1), (2, 3), (4, 5, 6), (7, 8, 9), (10, 11), (30, 31), (32, 33), (34, 35), (36,)]):

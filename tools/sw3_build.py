@@ -34,7 +34,7 @@ def script(raw, name, E, marker):
             t = [sw4_ending.roll(t[0])]; small |= {k} if t[0][1] else set(); t = [t[0][0]]
         if t: S[k] = b'//'.join(map(sw3_font.sjis, t)); n += 1
         if t and (op in (0x1200, 0x1100) or op == 0x17 and len(t) > 1) and not re.search('[@&*%]', ''.join(t)): S[k] = sw3_lip.squeeze(sw3_lip.half(S[k]))       # dialogue in one byte per letter: memory (sw3_db.ROOM); answers are centred by two-byte codes
-    return sw3_db.save(raw, S, (lambda d: sw4_ending.fonts(d, small)) if small else None) if n else raw
+    return sw3_db.save(raw, S, (lambda d: sw4_ending.fonts(d, small)) if small else (lambda d: sw4_ending.fonts3(d, S)) if name == 'S1106' and not marker else None) if n else raw
 
 
 def movie(name, d):
