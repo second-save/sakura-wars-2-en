@@ -186,7 +186,8 @@ def times(n):
 def licence(im):
     """driving licence parody"""
     paper, grey = (255, 255, 246), (150, 150, 146)
-    im.paste(paper + (255,), (2, 28, 12, 100)); L = Image.new('RGBA', (76, 11), paper + (255,)); put(L, 'ONSEN CARD', (0, 0, 76, 11), 12, (98, 164, 226), C, bold=.2, gap=.8); im.paste(L.rotate(90, expand=True), (1, 27))
+    im.paste(paper + (255,), (2, 28, 12, 100)); 
+    for i, c in enumerate('ONSENCARD'): y = 27 + 8 * i + 2 * (i > 4); put(im, c, (1, y, 12, y + 8), 10, (98, 164, 226), C, bold=.2)
     for b, t, z in ((213, 6, 230, 25), '', 9), ((112, 88, 127, 96), 'TYPE', 8), ((106, 100, 119, 107), 'etc', 8), ((106, 110, 119, 118), '2nd', 8), ((122, 108, 230, 118), '', 9), ((36, 141, 208, 149), '', 8): im.paste(paper + (255,), b); t and put(im, t, b, z, grey, C)
     put(im, 'Issued', (197, 9, 231, 22), 11, grey, C); put(im, 'Card terms etc.', (122, 107, 180, 119), 10, grey, C, align='l'); put(im, "I'm the best!", (180, 107, 229, 119), 10, grey, C, align='r')
     put(im, 'Guruguru Onsen Certified Member   Class 1 Ordinary Onsen Card', (36, 139, 209, 150), 8, grey, C)

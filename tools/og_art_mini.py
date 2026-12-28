@@ -1,6 +1,6 @@
 """Oogami, minigame pictures: rules, controls, menus and record pages (XXGAM*), the games themselves (GAME*), the tickets (GM2TCK).
 pictures(read) -> {file name: new bytes}; CLI: check sheets work/ogs/mini-*.png (Japanese left, English right) + self-check"""
-import os, sys
+import os, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -29,9 +29,6 @@ def left(im, x, y, t, size, ink, font=R, w=None):
     q = 4; f = ImageFont.truetype(font, size * q); n = f.getlength(t) / q; k = min(1, w / n) if w else 1
     m = Image.new('L', (int(n * q) + 8 * q, size * 2 * q)); ImageDraw.Draw(m).text((q, size * 1.4 * q), t, 255, font=f, anchor='ls'); m = m.resize((max(1, round(m.width / q * k)), size * 2), Image.LANCZOS)
     L = Image.new('RGBA', im.size, ink + (0,)); a = Image.new('L', im.size); a.paste(m, (round(x - k), round(y - size * 1.4))); L.putalpha(a); im.alpha_composite(L); return n * k
-
-
-def turned(t, size, ink, w, **k): return let(t, size, ink, w=w, **k).transpose(Image.ROTATE_270)
 
 
 def tones(im, n=6):
@@ -281,7 +278,7 @@ PAPER = {(9, 0): 'Let’s go over the\nrules of Speed.', (9, 1): 'First, split o
          (10, 3): 'To rearrange your hand, move the cursor to\nthe card you want to move, then hold down\nthe A Button and press left or right on the\ndirectional buttons.',
          (10, 4): 'Put your cards in an order that\nis easy to play: it pays off.', (10, 5): 'And that’s all!'}
 MENU = {1: ('Gauntlet Match', 'Gauntlet Match'), 2: ('How to Play', 'How to Play'), 3: ('Controls', 'Controls'), 4: ('Speed with Your Favorite', 'Your Favorite'), 5: ('Card Backs', 'Card Backs'), 6: ('Voices On/Off', 'Voices On/Off'), 7: ('Quit Cards', 'Quit Cards')}
-LADIES = 'Sakura Shinguji', 'Sumire Kanzaki', 'Maria Tachibana', 'Kanna Kirishima', 'Iris Chateaubriand', 'Kohran Li', 'Orihime Soletta', 'Leni Milchstrasse', 'Kaede Fujieda'
+LADIES = 'Sakura\nShin-\nguji', 'Sumire\nKan-\nzaki', 'Maria\nTachi-\nbana', 'Kanna\nKiri-\nshima', 'Iris\nCha-\nteau-\nbriand', 'Kohran\nLi', 'Orihime\nSoletta', 'Leni\nMilch-\nstrasse', 'Kaede\nFujieda'
 
 
 def paper(im, t, sheet):
@@ -296,16 +293,21 @@ def paper(im, t, sheet):
 
 
 def strip(t, red=None):
-    """the lettering of an upright name board, read from top to bottom"""
+    """the lettering of an upright name board, a word or half a word per line"""
     def f(im):
-        a = np.asarray(im).astype(int); fill(im, (0, 0, *im.size), lambda c: (c.max(-1) < 178) | (c.max(-1) - c.min(-1) > 70), 4); p = turned(t, 40, [(95, 95, 95), (25, 25, 25), (0, 0, 0)], (im.height if not red else 165) - 14, rings=[((250, 246, 230), 1.2)])
-        im.alpha_composite(p, ((im.width - p.width) // 2, 2 if red else (im.height - p.height) // 2))
+        a = np.asarray(im).astype(int); fill(im, (0, 0, *im.size), lambda c: (c.max(-1) < 178) | (c.max(-1) - c.min(-1) > 70), 4); L = t.split('\n'); w = im.width - 4
+        z = next(z for z in range(26, 8, -1) if max(ImageFont.truetype(C, z).getlength(l) for l in L) <= w); y = (165 if red else im.height) / 2 + z * .35 - (len(L) - 1) * z * .6
+        for k, l in enumerate(L): centred(im, im.width / 2, round(y + k * z * 1.2), l, z, (25, 25, 25), font=C)
     return f
 
 
-def upright(t):
-    def f(im): c = tones2(im); p = turned(t, 17, c, im.height - 2, font=S); p.putalpha(p.getchannel('A').point(lambda v: min(255, v * 2))); im = Image.new('RGBA', im.size); im.alpha_composite(p, ((im.width - p.width) // 2, 0)); return im
-    return f
+def names(P):
+    """card names of the Speed menu: they stood on end beside the cards, now they lie above the upper and below the lower row"""
+    a = P.G[6]; T = P.S[P.first[6] + 1]; ink = tones2(T[8:144, 8:120]); T[8:148, 8:136] = 0; assert not T[8:120, 128:256, 3].any(); CARDS = [(-186, -197), (-62, -197), (61, -197), (193, -197), (-131, 107), (0, 107), (131, 107)]
+    for n, L in (10, (1, 2, 3, 4, 5, 6, 7)), (19, (1, 2, 3, 5, 6, 7, 4)):
+        for q, m in zip(a.frames[n][2:], L):
+            k = 7 if (n, m) == (19, 4) else m - 1; p = let('???' if k == 7 else MENU[m][1], 17, ink, [((232, 228, 240), 1)], w=126, font=S); im = Image.new('RGBA', (128, 28)); assert p.height <= 28, m; im.alpha_composite(p, (64 - p.width // 2, 0))
+            u, v = k % 2 * 128, 8 + k // 2 * 28; T[v:v + 28, u:u + 128] = np.array(im); x, y = CARDS[m - 1]; a.quads[q][:9] = [128, 28, 64 - x, -y, u, v, u + 128, v + 28, 1]; struct.pack_into('<8h2H', P.a, a.at + a.q + 20 * q, *a.quads[q])
 
 
 def tones2(im): a = np.asarray(im).reshape(-1, 4); return tuple(int(v) for v in np.percentile(a[a[:, 3] > 200], 25, axis=0)[:3])
@@ -322,14 +324,16 @@ def game5(read):
     redraw(P, 2, 9, fresh((let('Draw!', 62, [(190, 255, 180), (0, 215, 40), (0, 130, 20)], [(WHITE, 5), (BLACK, 3.5)], w=262, font=K), 0, 0)))
     empty = P.frame(6, 0)
     for n, (t, _) in MENU.items(): redraw(P, 6, n, lambda im: (im.alpha_composite(empty), shaded(im, t, 25, 35))[2:] or None)
-    for q, n in enumerate((1, 2, 3, 4, 5, 6, 7), 2): redraw(P, 6, 10, upright(MENU[n][1]), [q])
-    redraw(P, 7, 0, strip('Challenger', True), [-1])
+    names(P); P.seen |= {(6, 10), (6, 19)}
+    redraw(P, 7, 0, strip('Chal-\nlenger', True), [-1])
     for n, t in enumerate(LADIES, 1): redraw(P, 7, n, strip(t), [-1])
     for n in range(1, 10): redraw(P, 7, 9 + n, fresh((let(str(n), 56, [(255, 90, 70), (255, 0, 0), (215, 0, 0)], [(WHITE, 4.5), (BLACK, 3)], font=B), 0, 0)))
     for n, t in ((0, 'Ask for a Rematch'), (1, 'End the Match')): redraw(P, 8, n, fresh((let(t, 24, WHITE, [(BLACK, 2)], font=R, w=206), 0, 0)))
     sheet = np.asarray(P.frame(10, 3))[74:120, 372:488]; assert sheet[..., :3].mean(2).min() > 195
     for (g, n), t in PAPER.items(): redraw(P, g, n, lambda im: paper(im, t, sheet))
-    redraw(P, 14, 0, lambda im: cover(im, P.T[2][1])); return P.done()
+    redraw(P, 14, 0, lambda im: cover(im, P.T[2][1]))
+    for i, k in (2, 3), (0, 12): assert (P.T[i][1] == P.T[k][1]).all() and (P.S[i] == P.T[i][1]).all(); P.S[i] = P.S[k].copy()          # sheets that are there twice: the game shows the first one
+    return P.done()
 
 
 def cover(im, cards):
@@ -388,9 +392,7 @@ def ticket(T, x, y):
     for r in ((44, 142, 122, 172), (108, 186, 162, 214), (224, 38, 244, 186), (248, 60, 272, 200), (272, 26, 294, 114)): inked(im, r)
     centred(im, 125, 34, 'Imperial Opera Revue', 19, ink, 190); centred(im, 125, 62, 'On Stage', 19, ink); left(im, 62, 165, 'Date', 21, ink); left(im, 113, 208, 'F Seat', 21, ink)
     for i in range(1, 5): im.paste(dash, (228, 36 * i))
-    p = turned('VOID IF DETACHED', 13, ink, 116); w, h = p.size; box = 228, 112 - h // 2 - 3, 240, 112 + h // 2 + 3
-    im.paste(im.crop((242, box[1], 248, box[3])).resize((12, box[3] - box[1])), box); im.alpha_composite(p, (234 - w // 2, 112 - h // 2))
-    for t, X, w in (('Imperial Opera Revue', 283, 140), ('3rd Show Admission Ticket', 259, 168)): p = turned(t, 16, ink, w); im.alpha_composite(p, (X - p.width // 2, 30 if X > 270 else 28))
+    for t, Y in ('Imperial', 48), ('Opera', 63), ('Revue', 78), ('3rd Show', 104), ('Admission', 119), ('Ticket', 134), ('Void if', 166), ('detached', 180): centred(im, 268, Y, t, 13, ink, 48)
     T.paste(im, (x, y))
 
 

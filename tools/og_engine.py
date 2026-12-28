@@ -85,8 +85,20 @@ def asm(s):
     return sh4(s)
 
 
+def rows(put):
+    """contents of the script (Extras): fourteen rows 24 dots apart instead of columns 45 apart, all in view, chosen with Up and Down; the picture is og_art_album.script_menu"""
+    h = bytes.fromhex
+    put(0x8c023d8c, h('2de3'), h('18e3')); put(0x8c023d9e, h('3832'), h('3c32')); put(0x8c023e1e, h('e401'), h('7000')); put(0x8c023e30, h('00007043'), h('0000a043'))          # place of line i: 320, 112 + 24 i
+    put(0x8c023d96, h('14e0'), h('18e0')); put(0x8c023da6, h('18e0'), h('14e0'))                                                                                                   # y and x change places
+    put(0x8c0243a2, h('2de2'), h('18e2')); put(0x8c0243a8, h('14e0'), h('18e0')); put(0x8c0243ac, h('4833'), h('4c33')); put(0x8c024446, h('f001'), h('6400'))                     # the pen: y = 100 + 24 i ..
+    put(0x8c0621bc, h('0000f84300003442'), h('000009440000c842'))                                                                                                # .. x = 548
+    put(0x8c02438c, h('07e1'), h('7fe1')); put(0x8c0243de, h('0588'), h('0088'))                                                                                                   # never scrolls, no arrow
+    put(0x8c0242f8, h('40c8'), h('20c8')); put(0x8c024334, h('80c8'), h('10c8'))                                                                                                   # Down, Up
+
+
 def program(b):
     def put(a, old, new): o = a - BASE; assert b[o:o + len(old)] == old, hex(a); b[o:o + len(new)] = new
+    rows(put)
     c = asm(PUT % TABLE)
     if len(c) > 120: raise ValueError(len(c))
     put(0x8c0184f8, bytes.fromhex('43635473'), c); w = widths(); assert max(w) < 128

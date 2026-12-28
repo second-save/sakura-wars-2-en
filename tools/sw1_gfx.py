@@ -149,8 +149,7 @@ add('WINDOW_A', 0, many(*[label(t, (x, 27, x + 40, 57), bg=(24, 24, 60, 255), fi
 
 def loading(im, y=24):
     blank(im, (272, y, 367, y + 401), (0, 0, 0, 255))
-    t = Image.new('RGBA', (400, 94), (0, 0, 0, 255)); text(t, (0, 0, 400, 94), 'Now Loading', WHITE, None, 0, K, maxs=84, hard=False)
-    im.paste(t.rotate(-90, expand=True), (273, y + 1))
+    text(im, (274, y + 100, 366, y + 300), 'Now\nLoading', WHITE, None, 0, K, maxs=60, hard=False)
 
 
 add('LOAD', 0, loading); add('NOWLOADI', 0, lambda im: loading(im, 40))
@@ -309,7 +308,7 @@ add('MC_MENU', 7, card('Select with the directional buttons\nand confirm with th
 for i in (0, 1):
     add('MC_BACK', i, label('Back\nto\nMenu', (7, 7, 137, 185), font=K, maxs=46, pad=5, hard=False))
 for i, t in enumerate(('Sakura Shinguji', 'Kanna Kirishima', 'Sumire Kanzaki', 'Kohran Li', 'Maria Tachibana', 'Iris Chateaubriand', 'Ayame Fujieda')):
-    add('MC_NAME', i, label(t, (20, 20, 204 if i in (4, 5) else 140, 364), bg=(230, 222, 214, 255), font=S, rot=-90, maxs=74, hard=False))
+    add('MC_NAME', i, label(t.replace(' ', '\n'), (20, 20, 204 if i in (4, 5) else 140, 364), bg=(230, 222, 214, 255), font=S, maxs=74, hard=False))
 RY = dict(fill=[(250, 20, 0), (255, 235, 40)], stroke=(40, 0, 0), sw=3, font=K, bg=(0, 0, 0, 0))
 add('MC_SHOUB', 0, label('Win! ', maxs=100, pad=12, **RY)); add('MC_SHOUB', 1, label('Lose ', maxs=100, pad=10, **RY))
 add('MC_MOJI1', 8, label('D', (4, 4, 27, 27), bg=(0, 98, 222, 255), fill=WHITE, font=B, maxs=24, pad=0, hard=False))       # dealer

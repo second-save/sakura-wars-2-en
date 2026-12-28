@@ -117,9 +117,9 @@ def card(raw, spec):
 
 
 def loading(a, x, y):
-    """'Now Loading' down the black strip whose inside starts at x, y (100 x 404)"""
-    im = Image.fromarray(a); im.paste((0, 0, 0), (x, y, x + 100, y + 404)); t = Image.new('RGBA', (396, 92), (0, 0, 0, 255))
-    G.text(t, (0, 0, 396, 74), 'Now Loading', W, None, 0, G.K, maxs=70, hard=False); im.paste(t.rotate(-90, expand=True).convert('RGB'), (x + 4, y + 4)); return np.array(im)
+    """'Now Loading' in the black strip, above row 224 (N_LOAD uses the next tile twice) whose inside starts at x, y (100 x 404)"""
+    im = Image.fromarray(a); im.paste((0, 0, 0), (x, y, x + 100, y + 404)); im = im.convert('RGBA')
+    G.text(im, (x + 4, y + 90, x + 96, y + 190), 'Now\nLoading', W, None, 0, G.K, maxs=60, hard=False); return np.array(im.convert('RGB'))
 
 
 def n_load(raw, first):
@@ -138,9 +138,10 @@ def battle(d):
         ok = np.ones((H, V), bool)
         for i in k: ok &= g[py[i]:py[i] + H, px[i]:px[i] + V] > 150
         y, x = np.nonzero(ok); assert len(y) == 1, 'loading strip not found'; y, x = int(y[0]) - 6, int(x[0]) - 1; new = a.copy(); r = new[y:y + 336, x:x + 36]
-        bar = r[:, 6:26]; r[:] = 0; bar[:] = a[y:y + 336, x + 6:x + 26].min(1)[:, None]; im = Image.fromarray(new)
-        t = Image.new('L', (312, 36)); ImageDraw.Draw(t).text((156, 25), 'Now Loading', 255, font=G.ImageFont.truetype(G.K, 40), anchor='ms'); t = t.rotate(-90, expand=True)
-        im.paste((230, 214, 197), (x, y + 8), t); new = np.array(im)
+        bar = a[y:y + 336:2, x + 6:x + 26].min(1); new[max(0, y - 16):y + 352, x:x + 36] = 0; im = Image.fromarray(new); cx, cy = x + 16, y + 168        # the bar lies down, half as long
+        im.paste(Image.fromarray(np.repeat(bar[None], 20, 0)), (cx - 84, cy - 10))
+        t = Image.new('L', (168, 40)); ImageDraw.Draw(t).text((84, 27), 'Now Loading', 255, font=G.ImageFont.truetype(G.K, 34), anchor='ms')
+        im.paste((230, 214, 197), (cx - 84, cy - 20), t); new = np.array(im)
     c = new.astype(int); v = (c[..., 0] * 31 + 127) // 255 << 11 | (c[..., 1] * 63 + 127) // 255 << 5 | (c[..., 2] * 31 + 127) // 255
     return B.unpvr(d, np.where((new == a).all(-1), s, v), P)
 

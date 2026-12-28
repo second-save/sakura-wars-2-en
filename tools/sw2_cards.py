@@ -37,7 +37,7 @@ def raw(name='CARD_DAT.ALL', disc='s2d1'): return open('%s/work/%s/SAKURA3/%s' %
 
 Q = 4
 NAMES = ['Sakura', 'Kohran', 'Sumire', 'Iris', 'Maria', 'Kanna', 'Orihime', 'Leni', 'Ogami', 'Kaede', 'Tsubaki', 'Kasumi', 'Yuri', 'Tsubomi', 'Kayama', 'Saki']
-PLATES = ['Sakura Shinguji', 'Sumire Kanzaki', 'Maria Tachibana', 'Kanna Kirishima', 'Iris', 'Kohran Li', 'Orihime Soletta', 'Leni Milchstrasse']
+PLATES = ['Sakura\nShin-\nguji', 'Sumire\nKan-\nzaki', 'Maria\nTachi-\nbana', 'Kanna\nKiri-\nshima', 'Iris', 'Kohran\nLi', 'Orihime\nSoletta', 'Leni\nMilch-\nstrasse']
 CARDS = ['Millionaire', 'How to Play', 'Your Rivals', 'Reward Art', 'Options', 'Quit Cards']
 TITLES = ['Play Millionaire', 'How to Play', 'Options', 'Choose Your Rivals', 'View Reward Art', 'Quit Cards']
 TOPICS = ['Game Flow', 'Controls', 'The Joker', 'Swapping Cards', 'Passing', 'Revolution', 'Scoring', 'The Downfall']
@@ -115,7 +115,7 @@ def d8000(s):
     over(s, 0, (4, 4, 252, 44), lambda v: v.min(-1) < 250, 'Back to Menu', G.R, (0, 0, 0), flat=True, maxs=32); over(s, 1, (4, 4, 252, 44), lambda v: v.min(-1) < 250, 'Back to Menu', G.R, (175, 175, 175), flat=True, maxs=32)
     over(s, 2, (0, 0, 80, 96), tilted, 'OK', G.B, (50, 35, 35), grow=0, tone=(163, 138, 118), rot=-27, maxs=20)
     for i, t in ((11, 'Choose Three Rivals'), (12, 'Choose a Rival')): over(s, i, (14, 5, 306, 46), lambda v: (v.min(-1) > 215) | (v.max(-1) < 120), t, G.R, (255, 255, 255), (20, 40, 70), grow=2, shadow=2, maxs=30)
-    for i, t in enumerate(PLATES, 15): over(s, i, (8, 8, 56, 172), lambda v: v[..., 0] >= 0, t, G.B, (45, 25, 30), grow=0, tone=(207, 178, 152), rot=-90, maxs=28)
+    for i, t in enumerate(PLATES, 15): over(s, i, (8, 8, 56, 172), lambda v: v[..., 0] >= 0, t, G.C, (45, 25, 30), grow=0, tone=(207, 178, 152), maxs=19)
 
 
 def x124800(s):
@@ -136,7 +136,7 @@ def x3b0000(s):
         a = s.get(i).copy(); e = s.ent[i][3]; v = s.pal[e + a.astype(int)]; L = lit(v); ink = (a > 0) & (L < 235); ink[:3] = ink[-3:] = False; ink[:, :3] = ink[:, -3:] = False
         inner = np.roll(a == 0, 2, 0) | np.roll(a == 0, -2, 0) | np.roll(a == 0, 2, 1) | np.roll(a == 0, -2, 1); white = np.bincount(a[a > 0]).argmax(); blue = v[..., 2] > v[..., 0] + 25
         a[ink & ~inner & ~blue] = white; n = np.flatnonzero(a[4:156, 100] == 0); end = 4 + (n[0] if len(n) else 100)
-        r = np.zeros(a.shape); m = mask(20, end - 8, t, G.C, rot=-90, maxs=19)[0]; r[8:end, 98:118] = m; r[:, :120] = np.maximum(r[:, :120], r[::-1, 119::-1])     # the card is 120 wide
+        r = np.zeros(a.shape); a[8:19, 8:112] = white; m = mask(104, 13, t, G.C, maxs=15)[0]; r[6:19, 8:112] = m     # the card is 120 wide; the name stands in a wider upper border
         ch = (r > .15) & (a > 0); g = 255 - r[..., None] * np.array((225, 225, 225)); a[ch] = nearest(s, i, g[ch], np.unique(old[i][old[i] > 0])); s.put(i, a)
     for j in range(16, 34):             # pieces of these cards, for the cursor
         i, k = 11 + (j - 16) // 4, j % 4; i += k > 1; y, x = ((16, 0), (16, 96), (0, 0), (144, 0))[k]; h, w = old[j].shape

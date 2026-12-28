@@ -73,9 +73,6 @@ def lay(im, m, x, y, fill, shade=None, lift=None):
     a = np.asarray(m)[..., None] / 255; T = im[y:y + h, x:x + w, :3]; T[:] = T * (1 - a) + F * a
 
 
-def turned(m): return m.rotate(-90, expand=True)
-
-
 def ink(m): return m.crop(m.getbbox())
 
 
@@ -119,45 +116,40 @@ def album(P):
 
 
 def script_menu(P):
+    """the banner stood at the right with its title in a column: it now lies across the top, over fourteen rows (og_engine.rows)"""
     im = P.S[0]; y = np.arange(82, 338)
-    im[82:338, 453:493, :3] = np.stack([np.interp(y, (84, 195, 337), k) for k in ((18, 65, 16), (18, 65, 16), (142, 255, 137))], 1)[:, None]          # the banner is a gradient from top to bottom
-    m = np.pad(np.asarray(turned(ink(mask('The Scarlet Lizard: Script Contents', S, 25, 318)))), 6); m = Image.fromarray(m); x, y = 473 - m.width // 2, 208 - m.height // 2
+    im[82:338, 453:493, :3] = np.stack([np.interp(y, (84, 195, 337), k) for k in ((18, 65, 16), (18, 65, 16), (142, 255, 137))], 1)[:, None]          # the banner is a gradient from end to end
+    b = np.rot90(im[6:411, 446:503], -1).copy(); im[0:416, 445:512] = im[0:416, 378:445][:, ::-1]; h, w = b.shape[:2]; im[14:14 + h, 66:66 + w] = b
+    m = np.pad(np.asarray(ink(mask('The Scarlet Lizard: Script Contents', S, 25, 318))), 6); m = Image.fromarray(m); x, y = 66 + w // 2 - m.width // 2, 41 - m.height // 2
     lay(im, m.filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(1.3)), x, y, (255, 255, 255)); lay(im, m, x, y, (0, 0, 0))
-    for x, t in (653, 'L   Next Page'), (677, 'R   Previous'):
-        r = (x, 118, x + 19, 242); heal(im, r, unlike(im, r, 30, n=2), 4); m = turned(ink(mask(t, R, 17, 118))); lay(im, m, x + 9 - m.width // 2, 121, (24, 24, 28))
+    a = P.G[0]
+    for n, x, cx, t in (10, 820, -290, ('L', 'Next', 'Page')), (11, 884, 289, ('R', 'Previous', 'Page')):          # free place of the texture; the panel is 60 wide
+        assert not im[120:192, x:x + 56, 3].any(); L = Image.new('RGBA', (56, 72))
+        for k, s in enumerate(t): m = ink(mask(s, C, 18, 54)); q = Image.new('RGBA', m.size, (24, 24, 28, 255)); L.paste(q, (28 - m.width // 2, 2 + 23 * k), m)
+        im[120:192, x:x + 56] = np.array(hard(L)); q, = a.frames[n]; a.quads[q][:9] = [56, 72, 28 - cx, -62, x // 4, 60, x // 4 + 14, 96, 0]; struct.pack_into('<8h2H', P.a, a.at + a.q + 20 * q, *a.quads[q])
     prompt(im, 0, 472, 428, 'Choose a page to start reading.')
     contents(P)
 
 
 def contents(P):
-    """the list of scenes: columns of 24 dots, too narrow for words side by side -> lines turned by 90 degrees; group 2 has its texture to itself, so it is packed anew"""
-    a = P.G[2]; T = np.zeros_like(P.S[2]); at = {}; free = [[0, 0, 256, 256]]
-    def put(t, turn=True):
-        if t not in at:
-            l = label(t, C, 17 if turn else 18); l = np.array(l.rotate(-90, expand=True) if turn else l); ys, xs = np.nonzero(l[..., 3]); at[t] = l[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
-        return at[t]
+    """the list of scenes, one line each; group 2 has its texture to itself, so it is packed anew"""
+    a = P.G[2]; T = np.zeros_like(P.S[2]); at = {}
+    def put(t):
+        if t not in at: l = np.array(label(t, C, 18)); ys, xs = np.nonzero(l[..., 3]); at[t] = l[:, xs.min():xs.max() + 1], ys.min(), ys.max() + 1
+        return at[t][0].shape[1]
     J = []
-    for n, (t, p) in enumerate(zip([s for s in SCENES[:-1]], SCRIPT_PAGES)):
-        t = 'The House Before the Show' if n == 0 else t; L = t.split('|'); L += [''] * (2 - len(L)); y, Q = -169, []
-        for w in re.findall(r'Act I+,|Scene \d|.+', L[0]): Q.append((w.strip(), 0 if L[1] else 1, y)); y += put(w.strip()).shape[0] + 5
-        if L[1]: Q.append((L[1], 2, -169))
-        Q.append(('p.', 1, 158)); y = 158 + put('p.').shape[0] + 4
-        for c in str(p): Q.append((c + '>', 1, y)); y += 9
+    for n, (t, p) in enumerate(zip(SCENES[:-1], SCRIPT_PAGES)):
+        t = 'The House Before the Show' if n == 0 else t; s, _, t = t.rpartition('|'); x, Q = -215, []
+        for w in re.findall(r'Act I+,|Scene \d', s): Q.append((w, x)); x += put(w) + 5
+        put(t); Q.append((t, -95 if s else -215)); x = 146; put('p.'); Q.append(('p.', x)); x += put('p.') + 4
+        for c in str(p): Q.append((c, x)); x += put(c) + 1
         J.append((n, Q))
-    for n, Q in J:
-        for w, _, _ in Q:
-            if w[-1] != '>': put(w)
-    for w in {w for _, Q in J for w, _, _ in Q if w[-1] == '>'}: l = np.array(label(w[0], C, 17).rotate(-90, expand=True)); ys, xs = np.nonzero(l[..., 3]); at[w] = l[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
-    for d in '0123456789/': put(d, False)
-    pos = {}
-    for w in sorted(at, key=lambda w: -at[w].shape[0]):                   # columns, longest piece first, each into the first column with room
-        h, b = at[w].shape[:2]
-        for col in free:
-            if col[1] + h <= 256 and (col[1] == 0 or b <= col[2]): break
-        else: raise ValueError(w)
-        if col[1] == 0: col[2] = b; free.append([col[0] + b + 1, 0, 256, 256]) if col[0] + b < 256 else None
-        assert col[0] + b <= 256, w
-        T[col[1]:col[1] + h, col[0]:col[0] + b] = at[w]; pos[w] = col[0], col[1], b, h; col[1] += h + 1
+    for d in '0123456789/': put(d)
+    pos, rows = {}, []                                                    # rows of the texture: [y, height, free x]
+    for w in sorted(at, key=lambda w: -at[w][0].shape[1]):
+        l, u, v = at[w]; b = l.shape[1]; h = v - u; r = next((r for r in rows if r[2] + b <= 256 and h <= r[1]), None)
+        if r is None: r = [sum(k[1] + 1 for k in rows), max(h, 18), 0]; rows.append(r); assert r[0] + r[1] <= 256, w
+        T[r[0]:r[0] + h, r[2]:r[2] + b] = l[u:v]; pos[w] = r[2], r[0], b, h; r[2] += b + 1
     P.S[2] = T
     def quads(n, L):
         F = a.frames[n]; assert len(L) <= len(F), (n, len(L), len(F))
@@ -166,23 +158,25 @@ def contents(P):
             if k < len(L): (u, v, w, h), x, y = pos[L[k][0]], *L[k][1:]; Q[:9] = [w, h, -x, -y, u, v, u + w, v + h, 0]
             else: Q[:2] = [0, 0]
             struct.pack_into('<8h2H', P.a, a.at + a.q + 20 * q, *Q)
-    for n, Q in J: quads(n, [(w, {0: -1, 1: -pos[w][2] // 2, 2: -pos[w][2] - 2}[s], y) for w, s, y in Q])
+    c = (at['1'][1] + at['1'][2]) // 2                                    # middle of the figures = middle of the row
+    for n, Q in J: quads(n, [(w, x, int(at[w][1]) - c) for w, x in Q])
     for k, d in enumerate('0123456789/'): w, h = pos[d][2:]; quads(14 + k, [(d, -(w // 2), -(h // 2))])
 
 
 def side(P, title, sub, top, low, rect, rect2):
-    """upright panel at the left of bromides and autographs: title and line above it, turned by 90 degrees"""
+    """upright panel at the left of bromides and autographs: title and the show below it, in short lines"""
     im = P.S[0]
     old = np.zeros(im.shape[:2], bool); r = (23, 30, 143, 372)
     for x, y, X, Y in (rect, rect2): old[y:Y, x:X] = im[y:Y, x:X, 1] < 145                 # the emblem behind the words is lighter than that
     heal(im, r, grow(old, 5)[r[1]:r[3], r[0]:r[2]], 6)
     kw = lambda z: ((2, 2, (110, 90, 60), .55, 1), (-1, -1, (40, 16, 8), .8, 0))
-    for t, f, z, x, w in (title, S, 45, 70, 318), (sub, S, 17, 115, 300):
-        m = ink(mask(t, f, z, w)); g = turned(m); h = g.height; lay(im, g, x - g.width // 2, 198 - h // 2, (top, low), *kw(z))
+    for t, y in (title, 140), (sub, 275):
+        L = t.split('\n'); z = next(z for z in range(34, 8, -1) if max(ink(mask(l, S, z)).width for l in L) <= 98); y -= len(L) * z * 6 // 10
+        for l in L: m = mask(l, S, z); lay(im, m, 83 - m.width // 2, y, (top, low), *kw(z)); y += z * 6 // 5
 
 
 def bromides(P):
-    side(P, 'Theater Bromides', 'Sakura Wars Revue Show "The Scarlet Lizard"', (204, 120, 16), (130, 48, 8), (36, 30, 101, 366), (102, 42, 129, 326)); names(P)
+    side(P, 'Theater\nBromides', 'Sakura Wars\nRevue Show\n"The Scarlet\nLizard"', (204, 120, 16), (130, 48, 8), (36, 30, 101, 366), (102, 42, 129, 326)); names(P)
 
 
 def names(P, plates=False):
@@ -193,7 +187,7 @@ def names(P, plates=False):
 
 
 def autographs(P):
-    side(P, 'Flower Division Autographs', 'Sakura Wars Revue Show "The Scarlet Lizard"', (214, 60, 60), (190, 0, 190), (36, 34, 101, 362), (102, 46, 129, 332)); names(P, True); im = P.S[0]; a = P.G[0]
+    side(P, 'Flower\nDivision\nAutographs', 'Sakura Wars\nRevue Show\n"The Scarlet\nLizard"', (214, 60, 60), (190, 0, 190), (36, 34, 101, 362), (102, 46, 129, 332)); names(P, True); im = P.S[0]; a = P.G[0]
     for n, t in enumerate(CAST[:4] + ['Iris Chateaubriand', 'Kohran Li', 'Orihime Soletta', 'Leni Milchstrasse']):
         for k, c in (18, (40, 36, 36)), (26, (226, 20, 20)):
             q = a.quads[a.frames[k + n][0]]; x, y, X, Y = q[4] * 4, q[5] * 2, q[6] * 4, q[7] * 2; r = (x, y, X, Y); s = im[y:Y, x:X].copy(); red = s[..., 0].astype(int) - s[..., 1] > 60; bad = grow((s[..., :3].max(2) < 175) | red, 2); heal(im, r, bad, 5)
@@ -216,13 +210,14 @@ MENUS = {'ALB': album, 'BOK': script_menu, 'BRM': bromides, 'SGN': autographs, '
 
 
 # --- DTBXXX.AFS -----------------------------------------------------------------------------------------------------------------
-# name laid over the first bromide: member, name, x of the middle, y0, y1 (area of the Japanese)
-BROMIDES = [(168, 'Sakura Shinguji', 225, 138, 332), (169, 'Sumire Kanzaki', 35, 148, 310), (170, 'Maria Tachibana', 29, 84, 338), (171, 'Kanna Kirishima', 238, 40, 197), (172, 'Iris', 39, 150, 277), (173, 'Kohran Li', 236, 14, 132),
-            (174, 'Orihime Soletta', 38, 58, 282), (175, 'Leni', 37, 64, 136), (176, 'Kaede Fujieda', 45, 128, 288)]
+# name laid over the first bromide: member, name, x of the middle, y0, y1 (area of the Japanese), middle of the English
+BROMIDES = [(168, 'Sakura Shinguji', 225, 138, 332, 228, 262), (169, 'Sumire Kanzaki', 35, 148, 310, 46, 205), (170, 'Maria Tachibana', 29, 84, 338, 47, 215), (171, 'Kanna Kirishima', 238, 40, 197, 234, 215), (172, 'Iris', 39, 150, 277, 39, 213), (173, 'Kohran Li', 236, 14, 132, 233, 62),
+            (174, 'Orihime Soletta', 38, 58, 282, 46, 190), (175, 'Leni', 37, 64, 136, 37, 100), (176, 'Kaede Fujieda', 45, 128, 288, 48, 215)]
 
 
-def name_on_photo(im, t, cx, y0, y1):
-    r = (cx - 14, y0, cx + 14, y1); x, y, X, Y = r; heal(im, r, grow(im[y:Y, x:X, :3].max(2) < 165, 2), 4); m = turned(ink(mask(t, K, 23, y1 - y0))); lay(im, m, cx - m.width // 2, (y0 + y1) // 2 - m.height // 2, (16, 14, 16))
+def name_on_photo(im, t, cx, y0, y1, X0, Y0):
+    r = (cx - 14, y0, cx + 14, y1); x, y, X, Y = r; heal(im, r, grow(im[y:Y, x:X, :3].max(2) < 165, 2), 4); L = t.split()
+    for k, l in enumerate(L): m = mask(l, K, 23, 72); lay(im, m, X0 - m.width // 2, Y0 + 24 * k - 12 * len(L) - 4, (16, 14, 16))
 
 
 def pages():
@@ -340,7 +335,7 @@ def check():
     for i in range(195):
         n, = struct.unpack_from('<I', old, 12 + 8 * i); a, b = old[at(i):at(i) + n], new[at(i):at(i) + n]
         if i not in done: assert a == b, i
-        elif i > 167: _, _, x, y0, y1 = next(k for k in BROMIDES if k[0] == i); c = (og_adc.tex(a, 0xb0) != og_adc.tex(b, 0xb0)).any(2); c[y0:y1, x - 18:x + 18] = False; assert not c.any() and a[0x800d0:] == b[0x800d0:], i      # nothing but the name changes
+        elif i > 167: _, _, x, y0, y1, X0, Y0 = next(k for k in BROMIDES if k[0] == i); c = (og_adc.tex(a, 0xb0) != og_adc.tex(b, 0xb0)).any(2); c[y0:y1, x - 18:x + 18] = c[Y0 - 40:Y0 + 40, max(0, X0 - 42):X0 + 42] = False; assert not c.any() and a[0x800d0:] == b[0x800d0:], i      # nothing but the name changes
     im = Image.new('RGB', (290 * 6, 360 * 3))
     for k, (i, *_) in enumerate(BROMIDES):
         for j, d in enumerate((old, new)): im.paste(Image.fromarray(og_adc.tex(d, at(i) + 0xb0)).convert('RGB').crop((0, 0, 280, 355)), ((k % 3 * 2 + j) * 290, k // 3 * 360))

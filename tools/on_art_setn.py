@@ -402,8 +402,8 @@ def _(im):
 # --- PAK files ---
 @functools.partial(T.__setitem__, 'ADBALLOON.PAK:0#0')
 def _(im):
-    L = im.crop((68, 0, 96, 128)).rotate(90, expand=True)          # streamer, read from top to bottom
-    L.paste(WHITE + (255,), (0, 7, 128, 27)); put(L, (3, 7, 125, 27), 'TOURNAMENT!', (75, 20, 170), 21); im.paste(L.rotate(-90, expand=True), (68, 0))
+    im.paste(WHITE + (255,), (69, 0, 89, 128))          # streamer: upright letters, one below the other
+    for i, c in enumerate('TOURNAMENT!'): put(im, (69, 2 + 11 * i, 89, 14 + 11 * i), c, (75, 20, 170), 14)
 
 
 def diary(first, *cells):

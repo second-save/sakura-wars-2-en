@@ -7,3 +7,5 @@ Program `1ST_READ.BIN` at 8c010000 (Ghidra: `GP=work/ghidra4 tools/dec.sh og OUT
   set so that a line takes as long as the Japanese one; mouth shapes follow it.
 - Pictures: `tools/og_adc.py` ("adc\x1a" groups of quads and frames in `*_A.BIN`, textures in `*_B.BIN`, palettes PVPL after the texture). Brief: `docs/graphics-brief-og.md`.
 - Build: `tools/og_build.py og1 og2` -> `build/og/`; `--marker` fills untranslated lines.
+- Script contents (Extras): list code at 0x8c023cfe (place of the 14 lines) and 0x8c0242e8 (pad, pen, scrolling); it ran in columns of 45 dots, `og_engine.rows` makes rows of 24 with Up/Down. Sprites come from a table at 0x8c0621bc (x, y, z, group, frame, flags; 16 bytes). Lines are clipped at about x = 510.
+- `GAME05_B.BIN` holds two sheets twice (0 = 12, 2 = 3) and the game shows the first copy: a translated sheet must replace both. No other file has such pairs.
