@@ -288,6 +288,8 @@ def key(f, r, t, fill, z=15, font=C, fat=.45): add(f, (lambda im: keys(im, r, r[
 MODES = 'full', 'half', 'kana', 'KATA', 'abc', 'ABC'; PURPLE = 221, 131, 238
 for i, t in enumerate(MODES): key('KEY_OFF', (66 + 32 * i, 451, 93 + 32 * i, 476), t, WHITE); key('KEY_ON', (99 + 32 * i, 420, 123 + 32 * i, 444), t, PURPLE)
 key('KEY_OFF', (110, 419, 272, 444), 'convert / space', WHITE, 18, B, 0); key('KEY_ON', (76, 451, 246, 476), 'convert / space', PURPLE, 18, B, 0)
+for f, c in ('KEY_OFF', WHITE), ('KEY_ON', PURPLE):          # sideways in the Japanese game too
+    r = 453, 429, 505, 501; add(f, (lambda im, r=r: keys(im, r, r[1])) if c == WHITE else clean(r, WHITE + (255,)), lambda im, c=c: [letters(im, 479, y, t, 18, c, B, f=squeeze(['enter', 'return'], B, 18, 50), align='c') for t, y in (('enter', 461), ('return', 483))])
 
 
 def chip(cell, oval, t, back, ink):

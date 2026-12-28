@@ -2,7 +2,7 @@
 import collections, os, struct, sys
 import numpy as np
 from PIL import Image, ImageDraw
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, 'work')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); pass
 import sw2_idx, ram
 CMD, VRAM, CRAM = 0x8c35cec4, 0x8c982240, 0x8c980220
 BPP = {0: 4, 1: 4, 2: 8, 3: 8, 4: 8, 5: 16}
@@ -50,7 +50,7 @@ def find(d):
 
 
 if __name__ == '__main__':
-    r, o = ram.load('work/snap/%s.state' % sys.argv[1]); m = r[o:o + (16 << 20)]; sw2_idx.blobs_cached = sw2_idx.blobs()
+    m = ram.ram('work/snap/%s.state' % sys.argv[1]); sw2_idx.blobs_cached = sw2_idx.blobs()
     T, x, y, row, W = [], 0, 0, 0, 1500
     for s in sprites(m):
         try: im = Image.fromarray(picture(m, *s[:5]))

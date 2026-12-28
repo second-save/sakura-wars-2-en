@@ -1,7 +1,7 @@
 """Build the English Sakura 2 discs: sw2_build.py [--draft] [DISC..] (s2d1 s2d2 s2d3) -> build/sw2/DISC/disc.gdi.   --draft: lines without English show their number"""
 import glob, hashlib, multiprocessing, os, re, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import batches, s8c, sw2_battle, sw2_cards, sw2_db, sw2_exe, sw2_extra, sw2_gfx, sw2_lcd, sw2_movie, sw2_pages, sw2_pal, sw2_screens, sw2_sim, sw2_sizes, sw2_staff, sw2_text as T
+import batches, s8c, sw2_battle, sw2_calls, sw2_cards, sw2_db, sw2_exe, sw2_extra, sw2_gfx, sw2_lcd, sw2_movie, sw2_pages, sw2_pal, sw2_screens, sw2_sim, sw2_sizes, sw2_staff, sw2_text as T
 from disc import Disc
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DRAFT = '--draft' in sys.argv
@@ -137,6 +137,7 @@ def job(a):
     if kind == 'pic':
         z = s8c.head(raw); u, e = s8c.unpack(raw, True) if z else (raw, 0); d, n = sw2_gfx.patch(u)
         if not n: return raw
+        d = sw2_calls.patch(os.path.basename(name), d)
         if not z: return d
         p = s8c.pack(d, raw)
         if not any(raw[e:]): return p
