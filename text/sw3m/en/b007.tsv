@@ -11,3 +11,5 @@ MGKT:27140	 Everyday
 MGKT:272b0	Choose a Partner
 MGPOK:324f0	You seem to be out of chips,|so I'll have to end|the poker game.
 EYECATCH:10cb0	@x@c0@li0,3@fs26,26@fm14,0@lm0,35@fi6,0 @fm28,0  Special Attack|Wolf-Tiger 
+MGBJ:381c0	@LI80,0@C1<The Hands>@C0|@LI0,0From the weakest up:||[One Pair]|Two cards with the|same number.||[Two Pair]|Two sets of two cards|with the same number.
+MGKT:22a68	       @c1<The Hands>@c0|From the weakest up:||[One Pair]|Two cards with the|same number.||[Two Pair]|Two sets of two cards|with the same number.

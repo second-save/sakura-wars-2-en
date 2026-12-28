@@ -7,7 +7,7 @@ ROOT = ex.ROOT
 MG = 'BJ ERK GRI HAN KOK KT POK ROB RU SLOT'.split()
 FILES = {**{'MINIGAME/MG%s.BIN' % m: 0x8c6886c0 if m == 'KT' else 0x8c6386c0 for m in MG}, 'ADVDATA/APPEND/APPEND.BIN': 0x8c6386c0, 'ADVDATA/EYECATCH/EYECATCH.BIN': 0x8c6386c0, 'SLG/GKK/KKNUCKLE.BIN': 0x8cb5b6c0,
          'MINIGAME/MGJT.BIN': 0x8c6386c0, 'ADVDATA/MOVE.BIN': 0x8c9f86c0}      # Sakura 4 (APPEND and EYECATCH are in both)
-OK = re.compile(r'[\n -~　-〿ぁ-んァ-ヶー一-龠！-～…‘’“”・☆★♪○◎●×△□■▲▼▽→←↑↓〓∀∈∋⊆￠￡‰∩∪§Α-ωА-я]+')
+OK = re.compile(r'[\n -~　-〿ぁ-んァ-ヶー一-龠！-～…‘’“”・･∵∂☆★♪○◎●×△□■▲▼▽→←↑↓〓∀∈∋⊆￠￡‰∩∪§Α-ωА-я]+')
 DATA = {'MGBJ:3d498', 'MGKT:291d0', 'MGRU:347c8', 'EYECATCH:10cf8', 'MGJT:38640', 'MGJT:38688'}         # program data that looks like text
 DEV = re.compile(r'^[A-Za-z_\[]+ ?: |エラー|メモリ不足|失敗|不正|ワーク|スクリプト|モジュール|無効|範囲外|みつかりません|てすてす|せっかくだから|メッセージ(テキスト|総合|表示)|\.$')
 
@@ -50,6 +50,11 @@ def put(d, f, E, g):
         old = bytes(d)
         try: sw3_exe.pack(d, FILES[f], T)
         except (AssertionError, StopIteration): d[:] = old; sw3_exe.pack(d, FILES[f], {a: (b.replace(b'\x81\x40', b'`') if re.search(b'[a-z]', b) else b, P) for a, (b, P) in T.items()}, 0, [(a + FILES[f], e + FILES[f]) for a, e in SPARE.get(name(f), ())])          # no room: blanks of one byte
+    if name(f) == 'MGJT':          # name on the score plate: "last file name + 51"; the four bytes of the Japanese name are too few
+        new = d.index(b'\0Ogami\0') + 1 + FILES[f]
+        for lit, add in (0x29db8, 0x29c70), (0x32b78, 0x32af2):
+            old = struct.unpack_from('<I', d, lit)[0] - FILES[f] + 51; assert d[old:old + 5] == '大神'.encode('cp932') + b'\0' and d[add] == 51 and d[add + 1] >> 4 == 7
+            struct.pack_into('<I', d, lit, new); d[add:add + 2] = b'\x09\0'
     for a, t in FIXED[g].get(name(f), {}).items():
         b = sw3_exe.short(t, sw3_font.sjis).replace(b'\x81\x40', b'`'); e = d.index(b'\0', a); assert len(b) <= e - a, t; d[a:e] = b.ljust(e - a, b'\0')
 
