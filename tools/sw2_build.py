@@ -153,7 +153,7 @@ def job(a):
         o, t = sw2_screens.archive(raw, sw2_battle.info(raw)); return o, t
     if kind == 'lcd': return sw2_lcd.patch(raw)
     if kind == 'staff': return sw2_screens.archive(*sw2_staff.roll(raw))
-    if kind == 'names': return sw2_screens.archive(raw, sw2_staff.cards())
+    if kind == 'names': return sw2_screens.archive(raw, {**sw2_staff.cards(), **sw2_staff.last(raw)})
     if kind == 'cards':
         t = sw2_cards.TEXT; new = sw2_cards.tutorial(raw[t:], DATA[1].units); assert len(new) < 0x20000
         o, T = sw2_screens.archive(raw[:t], {**sw2_cards.members(raw, sw2_cards.raw()), 0x17e000: sw2_screens.member('CARD_HI', 0x17e000, s8c.unpack(raw[0x17e000:]))})

@@ -4,7 +4,7 @@ import os, struct, sys
 import numpy as np
 from PIL import Image
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import s8c, sw1_gfx as G
+import s8c, sw1_gfx as G, sw2_bg as B
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SETS = {0xa000: (0, 1, 2, 3), 0x20000: (4, 5, 6), 0x29800: (7, 18, 8, 9, 10, 11), 0x4a000: (12, 13), 0x52800: (14, 15, 16, 17)}        # which maps use which cells
 
@@ -65,6 +65,19 @@ def roll(d):
 CARDS = 'Executive Producer\nShoichiro Irimajiri', 'General Producer\nOji Hiroi', 'Original Character Design\nKosuke Fujishima', 'Music Composed and Directed by\nKohei Tanaka', 'Story and Screenplay\nSatoru Akahori'
 
 
+LAST = {0x147800: ((508, 330, 636, 446), 'The End', 34), 0x14b800: ((180, 190, 580, 260), 'And then...', 46)}       # after the roll: place on the 640 x 448 screen of what is replaced
+
+
+def last(d):
+    """two black pictures of EDDATA.ALL: one tile, then 10 x 14 tiles shown twice as wide; colours 0x8000 + grey * 0x421"""
+    N = {}
+    for o, (box, t, size) in LAST.items():
+        T = B.tiles(s8c.unpack(d[o:])).copy(); a = B.screen(T[1:141], 10); x0, y0, x1, y1 = box; im = Image.new('RGBA', (x1 - x0, y1 - y0), (0, 0, 0, 255))
+        G.text(im, (0, 0, x1 - x0, y1 - y0), t, (255,) * 3, font=G.S, align='l', size=size, hard=False)
+        g = np.array(im.convert('L').resize(((x1 - x0) // 2, y1 - y0), Image.BOX)).astype(int) >> 3; a[y0:y1, x0 // 2:x1 // 2] = np.where(g, 0x8000 | g * 0x421, 0); T[1:141] = B.cells(a); N[o] = B.untile(T)
+    return N
+
+
 def cards():
     """first five members of EDDATA.ALL, shown before the roll: 256 x 96 greys, 1 = black -> {place: picture}"""
     N = {}
@@ -74,6 +87,7 @@ def cards():
     return N
 
 if __name__ == '__main__':
+    for i, u in enumerate(last(open(ROOT + '/work/s2d3/SAKURA3/EDDATA.ALL', 'rb').read()).values()): Image.fromarray(((B.screen(B.tiles(u)[1:141], 10) & 31) * 8).astype(np.uint8)).resize((640, 448)).save(ROOT + '/work/last%d.png' % i)
     d = open(ROOT + '/work/s2d3/SAKURA3/EDSTF.ALL', 'rb').read(); m, N = roll(d); sh = Image.new('L', (325 * 10, 2080))
     k = 0
     for o, pages in SETS.items():
