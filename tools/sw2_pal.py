@@ -41,7 +41,22 @@ def clear(im): G.inpaint(im, (200, 17, 466, 46), lambda a: a.mean(-1) < 170, 2);
 def subtitle(im): G.blank(im, (0, 160, 640, 280), im.getpixel((5, 5))); put(im, (40, 170, 600, 260), '~ Thou Shalt Not Die ~', 54, (255, 100, 200), 'c', G.K)
 
 
-PICS = [('PBOOK_FL71[123].CMP', 'PBOOK_FL71?.PAL', 496, 288, 0, 'rows', window), ('PBOOK_FL81.CMP', 'PBOOK_FL81.PAL', 496, 336, 0, 'rows', clear),
+CHORUS = 'Run, swift as light, Imperial Combat Revue!', 'Roar with thunder, Imperial Combat Revue!'
+LYRICS = (('Even dreams scatter and fly; the capital freezes', 'Holding fast the light of love, warriors leap to the fray', 'To steel we pledge our very lives, maidens as one', 'Cutting down all evil, we show the world justice'),
+          ('The city lights fade and die; the capital cowers', 'We paint it in rainbow hues; warriors leap to the fray', 'Passion in the dawn, maidens light the way', 'Until all evil falls, we show the world justice'),
+          ('Darkness howls, torn asunder; the capital trembles', 'Our love song rings out; warriors leap to the fray', 'Hearts forged in steel, maidens clad in armor', 'Scattering evil before us, we show the world justice'))
+
+
+def lyrics(L):
+    """theme song under the opening film, six lines of 544 x 32: dark letters on the key colour (wording as in Sakura 1, sw1_gfx.KARA)"""
+    def op(im):
+        G.blank(im, (0, 0, 544, 192), (200, 200, 200, 255))
+        for k, t in enumerate(L + CHORUS): put(im, (4, k * 32, 540, k * 32 + 32), t, 23, al='c', font=G.B)
+        a = np.array(im); a[a[..., 0] > 135] = 255, 0, 255, 255; im.paste(Image.fromarray(a))
+    return op
+
+
+PICS = [*[('OB_D%d.CMP' % (k + 1), 'OB_D%d.PAL' % (k + 1), 544, 192, 0, 'rows', lyrics(L)) for k, L in enumerate(LYRICS)], ('PBOOK_FL71[123].CMP', 'PBOOK_FL71?.PAL', 496, 288, 0, 'rows', window), ('PBOOK_FL81.CMP', 'PBOOK_FL81.PAL', 496, 336, 0, 'rows', clear),
         ('KIMISINI.CMP', 'KIMISINI.CL', 640, 448, 1024, 'tiles', subtitle)]
 
 

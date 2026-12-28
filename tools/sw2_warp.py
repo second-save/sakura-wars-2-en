@@ -1,6 +1,6 @@
 """Test disc whose first scene (SK0101) starts a battle or is cut short (clone of build/sw2/DISC in build/warp2; only for QA):
 sw2_warp.py DISC bN         battle N at once (0..20)
-sw2_warp.py DISC SKeess     scene SKeess of the same disc, if its packed script fits in the room of SK0101
+sw2_warp.py DISC SKeess     scene SKeess of the same disc (disc 1: if its packed script fits in the room of SK0101; discs 2 and 3: the program believes that the first scene is there)
 sw2_warp.py DISC code HEX.. any script commands, e.g. c004 c000 0830 7ffe"""
 import glob, os, shutil, struct, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -24,7 +24,11 @@ def battle(n):
 src, what, *code = sys.argv[1:]
 out = ROOT + '/build/warp2'; shutil.rmtree(out, ignore_errors=True); os.makedirs(out)
 for f in glob.glob('%s/build/sw2/%s/*' % (ROOT, src)): subprocess.check_call(['cp', '-c', f, out])
-g = Gdi(out + '/disc.gdi'); lba, size = g.files['SAKURA1/SK0101.CMP'][:2]; raw = g.read('SAKURA1/SK0101.CMP')
+g = Gdi(out + '/disc.gdi')
+if src != 's2d1':                       # the table of the disc of each scene says that the first ones are on this disc; the directory entry of the scene is renamed
+    assert what[:2] == 'SK'; lba, _, at = g.files['SAKURA1/%s.CMP' % what]; s, o = divmod(at, 2048); d = bytearray(g.sectors(s, 1)); assert d[o + 33:o + 39] == what.encode(), d[o:o + 48]
+    d[o + 33:o + 39] = b'SK0101'; g.write_at(s, d); lba = g.files['1_SK2.BIN'][0]; b = bytearray(g.read('1_SK2.BIN')); assert b[0x3c354:0x3c358] == b'\1\0\1\0'; b[0x3c354:0x3c358] = struct.pack('<2H', int(src[3]), int(src[3])); g.write_at(lba, bytes(b)); print('New Game on', src, 'starts', what); sys.exit()
+lba, size = g.files['SAKURA1/SK0101.CMP'][:2]; raw = g.read('SAKURA1/SK0101.CMP')
 if what[:2] == 'SK':
     new = g.read('SAKURA1/%s.CMP' % what)
 else:
