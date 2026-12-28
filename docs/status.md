@@ -1,5 +1,6 @@
 # Status (update at every step)
 All games: film freeze fixed 2026-12-28 (`spread()` in `tools/sfd.py`: filler goes back in front of each picture); every disc rebuilt, sw1 repackaged. No files overlap on any disc (`work/overlap.py`).
+Memory checked 2026-12-28: Sakura 3/4 scripts had outgrown their 0x48000 bytes (fixed, asserted, `docs/formats-sw3.md`); Sakura 1 and Oogami allocate texts by file size, so longer ones are fine. `tools/grown.py KEY=BUILD` lists files bigger than the originals.
 Order of the last tests: Online, Kinematron, Oogami, 4, 3, 2; then `tools/release.py GAME 1.0` for each. The disk is nearly full: keep only the zip in dist/.
 ## Sakura 1: done, v1.0 packaged in dist/ (not published)
 Script, exe, staff roll, lettering, movies, both discs; release zip made with `tools/release.py sw1 1.0`, patches re-applied and verified.
@@ -41,5 +42,5 @@ Seen in game: title, memory card, main menu, options, all minigames, opening sce
 Left as is: Dream Passport.
 
 ## Sakura 4: script translated and reviewed (18,800 lines), first run fine
-Same engine and tools as 3: `tools/sw3_build.py s4` -> `build/sw4/s4`; texts `text/sw4` (script, exe, staff, movies), `text/sw4m` (tile game, viewer, map); pictures `tools/sw4_art_*.py`; films named `S4_NAME`; its .LIP files hold no text. A module short of room gets blanks of one byte (`) (`tools/sw3_mod.py`).
+Same engine and tools as 3: `tools/sw3_build.py s4` -> `build/sw4/s4`; texts `text/sw4` (script, exe, staff, movies), `text/sw4m` (tile game, viewer, map); pictures `tools/sw4_art_*.py`; films named `S4_NAME`; voiced lines in LIPSYNC1-4 (`text/sw4/lip.tsv`). A module short of room gets blanks of one byte (`) (`tools/sw3_mod.py`).
 Test: `tools/sw3_warp.py s4 S0210|G02`, `SAVE=save4 tools/fc.sh $PWD/build/warp3/disc.gdi`. Seen: start, memory card screens, new game up to the opening credits.
