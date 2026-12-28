@@ -1,7 +1,7 @@
 """Build the English Sakura 2 discs: sw2_build.py [--draft] [DISC..] (s2d1 s2d2 s2d3) -> build/sw2/DISC/disc.gdi.   --draft: lines without English show their number"""
 import glob, hashlib, multiprocessing, os, re, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import batches, s8c, sw2_battle, sw2_cards, sw2_db, sw2_exe, sw2_extra, sw2_gfx, sw2_lcd, sw2_movie, sw2_pages, sw2_pal, sw2_screens, sw2_sizes, sw2_staff, sw2_text as T
+import batches, s8c, sw2_battle, sw2_cards, sw2_db, sw2_exe, sw2_extra, sw2_gfx, sw2_lcd, sw2_movie, sw2_pages, sw2_pal, sw2_screens, sw2_sim, sw2_sizes, sw2_staff, sw2_text as T
 from disc import Disc
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DRAFT = '--draft' in sys.argv
@@ -143,7 +143,10 @@ def job(a):
         assert len(p) <= e, (name, 'would run into the data behind it')     # MGKNDATA: more members at fixed offsets
         return p.ljust(e, b'\0') + raw[e:]
     if kind == 'vdp1':
-        d = sw2_battle.vdp1(s8c.unpack(raw)); return s8c.pack(d, raw) if d else raw
+        raw, col = raw; b = os.path.basename(name)[:3]; u = s8c.unpack(raw); d = sw2_battle.vdp1(u) or u
+        d = sw2_sim.vdp1(d) if b == 'M92' else sw2_sim.directory(b, d, col) if b in sw2_sim.DIRECTORY else d
+        return s8c.pack(d, raw) if d is not u else raw
+    if kind == 'vdp2': return sw2_sim.vdp2(os.path.basename(name)[:3], raw)
     if kind == 'page': return s8c.pack(sw2_pages.patch(name, s8c.unpack(raw)), raw)
     if kind == 'movie': return movie(name, raw)
     if kind == 'info':
@@ -172,7 +175,8 @@ def build(key, pool):
         elif sw2_pal.wanted(f): jobs.append(('pal', f, D.read(f)))
         elif re.fullmatch(r'GOVER[KT]V1\.CMP|PBOOK_FL91A\.CMP', b): jobs.append(('page', f, D.read(f)))
         elif re.fullmatch(r'(PBOOK_|SINRAI|M_NAME|T_MARK|CMD_WIN|LIPS_[NT]|SAKUSENW|MINIGAME|INST_|MGSKDATA|MGKNDATA)\w*\.(CMP|CG|BIN)', b): jobs.append(('pic', f, D.read(f)))
-        elif re.fullmatch(r'M\d\dVDP1\.CMP', b): jobs.append(('vdp1', f, D.read(f)))
+        elif re.fullmatch(r'M\d\dVDP1\.CMP', b): jobs.append(('vdp1', f, (D.read(f), D.read(f[:-8] + 'COL.BIN') if b[:3] in sw2_sim.DIRECTORY else None)))
+        elif re.fullmatch(r'M9[123]VDP2\.CMP', b): jobs.append(('vdp2', f, D.read(f)))
         elif re.fullmatch(r'SK2MV_\d\d\.SFD', b): jobs.append(('movie', f, D.read(f)))
         elif b == 'INFONAME.BIN': jobs.append(('info', f, D.read(f)))
         elif b == 'LCD.ALL': jobs.append(('lcd', f, D.read(f)))
@@ -183,6 +187,7 @@ def build(key, pool):
         elif b == 'OMKMODE.BIN': jobs.append(('extra', f, D.read(f)))
         elif b == 'FNT4B.CMP': jobs.append(('font', f, D.read(f)))
     for (k, f, d), o in zip(jobs, pool.imap(job, jobs, 1)):
+        if k == 'vdp1': d = d[0]
         if k == 'info': o, info = o
         elif k in ('screen', 'game', 'staff', 'cards'): o, t = o; table.update(t)
         if o != d:
