@@ -19,8 +19,10 @@ def load(raw):
     return d, [d[at + x:d.index(b'\0', at + x)] for x in o]
 
 
-def save(raw, S):
-    d, packed = body(raw); at, n = struct.unpack_from('<2I', d, 4); assert n == len(S)
+def save(raw, S, edit=None):
+    d, packed = body(raw)
+    if edit: d = bytearray(d); edit(d); d = bytes(d)
+    at, n = struct.unpack_from('<2I', d, 4); assert n == len(S)
     at_ = {}; p = 4 * n
     for s in S:
         if s not in at_: at_[s] = p; p += len(s) + 1              # equal texts are stored once

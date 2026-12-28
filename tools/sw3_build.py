@@ -1,7 +1,7 @@
 """English build of Sakura 3 and 4: sw3_build.py s3d1 [s3d2 s3d3 s4] [--marker] -> build/sw3/DISC/disc.gdi, build/sw4/s4/disc.gdi. --marker: every message shows its id instead of the text"""
 import concurrent.futures, glob, hashlib, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import batches, disc, sw3_db, sw3_exe, sw3_font, sw3_gfx, sw3_lip, sw3_mod, sw3_movie, sw3_sys, sw3_text
+import batches, disc, sw3_db, sw3_exe, sw3_font, sw3_gfx, sw3_lip, sw3_mod, sw3_movie, sw3_sys, sw3_text, sw4_ending
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -26,13 +26,15 @@ def voiced(g):
 
 
 def script(raw, name, E, marker):
-    d, S = sw3_db.load(raw); n = 0
+    d, S = sw3_db.load(raw); n = 0; small = set()
     for k, _, op, jp in sw3_text.strings(raw):
         i = '%s:%d' % (name, k)
         t = ['%s The quick brown fox jumps over' % i.replace(':', '-'), 'the lazy dog. "Voilà, Grand Mère!"'] if marker else E.get(i)
+        if t and name == 'S0410' and 2531 <= k < 2954 and not marker:             # staff roll of Sakura 4 (from 2954 on: a chronology the game never shows)
+            t = [sw4_ending.roll(t[0])]; small |= {k} if t[0][1] else set(); t = [t[0][0]]
         if t: S[k] = b'//'.join(map(sw3_font.sjis, t)); n += 1
         if t and (op in (0x1200, 0x1100) or op == 0x17 and len(t) > 1) and not re.search('[@&*%]', ''.join(t)): S[k] = sw3_lip.squeeze(sw3_lip.half(S[k]))       # dialogue in one byte per letter: memory (sw3_db.ROOM); answers are centred by two-byte codes
-    return sw3_db.save(raw, S) if n else raw
+    return sw3_db.save(raw, S, (lambda d: sw4_ending.fonts(d, small)) if small else None) if n else raw
 
 
 def movie(name, d):
@@ -64,6 +66,8 @@ def build(key, marker):
     if not marker and g == 'sw4':                                           # remembered lines before the staff roll
         import sw4_art_memory as A
         for f, d in zip((A.DAT, A.IDX), A.captions(D.read(A.DAT), D.read(A.IDX))): D.replace(f, d)
+        for f, d in zip((sw4_ending.DAT, sw4_ending.IDX), sw4_ending.pictures(D.read(sw4_ending.DAT), D.read(sw4_ending.IDX))): D.replace(f, d)
+    if not marker and sw4_ending.BIN in D.g.files: D.replace(sw4_ending.BIN, sw4_ending.module(D.read(sw4_ending.BIN), g))          # longer lines in the staff roll
     if not marker and g == 'sw4': import sw4_art_mini; D.replace('MINIGAME/GAME0.CSD', sw4_art_mini.layout(D.read('MINIGAME/GAME0.CSD')))          # round and match plates
     if not marker:
         films = {f: ('S4_' if g == 'sw4' else '') + os.path.basename(f)[:-4] for f in D.g.files if f.endswith('.SFD')}; films = {f: n for f, n in films.items() if n in sw3_movie.HEAD or sw3_movie.subs(n)}

@@ -1,4 +1,4 @@
-"""Test disc on which New Game starts another scene (clone of build/sw3/DISC or build/sw4/s4 in build/warp3; only for QA): sw3_warp.py s3d1|s4 S0203 | MGTEST | EBG_VIEWER ... | G05 (a battle)
+"""Test disc on which New Game starts another scene (clone of build/sw3/DISC or build/sw4/s4 in build/warp3; only for QA): sw3_warp.py s3d1|s4 S0203 | MGTEST | EBG_VIEWER ... | G05 (a battle) | S0410:ed_main (one function of a scene, see sw3_func.py; HERO=1 sets the chosen heroine; there: the staff roll of Sakura 4)
 The directory entry of the disc's first script is named S0101.SBX and points to the wanted script."""
 import glob, os, shutil, struct, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -24,6 +24,16 @@ for f in glob.glob(glob.escape(frm) + '/*'): subprocess.check_call(['cp', '-c', 
 g = Gdi(out + '/disc.gdi')
 if what[0] == 'G' or what[0] == '#':     # a battle, or a number in the table of modes: see hook()
     b = bytearray(g.read('1ST_READ.BIN')); hook(b, what); g.write_at(g.files['1ST_READ.BIN'][0], bytes(b)); print('New Game on', src, 'starts', what); sys.exit()
+what, _, func = what.partition(':')
+if func:                                # main of the script becomes that function
+    import prs, sw3_db, sw3_func
+    f = next(n for n in g.files if os.path.basename(n) == what + '.SBX'); d, T = sw3_db.load(g.read(f)); d = bytearray(d); F = sw3_func.table(d); N = [T[r[0]].decode('cp932', 'replace') for r in F]
+    m, t = N.index('main'), F[N.index(func)]; at = 24 + 16 * m; struct.pack_into('<3I', d, at + 4, t[1] and t[1] - at & 0xffffffff, t[2], t[3] - at & 0xffffffff)
+    if 'HERO' in os.environ:            # the chosen heroine (variable 13) becomes this number
+        for o in range(24 + 16 * len(F), struct.unpack_from('<I', d, 4)[0], 2):
+            if d[o:o + 2] == b'\x13\x90': struct.pack_into('<H', d, o, 0x8000 | int(os.environ['HERO']))
+    z = prs.pack(bytes(d)); pad = bytes(-len(z) % 4); new = b'ASCR' + struct.pack('<3I', 8 + len(z + pad), len(d), len(z)) + z + pad + b'CPRS\0\0\0\0EOFC\0\0\0\0'
+    assert len(new) <= (g.files[f][1] + 2047) // 2048 * 2048; g.write_at(g.files[f][0], new.ljust(g.files[f][1], b'\0'))
 S = {os.path.basename(n)[:-4]: v for n, v in g.files.items() if n.endswith(('.SBX', '.SBN'))}
 first = min(n for n in S if n[0] == 'S' and n[1:].isdigit()); lba, size, _ = S[what]; s, o = divmod(S[first][2], 2048); d = bytearray(g.sectors(s, 1))
 assert d[o + 33:o + 38] == first.encode(), d[o:o + 48]

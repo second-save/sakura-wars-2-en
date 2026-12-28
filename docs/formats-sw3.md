@@ -25,3 +25,5 @@ Modules 100 (options; the NUL at 0x2692 is used as an empty text), 101 (memory c
 ADCG (tiles, may be shared between places), BPV1, PVRT; layouts that can be written: 1, 13, 9, 3, 16, 4 (code book + smaller copies), 18 (twiddled + smaller copies).
 ## Movies (SFDDATA/*.SFD, `tools/sw3_movie.py`)
 Subtitles `text/sw3/movies.tsv`; Japanese lettering only in the previews H301-H311 (redrawn) and the poem of HAN_G2 (subtitle). The build keeps encoded films in `build/cache3`.
+
+**Ending** (`ADVDATA/ENDING.BIN`, both games; commands `26xx` = `edSetFont`, `edSetString` ..): a line of the roll sits in a record of 76 bytes with 60 of text (30 two-byte letters); `sw4_ending.module` makes the records longer and fewer. Sakura 4's ending poem and first credits are pictures 99:n at the end of `NC_ALL1.DAT` (places in `GR.IDX`), otherwise a file of portraits. `tools/sw3_func.py` prints the functions of a script; `sw3_warp.py s4 S0410:ed_main` starts at one.
