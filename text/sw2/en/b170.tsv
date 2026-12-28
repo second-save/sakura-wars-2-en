@@ -1,0 +1,87 @@
+STNSYS00:14	Destroy the Hachiyou, the demon automaton Tsuchigumo is riding!
+STNSYS00:15	0 Message 1-2
+STNSYS00:32	Type A Mk. II. A demon automaton for close combat.
+STNSYS00:33	Type B. A demon automaton for ranged attacks. Can only hit one target.
+STNSYS00:34	Type C. A demon automaton for ranged attacks. Can hit several targets.
+STNSYS00:35	Type L Special. A close-combat Wakiji that can also make repairs.
+STNSYS00:36	Hachiyou. Destroy it and the exercise is over.
+STNSYS00:37	Enku. Destroy it to earn 100 extra points.
+STNSYS00:38	Steam Fire Arrow. Destroy it to earn 100 extra points.
+STNSYS00:39	Cross Flame. Destroy it to earn 100 extra points.
+STNSYS01:14	Destroy the Chiken, the demon automaton Mokujiki is riding!
+STNSYS01:32	Type B Mk. II. A demon automaton for ranged attacks. Can only hit one target.
+STNSYS01:36	Chiken. Destroy it and the exercise is over.
+STNSYS01:37	Enku. An unmanned support weapon developed by Mokujiki.
+STNSYS01:38	Steam Fire Arrow. An attack weapon developed by Mokujiki.
+STNSYS01:39	Cross Flame. An attack weapon by Mokujiki, an advance on the Flame.
+STNSYS01:40	Demon Caller. A factory that turns out one demon weapon after another.
+STNSYS01:41	Thunder Cannon. A powerful battery that outranges the Type B Wakiji.
+STNSYS02:14	Destroy the Dainichi Sword, the demon automaton Kongo is riding!
+STNSYS02:32	Gale. Built for long range. Its other abilities are fairly low.
+STNSYS02:33	Squall. Its blows fall as thick as rain. Quick on its feet, too.
+STNSYS02:34	Lightning. Not only can it make repairs, it is also very mobile.
+STNSYS02:35	Dragonlight. Good at everything, and the finest demon weapon ever made.
+STNSYS02:36	Dainichi Sword. Destroy it and the exercise is over.
+STNSYS02:38	Steam Fire Arrow. An attack weapon developed by Mokujiki. Very powerful.
+STNSYS02:41	Dimension Cannon. A long-range battery with high attack power.
+STNSYS03:14	This is a mock battle against Koubu Kai. Destroy Ogami's machine to win.
+STNSYS03:32	Koubu Kai, Ogami's machine. Destroy it and the exercise is over.
+STNSYS03:33	Koubu Kai, Sakura's machine. Average attack and defense, superior speed.
+STNSYS03:34	Koubu Kai, Sumire's machine. Average overall, but its special attack has a superb reach.
+STNSYS03:35	Koubu Kai, Maria's machine. Hits one target from afar, but its defense is low.
+STNSYS03:36	Koubu Kai, Kanna's machine. The Flower Division's best against a single target.
+STNSYS03:37	Koubu Kai, Iris's machine. Weak, but the only one with a healing special attack.
+STNSYS03:38	Koubu Kai, Kohran's machine. Hits several targets from afar. Low attack and defense.
+STNSYS03:39	Eisenkleid, Orihime's machine. Boasts the widest attack range, but can't fight up close.
+STNSYS03:40	Eisenkleid, Leni's machine. Top-class attack power, but fairly low defense.
+M92LOW:0	The beginner exercise takes place in Uguisudani. Your goal is to destroy the enemy's Hachiyou.
+M92LOW:1	The intermediate exercise takes place in Ikebukuro. Use the Tenbu to destroy the Chiken!
+M92LOW:2	The advanced exercise is a mock battle inside the Musashi. Beat Kongo's Dainichi Sword!
+M92LOW:3	A mock battle between Koubu Kai in front of the theater. Your target is the simulated Ogami.
+M92LOW:4	Let's begin the special exercise. To see a ranking's battle data, choose it with the cursor.
+M92LOW:5	Here you can check the battle data for first place in the special exercise.
+M92LOW:8	This is the battle record for first place in the special exercise.
+M92LOW:6	Here you can check the battle data for second place in the special exercise.
+M92LOW:9	This is the battle record for second place in the special exercise.
+M92LOW:7	Here you can check the battle data for third place in the special exercise.
+M92LOW:10	This is the battle record for third place in the special exercise.
+M92LOW:11	Let's begin the advanced exercise. To see a ranking's battle data, choose it with the cursor.
+M92LOW:12	Here you can check the battle data for first place in the advanced exercise.
+M92LOW:15	This is the battle record for first place in the advanced exercise.
+M92LOW:13	Here you can check the battle data for second place in the advanced exercise.
+M92LOW:16	This is the battle record for second place in the advanced exercise.
+M92LOW:14	Here you can check the battle data for third place in the advanced exercise.
+M92LOW:17	This is the battle record for third place in the advanced exercise.
+M92LOW:18	Let's begin the intermediate exercise. To see a ranking's battle data, choose it with the cursor.
+M92LOW:19	Here you can check the battle data for first place in the intermediate exercise.
+M92LOW:22	This is the battle record for first place in the intermediate exercise.
+M92LOW:20	Here you can check the battle data for second place in the intermediate exercise.
+M92LOW:23	This is the battle record for second place in the intermediate exercise.
+M92LOW:21	Here you can check the battle data for third place in the intermediate exercise.
+M92LOW:24	This is the battle record for third place in the intermediate exercise.
+M92LOW:25	Let's begin the beginner exercise. To see a ranking's battle data, choose it with the cursor.
+M92LOW:26	Here you can check the battle data for first place in the beginner exercise.
+M92LOW:29	This is the battle record for first place in the beginner exercise.
+M92LOW:27	Here you can check the battle data for second place in the beginner exercise.
+M92LOW:30	This is the battle record for second place in the beginner exercise.
+M92LOW:28	Here you can check the battle data for third place in the beginner exercise.
+M92LOW:31	This is the battle record for third place in the beginner exercise.
+M92LOW:32	What brilliant leadership! You really are the only captain for the Flower Division!
+M92LOW:33	Splendid results! Whatever enemy comes along now, you'll never lose!
+M92LOW:34	You've become quite skilled. Don't forget this rhythm in a real battle.
+M92LOW:35	You're moving well. It seems you've found your own way of fighting.
+M92LOW:36	That wasn't bad at all. Try to get results like this every time.
+M92LOW:37	Well, that was average. Fight more efficiently and you should do better.
+M92LOW:38	Not quite there yet, I'd say. But you do seem to have the basics down.
+M92LOW:39	You still need to work harder. Watch the enemy closely and you'll see how to respond.
+M92LOW:40	Those are terrible results. You have to get a better grasp of what each member can do.
+M92LOW:41	With results like these, a real battle would be far too dangerous. You need more practice.
+M92LOW:84	Were you watching, Ensign?
+M92LOW:100	Hmph! Is that all?
+M92LOW:103	Give 'em hell, Captain!
+M92LOW:114	Captain, fight for me too!
+M92LOW:115	Not bad at all, Captain!
+M92LOW:116	You're a sight to see, Captain!
+M92LOW:129	Big Brother... Iris is right here with you.
+M92LOW:150	Lookin' good, Ogami!
+M92LOW:215	Have at you, Combat Revue!

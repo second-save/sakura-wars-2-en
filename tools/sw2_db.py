@@ -82,7 +82,7 @@ def mes(d):
 def files():
     """(name, kind, raw content) of every text file, once per different content"""
     seen = set()
-    for pat, kind in (('SAKURA1/SK*.CMP', 'adv'), ('SAKURA2/SYS[0-9]*.MES', 'mes'), ('SAKURA2/EV*.MES', 'mes')):
+    for pat, kind in (('SAKURA1/SK*.CMP', 'adv'), ('SAKURA2/SYS[0-9]*.MES', 'mes'), ('SAKURA2/EV*.MES', 'mes'), ('SAKURA2/STNSYS*.MES', 'mes'), ('SAKURA2/M5[1-4]LOW.CMP', 'low'), ('SAKURA2/M92LOW.CMP', 'low')):       # the last three: the exercise battles
         for p in sorted(glob.glob(ROOT + '/work/s2d?/' + pat), key=os.path.basename):
             raw = open(p, 'rb').read(); n = os.path.basename(p)[:-4]
             if (n, raw) in seen or n in SKIP or (kind == 'adv' and not s8c.unpack(raw)):
@@ -93,6 +93,7 @@ def files():
 def records(kind, raw):
     if kind == 'adv':
         return adv(s8c.unpack(raw))
+    if kind == 'low': raw = s8c.unpack(raw)
     return [(i, text(u), SPK.get(h[0] >> 2, 'other%d' % (h[0] >> 2)), 'dlg') for i, o, h, u in mes(raw)]
 
 

@@ -1,7 +1,7 @@
 """Build the English Sakura 2 discs: sw2_build.py [--draft] [DISC..] (s2d1 s2d2 s2d3) -> build/sw2/DISC/disc.gdi.   --draft: lines without English show their number"""
 import glob, hashlib, multiprocessing, os, re, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import batches, s8c, sw2_battle, sw2_cards, sw2_db, sw2_exe, sw2_gfx, sw2_lcd, sw2_movie, sw2_pages, sw2_pal, sw2_screens, sw2_sizes, sw2_staff, sw2_text as T
+import batches, s8c, sw2_battle, sw2_cards, sw2_db, sw2_exe, sw2_extra, sw2_gfx, sw2_lcd, sw2_movie, sw2_pages, sw2_pal, sw2_screens, sw2_sizes, sw2_staff, sw2_text as T
 from disc import Disc
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DRAFT = '--draft' in sys.argv
@@ -86,7 +86,7 @@ def font(raw, P):
     d = bytearray(P.paint(s8c.unpack(raw))); o = sw2_exe.ADV_W - sw2_exe.FONT
     for p, (code, _) in P.code.items():
         d[o + code - 0x8140] = advance(p)
-    return s8c.pack(bytes(d), raw)
+    return s8c.pack(sw2_extra.font(bytes(d), P), raw)
 
 
 def script(raw):
@@ -127,6 +127,9 @@ def job(a):
         return script(raw)
     if kind == 'mes':
         return mes(raw)
+    if kind == 'extra': return sw2_extra.program(raw, DATA[1])
+    if kind == 'low':
+        return s8c.pack(mes(s8c.unpack(raw)), raw)
     if kind == 'pal':
         return s8c.pack(sw2_pal.patch(name, s8c.unpack(raw)), raw) if s8c.head(raw) else sw2_pal.patch(name, raw)
     if kind == 'screen':
@@ -164,7 +167,8 @@ def build(key, pool):
     for f in D.g.files:
         b = os.path.basename(f)
         if re.fullmatch(r'SK\d{4}\w*\.CMP', b) and b[:6] not in sw2_db.SKIP: jobs.append(('adv', f, D.read(f)))
-        elif re.fullmatch(r'(SYS\d+|EV\d+)\.MES', b): jobs.append(('mes', f, D.read(f)))
+        elif re.fullmatch(r'(SYS\d+|STNSYS\d+|EV\d+)\.MES', b): jobs.append(('mes', f, D.read(f)))
+        elif re.fullmatch(r'M(5[1-4]|92)LOW\.CMP', b): jobs.append(('low', f, D.read(f)))      # exercise battles: messages at the start of the packed file
         elif sw2_pal.wanted(f): jobs.append(('pal', f, D.read(f)))
         elif re.fullmatch(r'GOVER[KT]V1\.CMP|PBOOK_FL91A\.CMP', b): jobs.append(('page', f, D.read(f)))
         elif re.fullmatch(r'(PBOOK_|SINRAI|M_NAME|T_MARK|CMD_WIN|LIPS_[NT]|SAKUSENW|MINIGAME|INST_|MGSKDATA|MGKNDATA)\w*\.(CMP|CG|BIN)', b): jobs.append(('pic', f, D.read(f)))
@@ -176,6 +180,7 @@ def build(key, pool):
         elif b in GAMES: jobs.append(('game', f, D.read(f)))
         elif b == 'CARD_HI.ALL': jobs.append(('cards', f, D.read(f)))
         elif re.match(r'LOAD(DK)?\d', b) or b.split('.')[0] in sw2_screens.names(): jobs.append(('screen', f, D.read(f)))
+        elif b == 'OMKMODE.BIN': jobs.append(('extra', f, D.read(f)))
         elif b == 'FNT4B.CMP': jobs.append(('font', f, D.read(f)))
     for (k, f, d), o in zip(jobs, pool.imap(job, jobs, 1)):
         if k == 'info': o, info = o
