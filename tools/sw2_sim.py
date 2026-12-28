@@ -38,6 +38,8 @@ def vdp1(d):
     for i, t in enumerate(LEVELS): edit(0x7c280 + i * 0x500, 80, 32, lambda p: (p.__setitem__(slice(None), 15), sprite(p, (2, 0, 78, 32), t, 21, 1, None, G.B)))
     for i, t in enumerate(('Start', 'Data')): edit(0x7d680 + i * 0x680, 80, 40, lambda p: sprite(p, (12, 8, 72, 32), t, 22, 1, None, G.B, 12))
     for i, t in enumerate(DANS): edit(0x7e540 + i * 0xb00, 128, 44, lambda p: sprite(p, (10, 8, 110, 38), t, 26, 15 if i < 2 else 14, 1))
+    def points(p): m = mask(32, 22, 'pts', 19, G.C); p[:] = np.where(m > .1, np.round(14 - 13 * m), 0)
+    edit(0x8d200, 32, 22, points)          # after the total
     for g in range(3):
         o = 0x8dd80 + g * 0x3800; edit(o, 336, 44, lambda p: sprite(p, (24, 8, 310, 36), 'Start %s Exercise' % LEVELS[g + 1], 25, 15, 2, sample=30))
         for k, t in enumerate(RANKS): edit(o + 0x1d00 + k * 0x900, 96, 48, lambda p: sprite(p, (14, 6 + 2 * k, 76, 37 + 2 * k), t, 28, 15, 3, sample='mode'))
@@ -129,7 +131,7 @@ if __name__ == '__main__':
     for g in range(3):
         put(0x8dd80 + g * 0x3800, 336, 44, 0, 660 + g * 52)
         for k in range(3): put(0x8dd80 + g * 0x3800 + 0x1d00 + k * 0x900, 96, 48, 350 + k * 100, 660 + g * 52)
-    s.save(ROOT + '/work/sim_gfx.png'); s = Image.new('RGB', (1290, 1250), (0, 90, 0))
+    put(0x8d200, 32, 22, 700, 455); s.save(ROOT + '/work/sim_gfx.png'); s = Image.new('RGB', (1290, 1250), (0, 90, 0))
     for j, n in enumerate(DIRECTORY):
         f = ROOT + '/work/s2d1/SAKURA2/' + n; P = parts(vdp2(n, open(f + 'VDP2.CMP', 'rb').read())); k = np.frombuffer(P[1][2], '>u4').astype(int) // 2; t = np.frombuffer(P[2][2], 'u1').reshape(-1, 32, 32)
         s.paste(Image.fromarray(colours(P[0][2])[np.concatenate([np.concatenate(t[k[r * 10:r * 10 + 10]], 1) for r in range(14)])]).resize((640, 448)), (j * 645, 0)); col = open(f + 'COL.BIN', 'rb').read()

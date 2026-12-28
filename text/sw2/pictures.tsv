@@ -348,6 +348,10 @@
 @ PBOOK_FL4.CMP 0x11300 64x48,64x48 arrow
 0	Prev
 1	Next
+@ CMD_WIN.CMP 0x2c00 128x32,144x32,96x32
+0	Items
+1	Options
+2	Back
 @ CMD_WIN.CMP 0x7a00 128x32,160x32
 0	Settings
 1	Fine Tuning
