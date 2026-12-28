@@ -4,9 +4,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sw2_exe import sh4
 BASE = 0x8c010000
 ROOM = 96                               # room for the routine WIDTH
-AT = {'sw3': dict(type=0x8c10cb2e, put=(0x8c0f2f44, 0x8c0f300c), mod=0x8c0db8bc, line=0x8c0f2e10, grid=0x8c0f2556, ascii=0x8c0f28ac, asciiend=0x8c0f28fc, skip=0x8c0f291a, next=0x8c0f2bf6,
+AT = {'sw3': dict(type=0x8c10cb2e, hangup=0x8c22106b, put=(0x8c0f2f44, 0x8c0f300c), mod=0x8c0db8bc, line=0x8c0f2e10, grid=0x8c0f2556, ascii=0x8c0f28ac, asciiend=0x8c0f28fc, skip=0x8c0f291a, next=0x8c0f2bf6,
                   strlen=(0x8c117ef0, 0x8c0d56b0), centre=0x8c117e40, table=0x8c22d574),   # table of the widths: over the texts of the developers' battle map selector
-      'sw4': dict(type=0x8c1008a6, put=(0x8c14de90, 0x8c14df50), mod=0x8c0dd160, line=0x8c14dd68, grid=0x8c14d4be, ascii=0x8c14d808, asciiend=0x8c14d858, skip=0x8c14d876, next=0x8c14db52,
+      'sw4': dict(type=0x8c1008a6, hangup=0x8c21a4ff, put=(0x8c14de90, 0x8c14df50), mod=0x8c0dd160, line=0x8c14dd68, grid=0x8c14d4be, ascii=0x8c14d808, asciiend=0x8c14d858, skip=0x8c14d876, next=0x8c14db52,
                   strlen=(0x8c10bfc8, 0x8c0d6dfc), centre=0x8c10bf18, table=None,                 # None: in the room the English menu texts leave
                   spare=[[0x8c220b1d, 0x8c220c2b], [0x8c220d88, 0x8c220f34], [0x8c2269ac, 0x8c226a84]])}         # developers' error texts, dialog test, battle map names
 FIRST, COUNT = 0x8140, 0x313            # codes with a width: 8140 (space, signs) .. 829a (letters) .. 8452 (accents, see sw3_font); 0 = keep the advance of the text
@@ -262,6 +262,11 @@ def typing(d, a):
     put(d, a + 2, struct.pack('<4H', 0x8860, 0x8b00, 0x73ff, 9), a + 10, bytes.fromhex('de01e3601c000c61')); put(d, a, bytes.fromhex('1360'), a + 2, b'')       # mov r1,r0; cmp/eq #96,r0; bf; add #-1,r3
 
 
+def hangup(d, a):
+    """a text without a pointer of its own (the program adds 1 to the one before): replaced in its place"""
+    o = a - BASE; e = d.index(b'\0', o); t = b"(To`hang`up`the`portable`Kinematron,//I`press`the`blue`button...)"; assert d[o:o + 4] == '（携'.encode('cp932') and len(t) <= e - o; d[o:e] = t.ljust(e - o, b'\0')
+
+
 def pack(d, base, T, spare=0, extra=()):
     """T = {address: (new bytes, offsets of its pointers)}: put the new texts into the room of the old ones. extra = more room [start, end]. Returns the free areas"""
     old, free = bytes(d), []
@@ -318,7 +323,7 @@ def program(d, game, widths, sjis, code):
     need = 191 + ROOM + 3 + (0 if A['table'] else COUNT); free = pack(d, BASE, T, need, A.get('spare', ())); f = next(f for f in free if f[1] - f[0] >= need); at = f[0] + 3 & ~3
     table = A['table'] or at + ROOM + 190
     if game == 'sw4': options(d)
-    text(d, A, widths, table); answers(d, A, at, table); ascii(d, A, at + ROOM, code); typing(d, A['type'])
+    text(d, A, widths, table); answers(d, A, at, table); ascii(d, A, at + ROOM, code); typing(d, A['type']); hangup(d, A['hangup'])
     return sum(e - a for a, e in free) - need
 
 
