@@ -16,7 +16,7 @@ FIXED = {'sw3': {'MGBJ': {0x3c23b: 'You beat Mell!', 0x3c24e: 'Mell beat you...'
          'MGRU': {0x345d3: 'Special Rules', 0x345e8: ' Rate 1-100', 0x34600: 'Cie'}, 'MGSLOT': {0x28f8b: 'Board Game', 0x28f98: '@fm13,0 @fm26,0Closed', 0x28fb3: 'Machine closed'},
          'APPEND': {0x27ccf: 'Not available yet.', 0x28474: 'Not available yet.'},
          'EYECATCH': {0x11787: '@x@li0,0@c0@fs16,21@fi0,0@lm0,22Atk @fs14,21', 0x117c0: ' @fs16,21Def @fs14,21', 0x117e3: '\n@fs16,21Mov @fs14,21', 0x11805: ' @fs16,21Def @fs14,21'}},
-         'sw4': {'EYECATCH': {0xf845: '   Overall Ability'}, 'MGJT': {0x3765b: 'To Capital set', 0x3766e: 'To Paris set', 0x37681: "Don't reset", 0x3773e: ' ', 0x37c33: 'Quit a winner?'}}}      # no pointer of their own: replaced in place
+         'sw4': {'EYECATCH': {0xf845: '   Overall Ability'}, 'MGJT': {0x366a8: '    ???', 0x3765b: 'To Capital set', 0x3766e: 'To Paris set', 0x37681: "Don't reset", 0x3773e: ' ', 0x37c33: 'Quit a winner?'}}}      # no pointer of their own: replaced in place
 
 SPARE = {'MOVE': [(0x188d9, 0x189ad)]}          # error messages for the developers: room for the English
 
@@ -56,7 +56,10 @@ def put(d, f, E, g):
             old = struct.unpack_from('<I', d, lit)[0] - FILES[f] + 51; assert d[old:old + 5] == '大神'.encode('cp932') + b'\0' and d[add] == 51 and d[add + 1] >> 4 == 7
             struct.pack_into('<I', d, lit, new); d[add:add + 2] = b'\x09\0'
     for a, t in FIXED[g].get(name(f), {}).items():
-        b = sw3_exe.short(t, sw3_font.sjis).replace(b'\x81\x40', b'`'); e = d.index(b'\0', a); assert len(b) <= e - a, t; d[a:e] = b.ljust(e - a, b'\0')
+        b = sw3_exe.short(t, sw3_font.sjis).replace(b'\x81\x40', b'`'); e = d.index(b'\0', a)
+        while (e + 1) % 4 and not d[e + 1]: e += 1          # filling up to the next word
+        assert len(b) <= e - a, t
+        d[a:e] = b.ljust(e - a, b'\0')
 
 
 def units(disc='s3d1'):
