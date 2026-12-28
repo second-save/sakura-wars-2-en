@@ -153,6 +153,7 @@ def job(a):
         o, t = sw2_screens.archive(raw, sw2_battle.info(raw)); return o, t
     if kind == 'lcd': return sw2_lcd.patch(raw)
     if kind == 'staff': return sw2_screens.archive(*sw2_staff.roll(raw))
+    if kind == 'names': return sw2_screens.archive(raw, sw2_staff.cards())
     if kind == 'cards':
         t = sw2_cards.TEXT; new = sw2_cards.tutorial(raw[t:], DATA[1].units); assert len(new) < 0x20000
         o, T = sw2_screens.archive(raw[:t], {**sw2_cards.members(raw, sw2_cards.raw()), 0x17e000: sw2_screens.member('CARD_HI', 0x17e000, s8c.unpack(raw[0x17e000:]))})
@@ -181,6 +182,7 @@ def build(key, pool):
         elif b == 'INFONAME.BIN': jobs.append(('info', f, D.read(f)))
         elif b == 'LCD.ALL': jobs.append(('lcd', f, D.read(f)))
         elif b == 'EDSTF.ALL': jobs.append(('staff', f, D.read(f)))
+        elif b == 'EDDATA.ALL': jobs.append(('names', f, D.read(f)))
         elif b in GAMES: jobs.append(('game', f, D.read(f)))
         elif b == 'CARD_HI.ALL': jobs.append(('cards', f, D.read(f)))
         elif re.match(r'LOAD(DK)?\d', b) or b.split('.')[0] in sw2_screens.names(): jobs.append(('screen', f, D.read(f)))
@@ -189,7 +191,7 @@ def build(key, pool):
     for (k, f, d), o in zip(jobs, pool.imap(job, jobs, 1)):
         if k == 'vdp1': d = d[0]
         if k == 'info': o, info = o
-        elif k in ('screen', 'game', 'staff', 'cards'): o, t = o; table.update(t)
+        elif k in ('screen', 'game', 'staff', 'names', 'cards'): o, t = o; table.update(t)
         if o != d:
             D.replace(f, o)
             if k not in ('adv', 'mes', 'movie') and not f.endswith('.ALL') and len(o) != len(d): size[os.path.basename(f).split('.')[0]] = len(d), len(o)

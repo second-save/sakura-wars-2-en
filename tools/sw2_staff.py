@@ -1,5 +1,5 @@
 """Staff roll of Sakura 2 (SAKURA3/EDSTF.ALL): 20 maps of 0x800 bytes (rows of 10 cells, big-endian, cell x 2; 51 rows), then 5 packed sets of 32x32 grey cells. text/sw2/staff.tsv
-roll(d) -> (English maps, {place: unpacked cells}).   sw2_staff.py -> work/staff.png"""
+roll(d) -> (English maps, {place: unpacked cells}).   cards() = the title cards before it.   sw2_staff.py -> work/staff.png"""
 import os, struct, sys
 import numpy as np
 from PIL import Image
@@ -61,10 +61,23 @@ def roll(d):
     return bytes(out), N
 
 
+
+CARDS = 'Executive Producer\nShoichiro Irimajiri', 'General Producer\nOji Hiroi', 'Original Character Design\nKosuke Fujishima', 'Music Composed and Directed by\nKohei Tanaka', 'Story and Screenplay\nSatoru Akahori'
+
+
+def cards():
+    """first five members of EDDATA.ALL, shown before the roll: 256 x 96 greys, 1 = black -> {place: picture}"""
+    N = {}
+    for i, t in enumerate(CARDS):
+        im = Image.new('L', (256, 96), 1).convert('RGBA'); a, b = t.split('\n')
+        G.text(im, (10, 16, 254, 46), a, (227,) * 3, font=G.C, align='l', maxs=23, hard=False); G.text(im, (40, 48, 254, 80), b, (206,) * 3, align='l', maxs=26, hard=False); N[i * 0x1000] = np.maximum(np.array(im.convert('L')), 1).tobytes()
+    return N
+
 if __name__ == '__main__':
     d = open(ROOT + '/work/s2d3/SAKURA3/EDSTF.ALL', 'rb').read(); m, N = roll(d); sh = Image.new('L', (325 * 10, 2080))
     k = 0
     for o, pages in SETS.items():
         c = np.frombuffer(N[o], np.uint8).reshape(-1, 32, 32)
         for p in pages: sh.paste(Image.fromarray(page(m, p, c)[:1035]), (k % 10 * 325, k // 10 * 1040)); k += 1
+    for i, u in enumerate(cards().values()): sh.paste(Image.fromarray(np.frombuffer(u, np.uint8).reshape(96, 256)), (i * 260, 1984))
     sh.save(ROOT + '/work/staff.png')
