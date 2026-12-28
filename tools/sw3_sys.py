@@ -80,8 +80,9 @@ def texts(m, d):
 # heads of the memory card files: 16 bytes name + 32 bytes comment; the program writes chapter (Ａ), part (b) and time (xx:xx) at fixed places
 COMMENT = {'ｻｸﾗ3 ｼｽﾃﾑ ﾌｧｲﾙ  サクラ大戦３': 'SAKURA3 SYSTEM  Sakura Wars 3', 'ｻｸﾗ3 ｾｰﾌﾞ ﾌｧｲﾙ  サクラ大戦３  Ａ話b': 'SAKURA3 SAVE    Sakura 3, Ep. Ａ  b',
            'ｻｸﾗ3 ﾁｭｳﾀﾞﾝﾌｧｲﾙ サクラ大戦３  Ａ話b 戦闘中断ﾌｧｲﾙ': 'SAKURA3 BATTLE  Sakura 3, Ep. Ａ  b Battle Save '}
-COMMENT4 = {'ｻｸﾗ4 ｼｽﾃﾑ ﾌｧｲﾙ  サクラ大戦４': 'SAKURA4 SYSTEM  Sakura Wars 4', 'ｻｸﾗ4 ｹﾞｰﾑ ﾌｧｲﾙ  サクラ大戦４  第Ａ幕  xx:xx': 'SAKURA4 SAVE    Sakura 4,  Act  Ａ    xx:xx',
-            'ｻｸﾗ4 ﾁｭｳﾀﾞﾝﾌｧｲﾙ サクラ大戦４  Ａ    戦闘中断ﾌｧｲﾙ': 'SAKURA4 BATTLE  Sakura 4, Act Ａ    Battle Save '}
+# Sakura 4 also writes two bytes at 12 (blank) and the part at 20
+COMMENT4 = {'ｻｸﾗ4 ｼｽﾃﾑ ﾌｧｲﾙ  サクラ大戦４': 'SAKURA4 SYSTEM  Sakura Wars 4', 'ｻｸﾗ4 ｹﾞｰﾑ ﾌｧｲﾙ  サクラ大戦４  第Ａ幕  xx:xx': 'SAKURA4 SAVE    Sakura 4 Act    Ａ    xx:xx',
+            'ｻｸﾗ4 ﾁｭｳﾀﾞﾝﾌｧｲﾙ サクラ大戦４  Ａ    戦闘中断ﾌｧｲﾙ': 'SAKURA4 BATTLE  Sakura 4 Act  Ａ    Battle Save '}
 
 
 def patch(d, comment=COMMENT, heads=8):

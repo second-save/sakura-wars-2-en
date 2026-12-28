@@ -16,7 +16,7 @@ FIXED = {'sw3': {'MGBJ': {0x3c23b: 'You beat Mell!', 0x3c24e: 'Mell beat you...'
          'MGRU': {0x345d3: 'Special Rules', 0x345e8: ' Rate 1-100', 0x34600: 'Cie'}, 'MGSLOT': {0x28f8b: 'Board Game', 0x28f98: '@fm13,0 @fm26,0Closed', 0x28fb3: 'Machine closed'},
          'APPEND': {0x27ccf: 'Not available yet.', 0x28474: 'Not available yet.'},
          'EYECATCH': {0x11787: '@x@li0,0@c0@fs16,21@fi0,0@lm0,22Atk @fs14,21', 0x117c0: ' @fs16,21Def @fs14,21', 0x117e3: '\n@fs16,21Mov @fs14,21', 0x11805: ' @fs16,21Def @fs14,21'}},
-         'sw4': {'EYECATCH': {0xf845: '   Overall Ability'}, 'MGJT': {0x366a8: '    ???', 0x3765b: 'To Capital set', 0x3766e: 'To Paris set', 0x37681: "Don't reset", 0x3773e: ' ', 0x37c33: 'Quit a winner?'}}}      # no pointer of their own: replaced in place
+         'sw4': {'EYECATCH': {0xf845: '   Overall Ability'}, 'MGJT': {0x366a8: '   ???', 0x3765b: 'To Capital set', 0x3766e: 'To Paris set', 0x37681: "Don't reset", 0x3773e: ' ', 0x37c33: 'Quit a winner?'}}}      # no pointer of their own: replaced in place
 
 SPARE = {'MOVE': [(0x188d9, 0x189ad)]}          # error messages for the developers: room for the English
 
