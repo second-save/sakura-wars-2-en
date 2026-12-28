@@ -27,11 +27,11 @@ def _(im):
     for i, t in enumerate(['Hanabi', 'Erica', 'Glycine', 'Coquelicot', 'Lobelia', 'Ogami']): word(im, (8, 10 + i * 40, 116, 40 + i * 40), t, (144, 238, 144) if t == 'Ogami' else (255, 144, 255), (0, 0, 0), 1.6, align='l', font=S, size=20)
 
 
-def upright(t, x, y, h, ink):
-    """a narrow plate written downwards"""
-    def op(im): fill(im, (x, y, x + 22, y + h), lambda a: (np.ptp(a, -1) > 60) | (a.max(-1) < 130), 1); word(im, (x, y, x + 22, y + h), t, ink, (0, 0, 0), 1.4, rot=270, font=B)
+def narrow(t, x, y, h, ink):
+    """level words on a narrow plate"""
+    def op(im): fill(im, (x, y, x + 22, y + h), lambda a: (np.ptp(a, -1) > 60) | (a.max(-1) < 130), 1); word(im, (x - 1, y, x + 23, y + h), t, ink, (0, 0, 0), 1.2, font=C, maxs=13, lead=1.1)
     return op
 
 
 WHITE = (255, 255, 255)
-T[Q + '#1'] = both(upright('Captain', 213, 62, 56, (255, 255, 120)), upright('Vice Capt.', 21, 158, 56, (176, 160, 255)))
+T[Q + '#1'] = both(narrow('Capt.', 213, 62, 56, (255, 255, 120)), narrow('Vice\nCapt.', 21, 158, 56, (176, 160, 255)))

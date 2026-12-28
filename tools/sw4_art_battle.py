@@ -124,19 +124,19 @@ def tactics(im):
 T[UI % 0] = tactics
 
 
-# --- opening of the first battle: brush title in one column --------------------------------------------------------------------
-def column(box, t, ink, size):
-    def op(im): bg = G.mode(im, (0, 0, 9, 9)); im.paste(bg, box); word(im, box, t, ink, font=K, size=size, rot=270)
+# --- opening of the first battle: brush title --------------------------------------------------------------------
+def column(box, t, ink, size, at=(4, 92, 252, 164)):
+    def op(im): bg = G.mode(im, (0, 0, 9, 9)); im.paste(bg, box); word(im, at, t, ink, font=K, size=size)
     return op
 
 
-T[P + 'G01/E/EV01001EFF00.BT1@984#0'] = column((92, 8, 164, 248), 'Sakura Wars 4 ', WHITE, 36)
-T[P + 'G01/E/EV01001EFF00.BT1@20aec#0'] = column((92, 4, 164, 252), '~ Fall in Love, Maiden ~ ', WHITE, 25)
+T[P + 'G01/E/EV01001EFF00.BT1@984#0'] = column((92, 8, 164, 248), 'Sakura Wars 4', WHITE, 38)
+T[P + 'G01/E/EV01001EFF00.BT1@20aec#0'] = column((92, 4, 164, 252), '~ Fall in Love, Maiden ~', WHITE, 26)
 
 # --- cards of CG_ALL1.DAT ---------------------------------------------------------------------------------------------------------
 import sw3_art_titles as P3, sw4_art_system as P4       # logos of the title screens
 CG = 's4:ADVDATA/CG_ALL1.DAT@%s#0'
-T[CG % '4904008'] = column((280, 100, 360, 330), 'Fall in Love, Maiden ', BLACK, 27)
+T[CG % '4904008'] = column((280, 100, 360, 330), 'Fall in Love, Maiden ', BLACK, 30, (120, 180, 520, 250))
 
 
 def end(y):
@@ -208,11 +208,11 @@ def _(im):
 
 NAMES = ['Ogami', 'Sakura', 'Sumire', 'Maria', 'Kanna', 'Erica', 'Glycine', 'Coquelicot', 'Lobelia', 'Hanabi']
 def board(y, xs, types, w, ink, steps=1):
-    """xs = places of the names, on a grid of 8 pixels; types = places of the names of the machines, read downwards; steps = coarser greys for the picture without room"""
+    """xs = places of the names, on a grid of 8 pixels; types = places of the names of the machines; steps = coarser greys for the picture without room"""
     def op(im):
         old = im.copy()
         for x, t in xs: im.paste(im.crop((x - 1, y - 9, x + w, y - 2)), (x - 1, y - 1)); letter(im, (x, y - 2, x + 31, y + 7), t, [(ink,) * 3], 7, font=B, align='l')
-        for r, t in types: im.paste(G.mode(im, r), r); word(im, r, t, WHITE, font=S, rot=270, size=11 if '\n' in t else 12, align='l', lead=.95)
+        for r, t in types: im.paste(G.mode(im, r), r); word(im, (r[0], r[1] + 2, r[0] + 46, r[1] + (26 if '\n' in t else 14)), t, WHITE, font=S, size=11, align='l', lead=.95)
         a = np.array(im); k = np.asarray(old) != a; k[..., 3] = False; a[k] = a[k] // steps * steps; return Image.fromarray(a)
     return op
 

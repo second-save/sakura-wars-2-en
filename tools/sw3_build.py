@@ -68,6 +68,9 @@ def build(key, marker):
         for f, d in zip((A.DAT, A.IDX), A.captions(D.read(A.DAT), D.read(A.IDX))): D.replace(f, d)
         for f, d in zip((sw4_ending.DAT, sw4_ending.IDX), sw4_ending.pictures(D.read(sw4_ending.DAT), D.read(sw4_ending.IDX))): D.replace(f, d)
     if not marker and sw4_ending.BIN in D.g.files: D.replace(sw4_ending.BIN, sw4_ending.module(D.read(sw4_ending.BIN), g))          # longer lines in the staff roll
+    if not marker and g == 'sw4':                                           # poem and title menu in rows
+        import sw4_art_opening, sw4_art_system
+        for f, op in ('SLG/G01/E/EV01001EFF00.BE1', sw4_art_opening.mask), ('SYSDATA/TITLEMENU.CBD', sw4_art_system.layout), ('SYSDATA/SYSTEMSEQ.BIN', sw4_art_system.keys): D.replace(f, op(D.read(f)))
     if not marker and g == 'sw4': import sw4_art_mini; D.replace('MINIGAME/GAME0.CSD', sw4_art_mini.layout(D.read('MINIGAME/GAME0.CSD')))          # round and match plates
     if not marker:
         films = {f: ('S4_' if g == 'sw4' else '') + os.path.basename(f)[:-4] for f in D.g.files if f.endswith('.SFD')}; films = {f: n for f, n in films.items() if n in sw3_movie.HEAD or sw3_movie.subs(n)}

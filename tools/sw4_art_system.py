@@ -88,11 +88,24 @@ T[A + 'EYECATCH/EYEC_DTS01.CBD@4b71c#0'] = logo((.3591, 12.76, .3612, 279.09), s
 T[A + 'EYECATCH/EYEC_DTS02.CBD@34c14#0'] = logo((.3581, 13, .3572, 280.21), sat=26)
 
 
-# --- title menu: columns read downwards, as the Japanese ----------------------------------------------------------------------
+# --- title menu: level lines; layout() turns the columns of the Japanese into rows ----------------------------------------------
+MENU = ('New Game', 24), ('Continue', 24), ('Resume Battle', 24), ('Options', 24), ('A Long Day\nat the Theater', 48)       # text, height of its strip (120 wide)
+
+
 @functools.partial(T.__setitem__, Y + 'TITLEMENU.CBD@0#2')
 def _(im):
     clear(im, (0, 0, 122, 163))
-    for x, t in (97, 'A Long Day at the Theater'), (73, 'Options'), (49, 'Resume Battle'), (25, 'Continue'), (1, 'New Game'): word(im, (x, 1, x + 23, 148), t, WHITE, WHITE, .3, font=C, rot=270, align='l', size=18 if t[0] != 'A' else 16)
+    y = 0
+    for t, h in MENU: word(im, (1, y, 120, y + h), t, WHITE, WHITE, .3, font=C, align='l', size=21 if h == 24 else 20, lead=1); y += h
+
+
+def layout(d):
+    """TITLEMENU.CBD: the last ten sprites are the five entries, each plain and lit (one quad: x, y = centre, w, h; u0 v0 u1 v1)"""
+    d = bytearray(d); P = [m.start() + 72 for m in re.finditer(b'NJSP', d)][-10:]
+    for i, (x, (t, h)) in enumerate(zip((404, 436, 468, 500, 532), MENU)):
+        v = sum(k for _, k in MENU[:i])
+        for q in P[2 * i:2 * i + 2]: assert struct.unpack_from('<f', d, q + 4)[0] == x; struct.pack_into('<4f', d, q + 4, 470, 216 + v * 1.17 + h / 2, 120, h); struct.pack_into('<4f', d, q + 48, 0, v / 256, 120 / 256, (v + h) / 256)
+    return bytes(d)
 
 
 T[A + 'EYECATCH/EYEC_DTS00.CBD@33864#0'] = column(['Save', 'Squad Status', 'Options', 'Return to Title', 'Resume Game'], (48, 43, 210, 73), 34.5, WHITE, size=23, font=K)
@@ -102,7 +115,7 @@ T[A + 'EYECATCH/EYEC_DTS00.CBD@33864#0'] = column(['Save', 'Squad Status', 'Opti
 @functools.partial(T.__setitem__, Y + 'SAVEMENU.CBD@0#4')
 def _(im):
     fill(im, (120, 4, 144, 51), dark(75), 1); clear(im, (144, 4, 168, 51))
-    for x, c in (120, (18, 20, 42)), (144, WHITE): word(im, (x, 4, x + 24, 52), 'Back', c, font=S, rot=270, size=19)
+    for x, c in (120, (18, 20, 42)), (144, WHITE): word(im, (x, 16, x + 24, 40), 'Back', c, font=C, maxs=15)
     for x, y, r, t in ((20, 99.6, 15.4, 'From'), (60, 99.6, 15.4, 'From'), (20, 139.6, 15.4, 'To'), (60, 139.6, 15.4, 'To'), (18, 177.6, 13.6, 'From'), (54, 177.6, 13.6, 'From'), (18, 213.6, 13.6, 'To'), (54, 213.6, 13.6, 'To')):
         a = np.asarray(im.crop((int(x - r), int(y - r), int(x + r), int(y + r)))).reshape(-1, 4); o = a.astype(int).sum(-1); ink, back = (tuple(int(v) for v in a[i][:3]) for i in (o.argmax(), o.argmin()))
         for q, c in (r + 2.8, ink), (r, back):       # the tail of the Japanese letter ran into the ring
@@ -238,3 +251,11 @@ def _(im): clear(im, (30, 100, 256, 155)); word(im, (32, 112, 224, 144), 'Ogami 
 D = '• %s Division'
 for i, L in enumerate((['Flower', 'Crimson', 'Azure', 'Guardian', 'Battle', 'Capital', 'Paris'], ['Eastern', 'Grown-Up', 'Mini', 'Shining Star', 'Noble', 'Gold-Silver', 'Rival'], ['Cherry', 'Gourmet', 'Martial Way', 'Stylish', 'Gag', '~ Absolute Justice ~'])):
     T[P % '68bf8#%d' % i] = column([t if '~' in t else D % t for t in L], (0, 5, 256, 35), 35.6, PINK, stroke=WINE, sw=1.8, size=19, font=S)
+
+
+def keys(b):
+    """SYSTEMSEQ.BIN: the title menu now runs downwards, but only knows Left (0x08..) and Right (0x04..): Up (0x20..) and Down (0x10..) count as these, and no longer as keys of their own"""
+    b = bytearray(b)
+    for a, old, new in (0xb6b8, 0x20000000, 0), (0xb6c0, 0x10000000, 0), (0xb6c4, 0x08000000, 0x28000000), (0xb6c8, 0x04000000, 0x14000000):
+        assert struct.unpack_from('<I', b, a)[0] == old; struct.pack_into('<I', b, a, new)
+    return bytes(b)

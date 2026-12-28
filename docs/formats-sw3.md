@@ -27,3 +27,7 @@ ADCG (tiles, may be shared between places), BPV1, PVRT; layouts that can be writ
 Subtitles `text/sw3/movies.tsv`; Japanese lettering only in the previews H301-H311 (redrawn) and the poem of HAN_G2 (subtitle). The build keeps encoded films in `build/cache3`.
 
 **Ending** (`ADVDATA/ENDING.BIN`, both games; commands `26xx` = `edSetFont`, `edSetString` ..): a line of the roll sits in a record of 76 bytes with 60 of text (30 two-byte letters); `sw4_ending.module` makes the records longer and fewer. Sakura 4's ending poem and first credits are pictures 99:n at the end of `NC_ALL1.DAT` (places in `GR.IDX`), otherwise a file of portraits. `tools/sw3_func.py` prints the functions of a script; `sw3_warp.py s4 S0410:ed_main` starts at one.
+## Sakura 4: columns made into rows
+- Title menu: `SYSDATA/TITLEMENU.CBD`, last ten `NJSP` sprites = five entries, plain then lit; quad at tag+72 (centre x, y, w, h), uv at +48 (`sw4_art_system.layout`). Its code is `SYSDATA/SYSTEMSEQ.BIN` (base `8c6386c0`); `8c643c90` turns the pad into 3 up, 4 down, 5 left, 6 right and the menu only knows 5 and 6 (`sw4_art_system.keys`).
+- Poem of the first battle: `SLG/G01/E/EV01001EFF00.BE1`, eight black covers from 0x1014, step 0xb0, four corners of 20 bytes (`sw4_art_opening.mask`).
+- Pad masks: 0x80000000 A, 0x40000000 B, 0x20000000 up, 0x10000000 down, 0x08000000 left, 0x04000000 right.

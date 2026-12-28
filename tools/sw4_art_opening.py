@@ -19,12 +19,26 @@ def coarse(im, n=3):
 
 
 # --- poem ---------------------------------------------------------------------------------------------------------------------
-# EV01001EFF00.BE1 uncovers it in eight steps: columns x 400-640, 300-400, 201-300, 0-200, each first above, then below y; no letter may cross these lines
+# EV01001EFF00.BE1 uncovers it in eight steps: a black cover per line, then one that leaves its first part free. The Japanese has columns; mask() makes them rows
+POEM = (165, 'Life is short,', 'so fall in love, ye maidens,'), (215, 'before the crimson', 'fades from your lips,'), (265, 'before the hot blood', 'cools within you,'), (315, 'for there may be no', 'tomorrow.')     # middle of the line, first and second part
+ROWS = 0, 190, 240, 290, 480
+def split(a): return round(110 + ImageFont.truetype(K, 28).getlength(a + ' '))
+
+
+def mask(d):
+    """eight covers of four corners (x, y, then three numbers): each line whole, then its second part"""
+    d = bytearray(d)
+    for i in range(8):
+        r = i // 2; x = split(POEM[r][1]) - 3 if i % 2 else 0
+        for k, (cx, cy) in enumerate(((x, ROWS[r]), (x, ROWS[r + 1]), (640, ROWS[r]), (640, ROWS[r + 1]))):
+            q = 0x1014 + 0xb0 * i + 20 * k; old = struct.unpack_from('<5i', d, q); assert old[2:] == (0, 0, 0) and 0 <= old[0] <= 640 and 0 <= old[1] <= 480, (i, k, old); struct.pack_into('<2i', d, q, cx, cy)
+    return bytes(d)
+
+
 @functools.partial(T.__setitem__, CG % '56dc808')
 def _(im):
     im.paste(BLACK + (255,), (0, 0) + im.size)
-    for x, y, a, b in ((465, 160, 'Life is short,', 'so fall in love, ye maidens,'), (367, 160, 'before the', 'crimson fades from your lips,'), (269, 220, 'before the hot blood', 'cools within you,'), (171, 250, 'for there may be no', 'tomorrow.')):
-        for t, r in (a, (x - 30, 30, x + 30, y - 2)), (b, (x - 30, y + 6, x + 30, 470)): word(im, r, t, WHITE, font=K, size=24, rot=270, align='l')
+    for y, a, b in POEM: word(im, (110, y - 22, 638, y + 22), a, WHITE, font=K, size=28, align='l'); word(im, (split(a), y - 22, 638, y + 22), b, WHITE, font=K, size=28, align='l')
     coarse(im)
 
 
@@ -103,16 +117,18 @@ T[CG % '58fa808'], T[CG % '5905008'] = logo(-45, -81, False), logo(-45, -33, Tru
 # --- place plates -------------------------------------------------------------------------------------------------------------------
 def place(face, *labels):
     """face = rectangles that hold lettering; each row there gets its own see-through black back"""
+    F = C       # narrow letters: the plate is made for a column
+
     def op(im):
         for x0, y0, x1, y1 in face:
             a = np.array(im); c = a[y0:y1, x0:x1]; q = np.where(c[..., :3].max(-1) > 0, 255, c[..., 3]); a[y0:y1, x0:x1] = 0; a[y0:y1, x0:x1, 3] = q.min(1)[:, None]; im.paste(Image.fromarray(a))
-        for r, t, z in labels: word(im, r, t, PALE, shadow=(2, 2, BLACK), font=S, size=z, rot=270)
+        for r, t, z in labels: word(im, r, t, PALE, shadow=(1, 1, BLACK), font=F, size=z, lead=1.05)
     return op
 
 
-T[CG % '5918008'] = place([(78, 34, 116, 102), (14, 102, 58, 236)], ((66, 8, 116, 122), 'Asakusa', 24), ((6, 68, 64, 246), 'Hanayashiki', 32))
-T[CG % '591b008'] = place([(76, 34, 116, 102), (19, 74, 58, 254)], ((68, 8, 120, 122), 'Ginza', 32), ((6, 70, 64, 246), 'Grand Imperial\nTheater', 25))
-T[CG % '591e808'] = place([(62, 12, 98, 206), (12, 138, 60, 268)], ((54, 6, 104, 210), 'Super-Dreadnought\nAir Battleship', 21), ((4, 118, 60, 296), 'Mikasa', 46))
+T[CG % '5918008'] = place([(78, 34, 116, 102), (14, 102, 58, 236)], ((70, 44, 130, 90), 'Asakusa', 17), ((4, 130, 68, 200), 'Hana-\nyashiki', 20))
+T[CG % '591b008'] = place([(76, 34, 116, 102), (19, 74, 58, 254)], ((70, 44, 130, 90), 'Ginza', 21), ((4, 110, 68, 220), 'Grand\nImperial\nTheater', 19))
+T[CG % '591e808'] = place([(62, 12, 98, 206), (12, 138, 60, 268)], ((54, 20, 104, 200), 'Super-\nDread-\nnought\nAir\nBattle-\nship', 16), ((4, 190, 68, 240), 'Mikasa', 23))
 
 
 # --- enemy cards ----------------------------------------------------------------------------------------------------------------------
@@ -122,15 +138,15 @@ def enemy(old, *labels):
         for x0, y0, x1, y1 in old: m[y0:y1, x0:x1] = ((a.min(-1) > 150) & (np.ptp(a, -1) < 50))[y0:y1, x0:x1]
         m = wide(m, 9); fill(im, (0, 0) + im.size, lambda _: m, 0)
         for r, t, z in labels:
-            L = Image.new('RGBA', im.size); word(L, r, t, BLACK, BLACK, 3, font=K, size=z, rot=270, align='l'); im.alpha_composite(flat(soft(L.getchannel('A'), 2.5, .8), BLACK)); word(im, r, t, WHITE, font=K, size=z, rot=270, align='l')
+            L = Image.new('RGBA', im.size); word(L, r, t, BLACK, BLACK, 3, font=K, size=z, align='l'); im.alpha_composite(flat(soft(L.getchannel('A'), 2.5, .8), BLACK)); word(im, r, t, WHITE, font=K, size=z, align='l')
     return op
 
 
-KIND = (128, 106, 164, 300), 'Demon Automaton', 25
-T[CG % '5921808'] = enemy([(128, 106, 164, 246), (76, 204, 118, 286)], KIND, ((74, 150, 120, 320), 'Steam Oni', 34))
-T[CG % '5961008'] = enemy([(128, 106, 164, 244), (76, 208, 114, 346)], KIND, ((74, 150, 120, 360), 'Shikami', 38))
-T[CG % '59a5008'] = enemy([(128, 106, 164, 244), (76, 166, 118, 346)], KIND, ((74, 150, 120, 360), 'Hakushiki', 38))
-T[CG % '59e9808'] = enemy([(72, 164, 154, 330)], ((76, 164, 150, 372), 'Shintai', 56))
+KIND = (40, 160, 300, 196), 'Demon Automaton', 26
+T[CG % '5921808'] = enemy([(128, 106, 164, 246), (76, 204, 118, 286)], KIND, ((40, 196, 300, 250), 'Steam Oni', 42))
+T[CG % '5961008'] = enemy([(128, 106, 164, 244), (76, 208, 114, 346)], KIND, ((40, 196, 300, 250), 'Shikami', 42))
+T[CG % '59a5008'] = enemy([(128, 106, 164, 244), (76, 166, 118, 346)], KIND, ((40, 196, 300, 250), 'Hakushiki', 42))
+T[CG % '59e9808'] = enemy([(72, 164, 154, 330)], ((40, 190, 320, 270), 'Shintai', 58))
 
 
 # --- status plates ------------------------------------------------------------------------------------------------------------------------
