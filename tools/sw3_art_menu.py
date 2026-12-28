@@ -17,7 +17,7 @@ def ict(right):
 for n, t in ('3ffdc', ['Imperial CR', 'Capital News', 'Paris News', 'Paris Wide', 'Crystal of\nDestiny']), ('454a0', ['Homepage', 'Download', 'Watch Drama', 'Explanation']): T['s3d1:ADVDATA/CINEMA/ICT.CBD@%s#0' % n] = ict(t)
 FLOORS = ['1st Floor', 'Shower Room', 'Storeroom', "Lobelia's Room", 'Command Room', 'Hangar']
 for n in 0, 1: T['s3d1:ADVDATA/ELEVATOR.CSD@1b0c#%d' % n] = rows(FLOORS, 18, 14, 150, 20, 32, dark(70 if n == 0 else 26), (20, 8, 0), 18, grow=1)
-T['s3d1:ADVDATA/EYECATCH/EYEC_DTS01.CBD@4a9e0#3'] = rows(['Save', 'Squad Status', 'Options', 'Return to Title', 'Resume Game'], 30, 4, 184, 30, 32, None, (255, 255, 255), 23, font=K, align='l')
+T['s3d1:ADVDATA/EYECATCH/EYEC_DTS01.CBD@4a9e0#3'] = both(lambda im: clear(im, (24, 2, 48, 164)), rows(['Save', 'Squad Status', 'Options', 'Return to Title', 'Resume Game'], 44, 4, 184, 30, 32, None, (255, 255, 255), 23, font=K, align='l'))
 Q = 's3d1:ADVDATA/EYECATCH/TAIN_DTS.CBD@3fec8'
 
 

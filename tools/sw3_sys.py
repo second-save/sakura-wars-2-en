@@ -11,6 +11,7 @@ def width(s, m, h): return sw3_font.width(s) / 26 * CELL[m] * h / 100
 
 def enc(s):
     """"_" after a code keeps a digit of the text away from its number; such a digit is written as a full-width one"""
+    if re.search('[：／]', s): return b''.join(c.encode('cp932') for c in re.sub(r'(!x(?:=|\+)\d+)_9', r'\1９', s))          # the program writes digits at fixed places
     out = b''
     for k, p in enumerate(re.split(r'(![a-z](?:[=+]\d+)?)_?', s)):
         if k % 2: out += p.encode(); continue
@@ -43,7 +44,7 @@ TEXT = {100: {0x25cd: 'Settings', 0x25f2: 'Preferences', 0x261b: 'System', 0x264
               0x7e3d: 'Import the system file/of "Sakura Wars 2"/for Dreamcast.', 0x7e84: 'Return to system file selection.', 0x7ea5: 'There is no Sakura Wars/system file/on this memory card.',
               0x7eea: 'There is no Sakura Wars 2/system file/on this memory card.', 0x7f31: 'Save to this system file/and continue the game.'},
         102: {0x61d4: '!x=400!y=138Ep. 0!d!x=325!y=170Dummy Data!d', 0x6488: 'Save', 0x64a5: 'Delete', 0x64c0: 'Cancel', 0x64dd: 'Continue', 0x6845: 'Watch Drama', 0x6899: 'Drama File', 0x714f: 'Load',
-              0x68db: '!x=308!y=202Date:!d!x+100!h=50_2000/00/00!d', 0x6e6f: 'Suspended Battle', 0x6e8e: '!x=308!y=202Play Time!d!x=439_9!d!x+20_9!d!x+18:!d!x+17_9!d!x+20_9!d!o',
+              0x68db: '!x=308!y=202Date:   !d!x+100!h=50２０００／００／００!d', 0x6e6f: 'Suspended Battle', 0x6e8e: '!x=308!y=202Play　Time!d!x=439_9!d!x+20_9!d!x+18：!d!x+17_9!d!x+20_9!d!o',
               0x6ff3: 'Memory Card Game', 0x7016: '"Two in Paris"', 0x703b: 'Erica Fontaine', 0x7066: 'Glycine Bleumer', 0x7093: 'Coquelicot', 0x70b0: 'Lobelia Carlini', 0x70d9: '!v=100!x=325!y=202Hanabi Kitaoji!d', 0x7126: 'Other Program'}}
 for y, x, at, items in ((202, 297, (0x270a, 0x273b, 0x275e, 0x2787), ('Slow', 'Normal', 'Fast')), (232, 297, (0x27db, 0x280e, 0x2835), ('Stereo', 'Mono')), (262, 318, (0x2891, 0x28be, 0x28e1), ('On', 'Off')),
                         (292, 318, (0x292d, 0x295a, 0x297d), ('On', 'Off')), (322, 318, (0x29d3, 0x29fe, 0x2a21), ('On', 'Off')), (232, 318, (0x2a71, 0x2a9e, 0x2ac1), ('On', 'Off')), (292, 318, (0x2b40, 0x2b6b, 0x2b8e), ('Typed', 'Instant'))):
@@ -70,6 +71,7 @@ def texts(m, d):
     for a, t in T.items():
         j = J(a); assert re.search('[ぁ-んァ-ヶ一-龠／-ｚ]', j), (hex(a), j)
         b = b'//'.join(sw3_exe.short(x, sw3_font.sjis) for x in t.split('/')) if m == 101 else enc(t if t[0] == '!' else centred(j, t, m))
+        if '：' in j and m == 102: assert b.rindex(b'!d') == j.encode('cp932').rindex(b'!d') and len(b) == len(j.encode('cp932')), t
         P = [o for o in range(0, len(d) - 3, 4) if struct.unpack_from('<I', d, o)[0] == a]; assert P, hex(a)
         out[a] = b + b'\0', P
     return out

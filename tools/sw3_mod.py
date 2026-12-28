@@ -14,7 +14,8 @@ DEV = re.compile(r'^[A-Za-z_\[]+ ?: |エラー|メモリ不足|失敗|不正|ワ
 
 FIXED = {'sw3': {'MGBJ': {0x3c23b: 'You beat Mell!', 0x3c24e: 'Mell beat you...', 0x3c261: 'A draw with Mell...', 0x3c278: 'Results', 0x3c281: 'Order'}, 'MGPOK': {0x375ab: 'Results'},
          'MGRU': {0x345d3: 'Special Rules', 0x345e8: ' Rate 1-100', 0x34600: 'Cie'}, 'MGSLOT': {0x28f8b: 'Board Game', 0x28f98: '@fm13,0 @fm26,0Closed', 0x28fb3: 'Machine closed'},
-         'APPEND': {0x27ccf: 'Not available yet.', 0x28474: 'Not available yet.'}},
+         'APPEND': {0x27ccf: 'Not available yet.', 0x28474: 'Not available yet.'},
+         'EYECATCH': {0x11787: '@x@li0,0@c0@fs16,21@fi0,0@lm0,22Atk @fs14,21', 0x117c0: ' @fs16,21Def @fs14,21', 0x117e3: '\n@fs16,21Mov @fs14,21', 0x11805: ' @fs16,21Def @fs14,21'}},
          'sw4': {'EYECATCH': {0xf845: '   Overall Ability'}, 'MGJT': {0x3765b: 'To Capital set', 0x3766e: 'To Paris set', 0x37681: "Don't reset", 0x3773e: ' ', 0x37c33: 'Quit a winner?'}}}      # no pointer of their own: replaced in place
 
 SPARE = {'MOVE': [(0x188d9, 0x189ad)]}          # error messages for the developers: room for the English
@@ -50,7 +51,7 @@ def put(d, f, E, g):
         try: sw3_exe.pack(d, FILES[f], T)
         except (AssertionError, StopIteration): d[:] = old; sw3_exe.pack(d, FILES[f], {a: (b.replace(b'\x81\x40', b'`') if re.search(b'[a-z]', b) else b, P) for a, (b, P) in T.items()}, 0, [(a + FILES[f], e + FILES[f]) for a, e in SPARE.get(name(f), ())])          # no room: blanks of one byte
     for a, t in FIXED[g].get(name(f), {}).items():
-        b = sw3_exe.short(t, sw3_font.sjis); e = d.index(b'\0', a); assert len(b) <= e - a, t; d[a:e] = b.ljust(e - a, b'\0')
+        b = sw3_exe.short(t, sw3_font.sjis).replace(b'\x81\x40', b'`'); e = d.index(b'\0', a); assert len(b) <= e - a, t; d[a:e] = b.ljust(e - a, b'\0')
 
 
 def units(disc='s3d1'):
