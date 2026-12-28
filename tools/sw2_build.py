@@ -90,11 +90,9 @@ def font(raw, P):
 
 
 def script(raw):
-    if not s8c.head(raw):
-        return raw
     E, d = DATA[0], s8c.unpack(raw)
     H, L = T.parse(d); R = {i: E.get((s, spk)) for i, s, spk, form in sw2_db.adv(d) if sw2_db.translatable(s)}
-    return T.build(d, [R.get(i) or u for i, u in enumerate(L, 1)], raw)
+    return T.build(d, [R.get(i) or u for i, u in enumerate(L, 1)], raw) if any(R.values()) else raw
 
 
 def mes(d):

@@ -34,7 +34,7 @@ def text(u):
 
 
 def commands(d):
-    H = struct.unpack_from('<6I', d); w = struct.unpack_from('<%dH' % ((H[2] - H[5]) // 2), d, H[5]); c = []
+    H = struct.unpack_from('<6I', d); o = H[5] if H[5] < H[2] else H[0]; w = struct.unpack_from('<%dH' % ((H[2] - o) // 2), d, o); c = []        # tiny scripts end before 0x580
     for x in w:
         if x == 0x7ffe:
             yield c; c = []
@@ -85,7 +85,7 @@ def files():
     for pat, kind in (('SAKURA1/SK*.CMP', 'adv'), ('SAKURA2/SYS[0-9]*.MES', 'mes'), ('SAKURA2/EV*.MES', 'mes')):
         for p in sorted(glob.glob(ROOT + '/work/s2d?/' + pat), key=os.path.basename):
             raw = open(p, 'rb').read(); n = os.path.basename(p)[:-4]
-            if (n, raw) in seen or n in SKIP or (kind == 'adv' and not s8c.head(raw)):
+            if (n, raw) in seen or n in SKIP or (kind == 'adv' and not s8c.unpack(raw)):
                 continue
             seen.add((n, raw)); yield n, kind, raw
 

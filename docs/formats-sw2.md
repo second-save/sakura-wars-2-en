@@ -25,3 +25,8 @@
 - `MGKNDATA.BIN` = packed font, then more members at fixed byte offsets (0x718, 0x5ea4, 0x8fa4) known to `0000KANN.BIN`: only the first block is rewritten, in place, the rest is kept (once lost: Kanna's minigame hung on a black screen).
 - Card game (`0000DAIF.BIN`, `tools/sw2_cards.py`): sprites in `CARD_DAT.ALL` (SEGA SPR), shown from `CARD_HI.ALL` at twice the size; two 20x14 tile maps there (motto, Showdown); 166 tutorial messages at its end (0x3f1000), English in `text/sw2/cards.txt`, drawn by the program with 16 units a letter -> patched to the letter widths (`sw2_exe.cards`).
 - `tools/sw2_left.py`: Shift-JIS Japanese left on the built discs, packed members included.
+## Found late (28 Dec)
+- S8C has small forms (header bytes 0x90/0xa0/0xb0 + kind, or `s8x`/`s4x`/`S4x`): `s8c.small()`. SK1306 (the cast's farewell, disc 3) uses one; the other small members are sprites and tiles without lettering.
+- Discs and scenes: u16 table at file 0x3c354 of `1_SK2.BIN` (disc of each scene, in the order of the SKnnnn.BIN names). A scene also needs its episode's `SYNCnn.CMP`. `sw2_warp.py` renames both to SK0101/SYNC01.
+- Text drawer in SK2_ADV.BIN (8cec54ea): voiced lines get one letter pair per tick of the SYNC file, as many ticks as the Japanese has letters. When the voice ends the rest is printed, except in scenes that can't be skipped, where a longer English line froze the game: branch at 0x5a3a changed (`sw2_exe.adv`), the rest now appears one pair per frame.
+- Opening lyrics: `OB_D1..3.CMP`, 544x192, 8-bit, six lines of 32 (`sw2_pal.lyrics`).

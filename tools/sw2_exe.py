@@ -54,6 +54,7 @@ def adv(d):
     d = bytearray(d)
     cols(d, 0x550a, 0x5cac, 0x5cda, 0x5cfc, 0x5d20, 0x431ce, 0x431fc, 0x4321e, 0x43242)
     put(d, 0x5d80, 0x8cf48704, AT['grid1'], '<I'); put(d, 0x4326c, 0x8cf4a73a, AT['grid2'], '<I')
+    put(d, 0x5a3a, 0x8b02, 0x8b07)      # scenes that can't be skipped: letters left when the voice ends still appear (English has more than the voice's ticks)
     return bytes(d)
 
 
