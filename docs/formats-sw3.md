@@ -13,6 +13,8 @@ Ghidra: `GP=work/ghidra4 tools/dec.sh sw3 OUT.c ADDR|in:ADDR|ref:ADDR`, `1ST_REA
 - UNITS/*.BC, chunk `BTLA`: number of parts, their offsets from +8; the first BPV1 = full name in the cut-in, 3 rows of 128x32 that continue each other (384x32), text from x = 16. No sprite table in the file (the program places it).
 ## Voiced lines (ADVDATA/LIPSYNCn.LIP, `tools/sw3_lip.py`)
 A message with a voice (`1200` in the script, voice number before it) shows the text of this file, not the script's. ~870 lines exist only here (battle shouts, casino, hub, scenes whose script string is empty): `text/sw3/lip.tsv`. The program sets aside 0x57800 bytes, so letters are written with one byte.
+Sakura 4 has four files (0x577fc bytes each). Where the script holds only the first letter or other words than the recording, `lip.tsv` has the recorded line and wins (compare: `work/lipdiff.py`).
+**Memory:** a script unpacks into 0x48000 bytes and LIPSYNC follows directly: a longer script destroys the voiced texts (garbage cells in voiced lines). So dialogue is stored in one byte per letter, equal texts once (`sw3_db.ROOM` is asserted), and the typing routine counts the one-byte blank ` (`sw3_exe.typing`): English appears word by word.
 ## Lists of answers
 `8c117df0` centres them by the number of characters; `sw3_exe.WIDTH` replaces the count by the real width.
 ## Modes

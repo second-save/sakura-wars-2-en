@@ -42,8 +42,8 @@ def half(b):
 
 
 def squeeze(b):
-    """English: blanks, commas and full stops in one byte (` is a blank for the parser, sw3_exe.ascii)"""
-    one = {b'\x81\x40': b'`', b'\x81\x43': b',', b'\x81\x44': b'.'}
+    """English: blanks and common signs in one byte (` is a blank for the parser, sw3_exe.ascii)"""
+    one = {b'\x81\x40': b'`', b'\x81\x43': b',', b'\x81\x44': b'.', b'\x81\x49': b'!', b'\x81\x48': b'?', b'\x81\x66': b"'"}
     out, i = bytearray(), 0
     while i < len(b):
         n = 2 if 0x81 <= b[i] <= 0x9f or b[i] >= 0xe0 else 1; c = b[i:i + n]; out += one.get(c, c); i += n
@@ -55,8 +55,8 @@ def norm(b):
     return ''.join(c for c in b.decode('cp932', 'replace') if c.isalnum() or c == 'ー') or b
 
 
-def patch(d, scripts, own={}, blank=False):
-    """scripts = [(original script, new script)]; every voiced text that belongs to a translated message is replaced; own = {voice: text} for the others and where the script has only the first letter or other words (work: compare the two); blank = one-byte blanks, for room"""
+def patch(d, scripts, own={}):
+    """scripts = [(original script, new script)]; every voiced text that belongs to a translated message is replaced; own = {voice: text} for the others and where the script has only the first letter or other words (work: compare the two)"""
     E = {}
     for old, new in scripts:
         a, b = sw3_db.load(old)[1], sw3_db.load(new)[1]
@@ -68,8 +68,7 @@ def patch(d, scripts, own={}, blank=False):
     for v, a, b in T:
         t = text(d, a); e = own.get(v) or E.get((v, norm(t))) or E.get(norm(t)) or E.get(v)
         if e is None: left.append((v, t)); e = t
-        else: e = half(e)
-        if blank: e = squeeze(e)
+        else: e = squeeze(half(e))
         lip = d[b:next(x for x in ends if x > b)]
         for x in (e + b'\0', lip):
             if x not in at: at[x] = base + len(body); body += x                # equal texts and equal movements are stored once

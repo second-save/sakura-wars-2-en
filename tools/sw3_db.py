@@ -3,6 +3,7 @@ import os, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import prs
 MAGIC = b'\xba\xaf\x55\xcc'
+ROOM = 0x48000                          # memory for a script; the text of the voices (LIPSYNC) comes right after it
 
 
 def body(raw):
@@ -20,10 +21,13 @@ def load(raw):
 
 def save(raw, S):
     d, packed = body(raw); at, n = struct.unpack_from('<2I', d, 4); assert n == len(S)
-    o, p = [], 4 * n
-    for s in S: o.append(p); p += len(s) + 1
+    at_ = {}; p = 4 * n
+    for s in S:
+        if s not in at_: at_[s] = p; p += len(s) + 1              # equal texts are stored once
+    o = [at_[s] for s in S]
 
-    d = d[:at] + struct.pack('<%dI' % n, *o) + b''.join(s + b'\0' for s in S)
+    d = d[:at] + struct.pack('<%dI' % n, *o) + b''.join(s + b'\0' for s in at_)
+    assert len(d) + 4 <= ROOM, 'script too long: %d' % len(d)
     if packed is None: d += b'@' * (4 - len(d) % 4); return b'ASCR' + struct.pack('<I', len(d)) + d + b'EOFC\0\0\0\0'
     d += b'@' * (4 - len(d) % 4); z = prs.pack(d); pad = bytes(-len(z) % 4)
     return b'ASCR' + struct.pack('<3I', 8 + len(z + pad), len(d), len(z)) + z + pad + b'CPRS\0\0\0\0EOFC\0\0\0\0'

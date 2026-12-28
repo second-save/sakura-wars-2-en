@@ -1,5 +1,5 @@
 """English build of Sakura 3 and 4: sw3_build.py s3d1 [s3d2 s3d3 s4] [--marker] -> build/sw3/DISC/disc.gdi, build/sw4/s4/disc.gdi. --marker: every message shows its id instead of the text"""
-import concurrent.futures, glob, hashlib, os, sys
+import concurrent.futures, glob, hashlib, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import batches, disc, sw3_db, sw3_exe, sw3_font, sw3_gfx, sw3_lip, sw3_mod, sw3_movie, sw3_sys, sw3_text
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -27,10 +27,11 @@ def voiced(g):
 
 def script(raw, name, E, marker):
     d, S = sw3_db.load(raw); n = 0
-    for k, _, _, jp in sw3_text.strings(raw):
+    for k, _, op, jp in sw3_text.strings(raw):
         i = '%s:%d' % (name, k)
         t = ['%s The quick brown fox jumps over' % i.replace(':', '-'), 'the lazy dog. "Voilà, Grand Mère!"'] if marker else E.get(i)
         if t: S[k] = b'//'.join(map(sw3_font.sjis, t)); n += 1
+        if t and (op in (0x1200, 0x1100) or op == 0x17 and len(t) > 1) and not re.search('[@&*%]', ''.join(t)): S[k] = sw3_lip.squeeze(sw3_lip.half(S[k]))       # dialogue in one byte per letter: memory (sw3_db.ROOM); answers are centred by two-byte codes
     return sw3_db.save(raw, S) if n else raw
 
 
@@ -57,7 +58,7 @@ def build(key, marker):
             raw = D.read(f); new = script(raw, os.path.basename(f)[:-4], E, marker)
             if new != raw: D.replace(f, new); pairs.append((raw, new))
     if not marker:
-        for f in [f for f in D.g.files if f.endswith('.LIP')]: new, left = sw3_lip.patch(D.read(f), pairs, voiced(g), g == 'sw4'); D.replace(f, new); assert not left, left[:9]
+        for f in [f for f in D.g.files if f.endswith('.LIP')]: new, left = sw3_lip.patch(D.read(f), pairs, voiced(g)); D.replace(f, new); assert not left, left[:9]
     D.replace('SYSLIST.AFS', sw3_sys.patch(D.read('SYSLIST.AFS'), *(() if g == 'sw3' else (sw3_sys.COMMENT4, 16))))
     if not marker: print(key, 'pictures', sw3_gfx.patch(D, key))
     if not marker and g == 'sw4':                                           # remembered lines before the staff roll
