@@ -48,3 +48,9 @@ Test: `tools/sw3_warp.py s4 S0210|G02`, `SAVE=save4 tools/fc.sh $PWD/build/warp3
 Sideways lettering made level 2026-12-28 (rule in `docs/decisions.md`). Seen in game: title menu (Up/Down work too), opening poem, brush title. Only checked as pictures: place plates, enemy cards, machine names, "Back" of the save menu, and the Capt. / Vice Capt. plates of Sakura 3. The other games followed the same day. Seen in game: Sakura 1 loading screen and Koi-Koi name plate; Sakura 2 loading screen, card menu and rival plates; Oogami script contents (rows, Up/Down), page tabs L/R, bromides and autographs panels, Speed board and menu. Only checked as pictures: Sakura 2 battle loading strip, names on the Oogami bromides, the ladies' boards in Speed, ticket stubs, Online streamer and Onsen Card (online only). Upright letters one below the other: Online streamer and Onsen Card. Left turned in the texture because the game turns it upright: Online "GUIDE #0", "Double Four".
 
 **CHD (2026-12-29):** `tools/chd.sh` makes one CHD per disc from `build/` into `dist/chd/` (ignored, whole games: never publish) and compares each, unpacked, with the build. All 14 match; one disc per game seen starting in Flycast.
+
+**Clean-up (2026-12-29):** `build/`, the extracted game files, caches, test pictures and publishing worktrees were deleted to save space. To get them back:
+- English discs, exactly as released: patches of `dist/*.zip` on `sakura-*` (all 14 checked against `dist/*-sha1.md` first). `tools/chd.sh` wants them at `build/GAME/DISC/`, or build from source.
+- Before a build from source: `work/venv/bin/python tools/restore.py` (game files in `work/`); the first build redoes all films and pictures, so it is slow.
+- Trailers: films `work/media/KEY_NAME.sfd` = file NAME.SFD of the English disc (`tools/gdi.py`). Recordings (`work/media/cap`), wav and adx are still there.
+- Sakura 2 picture index `work/idx2.pkl` and `work/pub/KEY` are remade by the tools.
