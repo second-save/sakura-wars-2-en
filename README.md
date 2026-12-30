@@ -1,6 +1,6 @@
 # Sakura Wars 2: Thou Shalt Not Die — English translation (Dreamcast)
 
-A fan translation of *Sakura Taisen 2: Kimi, Shinitamou Koto Nakare* (Sega / Red / Overworks, Dreamcast, 2000), サクラ大戦2 ～君、死にたもうことなかれ～. **Version 1.0**, 3 discs.
+A fan translation of *Sakura Taisen 2: Kimi, Shinitamou Koto Nakare* (Sega / Red / Overworks, Dreamcast, 2000), サクラ大戦2 ～君、死にたもうことなかれ～. **Version 1.1**, 3 discs.
 
 Ogami returns to the Imperial Theater, now with Orihime Soletta and Leni Milchstrasse in the troupe, as the Black Demon Society moves against the capital.
 
@@ -34,9 +34,9 @@ You need your own copy of the game as GDI. On each disc only the last data track
 
 | track03.bin | Japanese SHA-1 | patched SHA-1 |
 |---|---|---|
-| Disc 1 | `ac45d4563d8777cef55bedaf0d1c565b4d2a0b5f` | `83aa5a497193e871d917fa5a7ff716d8cd265c5e` |
-| Disc 2 | `ef81038b0bfa8a86e80240031cae0c638275a38c` | `c370e7dba193eb72d89496b5d2a269ebe9c4933d` |
-| Disc 3 | `9b3a19f48495a0b0bcded931371228179b8b3ec9` | `58f63572ed4bb2325d5f1dfc69080cd665b9a23a` |
+| Disc 1 | `ac45d4563d8777cef55bedaf0d1c565b4d2a0b5f` | `f5dfc5ec7c1ff2298457c723a0445f3530ff4937` |
+| Disc 2 | `ef81038b0bfa8a86e80240031cae0c638275a38c` | `9ffd0db8c8c0918bc009f2357ab8f1679f28b29a` |
+| Disc 3 | `9b3a19f48495a0b0bcded931371228179b8b3ec9` | `ab63d6921cf8aea53dc43b4b7fdcb8502ae00dba` |
 
 Download the zip from the [Releases page](https://github.com/second-save/sakura-wars-2-en/releases/latest) and apply it with [xdelta3](https://github.com/jmacd/xdelta) or [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher):
 
